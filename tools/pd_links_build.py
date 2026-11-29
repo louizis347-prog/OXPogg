@@ -30,6 +30,16 @@ LINKS = {
  1005: dict(antes={14: 'Falar de onde eu moro', 20: 'Descrever uma cidade: adjetivo + substantivo', 30: 'Praia: want to + verbo', 125: 'Perguntar sobre uma viagem'},
             depois=[20, 30], lacuna='', prof='O foco do Painel é “What’s it like there?”; o PoggloDict já preparou os adjetivos.'),
 }
+
+# Aulas ao vivo 6–55 e 1006–1055: cada uma ganhou uma lição nova no A1 (361–460, intercaladas: 361=aula 6, 362=aula 1006, 363=aula 7…).
+for k in range(50):
+    for base, off in ((6 + k, 361 + 2 * k), (1006 + k, 362 + 2 * k)):
+        antes = {off: 'Prévia desta aula: vocabulário e frases da cena'}
+        if off - 2 >= 361: antes[off - 2] = 'Revise a lição da aula anterior'
+        irma = off + 1 if base < 1000 else off - 1
+        antes[irma] = 'Cena parecida da aula irmã (mesmo tema, outro cenário)'
+        LINKS[base] = dict(antes=antes, depois=[off, irma], lacuna='',
+                           prof='A lição %d foi escrita para esta aula; quem a fez já traz o vocabulário e as frases da cena, então gaste o tempo no molde e na conversa.' % off)
 rnd = random.Random(7)
 def quiz_items(nums):
     out = []

@@ -32,3 +32,6 @@ Lições acrescentadas para cobrir lacunas (A1 351–360, bloco “Conhecendo pe
 - O vocabulário só bate em parte (no A1, 66% dos termos do Painel existem no PoggloDict, mas espalhados; no A2, 13%). A ligação por aula é feita por tema e gramática, escolhida à mão.
 - O progresso do PoggloDict é local: o professor ainda não vê quem fez a prévia.
 - Os links abrem o PoggloDict em outra aba (`../poglodict/index.html#licao/eng/A1/N`).
+
+## Aulas 6–55 e 1006–1055
+Cada uma tem entrada em `pd_links.json`, gerada pelo laço automático de `tools/pd_links_build.py`: antes = a lição nova da aula (361=aula 6, 362=aula 1006, 363=aula 7…), a lição da aula anterior e a da aula irmã; depois = a lição nova e a irmã. Hoje são 110 aulas ligadas.
