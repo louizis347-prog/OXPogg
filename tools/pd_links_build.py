@@ -32,8 +32,11 @@ LINKS = {
 }
 
 # Aulas ao vivo 6–245 e 1006–1245: cada uma ganhou uma lição nova no A1 (361–840, intercaladas: 361=aula 6, 362=aula 1006, 363=aula 7…).
-for k in range(240):
-    for base, off in ((6 + k, 361 + 2 * k), (1006 + k, 362 + 2 * k)):
+PARES = []
+for k in range(243): PARES += [(6 + k, 361 + 2 * k), (1006 + k, 362 + 2 * k)]
+PARES += [(1249, 847), (1250, 848), (1251, 849), (1252, 850)]  # fim das aulas de A1
+for base, off in PARES:
+    if True:
         antes = {off: 'Prévia desta aula: vocabulário e frases da cena'}
         if off - 2 >= 361: antes[off - 2] = 'Revise a lição da aula anterior'
         irma = off + 1 if base < 1000 else off - 1
