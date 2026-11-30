@@ -8,7 +8,7 @@ Para cada grupo de aulas ao vivo:
 3. Ligar a aula às lições (antes, aquecimento, depois) com o script e testar no navegador.
 
 ## Onde as lições novas entram
-- **Acrescentadas ao final do A1 inglês**, depois da lição 350, em blocos de 10 na ordem das aulas ao vivo: **351–360** (aulas ao vivo 1–10) e **361–840** (aulas ao vivo 6–245 e 1006–1245, intercaladas como no Painel: 361=aula 6, 362=aula 1006, 363=aula 7…) já existem; o próximo bloco será **841–850**. O PoggloDict inglês A1 passa a ter 840 lições (o app mostra “Lição N de 840” só no inglês A1; os demais idiomas e níveis continuam com 350).
+- **Acrescentadas ao final do A1 inglês**, depois da lição 350, em blocos de 10 na ordem das aulas ao vivo: **351–360** (aulas ao vivo 1–10) e **361–850** (aulas ao vivo 6–248 e 1006–1252: todo o A1, intercaladas como no Painel: 361=aula 6, 362=aula 1006, 363=aula 7…) já existem; o A1 está completo; o PoggloDict segue em B1. O PoggloDict inglês A1 passa a ter 850 lições (o app mostra “Lição N de 850” só no inglês A1; os demais idiomas e níveis continuam com 350).
 - Cada bloco de 10 termina em uma revisão com mini-história (posição múltipla de 10).
 - Fonte das lições: `poglodict/fontes/a1-181-360/NNN.json`; depois rode `python3 tools/poglodict_build_a1.py` e `python3 tools/pd_links_build.py`.
 - O conteúdo antigo das lições 301–310 (casa e tarefas) foi mantido como estava.
