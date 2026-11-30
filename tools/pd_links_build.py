@@ -31,8 +31,8 @@ LINKS = {
             depois=[20, 30], lacuna='', prof='O foco do Painel é “What’s it like there?”; o PoggloDict já preparou os adjetivos.'),
 }
 
-# Aulas ao vivo 6–220 e 1006–1220: cada uma ganhou uma lição nova no A1 (361–790, intercaladas: 361=aula 6, 362=aula 1006, 363=aula 7…).
-for k in range(215):
+# Aulas ao vivo 6–245 e 1006–1245: cada uma ganhou uma lição nova no A1 (361–840, intercaladas: 361=aula 6, 362=aula 1006, 363=aula 7…).
+for k in range(240):
     for base, off in ((6 + k, 361 + 2 * k), (1006 + k, 362 + 2 * k)):
         antes = {off: 'Prévia desta aula: vocabulário e frases da cena'}
         if off - 2 >= 361: antes[off - 2] = 'Revise a lição da aula anterior'
