@@ -1,0 +1,102 @@
+{
+ "n": 774,
+ "title": "Voo com conexão",
+ "photo": "ticketdesk-1",
+ "art": "ticket",
+ "photos": [
+  "photo-ticketdesk-1.webp",
+  "photo-luggage-1.webp"
+ ],
+ "grammar": "Reservar voos com a connecting flight e a direct flight",
+ "goal": "Use a direct flight e a connecting flight para escolher entre voo sem escala e voo com conexão.",
+ "words": [
+  [
+   "connecting flight",
+   "voo com conexão"
+  ],
+  [
+   "terminal",
+   "terminal"
+  ],
+  [
+   "ticket",
+   "passagem"
+  ],
+  [
+   "booking",
+   "reserva"
+  ]
+ ],
+ "reading": [
+  [
+   "Lou wants a ticket to Denver.",
+   "O Lou quer uma passagem para Denver."
+  ],
+  [
+   "A direct flight is too expensive.",
+   "Um voo direto é caro demais."
+  ],
+  [
+   "A connecting flight is cheap but long.",
+   "Um voo com conexão é barato, mas longo."
+  ],
+  [
+   "He takes the connecting flight.",
+   "Ele escolhe o voo com conexão."
+  ],
+  [
+   "The booking is ready in ten minutes.",
+   "A reserva fica pronta em dez minutos."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Hello, I need a ticket to Denver.",
+   "Olá, preciso de uma passagem para Denver."
+  ],
+  [
+   "Would you like a direct flight?",
+   "Você gostaria de um voo direto?"
+  ],
+  [
+   "No, it is too expensive.",
+   "Não, é caro demais."
+  ],
+  [
+   "Then take a connecting flight.",
+   "Então pegue um voo com conexão."
+  ],
+  [
+   "How long is the wait in Dallas?",
+   "Quanto tempo é a espera em Dallas?"
+  ],
+  [
+   "Two hours. You change at terminal B.",
+   "Duas horas. Você troca no terminal B."
+  ],
+  [
+   "OK. Is the booking finished?",
+   "Certo. A reserva está concluída?"
+  ],
+  [
+   "Yes. Here is your ticket.",
+   "Sim. Aqui está sua passagem."
+  ]
+ ],
+ "pron": [
+  "Acento em ticket e flight",
+  "A primeira sílaba de ticket é forte: TI-ket. Em flight, o gh é mudo.",
+  [
+   "flight",
+   "I have a flight."
+  ]
+ ],
+ "gram": [
+  "I take a ___ flight and change planes.",
+  "connecting",
+  "connect",
+  "Eu pego um voo com conexão e troco de avião.",
+  "Antes de flight usamos o adjetivo connecting."
+ ],
+ "pattern": "\\b(connecting|direct) flight\\b"
+}
