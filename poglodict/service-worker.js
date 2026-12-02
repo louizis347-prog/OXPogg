@@ -1,12 +1,12 @@
-const cacheName='pogolo-dict-2026-11-24-v27';
+const cacheName='pogolo-dict-2026-11-25-v45';
 const allowed=['eng','spa','ita','deu','ara','jpn','por','cmn'];
 const shell=[
- './','index.html','style.css','platypus.svg','icon-192.png','icon-512.png','manifest.webmanifest',
+ './','index.html','style.css','design-v2.css','platypus.svg','icon-192.png','icon-512.png','manifest.webmanifest',
  'lessons.js','practice-data.js','curriculum.js','reading-data.js','lesson-reading.js',
  'grammar-examples.js','grammar-panel.js','lesson-vocabulary.js','stories.js','lexicon-review.js',
  'portuguese-course.js','sense-notes.js','study-tools.js','practice-ui.js','mandarin-course.js',
  'mandarin-pinyin.js','more-opening.js','more-grammar.js','extra-reviewed.js','writing.js','data-loader.js',
- 'theme-scenes.js','theme-lesson.js','professional.js','lesson-screens.js','lesson-photos.js','placement-data.js','placement.js','lesson-audio.js','lesson-media.js','scene-photo-pool.js','scene-photography.js','pronunciation.js','scene-extension.js','scene-dialogue-practice.js','roleplay-writing.js','lesson-progression.js','lesson-focus.js','word-use.js','distinct-lesson.js','english-a1-plan.js','english-a1-content.js','english-a1-extra.js','english-a2.js','a1-pronunciation-data.js','a1-pronunciation-lab.js','plano-ingles-a1-01-50.csv','app.js',
+ 'theme-scenes.js','theme-lesson.js','professional.js','lesson-screens.js','lesson-photos.js','placement-data.js','placement.js','lesson-audio.js','lesson-media.js','scene-photo-pool.js','scene-photography.js','pronunciation.js','scene-extension.js','scene-dialogue-practice.js','roleplay-writing.js','lesson-progression.js','lesson-focus.js','word-use.js','distinct-lesson.js','english-a1-plan.js','english-a1-content.js','english-a1-extra.js','english-a2.js','english-a2-extra.js','english-b1.js','english-extra-words.js','a1-pronunciation-data.js','a1-pronunciation-lab.js','plano-ingles-a1-01-50.csv','app.js',
  'lesson-cup.webp','lesson-ticket.webp','lesson-city.webp','lesson-chat.webp','lesson-notebook.webp','lesson-park.webp','lesson-health.webp','lesson-map.webp',
  'photo-bakery-1.webp','photo-bakery-2.webp','photo-bread-1.webp','photo-takeout-1.webp','photo-takeout-2.webp',
  'photo-counter-1.webp','photo-counter-2.webp','photo-payment-1.webp','photo-train-1.webp','photo-train-2.webp',
@@ -23,8 +23,11 @@ const shell=[
 ];
 const a1AudioFiles=Array.from({length:126},(_,i)=>'a1-audio/'+String(i+1).padStart(3,'0')+'.mp3');
 shell.push(...a1AudioFiles);
+shell.push('manga-art.js');
+const mangaFiles=Array.from({length:20},(_,i)=>'manga/a1-'+String(i+1).padStart(2,'0')+'.webp');
+const mangaThumbs=Array.from({length:20},(_,i)=>'manga/thumbs/a1-'+String(i+1).padStart(2,'0')+'.webp');
 const a1AudioPaths=new Set(a1AudioFiles.map(file=>new URL(file,self.registration.scope).pathname));
-const urls=new Set(shell.map(file=>new URL(file,self.registration.scope).pathname));
+const urls=new Set([...shell,...mangaFiles,...mangaThumbs].map(file=>new URL(file,self.registration.scope).pathname));
 function isData(path){
   return /^\/(eng|spa|ita|deu|ara|jpn|por|cmn)(-(examples|third|audit|support|forms))?\.json$/.test(path)||
     /^\/stories-(pt|eng|spa|ita|deu|ara|jpn|cmn)\.json$/.test(path);

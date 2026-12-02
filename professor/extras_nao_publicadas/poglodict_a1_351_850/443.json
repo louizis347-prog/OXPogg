@@ -1,0 +1,102 @@
+{
+ "n": 443,
+ "title": "Comprando o cartão de transporte",
+ "photo": "payment-1",
+ "art": "ticket",
+ "photos": [
+  "photo-payment-1.webp",
+  "photo-counter-1.webp"
+ ],
+ "grammar": "Dinheiro: coin, bill e change",
+ "goal": "Use coin, bill e change para pagar em dinheiro e falar do troco.",
+ "words": [
+  [
+   "coin",
+   "moeda"
+  ],
+  [
+   "bill",
+   "nota"
+  ],
+  [
+   "change",
+   "troco"
+  ],
+  [
+   "machine",
+   "máquina"
+  ]
+ ],
+ "reading": [
+  [
+   "Ava wants a transit card for the bus.",
+   "A Ava quer um cartão de transporte para o ônibus."
+  ],
+  [
+   "The machine takes a coin or a bill.",
+   "A máquina aceita moeda ou nota."
+  ],
+  [
+   "Ava puts in a ten dollar bill.",
+   "A Ava coloca uma nota de dez dólares."
+  ],
+  [
+   "The card costs four dollars.",
+   "O cartão custa quatro dólares."
+  ],
+  [
+   "The machine gives her six dollars in change.",
+   "A máquina devolve seis dólares de troco."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Do you have a coin for the machine?",
+   "Você tem uma moeda para a máquina?"
+  ],
+  [
+   "No, I only have a bill.",
+   "Não, só tenho uma nota."
+  ],
+  [
+   "The machine takes a bill too.",
+   "A máquina aceita nota também."
+  ],
+  [
+   "Good. Where is my change?",
+   "Ótimo. Cadê o meu troco?"
+  ],
+  [
+   "Look, it is in the tray.",
+   "Olha, está na bandeja."
+  ],
+  [
+   "Is it all coins?",
+   "É tudo em moedas?"
+  ],
+  [
+   "Yes, six dollars in change.",
+   "Sim, seis dólares de troco."
+  ],
+  [
+   "Great. Now I have a card!",
+   "Ótimo. Agora eu tenho um cartão!"
+  ]
+ ],
+ "pron": [
+  "O som /ɔɪ/ em coin",
+  "Diga “ó” e deslize para “i”, como em “herói”.",
+  [
+   "coin",
+   "I have one coin."
+  ]
+ ],
+ "gram": [
+  "The machine gives me ___.",
+  "change",
+  "a change",
+  "A máquina me dá o troco.",
+  "Troco, no sentido de dinheiro devolvido, não leva artigo: change."
+ ],
+ "pattern": "\\b(?:coin|bill|change)\\b"
+}
