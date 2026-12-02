@@ -39,7 +39,12 @@ def prep():
         pk.append(dict(n=n, level='B2', title=cur[n]['title'], grammar=cur[n]['grammar'], goal=cur[n]['goal'], base_words=cur[n]['base_words'],
             grammar_taught_before=gram[:1050 + i], recycle_from_previous=prev, pron_sound=cur[n]['sound'], pron_words=cur[n]['pron_words'],
             mini_story=(n % 10 == 0), not_yet_taught=sorted(LABEL[k] for k, v in FIRST.items() if v > n)))
-    for k in range((len(pk) + 9) // 10): json.dump(pk[k * 10:(k + 1) * 10], open(H + '/in/b2_block%d.json' % (k + 1), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    done_n = {int(k) for d in blocks().values() for k in d} if False else {int(k) for k in blocks()}
+    todo = [p for p in pk if p['n'] not in done_n]
+    ids = [int(re.findall(r'\d+', os.path.basename(f))[0]) for f in glob.glob(H + '/out/b2_block*.json')]
+    start = max(ids + [0]) + 1
+    for k in range((len(todo) + 9) // 10): json.dump(todo[k * 10:(k + 1) * 10], open(H + '/in/b2_block%d.json' % (start + k), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('novos blocos a partir de', start, ':', len(todo), 'lições')
     print('pacotes', len(pk), 'palavras usadas', len(used))
 
 def dedupe():
