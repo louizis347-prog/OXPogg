@@ -6,7 +6,8 @@ const ART={cup:'Comida e bebida',ticket:'Viagem e transporte',city:'Casa e cidad
 const stores=()=>[
   typeof englishA1Plans!=='undefined'&&{plans:englishA1Plans,content:englishA1Content,themes:englishA1PhotoThemes},
   typeof englishA2Plans!=='undefined'&&{plans:englishA2Plans,content:englishA2Content,themes:englishA2PhotoThemes},
-  typeof englishB1Plans!=='undefined'&&{plans:englishB1Plans,content:englishB1Content,themes:englishB1PhotoThemes}
+  typeof englishB1Plans!=='undefined'&&{plans:englishB1Plans,content:englishB1Content,themes:englishB1PhotoThemes},
+  typeof englishB2Plans!=='undefined'&&{plans:englishB2Plans,content:englishB2Content,themes:englishB2PhotoThemes}
 ].filter(Boolean);
 const lemmas=w=>[w.replace(/ies$/,'y'),w.replace(/es$/,''),w.replace(/s$/,''),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/ed$/,''),w.replace(/ed$/,'e')];
 const original=addSceneWords;
