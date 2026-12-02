@@ -31,18 +31,12 @@ LINKS = {
             depois=[20, 30], lacuna='', prof='O foco do Painel é “What’s it like there?”; o PoggloDict já preparou os adjetivos.'),
 }
 
-# Aulas ao vivo 6–245 e 1006–1245: cada uma ganhou uma lição nova no A1 (361–840, intercaladas: 361=aula 6, 362=aula 1006, 363=aula 7…).
-PARES = []
-for k in range(243): PARES += [(6 + k, 361 + 2 * k), (1006 + k, 362 + 2 * k)]
-PARES += [(1249, 847), (1250, 848), (1251, 849), (1252, 850)]  # fim das aulas de A1
-for base, off in PARES:
-    if True:
-        antes = {off: 'Prévia desta aula: vocabulário e frases da cena'}
-        if off - 2 >= 361: antes[off - 2] = 'Revise a lição da aula anterior'
-        irma = off + 1 if base < 1000 else off - 1
-        antes[irma] = 'Cena parecida da aula irmã (mesmo tema, outro cenário)'
-        LINKS[base] = dict(antes=antes, depois=[off, irma], lacuna='',
-                           prof='A lição %d foi escrita para esta aula; quem a fez já traz o vocabulário e as frases da cena, então gaste o tempo no molde e na conversa.' % off)
+# O PoggloDict tem 350 lições por nível: ligações a lições inexistentes (351+) são descartadas; aulas sem nenhuma ligação saem.
+for aula in list(LINKS):
+    e = LINKS[aula]
+    e['antes'] = {n: why for n, why in e['antes'].items() if str(n) in SEL}
+    e['depois'] = [n for n in e['depois'] if str(n) in SEL]
+    if not e['antes']: del LINKS[aula]
 rnd = random.Random(7)
 def quiz_items(nums):
     out = []
