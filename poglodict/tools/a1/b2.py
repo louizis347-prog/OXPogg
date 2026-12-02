@@ -39,7 +39,7 @@ def prep():
         pk.append(dict(n=n, level='B2', title=cur[n]['title'], grammar=cur[n]['grammar'], goal=cur[n]['goal'], base_words=cur[n]['base_words'],
             grammar_taught_before=gram[:1050 + i], recycle_from_previous=prev, pron_sound=cur[n]['sound'], pron_words=cur[n]['pron_words'],
             mini_story=(n % 10 == 0), not_yet_taught=sorted(LABEL[k] for k, v in FIRST.items() if v > n)))
-    for k in range(12): json.dump(pk[k * 10:(k + 1) * 10], open(H + '/in/b2_block%d.json' % (k + 1), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    for k in range((len(pk) + 9) // 10): json.dump(pk[k * 10:(k + 1) * 10], open(H + '/in/b2_block%d.json' % (k + 1), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('pacotes', len(pk), 'palavras usadas', len(used))
 
 def dedupe():
