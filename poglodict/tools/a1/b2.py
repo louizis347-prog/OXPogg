@@ -29,7 +29,7 @@ def all_words():
 def prep():
     basew = {n: c['base_words'] for n, c in cur.items()}
     gram = ctx['grammar'] + [cur[n]['grammar'] for n in sorted(cur)]
-    used = sorted(set(ctx['words']) | {w[0].lower() for c in cur.values() for w in c['base_words']})
+    used = sorted(set(ctx['words']) | all_words() | {w[0].lower() for c in cur.values() for w in c['base_words']})
     json.dump(used, open(H + '/used_words_b2.json', 'w'), ensure_ascii=False)
     pk = []
     ns = sorted(cur)
