@@ -33,5 +33,6 @@ Lições acrescentadas para cobrir lacunas (A1 351–360, bloco “Conhecendo pe
 - O progresso do PoggloDict é local: o professor ainda não vê quem fez a prévia.
 - Os links abrem o PoggloDict em outra aba (`../poglodict/index.html#licao/eng/A1/N`).
 
-## Aulas 6–55 e 1006–1055
-Cada uma tem entrada em `pd_links.json`, gerada pelo laço automático de `tools/pd_links_build.py`: antes = a lição nova da aula (361=aula 6, 362=aula 1006, 363=aula 7…), a lição da aula anterior e a da aula irmã; depois = a lição nova e a irmã. Hoje são 500 aulas ligadas (as 500 aulas de A1).
+
+## Estado atual (ligações)
+O PoggloDict tem 350 lições por nível, então as ligações a lições 351+ foram descartadas. Hoje só as 10 aulas do piloto (1–5 e 1001–1005) têm quadros “antes/depois da aula”, e apenas com lições até a 350. O restante das lições alinhadas às aulas ao vivo (A1 351–850) está guardado em `professor/extras_nao_publicadas/poglodict_a1_351_850/` e pode ser religado depois.
