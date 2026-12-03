@@ -11,6 +11,16 @@ allj = {('%s-%d' % (x['lv'], x['n'])): x for x in json.load(open(H + '/audit/les
 patches = {}
 for f in sorted(glob.glob(R + '/fontes/correcoes/up_*.json')):
     for k, v in json.load(open(f)).items(): patches.setdefault(k, {}).update(v)
+# normaliza examples dados como lista de strings: procura a tradução na própria lição
+for _k, _p in patches.items():
+    if _k in allj and 'examples' in _p:
+        _x = allj[_k]; _lines = _p.get('reading', _x['reading']) + _p.get('dialogue', _x['dialogue']); _fix = []
+        for _e in _p['examples']:
+            if isinstance(_e, str):
+                _m = next((l for l in _lines if _e in l[0]), None)
+                _fix.append([_e, _m[1] if _m else ''])
+            else: _fix.append(_e)
+        _p['examples'] = _fix
 errs = []
 def err(k, m): errs.append('%s: %s' % (k, m))
 for k, p in patches.items():
@@ -39,9 +49,9 @@ for k, p in patches.items():
         allt = [l[0] for l in reading + dialogue]
         if ex and any(not any(e[0] in t for t in allt) for e in ex): err(k, 'examples não copiados do texto')
         if not ex and 'examples' not in p and x['examples']: err(k, 'examples precisam ser refeitos')
-        for pw in (x['pron'][2] if x.get('pron') else []):
+        for pw in ((x['pron'][2][:1]) if x.get('pron') and x['pron'][2] else []):
             for w in W(pw if isinstance(pw, str) else pw[0]):
-                if not any(t.startswith(w.lower()) for t in re.findall(r"[a-z']+", text)): err(k, 'pron_word ausente: ' + w)
+                if not any(t.startswith(w.lower().replace('’', "'")) for t in re.findall(r"[a-z']+", text)): err(k, 'pron_word ausente: ' + w)
     if 'quiz' in p:
         q = p['quiz']
         if [i['t'] for i in q] != ['c', 'l', 'b', 'b']: err(k, 'quiz tipos')

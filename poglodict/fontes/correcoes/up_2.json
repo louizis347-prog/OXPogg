@@ -1,0 +1,1348 @@
+{
+ "A1-186": {
+  "grammar": "Telefone e e-mail (My number is…; my email is… at… dot com)",
+  "goal": "Informar o número de telefone e o e-mail e perguntar pelos de outra pessoa.",
+  "gram": [
+   "My email ___ ben at mail dot com.",
+   "is",
+   "are",
+   "Meu e-mail é ben at mail dot com.",
+   "Email é singular: use is."
+  ],
+  "words": [
+   [
+    "sleep late",
+    "dormir até tarde"
+   ],
+   [
+    "curtains",
+    "cortinas"
+   ],
+   [
+    "sleeper",
+    "dorminhoco"
+   ],
+   [
+    "silent",
+    "silencioso"
+   ],
+   [
+    "phone",
+    "telefone"
+   ],
+   [
+    "number",
+    "número"
+   ],
+   [
+    "email",
+    "e-mail"
+   ],
+   [
+    "dot",
+    "ponto"
+   ]
+  ],
+  "reading": [
+   [
+    "Ben likes to sleep late on Sunday.",
+    "Ben gosta de dormir até tarde no domingo."
+   ],
+   [
+    "The curtains are closed and his phone is silent.",
+    "As cortinas estão fechadas e o telefone dele está em silêncio."
+   ],
+   [
+    "His number is 555-0142, and his email is ben at mail dot com.",
+    "O número dele é 555-0142, e o e-mail dele é ben arroba mail ponto com."
+   ],
+   [
+    "Ben is a light sleeper, so noise wakes him.",
+    "Ben tem sono leve, então o barulho o acorda."
+   ],
+   [
+    "Ava does not call him early on Sunday.",
+    "A Ava não liga para ele cedo no domingo."
+   ]
+  ],
+  "dialogue": [
+   [
+    "Do you wake up early on Sunday?",
+    "Você acorda cedo no domingo?"
+   ],
+   [
+    "No, I do not. I sleep late.",
+    "Não. Eu durmo até tarde."
+   ],
+   [
+    "What is your number, Ben?",
+    "Qual é o seu número, Ben?"
+   ],
+   [
+    "My number is 555-0142. My email is ben at mail dot com.",
+    "Meu número é 555-0142. Meu e-mail é ben arroba mail ponto com."
+   ],
+   [
+    "Is your phone silent in the morning?",
+    "Seu telefone fica em silêncio de manhã?"
+   ],
+   [
+    "Yes, it is. I do not like noise.",
+    "Fica, sim. Eu não gosto de barulho."
+   ],
+   [
+    "Then I send you an email on Sunday.",
+    "Então eu te mando um e-mail no domingo."
+   ],
+   [
+    "Good. I do not open the curtains until noon.",
+    "Ótimo. Eu não abro as cortinas até o meio-dia."
+   ]
+  ],
+  "examples": [
+   "My number is 555-0142.",
+   "My email is ben at mail dot com."
+  ],
+  "quiz": [
+   {
+    "t": "c",
+    "q": "What ___ your phone number?",
+    "o": [
+     "is",
+     "are",
+     "does"
+    ],
+    "pt": "Qual é o seu número de telefone?",
+    "why": "Com number (singular) use is."
+   },
+   {
+    "t": "l",
+    "say": "My email is ben at mail dot com.",
+    "o": [
+     "My email is ben at mail dot com.",
+     "My email is ben at mail dot org.",
+     "My phone is ben at mail dot com."
+    ],
+    "why": "A pessoa diz email, mail e dot com, não dot org nem phone."
+   },
+   {
+    "t": "b",
+    "pt": "Qual é o seu e-mail?",
+    "w": [
+     "What",
+     "is",
+     "your",
+     "email"
+    ]
+   },
+   {
+    "t": "b",
+    "pt": "Meu e-mail é ben arroba mail ponto com.",
+    "w": [
+     "My",
+     "email",
+     "is",
+     "ben",
+     "at",
+     "mail",
+     "dot",
+     "com"
+    ]
+   }
+  ]
+ },
+ "A1-187": {
+  "words": [
+   [
+    "afternoon",
+    "tarde"
+   ],
+   [
+    "supper",
+    "jantar"
+   ],
+   [
+    "evenings",
+    "noites"
+   ],
+   [
+    "mornings",
+    "manhãs"
+   ],
+   [
+    "shop",
+    "loja"
+   ],
+   [
+    "noon",
+    "meio-dia"
+   ],
+   [
+    "lunch",
+    "almoço"
+   ],
+   [
+    "candy",
+    "doce, bala"
+   ]
+  ],
+  "quiz": [
+   {
+    "t": "c",
+    "q": "She eats lunch ___ noon.",
+    "o": [
+     "at",
+     "in",
+     "on"
+    ],
+    "pt": "Ela almoça ao meio-dia.",
+    "why": "Com noon use at."
+   },
+   {
+    "t": "l",
+    "say": "I work until five in the afternoon.",
+    "o": [
+     "I work until five in the afternoon.",
+     "I work until five in the evening.",
+     "I work until nine in the afternoon."
+    ],
+    "why": "Ouça o horário (five) e o período (afternoon)."
+   },
+   {
+    "t": "b",
+    "pt": "Ela janta em casa à noite.",
+    "w": [
+     "She",
+     "eats",
+     "supper",
+     "at",
+     "home",
+     "in",
+     "the",
+     "evening"
+    ]
+   },
+   {
+    "t": "b",
+    "pt": "Eu abro a loja de manhã.",
+    "w": [
+     "I",
+     "open",
+     "the",
+     "shop",
+     "in",
+     "the",
+     "morning"
+    ]
+   }
+  ]
+ },
+ "A1-188": {
+  "grammar": "Contrações com be (I'm, he's, they're, isn't, aren't)",
+  "goal": "Usar as formas curtas de be: I'm, he's, they're, isn't, aren't.",
+  "gram": [
+   "She ___ here today.",
+   "isn't",
+   "aren't",
+   "Ela não está aqui hoje.",
+   "Com she, a negativa curta de be é isn't."
+  ],
+  "words": [
+   [
+    "boxing",
+    "boxe"
+   ],
+   [
+    "Monday",
+    "segunda-feira"
+   ],
+   [
+    "baseball",
+    "beisebol"
+   ],
+   [
+    "skating",
+    "patinação"
+   ],
+   [
+    "ready",
+    "pronto"
+   ],
+   [
+    "strong",
+    "forte"
+   ],
+   [
+    "fast",
+    "rápido"
+   ],
+   [
+    "happy",
+    "feliz"
+   ]
+  ],
+  "reading": [
+   [
+    "Lou goes to boxing every Monday.",
+    "Lou vai ao boxe toda segunda."
+   ],
+   [
+    "He's strong, and he's very fast.",
+    "Ele é forte, e é muito rápido."
+   ],
+   [
+    "He plays baseball on Friday and goes skating on Wednesday.",
+    "Ele joga beisebol na sexta e vai patinar na quarta."
+   ],
+   [
+    "His friends aren't ready at six, but Lou is.",
+    "Os amigos dele não estão prontos às seis, mas o Lou está."
+   ],
+   [
+    "After class he is happy and hungry.",
+    "Depois da aula ele fica feliz e com fome."
+   ]
+  ],
+  "dialogue": [
+   [
+    "Is it Monday? Are you ready for boxing?",
+    "É segunda? Você está pronto para o boxe?"
+   ],
+   [
+    "Yes, I'm ready. I go every Monday.",
+    "Sim, estou pronto. Eu vou toda segunda."
+   ],
+   [
+    "Is Ava here today, or is she at home?",
+    "A Ava está aqui hoje, ou está em casa?"
+   ],
+   [
+    "She isn't here. She's at baseball today.",
+    "Ela não está aqui. Ela está no beisebol hoje."
+   ],
+   [
+    "Are your friends here for skating today?",
+    "Seus amigos estão aqui para patinar hoje?"
+   ],
+   [
+    "They're here, but they aren't ready yet.",
+    "Eles estão aqui, mas ainda não estão prontos."
+   ],
+   [
+    "Do you play baseball on Friday too?",
+    "Você joga beisebol na sexta também?"
+   ],
+   [
+    "Yes, and I go skating every Wednesday.",
+    "Sim, e eu vou patinar toda quarta."
+   ]
+  ],
+  "examples": [
+   "Yes, I'm ready.",
+   "She isn't here."
+  ],
+  "quiz": [
+   {
+    "t": "c",
+    "q": "They ___ ready yet.",
+    "o": [
+     "aren't",
+     "isn't",
+     "don't"
+    ],
+    "pt": "Eles ainda não estão prontos.",
+    "why": "Com they, a negativa curta de be é aren't."
+   },
+   {
+    "t": "l",
+    "say": "She isn't here today.",
+    "o": [
+     "She isn't here today.",
+     "He isn't here today.",
+     "She wasn't here today."
+    ],
+    "why": "Ouça o sujeito (she) e o verbo (isn't)."
+   },
+   {
+    "t": "b",
+    "pt": "Eu estou pronto para o boxe.",
+    "w": [
+     "I'm",
+     "ready",
+     "for",
+     "boxing"
+    ]
+   },
+   {
+    "t": "b",
+    "pt": "Ele é forte e muito rápido.",
+    "w": [
+     "He's",
+     "strong",
+     "and",
+     "very",
+     "fast"
+    ]
+   }
+  ]
+ },
+ "A1-189": {
+  "words": [
+   [
+    "toast",
+    "torrada"
+   ],
+   [
+    "jam",
+    "geleia"
+   ],
+   [
+    "bacon",
+    "bacon"
+   ],
+   [
+    "toaster",
+    "torradeira"
+   ],
+   [
+    "bread",
+    "pão"
+   ],
+   [
+    "breakfast",
+    "café da manhã"
+   ],
+   [
+    "tea",
+    "chá"
+   ],
+   [
+    "wait",
+    "esperar"
+   ]
+  ],
+  "reading": [
+   [
+    "Peg makes breakfast for her family on Sunday.",
+    "Peg prepara o café da manhã para a família no domingo."
+   ],
+   [
+    "First she puts bread in the toaster.",
+    "Primeiro ela põe pão na torradeira."
+   ],
+   [
+    "Then she puts jam on the hot toast.",
+    "Depois ela passa geleia na torrada quente."
+   ],
+   [
+    "After that she makes some tea and fries bacon.",
+    "Depois disso ela faz chá e frita bacon."
+   ],
+   [
+    "Finally she sits down and eats with everyone.",
+    "Por fim ela se senta e come com todos."
+   ]
+  ],
+  "dialogue": [
+   [
+    "How do you make toast for breakfast?",
+    "Como você faz torrada para o café da manhã?"
+   ],
+   [
+    "First, put some bread in the toaster.",
+    "Primeiro, ponha um pouco de pão na torradeira."
+   ],
+   [
+    "Okay, and then what do I do?",
+    "Certo, e depois o que eu faço?"
+   ],
+   [
+    "Then wait two minutes and take out the toast.",
+    "Depois espere dois minutos e tire a torrada."
+   ],
+   [
+    "And what do you do after that, Peg?",
+    "E o que você faz depois disso, Peg?"
+   ],
+   [
+    "After that I put jam on the toast.",
+    "Depois disso eu passo geleia na torrada."
+   ],
+   [
+    "And finally, do you eat it with bacon?",
+    "E por fim, você come com bacon?"
+   ],
+   [
+    "Yes! Finally I eat it with some bacon and tea.",
+    "Sim! Por fim eu como com um pouco de bacon e chá."
+   ]
+  ],
+  "examples": [
+   "First, put some bread in the toaster.",
+   "After that I put jam on the toast."
+  ],
+  "quiz": [
+   {
+    "t": "c",
+    "q": "First I make toast. ___ I put jam on it.",
+    "o": [
+     "Then",
+     "Because",
+     "Under"
+    ],
+    "pt": "Primeiro eu faço torrada. Depois eu passo geleia nela.",
+    "why": "Then marca o passo seguinte."
+   },
+   {
+    "t": "l",
+    "say": "After that I put jam on the toast.",
+    "o": [
+     "After that I put jam on the toast.",
+     "Then I put jam on the toast.",
+     "After that I put jam on the toaster."
+    ],
+    "why": "Ouça a expressão (after that) e o objeto (toast, não toaster)."
+   },
+   {
+    "t": "b",
+    "pt": "Primeiro ponha o pão na torradeira.",
+    "w": [
+     "First",
+     "put",
+     "the",
+     "bread",
+     "in",
+     "the",
+     "toaster"
+    ]
+   },
+   {
+    "t": "b",
+    "pt": "Por fim eu como com bacon.",
+    "w": [
+     "Finally",
+     "I",
+     "eat",
+     "it",
+     "with",
+     "bacon"
+    ]
+   }
+  ]
+ },
+ "A1-190": {
+  "words": [
+   [
+    "get dressed",
+    "vestir-se"
+   ],
+   [
+    "trousers",
+    "calça"
+   ],
+   [
+    "buttons",
+    "botões"
+   ],
+   [
+    "shorts",
+    "bermuda"
+   ],
+   [
+    "shirt",
+    "camisa"
+   ],
+   [
+    "wear",
+    "usar (roupa)"
+   ],
+   [
+    "shower",
+    "banho de chuveiro"
+   ],
+   [
+    "leave",
+    "sair, partir"
+   ]
+  ],
+  "reading": [
+   [
+    "Ben gets dressed in his room at seven.",
+    "Ben se veste no quarto dele às sete."
+   ],
+   [
+    "He puts on blue trousers and a white shirt.",
+    "Ele veste uma calça azul e uma camisa branca."
+   ],
+   [
+    "The buttons on his shirt are small.",
+    "Os botões da camisa dele são pequenos."
+   ],
+   [
+    "His sister wears shorts every day, but Ben does not.",
+    "A irmã dele usa bermuda todo dia, mas o Ben não."
+   ],
+   [
+    "They usually leave the house together at eight.",
+    "Eles costumam sair de casa juntos às oito."
+   ]
+  ],
+  "dialogue": [
+   [
+    "When do you get dressed in the morning?",
+    "Quando você se veste de manhã?"
+   ],
+   [
+    "I get dressed right after my shower.",
+    "Eu me visto logo depois do banho."
+   ],
+   [
+    "Do you wear trousers to work every day?",
+    "Você usa calça para trabalhar todo dia?"
+   ],
+   [
+    "Yes, but Ava wears shorts at home.",
+    "Sim, mas a Ava usa bermuda em casa."
+   ],
+   [
+    "Does your new shirt have many buttons?",
+    "Sua camisa nova tem muitos botões?"
+   ],
+   [
+    "No, it has only four small buttons.",
+    "Não, tem só quatro botões pequenos."
+   ],
+   [
+    "Do you always get dressed fast in the morning?",
+    "Você sempre se veste rápido de manhã?"
+   ],
+   [
+    "Yes, I do. I leave the house at eight.",
+    "Sim. Eu saio de casa às oito."
+   ]
+  ],
+  "examples": [
+   "He puts on blue trousers and a white shirt.",
+   "I get dressed right after my shower."
+  ],
+  "quiz": [
+   {
+    "t": "c",
+    "q": "My sister ___ shorts every day.",
+    "o": [
+     "wears",
+     "wear",
+     "wearing"
+    ],
+    "pt": "Minha irmã usa bermuda todo dia.",
+    "why": "Com sister (she) o verbo ganha -s: wears."
+   },
+   {
+    "t": "l",
+    "say": "They leave the house at eight.",
+    "o": [
+     "They leave the house at eight.",
+     "They leave the house at eleven.",
+     "They live in the house at eight."
+    ],
+    "why": "Ouça o verbo (leave) e a hora (eight)."
+   },
+   {
+    "t": "b",
+    "pt": "Eu me visto depois do banho.",
+    "w": [
+     "I",
+     "get",
+     "dressed",
+     "after",
+     "my",
+     "shower"
+    ]
+   },
+   {
+    "t": "b",
+    "pt": "A camisa dele tem quatro botões.",
+    "w": [
+     "His",
+     "shirt",
+     "has",
+     "four",
+     "buttons"
+    ]
+   }
+  ]
+ },
+ "A1-191": {
+  "grammar": "Números de 20 a 100 (twenty-one, forty, ninety-nine)",
+  "goal": "Dizer e entender números de 20 a 100, como em preços.",
+  "gram": [
+   "One apple is ___ cents.",
+   "forty",
+   "fourteen",
+   "Uma maçã custa quarenta centavos.",
+   "Forty é 40; fourteen é 14 (termina em -teen)."
+  ],
+  "words": [
+   [
+    "apples",
+    "maçãs"
+   ],
+   [
+    "kilogram",
+    "quilo"
+   ],
+   [
+    "cent",
+    "centavo"
+   ],
+   [
+    "penny",
+    "moeda de um centavo"
+   ],
+   [
+    "twenty",
+    "vinte"
+   ],
+   [
+    "forty",
+    "quarenta"
+   ],
+   [
+    "ninety-nine",
+    "noventa e nove"
+   ],
+   [
+    "change",
+    "troco"
+   ]
+  ],
+  "reading": [
+   [
+    "Lia looks at the apples in a small market.",
+    "Lia olha as maçãs numa feira pequena."
+   ],
+   [
+    "The sign says apples are ninety-nine cents a kilogram.",
+    "A placa diz que as maçãs custam noventa e nove centavos o quilo."
+   ],
+   [
+    "She buys two kilograms and gives the man twenty dollars.",
+    "Ela compra dois quilos e dá ao homem vinte dólares."
+   ],
+   [
+    "He gives her change: eighteen dollars and two cents.",
+    "Ele dá o troco a ela: dezoito dólares e dois centavos."
+   ],
+   [
+    "Lia puts the apples in her bag and walks home.",
+    "Lia põe as maçãs na bolsa e vai para casa a pé."
+   ]
+  ],
+  "dialogue": [
+   [
+    "Excuse me, how much are these apples?",
+    "Com licença, quanto custam estas maçãs?"
+   ],
+   [
+    "They are ninety-nine cents for one kilogram.",
+    "São noventa e nove centavos o quilo."
+   ],
+   [
+    "Is there a price for one apple?",
+    "Tem preço por uma maçã?"
+   ],
+   [
+    "Yes, one apple is forty cents today.",
+    "Sim, uma maçã custa quarenta centavos hoje."
+   ],
+   [
+    "Then I want twenty apples, please.",
+    "Então quero vinte maçãs, por favor."
+   ],
+   [
+    "Twenty apples are eight dollars. Do you have change?",
+    "Vinte maçãs custam oito dólares. Você tem troco?"
+   ],
+   [
+    "Yes, and here is one cent. It is a penny.",
+    "Tenho, e aqui está um centavo. É uma moedinha."
+   ],
+   [
+    "Thank you! I love this small market.",
+    "Obrigada! Eu adoro esta feira pequena."
+   ]
+  ],
+  "examples": [
+   "Yes, one apple is forty cents today.",
+   "Then I want twenty apples, please."
+  ],
+  "quiz": [
+   {
+    "t": "c",
+    "q": "She has ___ dollars.",
+    "o": [
+     "fifty",
+     "fifteen",
+     "fifth"
+    ],
+    "pt": "Ela tem cinquenta dólares.",
+    "why": "Fifty é 50; fifteen é 15."
+   },
+   {
+    "t": "l",
+    "say": "The apples are ninety cents.",
+    "o": [
+     "The apples are ninety cents.",
+     "The apples are nineteen cents.",
+     "The apples are ninety dollars."
+    ],
+    "why": "Ouça ninety (90), não nineteen (19), e cents, não dollars."
+   },
+   {
+    "t": "b",
+    "pt": "Eu quero vinte maçãs.",
+    "w": [
+     "I",
+     "want",
+     "twenty",
+     "apples"
+    ]
+   },
+   {
+    "t": "b",
+    "pt": "Uma maçã custa quarenta centavos.",
+    "w": [
+     "One",
+     "apple",
+     "is",
+     "forty",
+     "cents"
+    ]
+   }
+  ]
+ },
+ "A1-192": {
+  "grammar": "Imperativos de sala de aula (Open your book, Listen, Repeat)",
+  "goal": "Entender e dar ordens simples de sala de aula com o verbo na forma base.",
+  "gram": [
+   "___ your book, please.",
+   "Open",
+   "Opens",
+   "Abra o seu livro, por favor.",
+   "No imperativo, use o verbo na forma base: Open."
+  ],
+  "words": [
+   [
+    "carrots",
+    "cenouras"
+   ],
+   [
+    "bananas",
+    "bananas"
+   ],
+   [
+    "cans",
+    "latas"
+   ],
+   [
+    "peanuts",
+    "amendoins"
+   ],
+   [
+    "book",
+    "livro"
+   ],
+   [
+    "open",
+    "abrir"
+   ],
+   [
+    "listen",
+    "escutar"
+   ],
+   [
+    "repeat",
+    "repetir"
+   ]
+  ],
+  "reading": [
+   [
+    "Noah is in a cooking class on Tuesday.",
+    "Noah está numa aula de culinária na terça."
+   ],
+   [
+    "The teacher says, “Open your book and listen.”",
+    "A professora diz: “Abram o livro e escutem.”"
+   ],
+   [
+    "On the table there are carrots, bananas, and cans of peanuts.",
+    "Na mesa há cenouras, bananas e latas de amendoim."
+   ],
+   [
+    "“Look at the carrots and repeat after me,” she says.",
+    "“Olhem as cenouras e repitam depois de mim”, ela diz."
+   ],
+   [
+    "Noah repeats the words and writes them in his book.",
+    "Noah repete as palavras e as escreve no livro dele."
+   ]
+  ],
+  "dialogue": [
+   [
+    "Good morning, class. Open your book, please.",
+    "Bom dia, turma. Abram o livro, por favor."
+   ],
+   [
+    "Which page, teacher? Is it page ten?",
+    "Qual página, professora? É a página dez?"
+   ],
+   [
+    "Yes, page ten. Listen and repeat: carrots.",
+    "Sim, página dez. Escutem e repitam: cenouras."
+   ],
+   [
+    "Carrots. We need six carrots for the soup.",
+    "Cenouras. Precisamos de seis cenouras para a sopa."
+   ],
+   [
+    "How many cans of peanuts do we need?",
+    "Quantas latas de amendoim precisamos?"
+   ],
+   [
+    "Only two cans, and five bananas for dessert.",
+    "Só duas latas, e cinco bananas para a sobremesa."
+   ],
+   [
+    "Thank you, teacher. Is that all for today?",
+    "Obrigado, professora. É só por hoje?"
+   ],
+   [
+    "Yes, that is all. See you on Thursday.",
+    "Sim, é só isso. Até quinta."
+   ]
+  ],
+  "examples": [
+   "Open your book, please.",
+   "Listen and repeat: carrots."
+  ],
+  "quiz": [
+   {
+    "t": "c",
+    "q": "___ to the teacher, please.",
+    "o": [
+     "Listen",
+     "Listens",
+     "Listening"
+    ],
+    "pt": "Escute a professora, por favor.",
+    "why": "No imperativo, use o verbo na forma base: Listen."
+   },
+   {
+    "t": "l",
+    "say": "Open your book and repeat.",
+    "o": [
+     "Open your book and repeat.",
+     "Open your book and read.",
+     "Close your book and repeat."
+    ],
+    "why": "Ouça os dois verbos: open e repeat."
+   },
+   {
+    "t": "b",
+    "pt": "Abra o seu livro, por favor.",
+    "w": [
+     "Open",
+     "your",
+     "book",
+     "please"
+    ]
+   },
+   {
+    "t": "b",
+    "pt": "Escute e repita depois de mim.",
+    "w": [
+     "Listen",
+     "and",
+     "repeat",
+     "after",
+     "me"
+    ]
+   }
+  ]
+ },
+ "A1-193": {
+  "grammar": "Here e there para lugar (It is here; It is over there)",
+  "goal": "Dizer onde as coisas estão usando here (aqui) e there (lá).",
+  "gram": [
+   "The cookies are ___, in my hand.",
+   "here",
+   "there",
+   "Os biscoitos estão aqui, na minha mão.",
+   "Here é perto de quem fala; there é longe."
+  ],
+  "words": [
+   [
+    "spaghetti",
+    "espaguete"
+   ],
+   [
+    "cookies",
+    "biscoitos"
+   ],
+   [
+    "pork",
+    "carne de porco"
+   ],
+   [
+    "cola",
+    "refrigerante de cola"
+   ],
+   [
+    "shelf",
+    "prateleira"
+   ],
+   [
+    "cupboard",
+    "armário"
+   ],
+   [
+    "fridge",
+    "geladeira"
+   ],
+   [
+    "kitchen",
+    "cozinha"
+   ]
+  ],
+  "reading": [
+   [
+    "Ava looks for food in the kitchen.",
+    "Ava procura comida na cozinha."
+   ],
+   [
+    "“Where is the spaghetti?” she asks Ben.",
+    "“Onde está o espaguete?”, ela pergunta ao Ben."
+   ],
+   [
+    "“It is over there, on the shelf,” Ben says.",
+    "“Está lá, na prateleira”, diz o Ben."
+   ],
+   [
+    "“Put the cookies here, next to the cola,” Ava says.",
+    "“Ponha os biscoitos aqui, perto da cola”, diz a Ava."
+   ],
+   [
+    "They want pork, but the fridge is empty.",
+    "Eles querem carne de porco, mas a geladeira está vazia."
+   ]
+  ],
+  "dialogue": [
+   [
+    "Ben, where is the spaghetti for dinner?",
+    "Ben, onde está o espaguete do jantar?"
+   ],
+   [
+    "It is over there, on the shelf.",
+    "Está lá, na prateleira."
+   ],
+   [
+    "Great. And where are the cookies, please?",
+    "Ótimo. E onde estão os biscoitos, por favor?"
+   ],
+   [
+    "They are here, in the cupboard by the door.",
+    "Estão aqui, no armário perto da porta."
+   ],
+   [
+    "Do we have any pork in the fridge?",
+    "Temos carne de porco na geladeira?"
+   ],
+   [
+    "No, we do not have any pork today.",
+    "Não, não temos carne de porco hoje."
+   ],
+   [
+    "Please put the cola here, next to the cookies.",
+    "Por favor, ponha a cola aqui, perto dos biscoitos."
+   ],
+   [
+    "Okay, dinner is spaghetti and cookies tonight.",
+    "Certo, o jantar hoje é espaguete e biscoitos."
+   ]
+  ],
+  "examples": [
+   "It is over there, on the shelf.",
+   "They are here, in the cupboard by the door."
+  ],
+  "quiz": [
+   {
+    "t": "c",
+    "q": "The cookies are over ___ on the shelf.",
+    "o": [
+     "there",
+     "here",
+     "where"
+    ],
+    "pt": "Os biscoitos estão lá na prateleira.",
+    "why": "Over there significa lá, longe de quem fala."
+   },
+   {
+    "t": "l",
+    "say": "Put the cola here.",
+    "o": [
+     "Put the cola here.",
+     "Put the cola there.",
+     "Put the cookies here."
+    ],
+    "why": "Ouça here (aqui) e cola."
+   },
+   {
+    "t": "b",
+    "pt": "O espaguete está lá.",
+    "w": [
+     "The",
+     "spaghetti",
+     "is",
+     "over",
+     "there"
+    ]
+   },
+   {
+    "t": "b",
+    "pt": "Os biscoitos estão aqui.",
+    "w": [
+     "The",
+     "cookies",
+     "are",
+     "here"
+    ]
+   }
+  ]
+ },
+ "A1-194": {
+  "words": [
+   [
+    "pineapple",
+    "abacaxi"
+   ],
+   [
+    "omelette",
+    "omelete"
+   ],
+   [
+    "biscuit",
+    "biscoito"
+   ],
+   [
+    "meat",
+    "carne"
+   ],
+   [
+    "egg",
+    "ovo"
+   ],
+   [
+    "milk",
+    "leite"
+   ],
+   [
+    "lunch",
+    "almoço"
+   ],
+   [
+    "hungry",
+    "com fome"
+   ]
+  ],
+  "quiz": [
+   {
+    "t": "c",
+    "q": "She wants ___ egg.",
+    "o": [
+     "an",
+     "some",
+     "many"
+    ],
+    "pt": "Ela quer um ovo.",
+    "why": "Egg é contável e começa com som de vogal: an egg."
+   },
+   {
+    "t": "l",
+    "say": "I want an omelette and some meat.",
+    "o": [
+     "I want an omelette and some meat.",
+     "I want an omelette and some milk.",
+     "I want a pineapple and some meat."
+    ],
+    "why": "Ouça os dois itens: omelette e meat."
+   },
+   {
+    "t": "b",
+    "pt": "Eu quero um abacaxi e um biscoito.",
+    "w": [
+     "I",
+     "want",
+     "a",
+     "pineapple",
+     "and",
+     "a",
+     "biscuit"
+    ]
+   },
+   {
+    "t": "b",
+    "pt": "Quero um pouco de leite.",
+    "w": [
+     "I",
+     "want",
+     "some",
+     "milk"
+    ]
+   }
+  ]
+ },
+ "A1-195": {
+  "words": [
+   [
+    "kilo",
+    "quilo"
+   ],
+   [
+    "grams",
+    "gramas"
+   ],
+   [
+    "jelly",
+    "geleia"
+   ],
+   [
+    "cheesecake",
+    "torta de queijo"
+   ],
+   [
+    "bottle",
+    "garrafa"
+   ],
+   [
+    "piece",
+    "pedaço"
+   ],
+   [
+    "jar",
+    "pote"
+   ],
+   [
+    "rice",
+    "arroz"
+   ]
+  ],
+  "reading": [
+   [
+    "June goes to the shop on Saturday.",
+    "June vai à loja no sábado."
+   ],
+   [
+    "She buys a bottle of water.",
+    "Ela compra uma garrafa de água."
+   ],
+   [
+    "She gets a kilo of oranges.",
+    "Ela leva um quilo de laranjas."
+   ],
+   [
+    "She also buys two hundred grams of cheese.",
+    "Ela também compra duzentos gramas de queijo."
+   ],
+   [
+    "At the end she takes a piece of cheesecake.",
+    "No fim ela leva um pedaço de torta de queijo."
+   ]
+  ],
+  "dialogue": [
+   [
+    "What do you need from the shop today?",
+    "O que você precisa da loja hoje?"
+   ],
+   [
+    "I need a jar of jelly for breakfast.",
+    "Preciso de um pote de geleia para o café da manhã."
+   ],
+   [
+    "Do you want a kilo of rice too?",
+    "Você quer um quilo de arroz também?"
+   ],
+   [
+    "No, two hundred grams of rice is enough.",
+    "Não, duzentos gramas de arroz bastam."
+   ],
+   [
+    "Is that all, or do you need more?",
+    "É só isso, ou você precisa de mais?"
+   ],
+   [
+    "No, a piece of cheesecake too, please.",
+    "Não, um pedaço de torta de queijo também, por favor."
+   ],
+   [
+    "How much cheesecake do you want today?",
+    "Quanto de torta de queijo você quer hoje?"
+   ],
+   [
+    "Just a small piece, and a bottle of water.",
+    "Só um pedaço pequeno, e uma garrafa de água."
+   ]
+  ],
+  "examples": [
+   "I need a jar of jelly for breakfast.",
+   "Just a small piece, and a bottle of water."
+  ],
+  "quiz": [
+   {
+    "t": "c",
+    "q": "She takes a ___ of cheesecake.",
+    "o": [
+     "piece",
+     "bottle",
+     "glass"
+    ],
+    "pt": "Ela leva um pedaço de torta de queijo.",
+    "why": "Para uma fatia de torta, use a piece of."
+   },
+   {
+    "t": "l",
+    "say": "I want a kilo of rice.",
+    "o": [
+     "I want a kilo of rice.",
+     "I want a bag of rice.",
+     "I want a piece of rice."
+    ],
+    "why": "Ouça a medida: kilo."
+   },
+   {
+    "t": "b",
+    "pt": "Eu preciso de um pote de geleia.",
+    "w": [
+     "I",
+     "need",
+     "a",
+     "jar",
+     "of",
+     "jelly"
+    ]
+   },
+   {
+    "t": "b",
+    "pt": "Quero duzentos gramas de queijo.",
+    "w": [
+     "I",
+     "want",
+     "two",
+     "hundred",
+     "grams",
+     "of",
+     "cheese"
+    ]
+   }
+  ]
+ }
+}
