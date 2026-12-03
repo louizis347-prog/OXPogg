@@ -1,0 +1,11 @@
+Tarefa: ampliar o DICIONÁRIO inglês do PoggloDict (inglês americano para brasileiros, níveis A1–C1).
+
+Entrada: /home/user/OXPogg/poglodict/tools/a1/audit/dict_chunkK.json (K = seu número) = lista de palavras em inglês, ordenadas por frequência, que AINDA NÃO têm verbete no dicionário do app (já filtradas contra o dicionário e as lições, mas a lista é bruta: contém nomes próprios, formas flexionadas, siglas, gírias e palavras que não valem um verbete).
+
+Saída: grave DIRETO em /home/user/OXPogg/poglodict/tools/a1/audit/dict_new_K.json (Write; JSON válido) uma lista de verbetes [palavra, classe, "significado em português do Brasil", "frase de exemplo em inglês americano", "tradução da frase em português"], onde classe ∈ {"noun","verb","adj","adv","prep","conj","phrase"}.
+
+REGRAS
+1. Mantenha SÓ palavras úteis a um estudante (A1–C1): substantivos, verbos, adjetivos e advérbios comuns, na forma de LEMA (infinitivo do verbo sem to; substantivo no singular; adjetivo/advérbio na forma base). DESCARTE: nomes próprios (pessoas, países, cidades, marcas), formas flexionadas de verbos/plurais/comparativos/superlativos (made, told, larger, largest, shown, grew…: o lema já está no dicionário), siglas e abreviações, URLs, palavrões e termos ofensivos, gírias efêmeras, termos técnicos fechados (química, jurídico raro), erros de grafia, palavras estrangeiras, e palavras de sentido óbvio só por afixo quando a base já é conhecida (ex.: 'unhappiness' se 'happy' existe: mantenha só se for comum). Se uma palavra tiver mais de um sentido importante, faça UMA entrada com o sentido mais comum (ou duas entradas com classes diferentes, repetindo a palavra).
+2. Cada verbete: significado curto e preciso em português ("trazer à tona, mencionar"), nunca definição em inglês; frase de exemplo natural, 6–14 palavras, nível A2–B2, com a palavra exata; tradução natural do Brasil. Não invente: se não tiver certeza do sentido, descarte a palavra.
+3. Expectativa: de cada 100 palavras da lista, 30–50 valem verbete. Processe a lista INTEIRA do seu arquivo. Confira por script: JSON válido, 5 campos por verbete, palavra presente na frase de exemplo (aceite flexão), sem duplicatas.
+4. Resposta final: quantas palavras entraram, quantas descartadas, e dúvidas honestas (traduções incertas).
