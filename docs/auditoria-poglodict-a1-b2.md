@@ -1,6 +1,6 @@
 # Auditoria do PoggloDict · inglês A1–B2 (1.400 lições)
 
-Gerado a partir de  (scripts, listas e pacotes) e  (correções aplicadas). Aplicação no app: , gerado por . Não houve revisão humana.
+Gerado a partir de `poglodict/tools/a1/audit/` (scripts, listas e pacotes) e `poglodict/fontes/correcoes/` (correções aplicadas). Aplicação no app: `poglodict/english-fixes.js`, gerado por `poglodict/tools/a1/fixes.py`. Não houve revisão humana.
 
 ## 1. Antes
 - **Formato desigual:** 250 lições (A1 141–350 e A2 1–80) não tinham mini-quiz e tinham só 4 palavras de vocabulário; as lições A1 211–350 e A2 1–70 tinham diálogos curtos (média 5,7 a 7,5 palavras por fala); B1 e B2 tinham diálogos densos (média 13 a 14, até 16,8 por fala).
