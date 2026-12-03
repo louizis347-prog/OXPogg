@@ -167,7 +167,7 @@ def build(force=False):
         if d.get('extras'): out.append('englishC1ExtraWordExamples[%d]=%s;' % (u, js(d['extras'])))
         rows.append([n, 'C1', c0['title'], ' / '.join(a + ' — ' + b for a, b in d['words']), c0['grammar'], c0['goal'], '', 'Sem foto (ilustração do tema)', '', '', '', ''])
     open(R + '/english-c1.js', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
-    with open(R + '/plano-ingles-c1-01-100.csv', 'w', encoding='utf-8-sig', newline='') as f:
+    with open(R + '/plano-ingles-c1-01-150.csv', 'w', encoding='utf-8-sig', newline='') as f:
         w = csv.writer(f, delimiter=';', quoting=csv.QUOTE_ALL)
         w.writerow(['Lição', 'Nível', 'Título', 'Vocabulário inglês — português', 'Gramática', 'Objetivo', 'Imagem', 'Descrição da imagem', 'Autoria', 'Fonte', 'Licença', 'URL da licença']); w.writerows(rows)
     print('gerado', len(rows), 'lições; problemas:', len(errs))
