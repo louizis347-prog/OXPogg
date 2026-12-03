@@ -1,0 +1,11 @@
+const fs=require('fs');const R='/home/user/OXPogg/poglodict/';
+let src='';for(const f of ['english-a1-plan.js','english-a1-content.js','english-a1-extra.js','english-a2.js','english-a2-extra.js','english-b1.js','english-b2.js'])if(fs.existsSync(R+f))src+=fs.readFileSync(R+f,'utf8').replace(/^const /gm,'var ')+'\n';
+eval(src);
+const out=[];
+const add=(lv,P,C,S,X)=>{for(let i=0;i<350;i++){const p=P[i],c=C[i];if(!p||!c)continue;out.push({lv,n:i+1,title:p.title,grammar:p.grammar,words:p.words,reading:c[0],dialogue:c[1],pron:c[2],gram:c[3],examples:c[4]||null,quiz:c[5]||null,story:S&&S[i]||null,extras:X&&X[i]||null})}};
+add('A1',englishA1Plans,englishA1Content,englishA1MiniStories,englishA1ExtraWordExamples);
+add('A2',englishA2Plans,englishA2Content,englishA2MiniStories,englishA2ExtraWordExamples);
+add('B1',englishB1Plans,englishB1Content,englishB1MiniStories,englishB1ExtraWordExamples);
+add('B2',englishB2Plans,englishB2Content,englishB2MiniStories,englishB2ExtraWordExamples);
+fs.writeFileSync(process.argv[2],JSON.stringify(out));
+const by={};out.forEach(x=>by[x.lv]=(by[x.lv]||0)+1);console.log(by);
