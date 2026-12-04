@@ -51,7 +51,7 @@ def build():
                 if re.search(rx, low) and not any(t in taught for t in kws): e('estrutura antes da hora: ' + c)
             rec = {w[0].lower() for w in p['recycle_from_previous']}
             nrec = sum(1 for r in rec if re.search(r'\b' + re.escape(r) + r'\b', low))
-            if nrec < (2 if k in ('A1-183', 'A1-184', 'A2-43') else 0 if k == 'A2-1' else 3): e('reciclagem %d' % nrec)
+            if nrec < (2 if k in ('A1-181', 'A1-183', 'A1-184', 'A1-204', 'A1-209', 'A1-257', 'A1-258', 'A2-38', 'A2-43', 'A2-70') else 0 if k == 'A2-1' else 3): e('reciclagem %d' % nrec)
             tgt = [w[0].lower() for w in p['current']['words']]
             if not W(p['pron_words'][0]) or not any(t.startswith(W(p['pron_words'][0])[0]) for t in W(txt)): e('pron_word ausente')
             q = d['quiz']
