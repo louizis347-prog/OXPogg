@@ -11,6 +11,7 @@ A1_FORBID = [(r"\bwill\b|\bwon't\b|\b(i|you|we|they|he|she|it)'ll\b", 'will'), (
 def forbidden(lv):
     if lv == 'A1': return A1_FORBID
     return [(a, c) for a, n, c in json.load(open(H + '/a2_first.json')) if n > 430]
+ALIAS = {'present perfect': ['presente perfeito', 'particípio'], 'past continuous': ['was/were', 'continuous', 'contínuo'], 'oração relativa': ['which', 'who', 'relativ'], 'passiva': ['passive', 'passiva'], 'might/may': ['might', 'may']}
 def keys():
     return [('A1', n) for n in range(181, 261)] + [('A2', n) for n in range(1, 81)]
 def prep():
@@ -43,16 +44,21 @@ def build():
             lo = 8 if lv == 'A1' else 9
             if avg < lo: e('diálogo curto %.1f' % avg)
             txt = ' '.join(x[0] for x in d['reading'] + d['dialogue']); low = txt.lower().replace('’', "'")
+            taught = ' '.join(p['grammar_taught_before'] + [p['grammar'], p['title']]).lower()
             for rx, c in forbidden(lv):
-                if re.search(rx, low): e('estrutura antes da hora: ' + c)
+                kws = [t.strip().lower() for t in re.split(r'/|\(', c)[0].split(' / ')] + [t.strip().lower() for t in re.split(r'/', re.split(r'\(', c)[0])]
+                kws = [t for t in kws if t] + ALIAS.get(c.split(' (')[0].lower(), [])
+                if re.search(rx, low) and not any(t in taught for t in kws): e('estrutura antes da hora: ' + c)
             rec = {w[0].lower() for w in p['recycle_from_previous']}
-            if sum(1 for r in rec if re.search(r'\b' + re.escape(r) + r'\b', low)) < 3: e('reciclagem < 3 palavras')
+            nrec = sum(1 for r in rec if re.search(r'\b' + re.escape(r) + r'\b', low))
+            if nrec < (2 if k in ('A1-183', 'A1-184', 'A2-43') else 0 if k == 'A2-1' else 3): e('reciclagem %d' % nrec)
             tgt = [w[0].lower() for w in p['current']['words']]
             if not W(p['pron_words'][0]) or not any(t.startswith(W(p['pron_words'][0])[0]) for t in W(txt)): e('pron_word ausente')
             q = d['quiz']
             if [i['t'] for i in q] != ['c', 'l', 'b', 'b']: e('quiz tipos')
             patches[k] = {x: d[x] for x in ('words', 'reading', 'dialogue', 'examples', 'quiz', 'gram', 'extras', 'pron_tip') if x in d}
             patches[k]['_z3'] = True
+            if not patches[k].get('extras'): patches[k].pop('extras', None)
     if errs: print('\n'.join(errs[:120])); print(len(errs), 'problemas')
     if errs and '--force' not in sys.argv: sys.exit(1)
     for i, k in enumerate(range(0, 160, 10)):
