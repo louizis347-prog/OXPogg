@@ -58,5 +58,5 @@ As lições A1 181–350 e A2 1–80 (nº 351–430 em sequência A1+A2) seguem 
 - Sem foto licenciada (ilustração do tema) e sem laboratório de pronúncia animado. Fonte e ferramentas: `tools/a1/b2.py` e `tools/a1/curriculum_b2_1051_1170.json e curriculum_b2_1171_1220.json e curriculum_b2_1221_1232.json e curriculum_b2_1233_1282.json e curriculum_b2_1283_1350.json e curriculum_b2_1351_1400.json`; saída em `english-b2.js`.
 - Sem revisão humana de naturalidade e traduções. Muitas dicas de pronúncia descrevem o som real das palavras, que nem sempre coincide com o som do título.
 
-## C1 (lições 1401–1520, 120 lições)
-Conteúdo próprio em `english-c1.js` (gerado por `tools/a1/c1.py`; fontes em `tools/a1/out/c1_block*.json`; planilha `plano-ingles-c1-01-120.csv`). Currículo em `tools/a1/curriculum_c1_1401_1520.json`. Sem fotos nem laboratório de pronúncia. Sem revisão humana: recomenda-se leitura de amostra (traduções, distratores do quiz, reciclagem forçada de vocabulário).
+## C1 (lições 1401–1620, 220 lições)
+Conteúdo próprio em `english-c1.js` (gerado por `tools/a1/c1.py`; fontes em `tools/a1/out/c1_block*.json`; planilha `plano-ingles-c1-01-220.csv`). Currículo em `tools/a1/curriculum_c1_*.json`. Sem fotos nem laboratório de pronúncia. Sem revisão humana: recomenda-se leitura de amostra (traduções, distratores do quiz, reciclagem forçada de vocabulário).
