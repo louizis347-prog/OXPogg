@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Lições C1 (1401–1520): prep | dedupe | build.   uso: python3 c1.py prep|dedupe|build"""
+"""Lições C1 (1401–1750): prep | dedupe | build.   uso: python3 c1.py prep|dedupe|build [--force]"""
 import csv, glob, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, '..', '..')
 cur = {c['n']: c for f in sorted(glob.glob(H + '/curriculum_c1_*.json')) for c in json.load(open(f))}
 ctx = json.load(open(H + '/context_c1.json'))
 LOCAL = lambda n: n - 1401         # índice dentro do nível C1
+NEW_FROM = 1621                    # a partir daqui valem os filtros de nível/densidade (lições C1 221–350)
+CEFRJ = json.load(open(R + '/../professor/data/cefrj-vocab.json'))   # vocabulário A1–B2 (CEFR-J)
+ZIPF = json.load(open(H + '/zipf_eng.json'))
 st = lambda w: re.sub(r'(ing|ed|es|s)$', '', w.lower())
 key = lambda t: st(t) if len(t.split()) == 1 else t.lower()
 # primeira lição em que cada estrutura pode aparecer (preenchido a partir do currículo)
@@ -137,6 +140,27 @@ def build(force=False):
         if d:
             for t, _ in d['words']:
                 if False: err(n, 'palavra já usada em A1/A2/B1: ' + t)
+    # filtros das lições C1 221–350 (n >= NEW_FROM): nível CEFR, raridade, repetição de termos de várias palavras e densidade
+    allterms = {}
+    for n in sorted(cur):
+        d = new.get(str(n))
+        if not d: continue
+        for t, _ in d['words']:
+            tl = t.lower().strip()
+            if len(t.split()) > 1:
+                if tl in allterms and allterms[tl] != n and n >= NEW_FROM: err(n, 'expressão repetida de L%d: %s' % (allterms[tl], t))
+                allterms.setdefault(tl, n)
+        if n < NEW_FROM: continue
+        for t, _ in d['words']:
+            tl = t.lower().strip()
+            if len(t.split()) == 1 and re.fullmatch(r"[a-z-]+", tl):
+                lv = CEFRJ.get(tl) or CEFRJ.get(st(tl))
+                if lv in ('A1', 'A2', 'B1', 'B2'): err(n, 'palavra de nível %s (CEFR-J), abaixo do C1: %s' % (lv, t))
+                z = ZIPF.get(tl)
+                if z is not None and z < 2.6: err(n, 'palavra rara demais (zipf %.1f): %s' % (z, t))
+        rd = [len(W(x[0])) for x in d['reading']]; dl = [len(W(x[0])) for x in d['dialogue']]
+        if sum(rd) / len(rd) < 11 or sum(rd) / len(rd) > 17: err(n, 'leitura fora da faixa 11–17 palavras/frase (%.1f)' % (sum(rd) / len(rd)))
+        if sum(dl) / len(dl) < 9 or sum(dl) / len(dl) > 16: err(n, 'diálogo fora da faixa 9–16 palavras/fala (%.1f)' % (sum(dl) / len(dl)))
     if errs:
         print('\n'.join(errs)); print(len(errs), 'problemas')
         if not force: sys.exit(1)
@@ -153,7 +177,7 @@ def build(force=False):
         if d.get('extras'): out.append('englishC1ExtraWordExamples[%d]=%s;' % (u, js(d['extras'])))
         rows.append([n, 'C1', c0['title'], ' / '.join(a + ' — ' + b for a, b in d['words']), c0['grammar'], c0['goal'], '', 'Sem foto (ilustração do tema)', '', '', '', ''])
     open(R + '/english-c1.js', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
-    with open(R + '/plano-ingles-c1-01-220.csv', 'w', encoding='utf-8-sig', newline='') as f:
+    with open(R + '/plano-ingles-c1-01-350.csv', 'w', encoding='utf-8-sig', newline='') as f:
         w = csv.writer(f, delimiter=';', quoting=csv.QUOTE_ALL)
         w.writerow(['Lição', 'Nível', 'Título', 'Vocabulário inglês — português', 'Gramática', 'Objetivo', 'Imagem', 'Descrição da imagem', 'Autoria', 'Fonte', 'Licença', 'URL da licença']); w.writerows(rows)
     print('gerado', len(rows), 'lições; problemas:', len(errs))
