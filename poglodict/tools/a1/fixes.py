@@ -37,7 +37,7 @@ for k, p in patches.items():
         tm = re.sub(r"[.…?!]+$", '', t.lower().replace('’', "'"))
         stem = lambda w: re.sub(r'(ing|ed|es|s|ly)$', '', w)
         if tm and tm not in text and t.lower() not in extras and not all(any(stem(a) == stem(b) or b.startswith(a) for b in re.findall(r"[a-z']+", text)) for a in re.findall(r"[a-z']+", tm)): err(k, 'palavra sem exemplo: ' + t)
-    if 'reading' in p and len(reading) != len(x['reading']): err(k, 'reading mudou o número de frases')
+    if 'reading' in p and len(reading) != len(x['reading']) and not p.get('_z3'): err(k, 'reading mudou o número de frases')
     if 'dialogue' in p and len(dialogue) not in (8, 10): err(k, 'dialogue %d' % len(dialogue))
     if 'dialogue' in p:
         avg = sum(len(W(l[0])) for l in dialogue) / len(dialogue); lo, hi = BAND[lv]

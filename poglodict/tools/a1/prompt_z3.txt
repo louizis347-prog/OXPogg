@@ -1,0 +1,24 @@
+Tarefa: MELHORAR lições existentes do PoggloDict (curso de inglês americano para brasileiros, estudo autodidata, lições de 5–8 minutos). As lições já funcionam, mas são mais finas que as demais: leitura de 5 frases, diálogos de 8 falas curtas (~7 palavras), pouca reciclagem de vocabulário. Meta: padrão das lições reescritas (leitura de 6 frases, diálogo de 10 falas com média ≥ 9 palavras, reações naturais, reciclagem, quiz forte), SEM mudar o tema da lição, a estrutura-alvo nem as palavras já ensinadas.
+
+Entrada: /home/user/OXPogg/poglodict/tools/a1/in/z3_blockK.json (K = seu bloco): 10 lições com key ("A1-181"), n (número global), level, title (cena, não muda), grammar e goal (estrutura-alvo, PT), current (o conteúdo atual: words, reading, dialogue, gram, examples, quiz, extras), pron_sound/pron_words (palavra que deve aparecer no texto), has_story, grammar_taught_before (estruturas já ensinadas, as últimas 60), recycle_from_previous (palavras das 5 lições anteriores) e not_yet_taught (estruturas PROIBIDAS nesta lição; não use nem como frase pronta). Leia também /home/user/OXPogg/poglodict/tools/a1/used_z3.json (todas as palavras-alvo do A1 e A2): palavras novas em "words" NÃO podem estar nessa lista.
+
+Saída: grave DIRETO /home/user/OXPogg/poglodict/tools/a1/out/z3_blockK.json (Write; JSON válido; chave = key):
+{"A1-181": {
+ "words": [["term","PT"], ... 8 a 10 itens: TODOS os termos de current.words (mesma grafia) primeiro, depois no máximo 2 novos],
+ "reading": [["EN","PT"] x EXATAMENTE 6 frases (cena coerente, partindo da atual: mantenha a história e acrescente 1 frase e mais detalhe)],
+ "dialogue": [["EN","PT"] x 10 falas A/B alternadas, média ≥ 9 palavras por fala (nenhuma > 18), reações curtas ocasionais ("Really?", "Sure."), detalhes concretos, termina com resposta que confirma algo; a estrutura-alvo em NO MÁXIMO 3 falas],
+ "gram": ["frase com ___","certa","errada plausível","tradução PT","motivo PT"],
+ "examples": [["EN","PT"],["EN","PT"]],
+ "quiz": [ {"t":"c","q":"frase com ___","o":["certa","errada1","errada2"],"pt":"...","why":"PT"}, {"t":"l","say":"frase EN","o":["certa","parecida errada","parecida errada"],"why":"PT"}, {"t":"b","pt":"frase PT","w":["4–8 palavras EN na ordem certa"]}, {"t":"b","pt":"...","w":["..."]} ],
+ "extras": {"termo": ["frase EN com o termo","PT"]},
+ "pron_tip": "dica de pronúncia PT, 1–2 frases, sobre pron_sound"
+}}
+Notas do formato: "gram" é o exercício principal da estrutura-alvo (lacuna de uma palavra/expressão com a certa e uma errada plausível); mantenha o atual se já for bom. "examples": 2 frases da estrutura-alvo copiadas EXATAMENTE da reading ou do dialogue. "quiz": a certa SEMPRE em o[0] (o app embaralha); quiz diferente do gram, e novo em relação ao atual quando o atual for fraco. "extras": só para termos de words que não aparecem na reading nem no dialogue.
+
+REGRAS
+1. Nível do curso: A1 (level A1) ou A2 (level A2): inglês americano natural, só estruturas de grammar_taught_before + a estrutura-alvo + frases-feitas básicas; respeite not_yet_taught (confira por script). Vocabulário de alta frequência.
+2. Reutilização: use pelo menos 3 palavras de recycle_from_previous na reading ou no dialogue. A palavra de pron_words aparece no texto. Cada termo de words aparece no texto ou em extras.
+3. Nenhuma sequência de 3 palavras em mais de 3 falas da lição. Nomes variados (Ana, Ben, Lia, Noah, Rosa, Tom, Mia, Ravi, Ava…), sem repetir a dupla padrão.
+4. Quiz: itens c e l com 3 opções distintas, erradas inequivocamente erradas (não duas certas); itens b com 4–8 palavras sem pontuação nas palavras. Tradução PT natural do Brasil.
+5. Não escreva mini-história (has_story fica como está). Não toque em outros arquivos.
+6. Confira por script (JSON válido, 6 frases, 10 falas, média ≥ 9, words ⊇ atuais, examples copiados do texto, quiz c,l,b,b, nada de not_yet_taught). Rascunho em pasta privada. Resposta final: resumo curto e limitações honestas.
