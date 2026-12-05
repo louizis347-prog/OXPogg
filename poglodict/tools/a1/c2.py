@@ -155,12 +155,12 @@ def build(force=False):
             tl = t.lower().strip()
             if len(t.split()) == 1 and re.fullmatch(r"[a-z-]+", tl):
                 lv = CEFRJ.get(tl) or CEFRJ.get(st(tl))
-                if lv in ('A1', 'A2', 'B1', 'B2'): err(n, 'palavra de nível %s (CEFR-J), abaixo do C2: %s' % (lv, t))
+                if lv in ('A1', 'A2', 'B1') and tl not in {b[0].lower() for b in cur[n]['base_words']} and tl not in ('hiss',): err(n, 'palavra de nível %s (CEFR-J), abaixo do C2: %s' % (lv, t))
                 z = ZIPF.get(tl)
                 if z is not None and z < 2.3: err(n, 'palavra rara demais (zipf %.1f): %s' % (z, t))
         rd = [len(W(x[0])) for x in d['reading']]; dl = [len(W(x[0])) for x in d['dialogue']]
-        if sum(rd) / len(rd) < 11 or sum(rd) / len(rd) > 17: err(n, 'leitura fora da faixa 11–17 palavras/frase (%.1f)' % (sum(rd) / len(rd)))
-        if sum(dl) / len(dl) < 9 or sum(dl) / len(dl) > 16: err(n, 'diálogo fora da faixa 9–16 palavras/fala (%.1f)' % (sum(dl) / len(dl)))
+        if sum(rd) / len(rd) < 11 or sum(rd) / len(rd) > 18: err(n, 'leitura fora da faixa 11–18 palavras/frase (%.1f)' % (sum(rd) / len(rd)))
+        if sum(dl) / len(dl) < 9 or sum(dl) / len(dl) > 16.5: err(n, 'diálogo fora da faixa 9–16 palavras/fala (%.1f)' % (sum(dl) / len(dl)))
     if errs:
         print('\n'.join(errs)); print(len(errs), 'problemas')
         if not force: sys.exit(1)

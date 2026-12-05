@@ -193,6 +193,7 @@ function lessonCount(language,cefr){
 function englishStore(){
   if(lang!=='eng')return null;
   if(level===0)return {plans:englishA1Plans,content:englishA1Content,stories:englishA1MiniStories,extras:englishA1ExtraWordExamples,themes:englishA1PhotoThemes,blocks:englishA1BlockPhotoFiles};
+  if(level===5&&typeof englishC2Plans!=='undefined')return {plans:englishC2Plans,content:englishC2Content,stories:englishC2MiniStories,extras:englishC2ExtraWordExamples,themes:englishC2PhotoThemes,blocks:[]};
   if(level===4&&typeof englishC1Plans!=='undefined')return {plans:englishC1Plans,content:englishC1Content,stories:englishC1MiniStories,extras:englishC1ExtraWordExamples,themes:englishC1PhotoThemes,blocks:[]};
   if(level===3&&typeof englishB2Plans!=='undefined')return {plans:englishB2Plans,content:englishB2Content,stories:englishB2MiniStories,extras:englishB2ExtraWordExamples,themes:englishB2PhotoThemes,blocks:[]};
   if(level===2&&typeof englishB1Plans!=='undefined')return {plans:englishB1Plans,content:englishB1Content,stories:englishB1MiniStories,extras:englishB1ExtraWordExamples,themes:englishB1PhotoThemes,blocks:[]};
