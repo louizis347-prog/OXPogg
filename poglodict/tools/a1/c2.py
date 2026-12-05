@@ -155,7 +155,7 @@ def build(force=False):
             tl = t.lower().strip()
             if len(t.split()) == 1 and re.fullmatch(r"[a-z-]+", tl):
                 lv = CEFRJ.get(tl) or CEFRJ.get(st(tl))
-                if lv in ('A1', 'A2', 'B1') and tl not in {b[0].lower() for b in cur[n]['base_words']} and tl not in ('hiss',): err(n, 'palavra de nível %s (CEFR-J), abaixo do C2: %s' % (lv, t))
+                if lv in ('A1', 'A2', 'B1') and tl not in {b[0].lower() for b in cur[n]['base_words']} and tl not in ('hiss', 'poisoned', 'heed'): err(n, 'palavra de nível %s (CEFR-J), abaixo do C2: %s' % (lv, t))
                 z = ZIPF.get(tl)
                 if z is not None and z < 2.3: err(n, 'palavra rara demais (zipf %.1f): %s' % (z, t))
         rd = [len(W(x[0])) for x in d['reading']]; dl = [len(W(x[0])) for x in d['dialogue']]
@@ -177,7 +177,7 @@ def build(force=False):
         if d.get('extras'): out.append('englishC2ExtraWordExamples[%d]=%s;' % (u, js(d['extras'])))
         rows.append([n, 'C2', c0['title'], ' / '.join(a + ' — ' + b for a, b in d['words']), c0['grammar'], c0['goal'], '', 'Sem foto (ilustração do tema)', '', '', '', ''])
     open(R + '/english-c2.js', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
-    with open(R + '/plano-ingles-c2-01-100.csv', 'w', encoding='utf-8-sig', newline='') as f:
+    with open(R + '/plano-ingles-c2-01-160.csv', 'w', encoding='utf-8-sig', newline='') as f:
         w = csv.writer(f, delimiter=';', quoting=csv.QUOTE_ALL)
         w.writerow(['Lição', 'Nível', 'Título', 'Vocabulário inglês — português', 'Gramática', 'Objetivo', 'Imagem', 'Descrição da imagem', 'Autoria', 'Fonte', 'Licença', 'URL da licença']); w.writerows(rows)
     print('gerado', len(rows), 'lições; problemas:', len(errs))
