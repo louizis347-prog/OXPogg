@@ -11,6 +11,8 @@ ZIPF = json.load(open(H + '/zipf_eng.json'))
 st = lambda w: re.sub(r'(ing|ed|es|s)$', '', w.lower())
 key = lambda t: st(t) if len(t.split()) == 1 else t.lower()
 # primeira lição em que cada estrutura pode aparecer (preenchido a partir do currículo)
+# repetições aceitas de propósito (base_words do currículo que reforçam termos de lições anteriores)
+REPEAT_OK = {(2031,'walk back'),(2033,'pin down'),(2040,'wax lyrical'),(2041,'bomb on stage'),(2068,'second to none'),(2078,'walk back'),(2078,"stand one's ground"),(2088,'magnum opus'),(2099,'last hurrah'),(2100,'full circle')}
 FIRSTL = []
 FIRST = {r: n for r, n, _ in FIRSTL}
 LABEL = {r: l for r, _, l in FIRSTL}
@@ -148,7 +150,7 @@ def build(force=False):
         for t, _ in d['words']:
             tl = t.lower().strip()
             if len(t.split()) > 1:
-                if tl in allterms and allterms[tl] != n and n >= NEW_FROM: err(n, 'expressão repetida de L%d: %s' % (allterms[tl], t))
+                if tl in allterms and allterms[tl] != n and n >= NEW_FROM and (n, tl) not in REPEAT_OK: err(n, 'expressão repetida de L%d: %s' % (allterms[tl], t))
                 allterms.setdefault(tl, n)
         if n < NEW_FROM: continue
         for t, _ in d['words']:
@@ -177,7 +179,7 @@ def build(force=False):
         if d.get('extras'): out.append('englishC2ExtraWordExamples[%d]=%s;' % (u, js(d['extras'])))
         rows.append([n, 'C2', c0['title'], ' / '.join(a + ' — ' + b for a, b in d['words']), c0['grammar'], c0['goal'], '', 'Sem foto (ilustração do tema)', '', '', '', ''])
     open(R + '/english-c2.js', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
-    with open(R + '/plano-ingles-c2-01-280.csv', 'w', encoding='utf-8-sig', newline='') as f:
+    with open(R + '/plano-ingles-c2-01-350.csv', 'w', encoding='utf-8-sig', newline='') as f:
         w = csv.writer(f, delimiter=';', quoting=csv.QUOTE_ALL)
         w.writerow(['Lição', 'Nível', 'Título', 'Vocabulário inglês — português', 'Gramática', 'Objetivo', 'Imagem', 'Descrição da imagem', 'Autoria', 'Fonte', 'Licença', 'URL da licença']); w.writerows(rows)
     print('gerado', len(rows), 'lições; problemas:', len(errs))
