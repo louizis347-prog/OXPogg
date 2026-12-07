@@ -154,12 +154,13 @@ function lessonHeader(){
   $('lessonPosition').textContent=ui('Lição')+' '+(unit+1)+' '+ui('de')+' '+lessonCount();
   const plan=englishLessonPlan();
   $('lessonArtwork').innerHTML=plan&&!plan.file?routeIllustration(art):lessonPhotoFrame((plan&&englishPlanPhoto(plan))||photoForMoment(art,0,'reading'),'lesson-hero-photo',true);
-  const visible=Object.entries(lessonPanels).filter(([key])=>key!=='story'||(unit+1)%lessonsPerBlock===0);
+  const visible=Object.entries(lessonPanels).filter(([key])=>(key!=='story'||(unit+1)%lessonsPerBlock===0)&&(key!=='cards'||lessonCardDeck()));
   $('lessonSections').innerHTML=visible.map(([key,[mark,...label]])=>
     '<button type="button" aria-controls="'+(key==='story'?'lessonStory':'lesson-panel-'+key)+'" data-lesson-section="'+key+'">'+routeIcon(mark)+clean(routeLabel(...label))+'</button>').join('');
 }
 const lessonPanels={
   lexicon:['vocabulary','Vocabulário','Vocabulary','Vocabulario'],
+  cards:['vocabulary','Cartas','Cards','Cartas'],
   grammar:['grammar','Gramática','Grammar','Gramática'],
   pronunciation:['chat','Pronúncia','Pronunciation','Pronunciación'],
   reading:['book','Leitura','Reading','Lectura'],
@@ -226,7 +227,7 @@ function lessonOrientation(key){
 function lessonPanel(key,preview,content,{extraClass='',id='lesson-panel-'+key,used}={}){
   const [mark,...label]=lessonPanels[key];
   const index=Object.keys(lessonPanels).indexOf(key);
-  const topicPreview=['lexicon','grammar'].includes(key);
+  const topicPreview=['lexicon','grammar','cards'].includes(key);
   const photo=topicPreview&&!mangaPilot()?null:photoForMoment(lessonVisualTheme(),index,'preview','',used);
   const image=photo?.manga?mangaArtwork(photo.n,'thumb',index):(topicPreview||!photo)?lessonStudyBadge(key):'<img class="lesson-preview-photo" src="'+clean(photo.file)+'" alt="" width="'+photo.width+'" height="'+photo.height+'" loading="lazy" decoding="async">';
   return '<details id="'+id+'" class="lesson-disclosure '+extraClass+'" data-lesson-panel="'+key+'"><summary>'+
