@@ -21,7 +21,7 @@ function cached(){ // resposta imediata; a verificação real roda em segundo pl
   return false;
 }
 /* Liberação temporária para testes: todos os episódios abertos. Volte para false para reativar o limite gratuito. */
-const OPEN_ALL=true;
+const OPEN_ALL=false;
 function allow(cid,idx){
   if(OPEN_ALL||!on()||idx<free()||cached())return true;
   refresh().then(p=>{if(p.premium&&document.getElementById('pg-pay'))document.getElementById('pg-pay').remove()});
