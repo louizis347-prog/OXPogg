@@ -113,9 +113,60 @@ function cardMark(text,term){
   const re=new RegExp('('+key.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','i');
   return safe.replace(re,'<mark>$1</mark>');
 }
+let cardData={ipa:{},emo:{}},cardDataState=0;
+function loadCardData(){
+  if(cardDataState)return;
+  cardDataState=1;
+  fetch('cards-data.json').then(r=>r.ok?r.json():null).then(d=>{
+    if(!d)return;
+    cardData=d;cardDataState=2;
+    const box=document.querySelector('#lesson [data-lesson-panel="cards"] .lesson-disclosure-content');
+    const deck=lessonCardDeck();
+    if(box&&deck){const old=box.querySelector('[data-deck]');if(old){const cur=old.dataset.current;old.outerHTML=renderLessonCards(deck);}}
+  }).catch(()=>{cardDataState=0;});
+}
+const cardWallKeys=['blue','peach','mint','lilac','sun'];
+const cardShirts=['#8f78d6','#4ea3d8','#f08fb0','#3f8f7e','#f0a35a','#e86f8c','#6bb8a3'];
+const cardHairs=['brown','black','blond','red','gray'];
+function cardHash(n){let h=2166136261;const s=String(n);for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function cardPlain(t){return t.replace(/[….?!]+$/,'').replace(/…/g,'').trim().toLowerCase();}
+function cardFind(term,pairs){
+  const key=cardPlain(term);
+  if(!key)return [];
+  const out=[];
+  for(const p of pairs){
+    if(p&&typeof p[0]==='string'&&p[0].toLowerCase().includes(key)&&!out.some(o=>o[0]===p[0])){out.push([p[0],p[1]||'']);if(out.length===2)break;}
+  }
+  return out;
+}
+function genericCardScene(seed,emoji,face){
+  const h=cardHash(seed),pick=(a,o)=>a[(h>>o)%a.length];
+  const person=cP({x:emoji?130:200,y:236,s:1.05,skin:pick(['a','b','c','d'],3),hair:pick(cardHairs,5),style:pick(['short','long','pony','bun','cap'],7),shirt:pick(cardShirts,9),arms:pick(['wave','hold','out','down'],11),face:face||'smile',glasses:(h>>13)%5===0});
+  const furniture=[cQ.plant(36,206,1),cQ.window(300,34,70,70),cQ.plant(364,206,1),cQ.window(30,34)][(h>>15)%4];
+  const prop=emoji?'<g transform="translate(288 170)"><circle cx="0" cy="-8" r="52" fill="rgba(255,255,255,.75)" stroke="'+CARD_INK+'" stroke-width="3"/><text x="0" y="14" text-anchor="middle" font-size="62" font-family="system-ui,Apple Color Emoji,Segoe UI Emoji,Noto Color Emoji,sans-serif" stroke="none" fill="#000">'+emoji+'</text></g>':cQ.star(310,150,1.1)+cQ.heart(340,200,.7);
+  return cardScene({wall:pick(cardWallKeys,1),alt:'',bg:furniture,fg:person+prop});
+}
+function generatedDeck(){
+  const plan=englishLessonPlan?.();
+  const content=plannedEnglishContent?.();
+  if(!plan||!content||!plan.words?.length)return null;
+  const toPair=l=>[l.text,l.pt];
+  const pairs=[...(content.reading||[]).map(toPair),...(content.dialogue||[]).map(toPair)];
+  const cards=plan.words.map(([en,pt],i)=>{
+    const ex=cardFind(en,pairs);
+    const extra=(content.examples||[]).map(toPair);
+    for(const e of extra){if(ex.length<2&&e&&e[0]&&cardPlain(en)&&e[0].toLowerCase().includes(cardPlain(en))&&!ex.some(o=>o[0]===e[0]))ex.push([e[0],e[1]||'']);}
+    const kind=/[.?!]$/.test(en)||/…$/.test(en)?'Frase útil':/\s/.test(en.trim())?'Expressão':'Palavra';
+    const first=ex[0]&&ex[0][0].split(/\s+/).length<=13?ex[0][0]:null;
+    return {en,pt,kind,generated:true,seed:level+'-'+unit+'-'+i,bubble:first?first.replace(new RegExp('('+cardPlain(en).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','i'),'*$1*'):'',ex:ex.length?ex:[[en,pt]]};
+  });
+  return {theme:plan.title,kicker:'Cartas da lição',cards};
+}
 function lessonCardDeck(){
-  if(lang!=='eng'||level!==0)return null;
-  return lessonCardDecks[unit]||null;
+  if(lang!=='eng')return null;
+  if(level===0&&lessonCardDecks[unit])return lessonCardDecks[unit];
+  loadCardData();
+  return generatedDeck();
 }
 function renderCardBubble(text){
   return clean(text).replace(/\*([^*]+)\*/g,'<mark>$1</mark>');
@@ -125,9 +176,9 @@ function renderLessonCard(card,i,total,deck){
   return '<article class="word-card" role="group" aria-roledescription="carta" aria-label="Carta '+(i+1)+' de '+total+': '+clean(term)+'" data-card="'+i+'">'+
     '<header class="word-card-head"><p class="word-card-brand"><span></span>Aprenda inglês<span></span></p><p class="word-card-chip">'+clean(card.kind)+'</p></header>'+
     '<h3 class="word-card-term">'+clean(term)+'</h3>'+
-    '<p class="word-card-ipa"><button type="button" class="word-card-sound" data-lesson-say="'+clean(term.replace(/…/g,''))+'" data-lesson-voice="0" aria-label="Ouvir '+clean(term)+'">'+icon('speaker')+'</button><span lang="en">'+clean(card.ipa)+'</span></p>'+
+    '<p class="word-card-ipa"'+'><button type="button" class="word-card-sound" data-lesson-say="'+clean(term.replace(/…/g,''))+'" data-lesson-voice="0" aria-label="Ouvir '+clean(term)+'">'+icon('speaker')+'</button><span lang="en">'+clean(card.ipa||cardData.ipa[term]||'')+'</span></p>'+
     '<p class="word-card-meaning"><strong>Significado</strong><span>'+clean(card.pt)+'</span></p>'+
-    '<figure class="word-card-art">'+cardScenes[card.scene]()+'<figcaption class="word-card-bubble" lang="en">'+renderCardBubble(card.bubble)+'</figcaption></figure>'+
+    '<figure class="word-card-art">'+(card.generated?genericCardScene(card.seed,cardData.emo[term]):cardScenes[card.scene]())+(card.bubble?'<figcaption class="word-card-bubble" lang="en">'+renderCardBubble(card.bubble)+'</figcaption>':'')+'</figure>'+
     '<div class="word-card-examples"><strong>Exemplos</strong><ul>'+card.ex.map(([en,pt])=>'<li><span lang="en">'+cardMark(en,term)+'</span><small>'+clean(pt)+'</small><button type="button" class="word-card-sound word-card-sound-small" data-lesson-say="'+clean(en)+'" data-lesson-voice="0" aria-label="Ouvir: '+clean(en)+'">'+icon('speaker')+'</button></li>').join('')+'</ul></div>'+
     '<p class="word-card-count">'+(i+1)+' / '+total+'</p></article>';
 }
