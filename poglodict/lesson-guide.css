@@ -16,3 +16,11 @@
 .lesson-lock-actions{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1rem 0}
 .lesson-lock-btn{display:inline-flex;padding:.7rem 1.1rem;border:1px solid #d8d9cb;border-radius:10px;font-weight:700;text-decoration:none;background:#fff}
 .lesson-lock-btn.primary{background:#244a3b;color:#fff;border-color:#244a3b}
+
+.lesson-mission{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;background:linear-gradient(120deg,#fff8e0,#fff);border:2px solid #f0cf7a;border-radius:18px;padding:14px 16px;margin:16px 0}
+.lesson-mission.is-done{border-color:#7ab58a;background:linear-gradient(120deg,#e8f5ea,#fff)}
+.lesson-mission-badge{font-size:2.4rem;line-height:1;width:3.4rem;height:3.4rem;display:grid;place-items:center;background:#fff;border-radius:50%;border:2px solid #f0cf7a}
+.lesson-mission>div:nth-child(2){flex:1;min-width:15rem}.lesson-mission h3{margin:.1rem 0;font-size:1.15rem}.lesson-mission p{margin:.15rem 0}
+.lesson-mission small{font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#8a5c00}
+.lesson-mission-actions{display:grid;gap:.5rem;justify-items:start}.lesson-mission-go{display:inline-flex;padding:.65rem 1rem;border-radius:10px;background:#244a3b;color:#fff;font-weight:700;text-decoration:none}
+.mission-indicator,.block-medal{font-size:1.05rem;line-height:1}.arc-block>summary .block-medal{margin-right:.2rem}

@@ -28,6 +28,18 @@ function guideHtml(seen){
     '<ol>'+steps.map(([k,l],i)=>'<li class="'+(seen.has(k)?'is-done':'')+(next&&next[0]===k?' is-next':'')+'"><button type="button" data-guide-open="'+k+'"><span class="lesson-guide-n">'+(seen.has(k)?'✓':i+1)+'</span>'+l+'</button></li>').join('')+'</ol>'+
     (next?'<button type="button" class="primary lesson-guide-next" data-guide-open="'+next[0]+'">'+(doneN?'Próximo passo: ':'Começar: ')+next[1]+' →</button>':'<p class="lesson-guide-ok">Todos os passos vistos. Marque a lição como estudada ao final da página.</p>')+'</nav>';
 }
+function missionDone(){try{return JSON.parse(localStorage.getItem('lpd-missions')||'[]');}catch{return [];}}
+function missionHtml(){
+  if(lang!=='eng'||level>3||typeof missionLinks==='undefined')return '';
+  const n=missionLinks[level]?.[unit];
+  const m=n&&missionMeta[n];
+  if(!m)return '';
+  const done=missionDone(),ok=done.includes(n);
+  return '<aside class="lesson-mission'+(ok?' is-done':'')+'" aria-label="Missão relacionada"><span class="lesson-mission-badge" aria-hidden="true">'+esc(m.b[0])+'</span>'+
+    '<div><small>Missão para praticar · '+done.length+' concluída'+(done.length===1?'':'s')+'</small><h3>'+esc(m.t)+'</h3><p>'+esc(m.g)+'</p><p class="meta">Conquista: '+esc(m.b[1])+'</p></div>'+
+    '<div class="lesson-mission-actions"><a class="primary lesson-mission-go" href="../professor/missao.html?n='+n+'" target="_blank" rel="noopener">'+(ok?'Refazer a missão':'Começar a missão')+' →</a>'+
+    '<label><input type="checkbox" data-mission-done="'+n+'"'+(ok?' checked':'')+'> Já concluí esta missão</label></div></aside>';
+}
 const seenByLesson={};
 function lessonId(){return lang+'|'+level+'|'+unit;}
 function refreshGuide(){
@@ -39,6 +51,7 @@ function refreshGuide(){
   let g=document.querySelector('#lesson .lesson-guide');
   const html=guideHtml(seen);
   if(g){g.outerHTML=html;}else{host.insertAdjacentHTML('beforebegin',html);}
+  if(!document.querySelector('#lesson .lesson-mission')){const mh=missionHtml();if(mh)host.insertAdjacentHTML('afterend',mh);}
 }
 function inject(){
   const box=document.getElementById('lesson');
@@ -55,6 +68,15 @@ const region=document.getElementById('licao');
 if(region&&!region.dataset.guideBound){
   region.dataset.guideBound='1';
   region.addEventListener('toggle',()=>{if(!locked())refreshGuide();},true);
+  region.addEventListener('change',event=>{
+    const c=event.target.closest?.('[data-mission-done]');
+    if(!c)return;
+    const n=Number(c.dataset.missionDone);
+    let list=missionDone().filter(x=>x!==n);
+    if(c.checked)list.push(n);
+    try{localStorage.setItem('lpd-missions',JSON.stringify(list));}catch{}
+    document.querySelector('#lesson .lesson-mission')?.remove();refreshGuide();
+  });
   region.addEventListener('click',event=>{
     const b=event.target.closest('button');
     if(!b)return;

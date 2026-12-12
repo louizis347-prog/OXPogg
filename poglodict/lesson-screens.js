@@ -123,6 +123,7 @@ function drawCatalog(){
       '<span class="lesson-link-icon theme-'+art+'">'+(lang==='eng'&&level===0&&i<20?mangaArtwork(i+1,'icon'):routeIcon(art))+'</span><span class="lesson-link-copy">'+
       '<strong>'+clean(label+(title?' · '+title:''))+'</strong>'+
       (word?'<span>'+nativeText(word)+'</span>':'')+'</span><span class="lesson-link-indicators">'+
+      (lang==='eng'&&level<=3&&typeof missionLinks!=='undefined'&&missionLinks[level]?.[i]?'<span class="lesson-indicator mission-indicator" title="Tem missão para praticar" aria-label="Tem missão para praticar">🎯</span>':'')+
       (milestone?'<span class="lesson-indicator story-indicator" aria-label="'+routeLabel('Inclui mini-história','Includes short story','Incluye minicuento')+'">'+routeIcon('story')+'</span>':'')+
       (complete[i]?'<span class="lesson-indicator done-indicator" aria-label="'+routeLabel('Concluída','Completed','Completada')+'">'+routeIcon('check')+'</span>':'')+
       '</span></a></li>';
@@ -133,7 +134,7 @@ function drawCatalog(){
     const blocks=Array.from({length:Math.ceil((end-start)/lessonsPerBlock)},(_,block)=>{
       const from=start+block*lessonsPerBlock,to=Math.min(from+lessonsPerBlock,end);
       return '<details class="arc-block" data-block="'+Math.floor(from/lessonsPerBlock)+'"'+(blockOpen(Math.floor(from/lessonsPerBlock))?' open':'')+'>'+
-        '<summary>'+clean(range(from+1,to))+'<span>'+complete.slice(from,to).filter(Boolean).length+'/'+(to-from)+'</span></summary>'+
+        '<summary>'+clean(range(from+1,to))+'<span>'+(complete.slice(from,to).every(Boolean)?'<span class="block-medal" title="Bloco completo" aria-label="Bloco completo">🏅</span> ':'')+complete.slice(from,to).filter(Boolean).length+'/'+(to-from)+'</span></summary>'+
         '<ol class="lesson-links" start="'+(from+1)+'">'+rows(from,to)+'</ol></details>';
     }).join('');
     return '<details class="arc-card" data-arc="'+arc+'"'+(arcOpen(arc)?' open':'')+'><summary>'+
