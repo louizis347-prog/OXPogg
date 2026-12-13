@@ -37,7 +37,8 @@ for u,L in ins.items():
         if any(len(x['t'].split())>34 for x in a): errs.append((u,'q%d resposta longa'%k))
         if len({x['t'] for x in a})<5: errs.append((u,'q%d respostas iguais'%k))
         txt=q+' '+' '.join(x['t'] for x in a)
-        if BRIT.search(txt): errs.append((u,'q%d grafia britânica %s'%(k,BRIT.search(txt).group())))
+        m=BRIT.search(txt)
+        if m and not any(m.group().lower() in w.lower() for w in ins[u]['words']): errs.append((u,'q%d grafia britânica %s'%(k,BRIT.search(txt).group())))
         f=i.get('focus',[])
         if not f or not all(covered(t,txt) for t in f): errs.append((u,'q%d foco %s ausente'%(k,f)))
         cov|={t.lower() for t in f}
