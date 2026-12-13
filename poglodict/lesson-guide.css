@@ -51,3 +51,19 @@
 .cert-view svg{width:100%!important;height:auto!important;stroke:none!important;fill:#000!important}
 .mp-ring{width:4.6rem!important;height:4.6rem!important;stroke:none!important;fill:none!important}
 .mp-ring circle[stroke]{stroke:revert-layer}
+.qa-deck{display:grid;gap:.9rem}
+.qa-card{background:#fff;border:1px solid #d8d9cb;border-radius:18px;padding:16px;display:grid;gap:.6rem}
+.qa-count{margin:0;color:#4e5a50;font-weight:700;font-size:.9rem}
+.qa-q{margin:0;font-family:Georgia,serif;font-size:clamp(1.5rem,5vw,2rem);line-height:1.15}
+.qa-qpt{margin:0;color:#4e5a50}
+.qa-focus{margin:0;display:flex;flex-wrap:wrap;gap:.35rem}.qa-focus span{background:#e1ead7;border-radius:999px;padding:.15rem .7rem;font-size:.85rem;font-weight:650}
+.qa-mine{display:grid;gap:.3rem;font-weight:650}.qa-mine textarea{width:100%;padding:.6rem;border:1px solid #cfd3c0;border-radius:10px;font:inherit;resize:vertical}
+.qa-show{justify-self:start}
+.qa-hint{margin:0 0 .5rem;font-weight:650;color:#244a3b}
+.qa-answers ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.qa-answers li{background:#f7f7f0;border:1px solid #e1e4d4;border-radius:12px;padding:.6rem .8rem;display:grid;gap:.2rem}
+.qa-tag{justify-self:start;background:#244a3b;color:#fff;border-radius:999px;padding:.1rem .65rem;font-size:.78rem;font-weight:700}
+.qa-a{margin:0;font-size:1.1rem;font-weight:650}.qa-apt{margin:0;color:#4e5a50;font-size:.92rem}
+.qa-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.2rem}
+.qa-nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.qa-card[hidden],.qa-answers[hidden],.qa-show[hidden]{display:none!important}
