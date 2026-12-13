@@ -209,6 +209,7 @@ function drawLesson(){
     lessonPanel('lexicon',plan?plan.words.slice(0,2).map(([term])=>nativeText(term)).join(' · '):nativeText(currentLesson.focus?.word||vocabulary.word)+' · '+nativeText(vocabulary.expression),
       (authored?renderCompletedEnglishVocabulary(plan,content,vocabularyPhoto):cards[0])+renderWordUse(currentLesson),{used})+
     (lessonCardDeck()?lessonPanel('cards',clean(lessonCardDeck().theme)+' · '+lessonCardDeck().cards.length+' cartas',renderLessonCards(lessonCardDeck()),{used}):'')+
+    (lessonQAData()?lessonPanel('qa',lessonQAData().items.length+' perguntas, várias respostas possíveis',renderLessonQA(lessonQAData()),{used}):'')+
     lessonPanel('grammar',clean(plan?.grammar||companionText(currentLesson.grammarTitle)),authored?renderCompletedEnglishGrammar(plan,content,grammarPhoto,used):cards[1],{used})+
     lessonPanel('pronunciation',routeLabel('Um som para ouvir e repetir','A sound to hear and repeat','Un sonido para escuchar y repetir'),renderPronunciation(),{used})+
     renderLessonText(content,used)+
