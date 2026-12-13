@@ -1,7 +1,19 @@
 // Painel "Perguntas e respostas": perguntas sobre o vocabulário da lição, com várias respostas possíveis de estilos diferentes.
+const qaLevels={};
+function loadQALevel(l){
+  if(qaLevels[l]!==undefined)return;
+  qaLevels[l]=null;
+  fetch('qa/qa-'+l+'.json').then(r=>r.ok?r.json():null).then(d=>{
+    if(!d)return;
+    qaLevels[l]=d;
+    if(lang==='eng'&&level===l&&screen==='licao'&&d[unit+1]&&!document.querySelector('[data-lesson-panel="qa"]')&&typeof drawLesson==='function')drawLesson();
+  }).catch(()=>{});
+}
 function lessonQAData(){
-  if(lang!=='eng'||typeof lessonQA==='undefined')return null;
-  return lessonQA[level+'-'+unit]||null;
+  if(lang!=='eng')return null;
+  if(typeof lessonQA!=='undefined'&&lessonQA[level+'-'+unit])return lessonQA[level+'-'+unit];
+  loadQALevel(level);
+  return qaLevels[level]?.[unit+1]||null;
 }
 function qaStore(){try{return JSON.parse(localStorage.getItem('lpd-qa')||'{}')||{};}catch{return {};}}
 function qaSave(k,v){const s=qaStore();if(v)s[k]=v;else delete s[k];try{localStorage.setItem('lpd-qa',JSON.stringify(s));}catch{}}
