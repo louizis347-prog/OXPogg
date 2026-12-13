@@ -43,7 +43,7 @@ D["121"]=("Perguntas sobre uma piada que não atravessa a fronteira",[
 ("I'd love to say yes, but my best lines always arrive an hour late.","Adoraria dizer que sim, mas minhas melhores frases sempre chegam uma hora atrasadas.","Com humor"),
 ("Something like that happened at a wedding, though I'd rather not name names.","Algo assim aconteceu num casamento, embora eu prefira não citar nomes.","Diplomática")]),
 ("Would you ever pull someone's leg during a serious meeting?","Você já tiraria sarro de alguém numa reunião séria?",["pull someone's leg"],[
-("Never.","Nunca.","Negativa"),
+("Never.","Nunca.","Curta"),
 ("Only if I knew the room well enough to pull someone's leg without harm.","Só se eu conhecesse bem o ambiente para pegar no pé de alguém sem causar mal.","Com ressalva"),
 ("If the tension were high, I might, just to lighten the mood.","Se a tensão estivesse alta, talvez sim, só para aliviar o clima.","Hipótese"),
 ("No, a serious meeting is no place to pull anyone's leg, in my view.","Não, uma reunião séria não é lugar para zombar de ninguém, na minha opinião.","Enfática"),
@@ -99,7 +99,7 @@ D["122"]=("Perguntas sobre um mediador entre duas delegações",[
 ("Were I mediating, I'd ask each side to list what it could live without.","Se eu fosse o mediador, pediria a cada lado que listasse o que poderia dispensar.","Hipótese"),
 ("Coffee, snacks and a locked door, as the old joke goes.","Café, lanches e uma porta trancada, como diz a velha piada.","Com humor")]),
 ("Is it always wise to heed advice from the other delegation?","É sempre sensato dar ouvidos aos conselhos da outra delegação?",["heed"],[
-("Not always.","Nem sempre.","Negativa"),
+("Not always.","Nem sempre.","Curta"),
 ("Not blindly, but it is foolish to heed nothing the other side says.","Não cegamente, mas é tolice não dar ouvidos a nada do que o outro lado diz.","Com ressalva"),
 ("I'd heed it carefully, since their advice often reveals what they really fear.","Eu daria atenção cuidadosa, pois o conselho deles muitas vezes revela o que realmente temem.","Com motivo"),
 ("Yes, in principle, though I'd first check who benefits from the suggestion.","Sim, em princípio, embora eu primeiro verificasse quem se beneficia da sugestão.","Diplomática"),
