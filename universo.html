@@ -6,7 +6,7 @@
 <title>Universo Autodidata · Pogglot</title>
 <meta name="description" content="Estude sozinho com o PoggloDict (2.100 lições, do A1 ao C2) e fale de verdade nas aulas ao vivo com o professor. Tudo num só universo.">
 <meta name="theme-color" content="#14183a">
-<link rel="icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/icon-192.png"><link rel="stylesheet" href="css/universo-bag.css?v=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
 <style>
 :root{--teal-d:#0b7a72;--coral-d:#cf3a1b;--ink:#14183a;--mut:#4a527f;--cream:#FFF3D6;--teal:#12A39A;--sun:#FFC93C;--coral:#FF6B4A;--sky:#7cc4ff;--violet:#9b7bff}
@@ -106,6 +106,26 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 @media(max-width:760px){.nums{grid-template-columns:repeat(2,1fr)}.loop{grid-template-columns:1fr 1fr}.lvcard,.plan{grid-template-columns:1fr}.top .btn{display:none}}
 @media(max-width:440px){.loop{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.spin,.spin.in,.pl a,.spin.in .pl a{animation:none!important}}
+/* PROGRESSO */
+.prog{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
+.prog h3{font-size:22px;margin-bottom:10px}
+.pbars{display:grid;gap:8px}.pb{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;font-size:14px;font-weight:800}
+.pb .bar{margin:0;height:14px}.pb span:last-child{color:var(--mut);font-weight:700;min-width:64px;text-align:right}
+.pstats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pstats div{background:var(--cream);border:2px solid var(--ink);border-radius:16px;padding:10px;text-align:center}
+.pstats b{display:block;font-size:28px;line-height:1.1;color:var(--teal-d)}.pstats span{font-size:12px;color:var(--mut);font-weight:700}
+.pnext{margin-top:12px;display:block;text-align:center}
+.empty{color:var(--mut);margin:0 0 12px}
+/* TESTE E LEMBRETE */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo h3{font-size:22px;margin-bottom:6px}.duo p{margin:0 0 12px;color:var(--mut)}
+.rem label{display:block;font-weight:800;margin:8px 0 4px}
+.rem input[type=time]{padding:9px 12px;border-radius:14px;border:3px solid var(--ink);font:700 16px 'Plus Jakarta Sans';color:var(--ink);background:#fff}
+.days{display:flex;gap:6px;flex-wrap:wrap}.days label{margin:0;display:flex;align-items:center;gap:4px;padding:6px 10px;border:2px solid var(--ink);border-radius:99px;font-size:14px;cursor:pointer;background:#fff}
+.days input{accent-color:var(--teal-d)}
+.notice{background:#fff;border:3px dashed var(--ink);border-radius:22px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.notice span{font-size:34px}.notice h3{font-size:19px;margin-bottom:4px}.notice p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:760px){.prog,.duo{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -148,6 +168,12 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
     <div class="card"><b>1h30</b><span>por aula ao vivo, em grupo</span></div>
   </div>
 
+  <section id="progresso" aria-labelledby="pr-h">
+    <h2 id="pr-h">Seu <em>progresso</em></h2>
+    <p class="sub">Calculado a partir do que você marcou como estudado no PoggloDict. Fica só neste aparelho.</p>
+    <div class="card prog" id="prog"></div>
+  </section>
+
   <section id="ciclo" aria-labelledby="c-h">
     <h2 id="c-h">O ciclo do <em>autodidata</em></h2>
     <p class="sub">Você conduz o estudo. O professor entra onde a autonomia precisa de um empurrão.</p>
@@ -165,6 +191,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
     <p class="sub">Seis níveis de 350 lições cada, em inglês americano. Escolha onde está.</p>
     <div class="lv" id="lv" role="group" aria-label="Níveis"></div>
     <div class="card lvcard" id="lvcard" aria-live="polite"></div>
+    <div class="card" style="margin-top:18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between"><div><b style="font-size:19px">🧭 Não sabe por onde começar?</b><p style="margin:4px 0 0;color:var(--mut)">O teste de nível cobre gramática, vocabulário, leitura e escuta. É um diagnóstico para orientar o estudo, sem certificado.</p></div><a class="btn teal" href="poglodict/index.html#teste">Fazer o teste de nível</a></div>
   </section>
 
   <section id="plano" aria-labelledby="p-h">
@@ -189,9 +216,34 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
       <h2 id="l-h">🎙️ Aulas <em>ao vivo</em> com o professor</h2>
       <p class="sub">Grupos pequenos, 1h30 de conversa guiada. Você reserva o horário e recebe o link do Google Meet.</p>
       <ul class="perks"><li>👥 Grupos pequenos</li><li>🗣️ Fala de verdade</li><li>✍️ Correção na hora</li><li>🕒 Horário de Brasília</li></ul>
+      <div id="bagBox"></div>
       <div class="groups" id="groups"><a class="g" style="--c:#12A39A" href="aula-ao-vivo.html"><span class="fl">🎙️</span><h3>Ver grupos e horários</h3><p>Abra a agenda para escolher o seu.</p></a></div>
       <div class="acts" style="margin-top:22px"><a class="btn coral onDark" href="aula-ao-vivo.html">Ver todos os horários</a></div>
     </div>
+  </section>
+
+  <section id="rotina" aria-labelledby="r-h">
+    <h2 id="r-h">Crie uma <em>rotina</em></h2>
+    <p class="sub">Quem estuda sozinho precisa de hábito. Gere um lembrete recorrente para a sua agenda.</p>
+    <div class="card duo">
+      <div class="rem">
+        <h3>⏰ Lembrete de estudo</h3>
+        <p>Baixe um arquivo de calendário (.ics) e abra no Google Agenda, Apple Calendário ou Outlook.</p>
+        <label>Dias</label>
+        <div class="days" id="days"></div>
+        <label for="rtime">Horário</label><input type="time" id="rtime" value="20:00">
+        <p style="margin:14px 0 0"><button type="button" class="btn teal" id="ics">⬇️ Baixar lembrete</button></p>
+      </div>
+      <div>
+        <h3>🎙️ E a aula ao vivo?</h3>
+        <p>Ao reservar, você recebe o convite do Google Agenda com o link do Meet no seu e-mail. Não precisa criar lembrete para ela.</p>
+        <a class="btn coral" href="aula-ao-vivo.html">Ver horários</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="aviso" aria-labelledby="av-h">
+    <div class="notice"><span>🔍</span><div><h3 id="av-h">Uma conversa franca sobre qualidade</h3><p>O conteúdo foi produzido com apoio de inteligência artificial e passou por verificações automáticas, mas <b>ainda não teve revisão de falantes nativos</b>: traduções, pronúncia e naturalidade podem ter falhas. Se achar algo estranho, avise pelo “Reportar erro” do verbete. As aulas ao vivo com o professor são também o lugar para tirar essas dúvidas.</p></div></div>
   </section>
 
   <section id="mundos" aria-labelledby="m-h">
@@ -248,6 +300,36 @@ function plan(){
  '<p>🎙️ Dica: reserve 1 aula ao vivo por semana para pôr em prática o que viu nas lições.</p>';
 }
 sel.onchange=function(){show(+sel.value)};rng.oninput=per.oninput=plan;
+
+/* progresso lido do PoggloDict (mesma origem) */
+function rd(k,f){try{var v=JSON.parse(localStorage.getItem('lpd-'+k));return v==null?f:v}catch(e){return f}}
+function today(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}
+function prog(){
+ var done=rd('done',{}),cnt=[0,0,0,0,0,0],dates={},total=0;
+ Object.keys(done).forEach(function(k){var m=k.match(/^eng-(\d)(?:-(\d+))?$/);if(!m)return;cnt[+m[1]]++;total++;dates[done[k]]=1});
+ var streak=0,d=new Date(),ds=today();
+ function prev(s){var t=new Date(s+'T12:00:00');t.setDate(t.getDate()-1);return t.toISOString().slice(0,10)}
+ var c=ds;if(!dates[c])c=prev(c);while(dates[c]){streak++;c=prev(c)}
+ var lvl=rd('level',0);if(!(lvl>=0&&lvl<6))lvl=0;
+ var next=-1;for(var i=0;i<350;i++){if(!done['eng-'+lvl+(i?'-'+i:'')]){next=i;break}}
+ var saved=(rd('saved',[])||[]).length,bag=(rd('live-bag',[])||[]).length;
+ var el=document.getElementById('prog');
+ var bars=L.map(function(x,i){var p=Math.round(cnt[i]/350*100);return'<div class="pb"><b>'+x.n+'</b><div class="bar" style="--c:'+x.c+'"><i style="width:'+p+'%"></i></div><span>'+cnt[i]+' / 350</span></div>'}).join('');
+ var nx=next<0?'<a class="btn pnext" href="poglodict/index.html">🏁 Nível concluído! Escolher outro</a>':'<a class="btn teal pnext" href="poglodict/index.html#licao/eng/'+L[lvl].k+'/'+(next+1)+'">'+(total?'Continuar: ':'Começar: ')+L[lvl].n+' · lição '+(next+1)+' →</a>';
+ el.innerHTML='<div><h3>Lições por nível</h3>'+(total?'':'<p class="empty">Você ainda não marcou nenhuma lição. Conclua a primeira e o painel ganha vida.</p>')+'<div class="pbars">'+bars+'</div></div>'+
+ '<div><h3>Resumo</h3><div class="pstats"><div><b>'+total+'</b><span>lições estudadas de 2.100</span></div><div><b>'+streak+'</b><span>'+(streak===1?'dia':'dias')+' seguidos</span></div><div><b>'+saved+'</b><span>palavras favoritas</span></div><div><b>'+bag+'</b><span>na mochila da aula</span></div></div>'+nx+'</div>';
+}
+prog();window.addEventListener('storage',prog);
+/* lembrete .ics */
+var dn=[['SU','Dom'],['MO','Seg'],['TU','Ter'],['WE','Qua'],['TH','Qui'],['FR','Sex'],['SA','Sáb']],dEl=document.getElementById('days');
+dEl.innerHTML=dn.map(function(x,i){return'<label><input type="checkbox" value="'+x[0]+'"'+([1,2,3,4,5].indexOf(i)>-1?' checked':'')+'> '+x[1]+'</label>'}).join('');
+document.getElementById('ics').onclick=function(){
+ var days=[].map.call(dEl.querySelectorAll('input:checked'),function(i){return i.value});if(!days.length){alert('Escolha ao menos um dia.');return}
+ var t=document.getElementById('rtime').value.split(':'),hh=t[0],mm=t[1],n=new Date(),p=function(x){return String(x).padStart(2,'0')};
+ var ymd=n.getFullYear()+p(n.getMonth()+1)+p(n.getDate()),e=(+hh*60+ +mm+25),eh=p(Math.floor(e/60)%24),em=p(e%60);
+ var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Pogglot//Universo//PT','BEGIN:VEVENT','UID:estudo-'+Date.now()+'@pogglot','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART:'+ymd+'T'+hh+mm+'00','DTEND:'+ymd+'T'+eh+em+'00','RRULE:FREQ=WEEKLY;BYDAY='+days.join(','),'SUMMARY:Estudar inglês no PoggloDict','DESCRIPTION:Uma lição de 15 a 25 minutos. Abra: '+location.origin+'/poglodict/index.html','BEGIN:VALARM','TRIGGER:-PT5M','ACTION:DISPLAY','DESCRIPTION:Hora de estudar','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='lembrete-estudo-pogglot.ics';document.body.appendChild(a);a.click();a.remove();
+};
 show(0);
 /* aulas ao vivo: lê a agenda real */
 var DN=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
@@ -259,6 +341,6 @@ fetch('data/live-schedule.json').then(function(r){return r.json()}).then(functio
 }).catch(function(){});
 })();
 </script>
-<script src="js/home-art.js"></script><script src="js/poggie-chat.js?v=1"></script>
+<script src="js/universo-bag.js?v=1"></script><script src="js/home-art.js"></script><script src="js/poggie-chat.js?v=1"></script>
 </body>
 </html>

@@ -50,6 +50,7 @@ let loadingError=false, limit=18;
 function nativeText(text,tag='span'){
   if(screen==='licao')text=lessonLevelText(text);
   return '<'+tag+' lang="'+languages[lang][2]+'" dir="auto">'+clean(text)+'</'+tag+'>'}
+function bagHas(){return read('live-bag',[]).some(x=>x.id===lang+'-'+level+'-'+unit);}
 function dateKey(){
   const d=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
   return d;
@@ -218,7 +219,8 @@ function drawLesson(){
     storySection(unit+1,used)+
     lessonPanel('practice',routeLabel('14 exercícios em sete áreas','14 exercises across seven areas','14 ejercicios en siete áreas'),exercisePane(currentLesson),{used})+'</div>'+
     '<div class="controls lesson-end-actions"><button id="complete" class="primary" aria-pressed="'+active+'">'+icon('check')+(' '+ui(active?'Lição concluída':'Marcar como estudada'))+'</button>'+
-    '<button id="daily">'+icon('sun')+' '+ui('Escolher próxima lição de estudo')+'</button></div>'+
+    '<button id="daily">'+icon('sun')+' '+ui('Escolher próxima lição de estudo')+'</button>'+
+    (lang==='eng'&&plan?'<button id="bag" aria-pressed="'+bagHas()+'">🎙️ '+(bagHas()?'Na mochila da aula ao vivo':'Levar para a aula ao vivo')+'</button>':'')+'</div>'+
     '<p class="status" id="lessonStatus" role="status"></p>';
   for(const panel of $('lesson').querySelectorAll('[data-lesson-panel]')){
     panel.open=expanded.includes(panel.dataset.lessonPanel);
@@ -410,6 +412,17 @@ $('lesson').addEventListener('click',e=>{
     const key=starterKey(level,unit);
     if(done[key])delete done[key];else done[key]=dateKey();
     write('done',done);
+  } else if(b.id==='bag'){
+    const plan=englishLessonPlan();
+    let bag=read('live-bag',[]);
+    const id=lang+'-'+level+'-'+unit;
+    if(bag.some(x=>x.id===id))bag=bag.filter(x=>x.id!==id);
+    else bag.push({id,level,n:unit+1,title:plan?.title||'',words:(plan?.words||[]).slice(0,10).map(w=>w[0]),at:dateKey()});
+    write('live-bag',bag);
+    $('lessonStatus').textContent=bag.some(x=>x.id===id)?'Lição guardada na mochila. Abra a página da aula ao vivo para ver.':'Lição tirada da mochila.';
+    b.setAttribute('aria-pressed',bag.some(x=>x.id===id));
+    b.textContent='🎙️ '+(bag.some(x=>x.id===id)?'Na mochila da aula ao vivo':'Levar para a aula ao vivo');
+    return;
   } else if(b.id==='daily'){
     const next=Array.from({length:lessonCount()},(_,i)=>i).find(i=>!done[starterKey(level,i)]);
     goToLesson(next??dailyIndex()%lessonCount());return;
