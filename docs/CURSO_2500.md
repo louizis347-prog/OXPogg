@@ -1,0 +1,47 @@
+# Curso de inglês unificado · 2.500 lições, A1 a C2 (especificação)
+
+Decisão do dono do projeto: o **Learning with Poggie** passa a ser o curso inteiro. Todo o conteúdo é mantido. A organização vem do PoggloDict (numeração, níveis, arcos, esqueleto fixo de seções); o visual é o do Learning with Poggie (tela cheia, tema esmeralda/rosa/lilás). O **PoggloDict volta a ser só dicionário**.
+
+## Inventário (medido)
+| Nível | PoggloDict (lições) | Learning with Poggie (aulas-missão) |
+|---|---|---|
+| A1 | 350 | 500 |
+| A2 | 350 | 500 |
+| B1 | 350 | 500 |
+| B2 | 350 | 500 |
+| C1 | 350 | 0 |
+| C2 | 350 | 0 |
+| **Total** | **2.100** | **2.000** |
+
+## Meta: 2.500 lições
+Proposta de distribuição (a confirmar):
+- **A1, A2, B1, B2: 450 lições cada** (1.800). Cada lição funde uma lição do PoggloDict (estudo) com uma ou duas aulas-missão afins (uso). São 850 peças por nível para 450 lições, então há fusão e otimização; nada é descartado sem registro.
+- **C1 e C2: 350 cada** (700). Só existe conteúdo do PoggloDict; ficam como estão e ganham as seções novas gradualmente.
+- Cada lição deve caber em 15 a 25 minutos, em tela cheia.
+
+## Esqueleto da lição (ordem fixa)
+Mantém as seções originais do PoggloDict e acrescenta as do Learning with Poggie, só como complemento:
+1. Missão (capa e objetivo) — LWP
+2. Palavras novas (8 a 10, com cartas) — PoggloDict
+3. Leitura (6 frases) — PoggloDict
+4. Diálogo (8 a 10 falas) — PoggloDict, enriquecido com a cena do LWP
+5. Padrão/gramática — PoggloDict + padrão do LWP
+6. Pronúncia — dica do PoggloDict + laboratório de sons do LWP
+7. Prática (lacuna e mini-quiz) — PoggloDict
+8. Perguntas e respostas — PoggloDict (qa-N.json)
+9. Missão ao vivo (fala/role-play) — LWP
+10. Escrita — LWP
+11. Homework e revisão (D+1/3/7) — LWP
+
+## Regras
+- Respeitar o CEFR: cada lição pertence a um único nível e segue a ordem gramatical já definida no PoggloDict.
+- Nenhum termo novo repete outro dentro do nível (regra atual do PoggloDict).
+- Toda fusão é registrada num mapa (`data/curso2500/mapa.json`): lição nova → lição(ões) do PoggloDict + aula(s) do LWP de origem.
+- Conteúdo não revisado por nativo continua sendo dito com franqueza.
+
+## Etapas
+1. Piloto: A1 lições 1 a 10 no esqueleto novo, em tela cheia (para aprovação).
+2. Mapa de fusão do A1 (automático por vocabulário e foco gramatical, revisão manual).
+3. Gerador em lote com agentes por nível, com validação (como `qa_check.py`).
+4. Trilha única no catálogo do Learning with Poggie; PoggloDict vira dicionário (progresso e revisão migrados).
+5. Dicionário ampliado: sinônimos, antônimos, famílias de palavras (checar licença da fonte).
