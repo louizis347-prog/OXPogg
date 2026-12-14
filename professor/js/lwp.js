@@ -7,7 +7,7 @@ st.textContent='body.lwp #hudp,body.lwp #tp,body.lwp #drawer,body.lwp #menu2,bod
 '.lwp-bar{position:fixed;left:24px;top:26px;z-index:60;display:flex;gap:12px;flex-wrap:wrap}'+
 '.lwp-bar a{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:99px;font:800 17px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 22px #0a3d3466,0 2px 0 #fff8 inset;transition:transform .15s,box-shadow .15s}'+
 '.lwp-bar a:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 12px 28px #0a3d3477}'+
-'@media(max-width:560px){.lwp-bar{left:12px;top:16px;gap:8px}.lwp-bar a{padding:10px 16px;font-size:14px}}';
+'@media(max-width:560px){.lwp-bar{left:50%;transform:translateX(-50%);top:auto;bottom:10px;gap:8px;flex-wrap:nowrap}.lwp-bar a{padding:9px 14px;font-size:13px;white-space:nowrap}}';
 document.head.appendChild(st);
 var lk=document.createElement('link');lk.rel='stylesheet';lk.href='css/lwp-skin.css?v=2';document.head.appendChild(lk);
 function mount(){document.body.classList.add('lwp');
