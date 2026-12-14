@@ -9,7 +9,7 @@ st.textContent='body.lwp #hudp,body.lwp #tp,body.lwp #drawer,body.lwp #menu2,bod
 '.lwp-bar a:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 12px 28px #0a3d3477}'+
 '@media(max-width:560px){.lwp-bar{left:50%;transform:translateX(-50%);top:auto;bottom:10px;gap:8px;flex-wrap:nowrap}.lwp-bar a{padding:9px 14px;font-size:13px;white-space:nowrap}}';
 document.head.appendChild(st);
-var lk=document.createElement('link');lk.rel='stylesheet';lk.href='css/lwp-skin.css?v=2';document.head.appendChild(lk);
+var lk=document.createElement('link');lk.rel='stylesheet';lk.href='css/lwp-skin.css?v=3';document.head.appendChild(lk);
 function mount(){document.body.classList.add('lwp');
  var d=document.createElement('div');d.className='lwp-bar';
  d.innerHTML='<a href="../learning-with-poggie.html">🦫 Learning with Poggie</a>'+(n?'<a class="hw" href="../homework.html?n='+n+'">📝 Meu homework</a>':'');
