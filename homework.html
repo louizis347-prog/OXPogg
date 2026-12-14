@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Homework · Learning with Poggie</title>
 <meta name="description" content="Tarefas para fazer depois de cada aula do Learning with Poggie. Você treina sozinho e pode enviar o relatório para o seu tutor.">
-<meta name="theme-color" content="#14183a">
+<meta name="theme-color" content="#0b3d36">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
 <link rel="stylesheet" href="css/lwp.css?v=1">
 <style>
-.head{background:#14183a;color:#fff;padding:26px 16px 40px}.head .in{max-width:1020px;margin:0 auto}
-.head small{color:var(--sun);font-weight:800;letter-spacing:.06em;text-transform:uppercase}.head h1{color:#fff;font-size:clamp(26px,5.5vw,42px);margin:6px 0}.head p{margin:0;color:#cdd7ff}
+.head{background:#12352e;color:#fff;padding:26px 16px 40px}.head .in{max-width:1020px;margin:0 auto}
+.head small{color:var(--sun);font-weight:800;letter-spacing:.06em;text-transform:uppercase}.head h1{color:#fff;font-size:clamp(26px,5.5vw,42px);margin:6px 0}.head p{margin:0;color:#d6f5e9}
 .prog{height:16px;border-radius:99px;border:3px solid #fff;background:#ffffff22;overflow:hidden;margin-top:14px;max-width:420px}.prog i{display:block;height:100%;background:var(--sun);transition:width .4s}
 .task{margin-top:18px}.task>h3{font-size:21px;display:flex;gap:10px;align-items:center}.task>h3 .n{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--coral);color:#fff;border:3px solid var(--ink);font-size:16px;flex:none}
 .task.done>h3 .n{background:var(--teal)}.task>h3 .t{margin-left:auto;font-size:13px;color:var(--mut);font-weight:700}
 .task .how{color:var(--mut);margin:6px 0 12px}
-.line{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;padding:8px 0;border-top:2px dashed #14183a22}.line:first-of-type{border-top:0}
+.line{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;padding:8px 0;border-top:2px dashed #12352e22}.line:first-of-type{border-top:0}
 .line b{display:block}.line small{color:var(--mut)}
 .play{width:38px;height:38px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);cursor:pointer;font-size:15px}
 .chk{display:flex;gap:8px;align-items:center;font-weight:800;margin-top:10px;cursor:pointer}.chk input{width:20px;height:20px;accent-color:var(--teal)}
@@ -30,7 +30,7 @@ textarea{resize:vertical}
 .checks{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}
 .rev{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.rev label{display:block;text-align:center;padding:12px 8px;border:3px solid var(--ink);border-radius:16px;background:#fff;cursor:pointer}.rev label b{display:block}.rev label.on{background:var(--teal);color:#fff}
 .rev input{display:none}
-.send{background:#14183a;color:#fff;border-radius:26px;padding:22px;margin-top:26px}.send h2{color:#fff;font-size:24px}.send p{color:#cdd7ff;margin:6px 0 14px}
+.send{background:#12352e;color:#fff;border-radius:26px;padding:22px;margin-top:26px}.send h2{color:#fff;font-size:24px}.send p{color:#d6f5e9;margin:6px 0 14px}
 .send label{display:block;font-weight:800;margin:8px 0 4px}.send input,.send textarea{border-color:#fff}
 .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 .hist{display:grid;gap:10px}.hist a{display:grid;grid-template-columns:70px 1fr auto;gap:12px;align-items:center;text-decoration:none}.hist img{width:70px;height:48px;object-fit:cover;border-radius:10px;border:2px solid var(--ink)}
@@ -84,7 +84,7 @@ function pack(k,h){var t=h.tasks||{};return{n:k,title:h.title,at:h.at,upd:h.upd,
 async function link(rep){var base=location.href.replace(/homework\.html.*$/,'tutor.html');return base+'#r='+await LWP.enc(rep)}
 function share(l,title,msgEl){
  var txt=title+'\n'+l;
- msgEl.innerHTML='<div class="acts"><button class="btn sm" id="cp">📋 Copiar link</button><a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(txt)+'">WhatsApp</a><a class="btn sm" href="mailto:?subject='+encodeURIComponent(title)+'&body='+encodeURIComponent(txt)+'">E-mail</a></div><p class="fine" style="color:#cdd7ff;margin-top:8px">O link leva o seu relatório dentro dele. Quem receber abre na página do tutor. '+(l.length>1800?'Este link é longo; se algum app cortar, copie e cole em vez de reenviar.':'')+'</p>';
+ msgEl.innerHTML='<div class="acts"><button class="btn sm" id="cp">📋 Copiar link</button><a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(txt)+'">WhatsApp</a><a class="btn sm" href="mailto:?subject='+encodeURIComponent(title)+'&body='+encodeURIComponent(txt)+'">E-mail</a></div><p class="fine" style="color:#d6f5e9;margin-top:8px">O link leva o seu relatório dentro dele. Quem receber abre na página do tutor. '+(l.length>1800?'Este link é longo; se algum app cortar, copie e cole em vez de reenviar.':'')+'</p>';
  $('#cp',msgEl).onclick=function(){(navigator.clipboard?navigator.clipboard.writeText(l):Promise.reject()).then(function(){$('#cp',msgEl).textContent='✅ Copiado'},function(){prompt('Copie o link:',l)})}}
 
 if(n)LWP.fetchLesson(n).then(lesson,function(){app.innerHTML='<main><div class="card" style="margin-top:30px"><h2>Aula não encontrada</h2><p>Não consegui abrir a aula '+E(n)+'. <a href="learning-with-poggie.html">Escolha outra no catálogo.</a></p></div></main>'});
@@ -121,7 +121,7 @@ function lesson(d){
  var base=h.at||LWP.today(),rv=[1,3,7].map(function(k){return{k:'d'+k,d:LWP.addDays(base,k)}});
  html+=box('review','<div class="rev">'+rv.map(function(r){return'<label class="'+(T.review[r.k]?'on':'')+'"><input type="checkbox" data-rv="'+r.k+'" '+(T.review[r.k]?'checked':'')+'><b>'+LWP.fmt(r.d)+'</b><span>'+(r.k==='d1'?'Dia 1':r.k==='d3'?'Dia 3':'Dia 7')+'</span></label>'}).join('')+'</div>','Nessas datas, refaça a tarefa 2 sem olhar. Marque quando fizer. O espaçamento ajuda a memória a durar.');
  /* enviar */
- html+='<section class="send" id="send"><h2>🎓 Enviar ao tutor</h2><p>Se você estuda com um tutor ou professor, gere um link com este homework. Ele abre na página do tutor, vê suas respostas e devolve um retorno.</p><label for="nm">Seu nome</label><input id="nm" type="text" value="'+E(LWP.rd('lwp-student-name',''))+'" placeholder="Como o tutor te conhece"><label for="ms">Mensagem para o tutor (opcional)</label><textarea id="ms" rows="2" placeholder="Dúvidas, o que achou difícil…">'+E(h.msg||'')+'</textarea><div class="acts"><button class="btn" id="mk">🔗 Gerar link para o tutor</button></div><div id="sm" role="status" style="margin-top:12px"></div><p class="fine" style="color:#cdd7ff">Só vai o que você escreveu aqui e o seu nome, e só quando você compartilhar o link. Não há conta nem servidor.</p></section></main>';
+ html+='<section class="send" id="send"><h2>🎓 Enviar ao tutor</h2><p>Se você estuda com um tutor ou professor, gere um link com este homework. Ele abre na página do tutor, vê suas respostas e devolve um retorno.</p><label for="nm">Seu nome</label><input id="nm" type="text" value="'+E(LWP.rd('lwp-student-name',''))+'" placeholder="Como o tutor te conhece"><label for="ms">Mensagem para o tutor (opcional)</label><textarea id="ms" rows="2" placeholder="Dúvidas, o que achou difícil…">'+E(h.msg||'')+'</textarea><div class="acts"><button class="btn" id="mk">🔗 Gerar link para o tutor</button></div><div id="sm" role="status" style="margin-top:12px"></div><p class="fine" style="color:#d6f5e9">Só vai o que você escreveu aqui e o seu nome, e só quando você compartilhar o link. Não há conta nem servidor.</p></section></main>';
  app.innerHTML=html;
  function showFb(){var f=h.fb;if(!f||!f.text)return;var old=$('#fbk');if(old)old.remove();var m=document.createElement('section');m.id='fbk';m.className='card task done';m.innerHTML='<h3><span class="n">💬</span> Retorno do seu tutor</h3><p class="how">'+E(f.by||'Tutor')+' · '+E(f.at||'')+'</p><div class="model" style="white-space:pre-wrap">'+E(f.text)+'</div>';var mn=$('main');mn.insertBefore(m,mn.children[1])}
  if(/^#fb=/.test(location.hash)){LWP.dec(location.hash.slice(4)).then(function(f){if(f&&f.n===n&&f.text){h.fb={text:f.text,by:f.by,at:f.at};save();showFb()}}).catch(function(){})}
