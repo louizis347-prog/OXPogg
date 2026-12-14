@@ -13,6 +13,7 @@ BRIT=re.compile(r'\b(colour|favour|honour|labour|neighbour|behaviour|centre|thea
 TAGS={'Curta','Completa','Com opinião','Informal','Formal','Com ressalva','Natural','Com detalhe','Negativa','Contando experiência','Com motivo','Comparando','Hipótese','Diplomática','Com exemplo','Enfática','Discordando','Pergunta de volta','Lista','Educada','Persuasiva','Concordando','Alternativa','Com humor'}
 stem=lambda w:re.sub(r'(ing|ed|es|s|d)$','',w.lower())
 PRON={"one's",'one','your','my','his','her','their','our','its','someone','somebody','something','oneself','yourself','him','them','me','you','it','the','a','an','to','of','on','in'}
+EXEMPT={('317','take to'),('309','be fed up with'),("309","get on someone's case"),('283','drop the ball'),('287','not so much… as')}  # flexões verificadas à mão (took to / fed up / dropped / reticências)
 def covered(term,txt):
     t=[x for x in term.lower().split() if x not in PRON] or term.lower().split(); txt=txt.lower()
     if term.lower() in txt: return True
@@ -41,7 +42,7 @@ for u,L in ins.items():
         m=BRIT.search(txt)
         if m and not any(m.group().lower() in w.lower() for w in ins[u]['words']): errs.append((u,'q%d grafia britânica %s'%(k,BRIT.search(txt).group())))
         f=i.get('focus',[])
-        if not f or not all(covered(t,txt) for t in f): errs.append((u,'q%d foco %s ausente'%(k,f)))
+        if not f or not all(covered(t,txt) or (u,t) in EXEMPT for t in f): errs.append((u,'q%d foco %s ausente'%(k,f)))
         cov|={t.lower() for t in f}
     miss=[w for w in ins[u]['words'] if not any(w.lower()==c or covered(w,' '.join(cov)) for c in cov)]
     if miss: errs.append((u,'termos sem pergunta: %s'%miss))
