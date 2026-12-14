@@ -12,8 +12,9 @@ for f in sorted(glob.glob(H+'/out/qa5_block*.json')):
 BRIT=re.compile(r'\b(colour|favour|honour|labour|neighbour|behaviour|centre|theatre|realise|organise|recognise|analyse|programmes?\b|grey|travelling|cheque)\w*',re.I)
 TAGS={'Curta','Completa','Com opinião','Informal','Formal','Com ressalva','Natural','Com detalhe','Negativa','Contando experiência','Com motivo','Comparando','Hipótese','Diplomática','Com exemplo','Enfática','Discordando','Pergunta de volta','Lista','Educada','Persuasiva','Concordando','Alternativa','Com humor'}
 stem=lambda w:re.sub(r'(ing|ed|es|s|d)$','',w.lower())
+PRON={"one's",'one','your','my','his','her','their','our','its','someone','somebody','something','oneself','yourself','him','them','me','you','it','the','a','an','to','of','on','in'}
 def covered(term,txt):
-    t=term.lower().split(); txt=txt.lower()
+    t=[x for x in term.lower().split() if x not in PRON] or term.lower().split(); txt=txt.lower()
     if term.lower() in txt: return True
     ws=re.findall(r"[a-z']+",txt); ss={stem(w) for w in ws}
     return all(stem(x) in ss or x in ws for x in t) if len(t)<=3 else False
