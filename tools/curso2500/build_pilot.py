@@ -5,6 +5,7 @@ import json, re, copy, pathlib, sys
 R = pathlib.Path(__file__).resolve().parent.parent.parent
 PD = json.load(open('/tmp/pd_a1.json'))
 QA = json.load(open(R / 'poglodict/qa/qa-0.json'))
+KNOWN = {e['name'] for e in json.load(open(R / 'professor/data/elenco.json'))}
 # lição nova -> aula do LWP de origem (escolha por tema e estrutura gramatical; revisada à mão)
 MAP = {1: 3, 2: 118, 3: 1, 4: 33, 5: 2, 6: 52, 7: 40, 8: 58, 9: 1027, 10: 32}
 OUT = R / 'professor/data/c25'; OUT.mkdir(parents=True, exist_ok=True)
@@ -70,11 +71,21 @@ for n in range(1, 11):
     sen = [[{'en': bold(s[0], [w for w, _ in words]), 'pt': s[1]} for s in reading[:half]], [{'en': bold(s[0], [w for w, _ in words]), 'pt': s[1]} for s in reading[half:]]]
     out.append({'t': 'q1', 'stage': 'read', 'kind': 'reading', 'title': 'Leitura · ' + plan['title'], 'part': 1, 'of': 0, 'paragraphs': paras, 'sentences': sen,
                 'prompt': 'Leia, ouça e confira o sentido de cada frase.', 'glossary': glossary, 'art': art})
-    r1 = first(pages, 'reading')
-    if r1:
-        r1 = stage(r1, 'read'); r1['of'] = 0; r1['title'] = 'A história da missão'; out.append(r1)
     # 4 · Conversa
-    who = [L['cast'][0], 'You']
+    seq = []
+    for sx in dialogue + reading:
+        for m in re.finditer(r"\b([A-Z][a-z]+)\b", sx[0]):
+            if m.group(1) in KNOWN and m.group(1) not in seq: seq.append(m.group(1))
+    A_ = B_ = None
+    m1 = re.search(r"(?:name is|I am|I'm|I’m)\s+([A-Z][a-z]+)", dialogue[0][0])
+    if m1 and m1.group(1) in KNOWN: A_ = m1.group(1)
+    else:
+        for nm in seq:
+            if re.search(r"\b%s\b" % nm, dialogue[0][0]): B_ = nm; break
+    rest = [x for x in seq if x not in (A_, B_)]
+    if A_ is None: A_ = rest.pop(0) if (rest and B_ is not None) else (L['cast'][0] if B_ else (rest.pop(0) if rest else L['cast'][0]))
+    if B_ is None: B_ = rest.pop(0) if rest else next(c for c in L['cast'] + ['Ana', 'Evan'] if c != A_)
+    who = [A_, B_]
     out.append({'t': 'q1', 'stage': 'talk', 'kind': 'dialog', 'title': 'Diálogo · ' + plan['title'],
                 'lines': [[who[i % 2], s[0], s[1]] for i, s in enumerate(dialogue)], 'art': art})
     dl = first(pages, 'dialog')
@@ -108,12 +119,11 @@ for n in range(1, 11):
                 'items': [{'cue': q['pt'], 'target': ' '.join(q['w']).replace(' ,', ',') + ('?' if q['pt'].strip().endswith('?') else '.')} for q in bs], 'art': art})
     # 8 · Perguntas e respostas
     qa = (QA.get(str(n)) or {}).get('items', [])
-    for i in range(0, len(qa), 3):
-        its = [{'en': q['q'], 'pt': q['pt'], 'ex': q['a'][1]['t'] if len(q['a']) > 1 else q['a'][0]['t'],
-                'exp': ' · '.join('%s: %s' % (a['tag'], a['t']) for a in q['a'][:2]), 'c': 'abc'[j]} for j, q in enumerate(qa[i:i + 3])]
-        out.append({'t': 'q1', 'stage': 'qa', 'kind': 'exprs', 'title': 'Perguntas e respostas · %d/%d' % (i // 3 + 1, (len(qa) + 2) // 3), 'items': its, 'art': art})
+    for i, q in enumerate(qa):
+        out.append({'t': 'q1', 'stage': 'qa', 'kind': 'qa', 'title': 'Perguntas e respostas · %d/%d' % (i + 1, len(qa)), 'q': q['q'], 'pt': q['pt'],
+                    'answers': q['a'][:4], 'npc': who[0], 'position': i + 1, 'total': len(qa)})
     # 9 · Cultura (do LWP)
-    for k in ('compare', 'facts'):
+    for k in ('compare',):
         p = first(pages, k)
         if p: out.append(stage(p, 'culture'))
     # 10 · Interação, escrita, revisão
@@ -124,8 +134,9 @@ for n in range(1, 11):
     new.update({'n': n, 'level': 'A1', 'title': plan['title'] + ' · ' + L['title'], 'pt': plan['goal'], 'pages': out,
                 'unit': {'n': 1, 'k': n, 'of': 10, 'name': 'Curso unificado · A1'},
                 'src': {'pd': 'poglodict A1 #%d' % n, 'lwp': MAP[n]}, 'fmt': 'quest-focus-v1', 'minutes': 25})
-    new['dialog'] = {'speakers': L['dialog']['speakers'], 'lines': [{'who': who[i % 2], 'en': s[0], 'pt': s[1]} for i, s in enumerate(dialogue)]}
-    new['plan'] = {m: [{'id': k, 'name': nm, 'min': mn} for k, nm, mn in (('mission', 'Missão', 1), ('words', 'Palavras', 3), ('read', 'Leitura', 3), ('talk', 'Conversa', 4), ('grammar', 'Gramática', 2), ('sounds', 'Pronúncia', 2), ('practice', 'Prática', 3), ('qa', 'Perguntas', 3), ('culture', 'Cultura', 2), ('boss', 'Interação', 2), ('write', 'Escrita', 2), ('wrap', 'Revisão', 1))] for m in ('solo', 'group')}
+    spk = dict(L['dialog']['speakers']); spk.update({who[0]: {'name': who[0]}, who[1]: {'name': who[1]}})
+    new['dialog'] = {'speakers': spk, 'lines': [{'who': who[i % 2], 'en': s[0], 'pt': s[1]} for i, s in enumerate(dialogue)]}
+    new['plan'] = {m: [{'id': k, 'name': nm, 'min': mn} for k, nm, mn in (('mission', 'Missão', 1), ('words', 'Palavras', 3), ('read', 'Leitura', 3), ('talk', 'Conversa', 4), ('grammar', 'Gramática', 2), ('sounds', 'Pronúncia', 2), ('practice', 'Prática', 3), ('qa', 'Perguntas', 5), ('culture', 'Cultura', 1), ('boss', 'Interação', 2), ('write', 'Escrita', 2), ('wrap', 'Revisão', 1))] for m in ('solo', 'group')}
     json.dump(new, open(OUT / ('%03d.json' % n), 'w'), ensure_ascii=False, separators=(',', ':'))
     from collections import Counter
-    print(n, plan['title'], '<-', MAP[n], L['title'], '|', len(out), 'páginas', dict(Counter(p['stage'] for p in out)))
+    print(n, who, plan['title'], '<-', MAP[n], L['title'], '|', len(out), 'páginas', dict(Counter(p['stage'] for p in out)))

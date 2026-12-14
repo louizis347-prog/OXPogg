@@ -45,3 +45,10 @@ Mantém as seções originais do PoggloDict e acrescenta as do Learning with Pog
 3. Gerador em lote com agentes por nível, com validação (como `qa_check.py`).
 4. Trilha única no catálogo do Learning with Poggie; PoggloDict vira dicionário (progresso e revisão migrados).
 5. Dicionário ampliado: sinônimos, antônimos, famílias de palavras (checar licença da fonte).
+
+## Notas do piloto (A1 1 a 10)
+- Lições em `professor/data/c25/NNN.json`; player `professor/aula5.html?n=N&aluno=1` (progresso em `pgx-c-N`); gerador `tools/curso2500/build_pilot.py` (usa `dump_pd_a1.js`).
+- Tela própria de Perguntas e Respostas (`professor/js/lwp_qa.js`): uma pergunta por tela.
+- Uma ilustração por tela (regra em `lwp-skin.extra.css`).
+- Nomes dos personagens do diálogo vêm do texto do PoggloDict e têm rosto (elenco.json ganhou Lia, Dan, Ivy).
+- Homework das lições novas usa ids 5000+N (`homework.html?n=5003`) e ganhou a tarefa 'Perguntas e respostas' (7 tarefas). O tutor mostra o total correto.

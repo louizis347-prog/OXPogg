@@ -59,7 +59,7 @@ function grade(ans,target){var a=LWP.norm(ans),t=LWP.norm(target);if(!a)return 0
 /* ---------- histórico (sem n) ---------- */
 function history(){
  var list=LWP.hwList().slice().reverse(),rows=list.map(function(k){var h=LWP.hw(k);if(!h)return'';var c=cnt(h);
-  return'<a class="card" href="homework.html?n='+k+'"><img src="'+LWP.cover(k)+'" alt="" onerror="this.style.visibility=\'hidden\'"><div><b>'+E(h.title||'Aula '+k)+'</b><br><small class="fine">'+LWP.label(k)+' · '+E(h.at||'')+'</small></div><span class="pill'+(c.done>=6?' g':'')+'">'+c.done+'/6'+(c.done>=6?' ✓':'')+'</span></a>'}).join('');
+  return'<a class="card" href="homework.html?n='+k+'"><img src="'+LWP.cover(k)+'" alt="" onerror="this.style.visibility=\'hidden\'"><div><b>'+E(h.title||'Aula '+k)+'</b><br><small class="fine">'+LWP.label(k)+' · '+E(h.at||'')+'</small></div><span class="pill'+(c.done>=c.total?' g':'')+'">'+c.done+'/'+c.total+(c.done>=c.total?' ✓':'')+'</span></a>'}).join('');
  app.innerHTML='<div class="head"><div class="in"><small>Learning with Poggie</small><h1>Meu homework</h1><p>As tarefas que você fez depois das aulas. Cada aula tem a sua.</p></div></div><main><h2 class="sec">Suas <em>tarefas</em></h2>'+
  (rows?'<div class="hist">'+rows+'</div>':'<div class="card"><p style="margin:0">Você ainda não abriu nenhum homework. Faça uma aula do <b>Learning with Poggie</b> e toque em <b>“📝 Meu homework”</b> (ou use o botão da lista de aulas).</p><p style="margin:14px 0 0"><a class="btn teal" href="learning-with-poggie.html">Escolher uma aula</a></p></div>')+
  (rows?'<div class="send"><h2>🎓 Acompanhamento</h2><p>Gere um link com o seu histórico para um tutor ou professor ver tudo de uma vez.</p><label for="sn">Seu nome</label><input id="sn" type="text" value="'+E(LWP.rd('lwp-student-name',''))+'" placeholder="Como o tutor te conhece"><div class="acts"><button class="btn" id="hl">🔗 Gerar link do histórico</button></div><p id="hm" role="status" style="margin-top:10px"></p></div>':'')+'</main>';
@@ -76,11 +76,12 @@ function cnt(h){var t=h.tasks||{},done=0;
  if(t.words&&Object.keys(t.words.a||{}).filter(function(k){return(t.words.a[k]||'').trim().length>3}).length>=3)done++;
  if(t.write&&(t.write.text||'').trim().length>=20)done++;
  if(t.speak&&t.speak.done)done++;
+ if(t.qa){if(Object.keys(t.qa.a||{}).filter(function(k){return(t.qa.a[k]||'').trim().length>=8}).length>=2)done++;return{done:done,total:7}}
  return{done:done,total:6}}
 function pack(k,h){var t=h.tasks||{};return{n:k,title:h.title,at:h.at,upd:h.upd,lv:LWP.level(k),
  shadow:!!(t.shadow&&t.shadow.done),recall:t.recall&&t.recall.graded?{ok:t.recall.score,of:t.recall.total,a:t.recall.answers}:null,
- pattern:(t.pattern&&t.pattern.text)||'',words:(t.words&&t.words.a)||{},write:(t.write&&t.write.text)||'',speak:!!(t.speak&&t.speak.done),note:(t.speak&&t.speak.note)||'',
- review:t.review||{},msg:h.msg||'',c:cnt(h).done}}
+ pattern:(t.pattern&&t.pattern.text)||'',words:(t.words&&t.words.a)||{},write:(t.write&&t.write.text)||'',qa:(t.qa&&t.qa.a)||null,speak:!!(t.speak&&t.speak.done),note:(t.speak&&t.speak.note)||'',
+ review:t.review||{},msg:h.msg||'',c:cnt(h).done,tt:cnt(h).total}}
 async function link(rep){var base=location.href.replace(/homework\.html.*$/,'tutor.html');return base+'#r='+await LWP.enc(rep)}
 function share(l,title,msgEl){
  var txt=title+'\n'+l;
@@ -95,13 +96,13 @@ function lesson(d){
   dialog=(by('dialog')[0]||{}).lines||[],exit=(by('exit')[0]||{}).items||[],pat=by('pattern')[0],wr=by('writing')[0]||{},fin=by('finish')[0]||{},cover=by('cover')[0]||{};
  var words=[];by('vocab').forEach(function(p){(p.words||[]).forEach(function(w){words.push(w)})});words=words.slice(0,6);
  var h=LWP.hw(n)||{n:n,title:d.title,at:LWP.today(),tasks:{}};h.title=d.title;var T=h.tasks;
- T.shadow=T.shadow||{};T.recall=T.recall||{answers:[]};T.pattern=T.pattern||{};T.words=T.words||{a:{}};T.write=T.write||{checks:[]};T.speak=T.speak||{};T.review=T.review||{};
+ T.shadow=T.shadow||{};T.recall=T.recall||{answers:[]};T.pattern=T.pattern||{};T.words=T.words||{a:{}};T.write=T.write||{checks:[]};T.speak=T.speak||{};T.review=T.review||{};var QA=by('qa').slice(0,3);if(QA.length)T.qa=T.qa||{a:{}};
  function save(){h.upd=LWP.today();LWP.hwSave(n,h);bar()}
  var steps=[
   {k:'shadow',i:'🎧',t:'Ouça e repita',min:5},{k:'recall',i:'🧠',t:'Traduza de memória',min:5},{k:'pattern',i:'🧩',t:'Use o molde',min:5},
-  {k:'words',i:'🔤',t:'Palavras da aula',min:6},{k:'write',i:'✍️',t:'Escreva',min:8},{k:'speak',i:'🗣️',t:'Fale',min:5},{k:'review',i:'🔁',t:'Revisão espaçada',min:0}];
+  {k:'words',i:'🔤',t:'Palavras da aula',min:6},{k:'qa',i:'💬',t:'Perguntas e respostas',min:6},{k:'write',i:'✍️',t:'Escreva',min:8},{k:'speak',i:'🗣️',t:'Fale',min:5},{k:'review',i:'🔁',t:'Revisão espaçada',min:0}];
  var html='<div class="head"><div class="in"><small>Homework · '+LWP.label(n)+'</small><h1>'+E(d.title)+'</h1><p>'+E(cover.goal||d.pt||'')+'</p><div class="prog" aria-label="Progresso do homework"><i id="pb"></i></div><p id="pt" style="margin-top:6px;font-size:14px"></p></div></div><main>';
- html+='<p style="margin:18px 0 0"><a class="btn sm ghost" href="professor/aula4.html?n='+n+'&aluno=1">← Voltar à aula</a> <a class="btn sm ghost" href="learning-with-poggie.html">Catálogo</a> <button class="btn sm ghost" onclick="print()">🖨 Imprimir / PDF</button></p>';
+ html+='<p style="margin:18px 0 0"><a class="btn sm ghost" href="professor/'+(LWP.isC(n)?'aula5.html?n='+(n-5000):'aula4.html?n='+n)+'&aluno=1">← Voltar à aula</a> <a class="btn sm ghost" href="learning-with-poggie.html">Catálogo</a> <button class="btn sm ghost" onclick="print()">🖨 Imprimir / PDF</button></p>';
  var no=0;function box(k,body,how){var s=steps.filter(function(x){return x.k===k})[0];no++;return'<section class="card task" id="t-'+k+'"><h3><span class="n">'+no+'</span>'+s.i+' '+s.t+'<span class="t">'+(s.min?'~'+s.min+' min':'em 1, 3 e 7 dias')+'</span></h3><p class="how">'+how+'</p>'+body+'</section>'}
  /* 1 shadow */
  var sh=dialog.slice(0,6).map(function(l,i){return'<div class="line"><button class="play" data-say="'+i+'" aria-label="Ouvir">▶</button><div><b>'+E(l[1])+'</b><small>'+E(l[0])+' · '+E(l[2]||'')+'</small></div></div>'}).join('');
@@ -112,6 +113,8 @@ function lesson(d){
  if(pat){html+=box('pattern','<div class="model"><b>'+E(pat.frame)+'</b></div><div class="slots">'+(pat.slots||[]).map(function(s){return'<span>'+E(s.key)+': '+E((s.opts||[]).join(' / '))+'</span>'}).join('')+'</div><div class="fine">Exemplo: '+E(pat.model)+'</div><textarea id="pat" rows="4" placeholder="1. …&#10;2. …&#10;3. …">'+E(T.pattern.text||'')+'</textarea>'+(pat.note?'<p class="fine">'+E(pat.note)+'</p>':''),'Escreva 3 frases suas com o molde, trocando as partes entre chaves por coisas da sua vida.')}
  /* 4 words */
  if(words.length){html+=box('words',words.map(function(w,i){return'<div class="line"><button class="play" data-w="'+i+'" aria-label="Ouvir">▶</button><div><b>'+E(w[0])+'</b> <small>'+E(w[1])+'</small><input type="text" data-wd="'+i+'" value="'+E((T.words.a||{})[w[0]]||'')+'" placeholder="Uma frase sua com “'+E(w[0])+'”" autocomplete="off"><div class="res" id="wr'+i+'"></div></div></div>'}).join(''),'Escreva uma frase sua com cada palavra. Mínimo de 3 frases para contar como feita.')}
+ /* 4b perguntas e respostas (curso unificado) */
+ if(QA.length){html+=box('qa',QA.map(function(q,i){return'<div class="line"><button class="play" data-qs="'+i+'" aria-label="Ouvir">▶</button><div><b>'+E(q.q)+'</b> <small>'+E(q.pt)+'</small><textarea data-qa="'+i+'" rows="2" placeholder="Responda em inglês, com a sua realidade">'+E((T.qa.a||{})['q'+i]||'')+'</textarea><details class="fine" style="margin-top:6px"><summary>Ver modelos de resposta</summary>'+(q.answers||[]).map(function(a){return'<div>• <b>'+E(a.tag||'')+':</b> '+E(a.t)+'</div>'}).join('')+'</details></div></div>'}).join(''),'Responda 3 perguntas como se estivesse na situação da lição. Escreva 2 respostas com pelo menos uma frase para contar como feita.')}
  /* 5 write */
  var kws=wr.kw||[];html+=box('write','<p style="margin:0 0 8px"><b>'+E(wr.task||'Escreva um pequeno texto sobre a aula.')+'</b></p>'+(kws.length?'<div class="kw" id="kw">'+kws.map(function(k){return'<span data-k="'+E(k)+'">'+E(k)+'</span>'}).join('')+'</div>':'')+'<textarea id="wtx" rows="5" placeholder="Escreva aqui em inglês">'+E(T.write.text||'')+'</textarea><p class="fine" id="wc"></p><ul class="checks">'+(wr.checks||[]).map(function(c,i){return'<li><label class="chk"><input type="checkbox" data-wc="'+i+'" '+(T.write.checks[i]?'checked':'')+'> '+E(c)+'</label></li>'}).join('')+'</ul><details style="margin-top:10px"><summary style="cursor:pointer;font-weight:800">Ver um modelo (só depois de tentar)</summary><div class="model">'+E(wr.model||'')+'</div></details>','Escreva primeiro, depois compare com o modelo e marque o que você cumpriu.');
  /* 6 speak */
@@ -127,12 +130,13 @@ function lesson(d){
  if(/^#fb=/.test(location.hash)){LWP.dec(location.hash.slice(4)).then(function(f){if(f&&f.n===n&&f.text){h.fb={text:f.text,by:f.by,at:f.at};save();showFb()}}).catch(function(){})}
  showFb();
 
- function bar(){var c=cnt(h);$('#pb').style.width=Math.round(c.done/6*100)+'%';$('#pt').textContent=c.done+' de 6 tarefas feitas'+(c.done>=6?' ✅ Homework completo!':'');
-  [['shadow',T.shadow.done],['recall',T.recall.graded],['pattern',(T.pattern.text||'').trim().length>=15],['words',Object.keys(T.words.a||{}).filter(function(k){return(T.words.a[k]||'').trim().length>3}).length>=3],['write',(T.write.text||'').trim().length>=20],['speak',T.speak.done]].forEach(function(x){var e=$('#t-'+x[0]);if(e)e.classList.toggle('done',!!x[1])})}
+ function bar(){var c=cnt(h);$('#pb').style.width=Math.round(c.done/c.total*100)+'%';$('#pt').textContent=c.done+' de '+c.total+' tarefas feitas'+(c.done>=c.total?' ✅ Homework completo!':'');
+  [['shadow',T.shadow.done],['recall',T.recall.graded],['pattern',(T.pattern.text||'').trim().length>=15],['words',Object.keys(T.words.a||{}).filter(function(k){return(T.words.a[k]||'').trim().length>3}).length>=3],['write',(T.write.text||'').trim().length>=20],['speak',T.speak.done],['qa',T.qa&&Object.keys(T.qa.a||{}).filter(function(k){return(T.qa.a[k]||'').trim().length>=8}).length>=2]].forEach(function(x){var e=$('#t-'+x[0]);if(e)e.classList.toggle('done',!!x[1])})}
  bar();
  /* eventos */
  app.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
   if(b.dataset.say!=null){LWP.speak(dialog[+b.dataset.say][1]);}
+  if(b.dataset.qs!=null){LWP.speak(QA[+b.dataset.qs].q);}
   if(b.dataset.w!=null){LWP.speak(words[+b.dataset.w][0],.8);}
   if(b.dataset.ck!=null){var i=+b.dataset.ck,inp=$('[data-rc="'+i+'"]'),g=grade(inp.value,exit[i].target),r=$('#rs'+i);T.recall.answers[i]=inp.value;
    r.className='res '+(g===2?'good':g===1?'near':'bad');r.innerHTML=g===2?'✅ Perfeito!':g===1?'🟡 Quase: '+E(exit[i].target):'❌ Resposta: '+E(exit[i].target);
@@ -143,6 +147,7 @@ function lesson(d){
  app.addEventListener('input',function(e){var t=e.target;
   if(t.id==='pat'){T.pattern.text=t.value;save()}
   else if(t.dataset.wd!=null){var w=words[+t.dataset.wd][0];(T.words.a=T.words.a||{})[w]=t.value;var ok=LWP.norm(t.value).split(' ').indexOf(LWP.norm(w))>-1||LWP.norm(t.value).indexOf(LWP.norm(w))>-1,r=$('#wr'+t.dataset.wd);r.className='res '+(ok?'good':'');r.textContent=t.value.trim()?(ok?'✅ Usou a palavra':'Inclua a palavra “'+w+'” na frase'):'';save()}
+  else if(t.dataset.qa!=null){T.qa.a['q'+t.dataset.qa]=t.value;save()}
   else if(t.id==='wtx'){T.write.text=t.value;kw();save()}
   else if(t.id==='spn'){T.speak.note=t.value;save()}
   else if(t.id==='ms'){h.msg=t.value;save()}
