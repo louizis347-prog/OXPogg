@@ -173,7 +173,7 @@ R.teamquiz=function(p,b){var k=0,sc={A:0,B:0},rev=false;
   b.querySelector('#rv').onclick=function(){rev=true;draw()};b.querySelector('#a1').onclick=function(e){sc.A++;gain(10,true,e);rev=false;k++;draw()};b.querySelector('#b1').onclick=function(e){sc.B++;gain(10,true,e);rev=false;k++;draw()};b.querySelector('#nx').onclick=function(){rev=false;k++;draw()}};draw()};
 /* ---------- navegação ---------- */
 function build(p,i){var s=SEC[p.t]||['vocab',p.t],sec=document.createElement('section');sec.className='pg';sec.dataset.sec=s[0];sec.dataset.stage=p.stage||'';var title=p.title||s[1];
- if(p.t==='q1'){s=[{mission:'open',culture:'read',read:'listen',talk:'photo',lab:'gram',arcade:'game',boss:'speak',write:'write',wrap:'review',words:'gram',grammar:'gram',sounds:'gram',practice:'game',qa:'photo'}[p.stage]||'open',p.label||'Aula em ação'];sec.dataset.sec=s[0]}
+ if(p.t==='q1'){s=[{mission:'open',culture:'read',read:'listen',talk:'photo',lab:'gram',arcade:'game',boss:'speak',write:'write',wrap:'review',words:'gram',grammar:'gram',sounds:'gram',practice:'game',qa:'photo',local:'photo'}[p.stage]||'open',p.label||'Aula em ação'];sec.dataset.sec=s[0]}
  var badge=p.for==='group'?'<span class="mb">👥 Group</span>':p.for==='solo'?'<span class="mb">1-to-1</span>':'';
  sec.innerHTML='<div class="ph"><span class="tag">'+esc(s[1])+'</span><h2>'+esc(title)+'</h2>'+badge+'<span class="xpc">XP <b class="xpv">'+xp+'</b></span><span class="pn">'+(i+1)+' / '+PG.length+'</span><button class="hb" id="hb" aria-label="Menu">⋯</button></div><div class="pb"></div>';var body=sec.querySelector('.pb');try{(R[p.t]||function(){})(p,body)}catch(e){console.error(p.t,e);body.textContent='(erro de renderização)'}
  sec.querySelectorAll('[data-say]').forEach(function(x){x.addEventListener('click',function(){say(x.dataset.say)})});var hb=sec.querySelector('#hb');if(hb)hb.onclick=function(){var h=$('#hudp');h.hidden=!h.hidden};return sec}
@@ -184,7 +184,7 @@ function draw(){AC++;try{speechSynthesis.cancel()}catch(e){}var p=PG[I],st=$('#s
 function go(d){I=Math.max(0,Math.min(PG.length-1,I+d));draw()}
 function rail(){
  if(document.body.classList.contains('quest-l1')){
-  var names={mission:'Missão',culture:'Cultura',read:'Leitura',talk:'Conversa',lab:'Linguagem',arcade:'Prática',boss:'Interação',write:'Escrita',wrap:'Revisão',words:'Palavras',grammar:'Gramática',sounds:'Pronúncia',practice:'Prática',qa:'Perguntas'};
+  var names={mission:'Missão',culture:'Cultura',read:'Leitura',talk:'Conversa',lab:'Linguagem',arcade:'Prática',boss:'Interação',write:'Escrita',wrap:'Revisão',words:'Palavras',grammar:'Gramática',sounds:'Pronúncia',practice:'Prática',qa:'Perguntas',local:'Como um local'};
   var stages=[];PG.forEach(function(p,i){if(!stages.some(function(s){return s.key===p.stage}))stages.push({key:p.stage,start:i})});
   var current=PG[I]&&PG[I].stage;
   var trail='M27 10 C8 40 46 65 27 95 S8 150 27 180 S46 245 27 320',pct=Math.round((I+1)/PG.length*330);

@@ -25,3 +25,7 @@ html body.lwp.lwp .pg .pb{align-content:safe center!important;justify-content:sa
 html body.lwp.lwp .pg .pb.q1v,html body.lwp.lwp .pg .pb.q1v .q1v-split{align-items:safe center!important}
 html body.lwp.lwp .pg .pb.lq{padding-top:84px!important;align-items:flex-start!important}
 html body.lwp.lwp .pg .pb.q1v-tight{padding-top:72px!important}
+
+/* proporção: conteúdo cresce com a tela (var --lwz definida em lwp.js) */
+html body.lwp.lwp .pg .pb{zoom:var(--lwz,1)}
+html body.lwp.lwp .q1v-main .q1-dialog{width:min(100%,940px);justify-self:center}

@@ -57,3 +57,10 @@ Mantém as seções originais do PoggloDict e acrescenta as do Learning with Pog
 - Cada lição nova mantém **todas** as telas da aula do Learning with Poggie e acrescenta as do PoggloDict (palavras, leitura, diálogo, foco gramatical, pronúncia, prática, 9 perguntas e respostas): cerca de 57 slides contra 39 a 42 das aulas antigas.
 - 12 etapas na ordem do PoggloDict: Missão, Palavras, Leitura, Conversa, Gramática, Pronúncia, Prática, Perguntas, Cultura, Interação, Escrita, Revisão.
 - Corrigido: título em degradê sumia (barra verde vazia); botões do Learning with Poggie somem em tela cheia; conteúdo alto não é mais cortado em cima.
+
+## Piloto v2 (fusão real)
+- Um só elenco por lição: personagens do PoggloDict trocados pelos do Learning with Poggie (mesmo gênero; sem par, mantém o nome).
+- Um só bloco de palavras (até 12, sem repetir); do Learning with Poggie ficam só: capa/revisão, 3 respostas, 1 molde, 1 som, 1 jogo, 1 quiz de leitura, cultura (3), missão ao vivo, escrita, encerramento.
+- Nova etapa "Falando como um local" (3 situações por lição: falas naturais + expressões/gírias), dados em `tools/curso2500/local_a1.py`. Vale para os outros idiomas.
+- ~38 slides por lição. Tela cheia: `--lwz` em `lwp.js` escala o conteúdo (1x–1.7x) e reduz sozinho se a tela não couber.
+- Sem revisão de falante nativo.
