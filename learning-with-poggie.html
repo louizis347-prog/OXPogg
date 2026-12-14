@@ -50,8 +50,8 @@
     <h2 class="sec">Como <em>funciona</em></h2>
     <p class="sub">Três passos que se repetem a cada aula.</p>
     <div class="how">
-      <div class="card"><i>1</i><span class="em">🎬</span><h3>Aula-missão</h3><p>Uma cena da vida real, com conversa, vocabulário, gramática, pronúncia e jogo de papéis. Cerca de 60 minutos, no seu ritmo.</p></div>
-      <div class="card"><i>2</i><span class="em">📝</span><h3>Homework</h3><p>Seis tarefas curtas feitas a partir da própria aula: repetir, lembrar, usar o molde, escrever e falar. Depois, revisão em 1, 3 e 7 dias.</p></div>
+      <div class="card"><i>1</i><span class="em">🎬</span><h3>Aula-missão</h3><p>Uma cena da vida real, com conversa, vocabulário, gramática, pronúncia e jogo de papéis. Cerca de 30 minutos, no seu ritmo.</p></div>
+      <div class="card"><i>2</i><span class="em">📝</span><h3>Homework</h3><p>Tarefas curtas feitas a partir da própria aula: repetir, lembrar, usar o molde, escrever e falar. Depois, revisão em 1, 3 e 7 dias.</p></div>
       <div class="card"><i>3</i><span class="em">🎓</span><h3>Acompanhamento</h3><p>Opcional: envie o homework a um tutor por link. Ele vê as respostas, devolve o retorno e acompanha a evolução.</p></div>
     </div>
   </section>
@@ -85,14 +85,14 @@ function draw(){var f=pool().filter(function(c){return(!unit||c.unit.n===unit)&&
  var part=f.slice(0,shown),last=-1,h='',open=false;
  part.forEach(function(c){if(c.unit.n!==last){if(open)h+='</div>';last=c.unit.n;open=true;h+='<div class="uh"><b>'+E(c.unit.name.replace(/^Quest \d+ · /,''))+'</b></div><div class="tiles">'}
   var hw=LWP.hw(c.n),pl=LWP.played(c.n),hd=hw?Object.keys(hw.tasks||{}).length:0;
-  h+='<article class="card tile"><div class="im"><img loading="lazy" src="'+LWP.cover(c.n)+'" alt="" onerror="this.style.visibility=\'hidden\'"><span class="num">'+LWP.label(c.n)+'</span>'+(pl?'<span class="st">✔ feita</span>':'')+'</div><div class="bd"><h3>'+E(c.title)+'</h3><p>'+E(c.pt)+'</p><div class="ac"><a class="btn teal" href="professor/aula4.html?n='+c.n+'&aluno=1">▶ Aula</a><a class="btn ghost" href="homework.html?n='+c.n+'">📝 Homework'+(hw?' ✓':'')+'</a></div></div></article>'});
+  h+='<article class="card tile"><div class="im"><img loading="lazy" src="'+LWP.cover(c.n)+'" alt="" onerror="this.style.visibility=\'hidden\'"><span class="num">'+LWP.label(c.n)+'</span>'+(pl?'<span class="st">✔ feita</span>':'')+'</div><div class="bd"><h3>'+E(c.title)+'</h3><p>'+E(c.pt)+'</p><div class="ac"><a class="btn teal" href="'+(c.n>=5000?'professor/aula5.html?n='+c.k:'professor/aula4.html?n='+c.n)+'&aluno=1">▶ Aula</a><a class="btn ghost" href="homework.html?n='+c.n+'">📝 Homework'+(hw?' ✓':'')+'</a></div></div></article>'});
  if(open)h+='</div>';$('#out').innerHTML=h||'<div class="empty">Nenhuma aula encontrada.</div>';
  $('#more').hidden=f.length<=shown;$('#cnt').textContent=f.length+' aula'+(f.length===1?'':'s')+' no '+lvl+(q?' para “'+q+'”':'')+'. Total no universo: '+CUR.length+' aulas.'}
 $('#lv').onclick=function(e){var b=e.target.closest('button');if(!b)return;lvl=b.dataset.l;unit=0;shown=24;[].forEach.call($('#lv').children,function(x){x.setAttribute('aria-pressed',x===b)});units();draw()};
 $('#q').oninput=function(e){q=e.target.value.trim().toLowerCase();shown=24;draw()};
 $('#un').onchange=function(e){unit=+e.target.value;shown=24;draw()};
 $('#more').onclick=function(){shown+=24;draw()};
-fetch('professor/data/v4/curriculum.json').then(function(r){return r.json()}).then(function(d){CUR=d;units();draw()}).catch(function(){$('#cnt').textContent='Não consegui carregar as aulas agora. Tente de novo em instantes.'});
+Promise.all([fetch('professor/data/v4/curriculum.json').then(function(r){return r.json()}),fetch('professor/data/c25/index.json').then(function(r){return r.ok?r.json():[]}).catch(function(){return[]})]).then(function(a){var d=a[0],nw=a[1],gone={};nw.forEach(function(x){gone[x.lwp]=1});CUR=nw.concat(d.filter(function(c){return !gone[c.n]}));units();draw()}).catch(function(){$('#cnt').textContent='Não consegui carregar as aulas agora. Tente de novo em instantes.'});
 })();
 </script>
 <script src="js/home-art.js"></script><script src="js/poggie-chat.js?v=1"></script>

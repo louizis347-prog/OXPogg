@@ -26,6 +26,7 @@ def bold(text, words):
             text = re.sub(r'(?<![\w*])(%s)(?![\w*])' % re.escape(w), r'**\1**', text, count=1, flags=re.I)
     return text
 
+INDEX = []
 for n in range(1, 11):
     d = PD[n - 1]; plan = d['plan']; c = d['content']
     L = lw(MAP[n]); pages = L['pages']
@@ -138,5 +139,8 @@ for n in range(1, 11):
     new['dialog'] = {'speakers': spk, 'lines': [{'who': who[i % 2], 'en': s[0], 'pt': s[1]} for i, s in enumerate(dialogue)]}
     new['plan'] = {m: [{'id': k, 'name': nm, 'min': mn} for k, nm, mn in (('mission', 'Missão', 1), ('words', 'Palavras', 3), ('read', 'Leitura', 3), ('talk', 'Conversa', 4), ('grammar', 'Gramática', 2), ('sounds', 'Pronúncia', 2), ('practice', 'Prática', 3), ('qa', 'Perguntas', 5), ('culture', 'Cultura', 1), ('boss', 'Interação', 2), ('write', 'Escrita', 2), ('wrap', 'Revisão', 1))] for m in ('solo', 'group')}
     json.dump(new, open(OUT / ('%03d.json' % n), 'w'), ensure_ascii=False, separators=(',', ':'))
+    INDEX.append({'n': 5000 + n, 'k': n, 'title': plan['title'], 'pt': plan['goal'], 'lwp': MAP[n], 'level': 'A1', 'unit': {'n': 0, 'name': 'Curso unificado · A1 · lições 1 a 10'}})
     from collections import Counter
     print(n, who, plan['title'], '<-', MAP[n], L['title'], '|', len(out), 'páginas', dict(Counter(p['stage'] for p in out)))
+
+json.dump(INDEX, open(OUT / 'index.json', 'w'), ensure_ascii=False, indent=1)
