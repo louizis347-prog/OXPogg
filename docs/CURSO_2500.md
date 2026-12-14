@@ -52,3 +52,8 @@ Mantém as seções originais do PoggloDict e acrescenta as do Learning with Pog
 - Uma ilustração por tela (regra em `lwp-skin.extra.css`).
 - Nomes dos personagens do diálogo vêm do texto do PoggloDict e têm rosto (elenco.json ganhou Lia, Dan, Ivy).
 - Homework das lições novas usa ids 5000+N (`homework.html?n=5003`) e ganhou a tarefa 'Perguntas e respostas' (7 tarefas). O tutor mostra o total correto.
+
+### Revisão do piloto (densidade)
+- Cada lição nova mantém **todas** as telas da aula do Learning with Poggie e acrescenta as do PoggloDict (palavras, leitura, diálogo, foco gramatical, pronúncia, prática, 9 perguntas e respostas): cerca de 57 slides contra 39 a 42 das aulas antigas.
+- 12 etapas na ordem do PoggloDict: Missão, Palavras, Leitura, Conversa, Gramática, Pronúncia, Prática, Perguntas, Cultura, Interação, Escrita, Revisão.
+- Corrigido: título em degradê sumia (barra verde vazia); botões do Learning with Poggie somem em tela cheia; conteúdo alto não é mais cortado em cima.
