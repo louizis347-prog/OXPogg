@@ -16,13 +16,16 @@ function mount(){document.body.classList.add('lwp');
  d.innerHTML='<a href="../learning-with-poggie.html">🦫 Learning with Poggie</a>'+(n?'<a class="hw" href="../homework.html?n='+(/aula5\.html/.test(location.pathname)?5000+(+n):n)+'">📝 Meu homework</a>':'');
  document.body.appendChild(d);}
 /* escala o conteúdo da aula conforme a tela (1x até 1280x720; cresce em telas grandes e em tela cheia) */
-function zoomFit(){var z=1;try{if(innerWidth>900){z=Math.min(innerWidth/1280,innerHeight/720);z=Math.max(1,Math.min(1.7,Math.round(z*20)/20))}}catch(e){}
+function zoomFit(){var z=1;try{if(innerWidth>900){z=Math.min(innerWidth/1000,innerHeight/600);z=Math.max(1,Math.min(1.9,Math.round(z*20)/20))}}catch(e){}
  document.documentElement.style.setProperty('--lwz',z);setTimeout(function(){var b=document.querySelector('.pb.q1v');if(b&&window.L1FIT)window.L1FIT(b)},80)}
+var lastSig='';
 function fitPage(){var b=document.querySelector('.pg .pb');if(!b)return;var z=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--lwz'))||1;
- b.style.zoom='';var t=z;b.style.zoom=t;while(t>1&&b.scrollHeight-b.clientHeight>3){t=Math.round((t-.1)*10)/10;b.style.zoom=t}}
-var ft=0;function later(){clearTimeout(ft);ft=setTimeout(fitPage,350)}
-try{new MutationObserver(later).observe(document.getElementById('stage')||document.body,{childList:true,subtree:true})}catch(e){}
-addEventListener('resize',later);document.addEventListener('fullscreenchange',later);
+ var sig=b.className+'|'+b.textContent.length+'|'+z;
+ if(sig!==lastSig){b.style.zoom='';b.style.zoom=z;lastSig=sig+'|'+z}
+ var t=parseFloat(b.style.zoom)||z;
+ while(t>1&&b.scrollHeight-b.clientHeight>3){t=Math.round((t-.1)*10)/10;b.style.zoom=t}
+ lastSig=b.className+'|'+b.textContent.length+'|'+z}
+setInterval(fitPage,450);
 zoomFit();addEventListener('resize',zoomFit);document.addEventListener('fullscreenchange',function(){setTimeout(zoomFit,200)});
 if(document.body)mount();else document.addEventListener('DOMContentLoaded',mount);
 document.addEventListener('keydown',function(e){if(e.key==='t'||e.key==='T')e.stopImmediatePropagation()},true);
