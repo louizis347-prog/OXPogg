@@ -12,6 +12,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from local_a1 import LOCAL
 MAP = {1: 3, 2: 118, 3: 1, 4: 33, 5: 2, 6: 52, 7: 40, 8: 58, 9: 1027, 10: 32}
 OUT = R / 'professor/data/c25'; OUT.mkdir(parents=True, exist_ok=True)
+_SL = R / 'tools/curso2500/slides_a1.json'
+SL = json.load(open(_SL, encoding='utf-8')) if _SL.exists() else {}
 
 def lw(n):
     return json.load(open(str(R) + '/professor/data/v4/%s.json' % (('%03d' % n) if n < 1000 else '%04d' % n)))
@@ -55,6 +57,7 @@ for n in range(1, 11):
         return o
     c = deep(c); plan = deep(plan)
     reading, dialogue, tip, gap, uses, quiz = c
+    NEWS = (SL.get(str(n)) or {}).get('news'); DAILY = (SL.get(str(n)) or {}).get('daily')
     art = first(pages, 'cover')['art']
     words = plan['words']
     sents = [x for x in reading + dialogue]
@@ -69,7 +72,7 @@ for n in range(1, 11):
         found = [x[0] for x in sents if re.search(r'(?<!\w)%s(?!\w)' % re.escape(key), x[0], re.I)] if key else []
         if key in extras: found = [extras[key][0]] + found
         return found[:2]
-    ORDER = ['mission', 'words', 'read', 'talk', 'grammar', 'sounds', 'practice', 'qa', 'local', 'culture', 'boss', 'write', 'wrap']
+    ORDER = ['mission', 'words', 'read', 'talk', 'grammar', 'sounds', 'practice', 'qa', 'local', 'culture', 'boss', 'daily', 'write', 'wrap']
     PDP = {k: [] for k in ORDER}; LWP = {k: [] for k in ORDER}
     # ---- Learning with Poggie: só o que NÃO repete o PoggloDict ----
     cnt = {}
@@ -78,20 +81,23 @@ for n in range(1, 11):
     for p in pages:
         k, st = p['kind'], p.get('stage'); dest = None
         if k == 'cover': dest = 'mission'
-        elif k == 'me': dest = 'mission' if p.get('mode') == 'start' else 'write'
+        elif k == 'me':
+            if p.get('mode') == 'start': continue
+            dest = 'write'
         elif k == 'review': dest = 'mission'
         elif k == 'choice' and take('choice', 3): dest = 'talk'
         elif k == 'pattern' and st != 'write' and take('pattern', 1): dest = 'grammar'
         elif k == 'soundlab' and take('sound', 1): dest = 'sounds'
         elif k == 'quiz' and st == 'arcade' and take('arc', 1): dest = 'practice'
         elif k == 'quiz' and st == 'read' and take('qread', 1): dest = 'read'
-        elif k in ('compare', 'story') and take(k, 1): dest = 'culture'
-        elif k == 'quiz' and st == 'culture' and take('qcul', 1): dest = 'culture'
+        elif k in ('compare', 'story') and not NEWS and take(k, 1): dest = 'culture'
+        elif k == 'quiz' and st == 'culture' and not NEWS and take('qcul', 1): dest = 'culture'
         elif k == 'role': dest = 'boss'
         elif k == 'writing': dest = 'write'
         elif k in ('exit', 'finish'): dest = 'wrap'
         if not dest: continue
         q = copy.deepcopy(p); q['stage'] = dest
+        if k == 'me': q['title'] = 'Agora é sua vez'
         if k == 'choice': q['total'] = 3; q['title'] = 'Sua resposta · %d/3' % cnt['choice']
         if k == 'cover':
             q['kicker'] = 'A1 · Lição %d' % n; q['title'] = plan['title']; q['heading'] = plan['title']
@@ -99,9 +105,14 @@ for n in range(1, 11):
         LWP[dest].append(q)
     # ---- palavras: um só bloco (PoggloDict + as do Learning with Poggie que faltam), sem repetir ----
     wl = []; seen = set()
+    SV = (SL.get(str(n)) or {}).get('vocab', {})
+    NEWS = (SL.get(str(n)) or {}).get('news'); DAILY = (SL.get(str(n)) or {}).get('daily')
     def add(w, pt, e1, e2, em):
         if w.lower() in seen or len(wl) >= LIMIT_WORDS: return
-        seen.add(w.lower()); wl.append([w, pt, e1, e2, 'prop:cup', em])
+        seen.add(w.lower()); row = [w, pt, e1, e2, 'prop:cup', em]
+        v = SV.get(w)
+        if v: row = [w, pt, v['e1'], v['e2'], 'prop:cup', em, v['p1'], v['p2'], v['tip']]
+        wl.append(row)
     for w, pt in words:
         have = lwv.get(w.lower()); ex = ex_for(w)
         e1 = ex[0] if ex else (have[2] if have and len(have) > 2 else '')
@@ -139,8 +150,11 @@ for n in range(1, 11):
     for j, part in enumerate(parts):
         PDP['talk'].append({'t': 'q1', 'stage': 'talk', 'kind': 'dialog', 'title': 'Diálogo · ' + plan['title'] + (' (%d/%d)' % (j + 1, len(parts)) if len(parts) > 1 else ''),
                 'lines': part, 'art': art})
+    GC = (SL.get(str(n)) or {}).get('gchart')
+    if GC:
+        PDP['grammar'].append({'t': 'q1', 'stage': 'grammar', 'kind': 'gchart', 'title': GC['title'], 'rule': GC['rule'], 'table': GC['table'], 'notice': GC['notice'], 'mistake': GC['mistake'], 'art': art})
     ex_txt = ' · '.join('“%s”' % e_ for e_, _ in uses)
-    PDP['grammar'].append({'t': 'q1', 'stage': 'grammar', 'kind': 'facts', 'title': 'Foco gramatical',
+    if not GC: PDP['grammar'].append({'t': 'q1', 'stage': 'grammar', 'kind': 'facts', 'title': 'Foco gramatical',
                 'facts': [{'icon': '🎯', 'big': plan['grammar'], 'label': 'Foco da lição', 'sub': plan['goal'] + (' Veja: ' + ex_txt if ex_txt else '')}], 'art': art})
     ttl, inst, wds = tip
     pl = {w.lower(): pp for w, pp in words}
@@ -161,7 +175,12 @@ for n in range(1, 11):
                     'answers': qq['a'][:4], 'npc': who[0], 'position': i + 1, 'total': len(qa)})
     for i, (ttl_, scene, lines, expr) in enumerate(LOCAL[n]):
         PDP['local'].append({'t': 'q1', 'stage': 'local', 'kind': 'local', 'title': ttl_, 'scene': scene, 'lines': [list(x) for x in lines], 'expr': [list(x) for x in expr],
-                    'who': who, 'position': i + 1, 'total': len(LOCAL[n])})
+                    'who': who, 'position': i + 1, 'total': len(LOCAL[n]), 'art': art})
+    if NEWS:
+        PDP['culture'].append({'t': 'q1', 'stage': 'culture', 'kind': 'news', 'title': 'Matéria · ' + NEWS['headline'], 'news': NEWS, 'art': art})
+        PDP['culture'].append({'t': 'q1', 'stage': 'culture', 'kind': 'newscheck', 'title': 'Entendeu a matéria?', 'check': NEWS['check'], 'headline': NEWS['headline'], 'art': art})
+    if DAILY:
+        PDP['daily'].append({'t': 'q1', 'stage': 'daily', 'kind': 'daily', 'title': 'Use o inglês hoje', 'tasks': DAILY, 'art': art})
     out = []
     for st in ORDER:
         out += (LWP[st] + PDP[st]) if st in ('mission', 'write', 'wrap') else (PDP[st] + LWP[st])
@@ -171,7 +190,7 @@ for n in range(1, 11):
                 'src': {'pd': 'poglodict A1 #%d' % n, 'lwp': MAP[n]}, 'fmt': 'quest-focus-v1'})
     spk = dict(L['dialog']['speakers']); spk.update({who[0]: {'name': who[0]}, who[1]: {'name': who[1]}})
     new['dialog'] = {'speakers': spk, 'lines': [{'who': who[i % 2], 'en': x[0], 'pt': x[1]} for i, x in enumerate(dialogue)]}
-    NM = {'mission': 'Missão', 'words': 'Palavras', 'read': 'Leitura', 'talk': 'Conversa', 'grammar': 'Gramática', 'sounds': 'Pronúncia', 'practice': 'Prática', 'qa': 'Perguntas', 'local': 'Como um local', 'culture': 'Cultura', 'boss': 'Interação', 'write': 'Escrita', 'wrap': 'Revisão'}
+    NM = {'mission': 'Missão', 'words': 'Palavras', 'read': 'Leitura', 'talk': 'Conversa', 'grammar': 'Gramática', 'sounds': 'Pronúncia', 'practice': 'Prática', 'qa': 'Perguntas', 'local': 'Como um local', 'culture': 'Cultura', 'boss': 'Interação', 'daily': 'No dia a dia', 'write': 'Escrita', 'wrap': 'Revisão'}
     cn = {k: sum(1 for pg in out if pg['stage'] == k) for k in ORDER}
     new['plan'] = {m: [{'id': k, 'name': NM[k], 'min': max(1, round(cn[k] * 1.0))} for k in ORDER if cn[k]] for m in ('solo', 'group')}
     new['minutes'] = sum(max(1, round(cn[k] * 1.0)) for k in ORDER)
