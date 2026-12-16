@@ -31,14 +31,53 @@ function draw(p,i,pages){
   document.body.setAttribute('data-stage',cur);
  }catch(e){console.error(e)}
 }
+/* ---------- casca de aplicativo: barra superior, direção da transição, gestos ---------- */
+var lastI=-1,appbar,titleEl;
+function ensureApp(){
+ if(appbar&&document.body.contains(appbar))return;
+ var hw=document.querySelector('.lwp-bar a.hw'),back=document.querySelector('.lwp-bar a');
+ appbar=document.createElement('div');appbar.className='v3-app';
+ appbar.innerHTML='<a class="v3-back" href="'+(back?back.getAttribute('href'):'../learning-with-poggie.html')+'" aria-label="Voltar ao curso">‹</a>'+
+  '<div class="v3-ttl"><small id="v3k">Aula</small><b id="v3t"></b></div>'+
+  '<div class="v3-acts">'+(hw?'<a class="v3-ic" href="'+hw.getAttribute('href')+'" aria-label="Meu homework" title="Meu homework">📝</a>':'')+
+  '<button type="button" class="v3-ic" id="v3fs" aria-label="Tela cheia" title="Tela cheia">⛶</button></div>';
+ document.body.appendChild(appbar);
+ titleEl=appbar.querySelector('#v3t');
+ appbar.querySelector('#v3fs').addEventListener('click',function(){var f=document.getElementById('fs');if(f)f.click()});
+}
+function setTitle(p){
+ try{ensureApp();var L=window.__v3A&&window.__v3A.lesson&&window.__v3A.lesson();
+  if(L){titleEl.textContent=(L.title||'').split(' · ')[0];var k=document.getElementById('v3k');if(k)k.textContent=(L.level||'A1')+' · Lição '+(((L.unit||{}).k)||L.n||'')}
+ }catch(e){}
+}
+(function(){var x0=0,y0=0,t0=0;
+ document.addEventListener('touchstart',function(e){var t=e.changedTouches[0];x0=t.clientX;y0=t.clientY;t0=Date.now()},{passive:true});
+ document.addEventListener('touchend',function(e){
+  var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;
+  if(Date.now()-t0>700||Math.abs(dx)<70||Math.abs(dy)>60)return;
+  var tag=(e.target.closest&&e.target.closest('input,textarea,select,[data-noswipe]'));if(tag)return;
+  var btn=document.getElementById(dx<0?'next':'prev');if(btn&&!btn.disabled)btn.click()},{passive:true});
+})();
+/* ---------- o conteúdo cresce até preencher a área útil (sem estourar) ---------- */
+function grow(){
+ try{
+  var b=document.querySelector('.pg .pb');if(!b||document.hidden)return;
+  var t=parseFloat(b.style.zoom)||1;
+  if(b.scrollHeight-b.clientHeight>3){while(t>.7&&b.scrollHeight-b.clientHeight>3){t=Math.round((t-.05)*100)/100;b.style.zoom=t}return}
+  if(b.scrollWidth-b.clientWidth>3)return;
+  var cap=innerWidth<700?1.15:1.6;
+  while(t<cap){var n=Math.round((t+.05)*100)/100;b.style.zoom=n;if(b.scrollHeight-b.clientHeight>3||b.scrollWidth-b.clientWidth>3){b.style.zoom=t;break}t=n}
+ }catch(e){}
+}
+setInterval(grow,700);
 var prevDraw=window.RL_ONDRAW;
-window.RL_ONDRAW=function(p,i,pages){if(prevDraw)prevDraw(p,i,pages);draw(p,i,pages)};
+window.RL_ONDRAW=function(p,i,pages){if(prevDraw)prevDraw(p,i,pages);document.body.setAttribute('data-dir',i<lastI?'back':'fwd');lastI=i;setTitle(p);draw(p,i,pages);setTimeout(grow,140);setTimeout(grow,480)};
 /* ---------- quadro de gramática ---------- */
 var previous=window.RL_REGISTER;
 window.RL_REGISTER=function(R,A){
  if(previous)previous(R,A);
  var orig=R.q1;if(!orig)return;
- var H=A.esc;
+ window.__v3A=A;var H=A.esc;
  function mk(t){return H(t||'').replace(/\*\*(.+?)\*\*/g,'<mark>$1</mark>')}
  function gchart(p,b){
   try{orig(Object.assign({},p,{kind:'qa'}),b)}catch(e){}
