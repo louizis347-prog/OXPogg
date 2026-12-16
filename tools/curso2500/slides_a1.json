@@ -1,0 +1,1365 @@
+{
+ "1": {
+  "vocab": {
+   "name": {
+    "e1": "My name is Lucas, and I am from Brazil.",
+    "p1": "Meu nome é Lucas, e eu sou do Brasil.",
+    "e2": "Is her name Carla, or Clara?",
+    "p2": "O nome dela é Carla ou Clara?",
+    "tip": "name soa /neim/ (ditongo), não 'náme'. 'My name is…' é a forma mais natural de se apresentar."
+   },
+   "friend from school": {
+    "e1": "Paulo is my friend from school. He is happy.",
+    "p1": "Paulo é meu amigo da escola. Ele está feliz.",
+    "e2": "Are Bia and Leo friends from school?",
+    "p2": "Bia e Leo são amigos da escola?",
+    "tip": "Escreve-se friend, mas soa /frend/: o 'i' é mudo. 'From school' diz de onde vem a amizade."
+   },
+   "Nice to meet you.": {
+    "e1": "Hi, I am Tom. Nice to meet you.",
+    "p1": "Oi, eu sou o Tom. Prazer em conhecer você.",
+    "e2": "Are you Ms. Lee? Nice to meet you!",
+    "p2": "Você é a Sra. Lee? Prazer em conhecê-la!",
+    "tip": "'meet' tem i longo (/miit/), não 'mit'. Use ao conhecer alguém pela primeira vez."
+   },
+   "This is…": {
+    "e1": "This is Bia. She is my friend.",
+    "p1": "Esta é a Bia. Ela é minha amiga.",
+    "e2": "Mom, this is Pedro. He is in my class.",
+    "p2": "Mãe, este é o Pedro. Ele é da minha turma.",
+    "tip": "Para apresentar alguém, diga 'This is Ana.', não 'She is Ana.'. No 'th', a língua toca os dentes."
+   },
+   "mother": {
+    "e1": "My mother is a teacher at my school.",
+    "p1": "Minha mãe é professora na minha escola.",
+    "e2": "Is the woman at the door his mother?",
+    "p2": "A mulher na porta é a mãe dele?",
+    "tip": "'mother' tem th sonoro /ˈmʌðər/: língua entre os dentes. No dia a dia, os americanos dizem 'mom'."
+   },
+   "father": {
+    "e1": "My father is at home. He is happy today.",
+    "p1": "Meu pai está em casa. Ele está feliz hoje.",
+    "e2": "Mr. Costa is Ana's father.",
+    "p2": "O Sr. Costa é o pai da Ana.",
+    "tip": "'father' /ˈfɑðər/ tem th sonoro, como em mother. A forma informal nos EUA é 'dad'."
+   },
+   "student": {
+    "e1": "I am a student at a big school.",
+    "p1": "Sou aluno de uma escola grande.",
+    "e2": "Are Ana and Leo students in this class?",
+    "p2": "Ana e Leo são alunos desta turma?",
+    "tip": "Não diga 'estudent': comece direto com 'st'. Nos EUA, student vale para escola e faculdade."
+   },
+   "new": {
+    "e1": "I am new here. This is my first day.",
+    "p1": "Sou novo aqui. Este é meu primeiro dia.",
+    "e2": "Are you new in this class?",
+    "p2": "Você é novo nesta turma?",
+    "tip": "new soa /nu/ nos EUA, não 'níu'. Não confunda com 'now' /nau/ (agora)."
+   },
+   "class": {
+    "e1": "Our class is in room ten at nine.",
+    "p1": "Nossa turma tem aula na sala dez às nove.",
+    "e2": "Are you in the same class, Bia?",
+    "p2": "Você está na mesma turma, Bia?",
+    "tip": "'class' /klæs/: o 'a' é aberto, entre 'é' e 'a'. Serve para 'aula' e para 'turma'."
+   },
+   "neighbor": {
+    "e1": "Mr. Lopes is my neighbor. He is nice.",
+    "p1": "O Sr. Lopes é meu vizinho. Ele é simpático.",
+    "e2": "Are Ana and Leo neighbors in this building?",
+    "p2": "Ana e Leo são vizinhos neste prédio?",
+    "tip": "Grafia americana: neighbor (britânico: neighbour). O 'gh' é mudo: /ˈneibər/."
+   },
+   "building": {
+    "e1": "My school is a big building.",
+    "p1": "Minha escola é um prédio grande.",
+    "e2": "Is the cafeteria in this building?",
+    "p2": "A lanchonete fica neste prédio?",
+    "tip": "Escreve-se 'ui', mas soa /ˈbildiŋ/: o 'u' é mudo. Não é 'bulding'."
+   },
+   "hallway": {
+    "e1": "Bia is in the hallway with her friend.",
+    "p1": "A Bia está no corredor com a amiga.",
+    "e2": "The classroom is at the end of the hallway.",
+    "p2": "A sala de aula fica no fim do corredor.",
+    "tip": "hallway é o corredor dentro de um prédio. Corredor de avião ou ônibus é 'aisle'."
+   }
+  },
+  "gchart": {
+   "title": "Verbo be: am, is, are",
+   "rule": "O verbo 'be' muda conforme a pessoa: I am, you/we/they are, he/she/it is.",
+   "table": [
+    [
+     "I",
+     "am",
+     "I am a new student.",
+     "Eu sou um aluno novo."
+    ],
+    [
+     "you",
+     "are",
+     "You are in my class.",
+     "Você está na minha turma."
+    ],
+    [
+     "he / she / it",
+     "is",
+     "She is my friend from school.",
+     "Ela é minha amiga da escola."
+    ],
+    [
+     "we",
+     "are",
+     "We are neighbors.",
+     "Nós somos vizinhos."
+    ],
+    [
+     "they",
+     "are",
+     "They are in the hallway.",
+     "Eles estão no corredor."
+    ]
+   ],
+   "notice": [
+    "Hi, **I am** Pedro. Nice to meet you!",
+    "**This is** Bia. **She is** my friend from school.",
+    "**We are** in the same class, and **they are** new."
+   ],
+   "mistake": {
+    "wrong": "She very happy. / My father no is here.",
+    "right": "She is very happy. / My father is not here.",
+    "why": "Em inglês o verbo be nunca some da frase, e a negativa vem depois dele (is not), não antes."
+   }
+  }
+ },
+ "2": {
+  "vocab": {
+   "backpack": {
+    "e1": "Her backpack is on the chair in class.",
+    "p1": "A mochila dela está na cadeira, na sala.",
+    "e2": "Is your backpack new, Leo?",
+    "p2": "Sua mochila é nova, Leo?",
+    "tip": "backpack é a mochila escolar (back + pack). Soa /ˈbækpæk/, com 'a' aberto."
+   },
+   "notebook": {
+    "e1": "My notebook is in my backpack, not at home.",
+    "p1": "Meu caderno está na mochila, não em casa.",
+    "e2": "Is this your notebook? It has your name on it.",
+    "p2": "Este é o seu caderno? Tem seu nome nele.",
+    "tip": "Falso amigo: notebook é caderno. O computador portátil é 'laptop'."
+   },
+   "pencil": {
+    "e1": "I write my name with a pencil.",
+    "p1": "Escrevo meu nome com lápis.",
+    "e2": "That pencil isn't mine. It is Ana's.",
+    "p2": "Aquele lápis não é meu. É da Ana.",
+    "tip": "pencil soa /ˈpensl/, com o 'i' fraco. Lápis de cor: 'colored pencil'."
+   },
+   "pack my bag": {
+    "e1": "Every morning, I pack my bag for school.",
+    "p1": "Toda manhã, eu arrumo minha mochila para a escola.",
+    "e2": "Mom, please help me pack my bag.",
+    "p2": "Mãe, por favor, me ajude a arrumar minha mochila.",
+    "tip": "'pack' = arrumar mala ou mochila. Para tirar tudo de dentro, diga 'unpack'."
+   },
+   "sister": {
+    "e1": "My sister is a student in my school.",
+    "p1": "Minha irmã é aluna da minha escola.",
+    "e2": "Is your sister at home, Bruno?",
+    "p2": "Sua irmã está em casa, Bruno?",
+    "tip": "Soa /ˈsistər/, com 's' inicial como em 'sit'. Plural: sisters."
+   },
+   "brother": {
+    "e1": "My brother is new in this class.",
+    "p1": "Meu irmão é novo nesta turma.",
+    "e2": "Your brother and your sister are in the hallway.",
+    "p2": "Seu irmão e sua irmã estão no corredor.",
+    "tip": "brother tem th sonoro /ˈbrʌðər/: o 'o' soa como 'a' e a língua toca os dentes."
+   },
+   "bag": {
+    "e1": "My bag is on the chair, next to the desk.",
+    "p1": "Minha bolsa está na cadeira, ao lado da carteira.",
+    "e2": "The bag on the floor is not my bag.",
+    "p2": "A bolsa no chão não é a minha.",
+    "tip": "bag /bæg/: 'a' aberto. Serve para sacola, bolsa e mochila em geral."
+   },
+   "ruler": {
+    "e1": "I draw a line with my ruler.",
+    "p1": "Eu traço uma linha com minha régua.",
+    "e2": "Your ruler is in my notebook.",
+    "p2": "Sua régua está no meu caderno.",
+    "tip": "ruler soa /ˈrulər/, com 'u' longo. A mesma palavra também significa 'governante'."
+   },
+   "wallet": {
+    "e1": "My wallet is in the bag, next to my phone.",
+    "p1": "Minha carteira está na bolsa, ao lado do celular.",
+    "e2": "Excuse me, is this your wallet?",
+    "p2": "Com licença, esta é a sua carteira?",
+    "tip": "wallet é carteira de dinheiro e documentos. Soa /ˈwɑlit/."
+   },
+   "glasses": {
+    "e1": "I need my glasses to read the board.",
+    "p1": "Preciso dos meus óculos para ler a lousa.",
+    "e2": "Your glasses are on the desk, Mr. Silva.",
+    "p2": "Seus óculos estão na mesa, Sr. Silva.",
+    "tip": "glasses é sempre plural: 'my glasses are'. Um par: 'a pair of glasses'."
+   },
+   "watch": {
+    "e1": "My watch is new. It is a gift from my father.",
+    "p1": "Meu relógio é novo. É um presente do meu pai.",
+    "e2": "What time is it? Look at your watch.",
+    "p2": "Que horas são? Olhe seu relógio.",
+    "tip": "watch é relógio de pulso; o de parede é 'clock'. Também é verbo: assistir."
+   },
+   "purse": {
+    "e1": "Her purse is on the chair at the table.",
+    "p1": "A bolsa dela está na cadeira, perto da mesa.",
+    "e2": "Mom, is my phone in your purse?",
+    "p2": "Mãe, meu celular está na sua bolsa?",
+    "tip": "Nos EUA, purse é a bolsa de mão. Carteira de dinheiro é 'wallet'."
+   }
+  },
+  "gchart": {
+   "title": "My e your",
+   "rule": "Use my (meu/minha) para o que é seu e your (seu/sua) para o que é de quem ouve; o possessivo vem antes do substantivo, sem artigo.",
+   "table": [
+    [
+     "my + singular",
+     "meu, minha",
+     "My pencil is on the desk.",
+     "Meu lápis está na mesa."
+    ],
+    [
+     "my + plural",
+     "meus, minhas",
+     "My glasses are in my bag.",
+     "Meus óculos estão na minha bolsa."
+    ],
+    [
+     "your + singular",
+     "seu, sua",
+     "Is this your wallet?",
+     "Esta é a sua carteira?"
+    ],
+    [
+     "your + plural",
+     "seus, suas",
+     "Your brothers are in the hallway.",
+     "Seus irmãos estão no corredor."
+    ],
+    [
+     "sem artigo",
+     "my / your direto",
+     "my sister (not 'the my sister')",
+     "minha irmã"
+    ]
+   ],
+   "notice": [
+    "**My** notebook is in **your** backpack, Leo.",
+    "Excuse me, is this **your** watch? It is on the floor.",
+    "**My** sister and **my** brother are in **my** class."
+   ],
+   "mistake": {
+    "wrong": "The my pencil is on the desk.",
+    "right": "My pencil is on the desk.",
+    "why": "Em português dizemos 'o meu lápis', mas em inglês o possessivo já substitui o artigo: não use the antes de my ou your."
+   }
+  }
+ },
+ "3": {
+  "vocab": {
+   "coffee": {
+    "e1": "The coffee is hot, so be careful.",
+    "p1": "O café está quente, então cuidado.",
+    "e2": "Is this coffee for me or for my brother?",
+    "p2": "Este café é para mim ou para meu irmão?",
+    "tip": "Soa /ˈkɔfi/, com acento no início: 'KÓ-fi', não 'cofí'. Colocação: a cup of coffee."
+   },
+   "menu": {
+    "e1": "Excuse me, can I see the menu?",
+    "p1": "Com licença, posso ver o cardápio?",
+    "e2": "The menu has coffee, tea, and milk.",
+    "p2": "O cardápio tem café, chá e leite.",
+    "tip": "menu soa /ˈmenyu/, com acento em 'me'. Ao pedir: 'Can I see the menu, please?'."
+   },
+   "barista": {
+    "e1": "The barista writes my name on the cup.",
+    "p1": "O barista escreve meu nome no copo.",
+    "e2": "Our barista is Bia. She is my neighbor.",
+    "p2": "Nossa barista é a Bia. Ela é minha vizinha.",
+    "tip": "Palavra italiana; em inglês soa /bəˈristə/, com acento em 'ris'. É quem prepara café."
+   },
+   "Can I have…?": {
+    "e1": "Excuse me, teacher, can I have a pencil?",
+    "p1": "Com licença, professora, posso pegar um lápis?",
+    "e2": "Hi! Can I have the menu, please?",
+    "p2": "Oi! Pode me dar o cardápio, por favor?",
+    "tip": "Para pedir, prefira 'Can I have…?' a 'I want…', que soa seco. Termine com 'please'."
+   },
+   "tea": {
+    "e1": "My mother has tea, not coffee, in the morning.",
+    "p1": "Minha mãe toma chá, não café, de manhã.",
+    "e2": "Is the tea hot or cold?",
+    "p2": "O chá está quente ou frio?",
+    "tip": "tea soa /ti/. 'Iced tea' (chá gelado) é muito comum nos EUA."
+   },
+   "milk": {
+    "e1": "My sister puts milk in her coffee.",
+    "p1": "Minha irmã põe leite no café.",
+    "e2": "Is the milk on the counter?",
+    "p2": "O leite está no balcão?",
+    "tip": "milk é incontável: não diga 'a milk'. Use 'milk' ou 'a glass of milk'."
+   },
+   "money": {
+    "e1": "My wallet has money for the bus.",
+    "p1": "Minha carteira tem dinheiro para o ônibus.",
+    "e2": "I have no money in my purse.",
+    "p2": "Não tenho dinheiro na minha bolsa.",
+    "tip": "money soa /ˈmʌni/ ('mâni') e é incontável: não existe 'a money'."
+   },
+   "dollar": {
+    "e1": "My notebook is one dollar at this store.",
+    "p1": "Meu caderno custa um dólar nesta loja.",
+    "e2": "Is a coffee three dollars here?",
+    "p2": "Um café custa três dólares aqui?",
+    "tip": "Soa /ˈdɑlər/. Plural: 'five dollars', mas 'one dollar'."
+   },
+   "cup": {
+    "e1": "I want a cup of coffee, please.",
+    "p1": "Quero uma xícara de café, por favor.",
+    "e2": "Her cup is next to the menu.",
+    "p2": "A xícara dela está ao lado do cardápio.",
+    "tip": "cup é xícara ou copo de café; 'glass' é copo de vidro. Colocação: a cup of tea."
+   },
+   "counter": {
+    "e1": "I am at the counter with my friend.",
+    "p1": "Estou no balcão com meu amigo.",
+    "e2": "The barista is behind the counter.",
+    "p2": "A barista está atrás do balcão.",
+    "tip": "counter é o balcão de café ou loja. Soa /ˈkauntər/, 'cáun-ter'."
+   },
+   "tray": {
+    "e1": "The barista puts two cups on the tray.",
+    "p1": "A barista põe dois copos na bandeja.",
+    "e2": "My tray is on the counter, Leo.",
+    "p2": "Minha bandeja está no balcão, Leo.",
+    "tip": "tray soa /trei/ e rima com 'say'. É a bandeja de cafeteria."
+   }
+  },
+  "gchart": {
+   "title": "Can I have…? para pedir",
+   "rule": "Para pedir algo com educação, use Can I have + item e termine com please.",
+   "table": [
+    [
+     "Can I have",
+     "a coffee, please?",
+     "Can I have a coffee, please?",
+     "Posso pedir um café?"
+    ],
+    [
+     "Can I have",
+     "the menu, please?",
+     "Can I have the menu, please?",
+     "Pode me dar o cardápio?"
+    ],
+    [
+     "Can I have",
+     "a cup of tea, please?",
+     "Can I have a cup of tea, please?",
+     "Posso pedir uma xícara de chá?"
+    ],
+    [
+     "Can I have",
+     "milk, please?",
+     "Can I have milk, please?",
+     "Pode me dar leite?"
+    ],
+    [
+     "resposta",
+     "Sure. / Here you are.",
+     "Sure. Here you are.",
+     "Claro. Aqui está."
+    ]
+   ],
+   "notice": [
+    "**Can I have** a cup of tea, **please**?",
+    "Hi! **Can I have** the menu, **please**?",
+    "**Can I have** a tray for my coffee, **please**?"
+   ],
+   "mistake": {
+    "wrong": "Can I to have a coffee?",
+    "right": "Can I have a coffee, please?",
+    "why": "Depois de Can I vem o verbo direto, sem to (diferente de 'posso ter'). E o please deixa o pedido educado."
+   }
+  }
+ },
+ "4": {
+  "vocab": {
+   "bakery": {
+    "e1": "We buy bread at the bakery near my school.",
+    "p1": "Compramos pão na padaria perto da minha escola.",
+    "e2": "Is the bakery open on Sunday?",
+    "p2": "A padaria abre no domingo?",
+    "tip": "bakery soa /ˈbeikəri/, 'bêi-ke-ri'. Também vende bolos e doces, não só pão."
+   },
+   "roll": {
+    "e1": "A warm roll is on the counter.",
+    "p1": "Um pãozinho quente está no balcão.",
+    "e2": "Is this roll for me or for my sister?",
+    "p2": "Este pãozinho é para mim ou para minha irmã?",
+    "tip": "roll soa /roul/ e também é verbo (rolar). Colocação: a roll with butter."
+   },
+   "egg": {
+    "e1": "Bia has an egg for breakfast.",
+    "p1": "A Bia come um ovo no café da manhã.",
+    "e2": "Can I have an egg and some toast?",
+    "p2": "Posso pedir um ovo e uma torrada?",
+    "tip": "Antes de egg usa-se 'an' (som de vogal). Soa /eg/, como 'égue'."
+   },
+   "a loaf of bread": {
+    "e1": "My father buys a loaf of bread at the bakery.",
+    "p1": "Meu pai compra um pão de forma na padaria.",
+    "e2": "Is a loaf of bread two dollars here?",
+    "p2": "Um pão custa dois dólares aqui?",
+    "tip": "bread é incontável: não diga 'a bread'. Use 'a loaf of bread' ou 'a slice of bread'."
+   },
+   "apple": {
+    "e1": "An apple is in my bag for lunch.",
+    "p1": "Uma maçã está na minha bolsa para o almoço.",
+    "e2": "Can I have an apple, please?",
+    "p2": "Posso pegar uma maçã, por favor?",
+    "tip": "Usa-se 'an apple' porque começa com som de vogal. Soa /ˈæpl/, com 'a' aberto."
+   },
+   "orange": {
+    "e1": "Bia eats an orange after class.",
+    "p1": "A Bia come uma laranja depois da aula.",
+    "e2": "Is the orange juice cold?",
+    "p2": "O suco de laranja está gelado?",
+    "tip": "'an orange' (som de vogal). Também é a cor laranja. Soa /ˈɔrindʒ/."
+   },
+   "sandwich": {
+    "e1": "Leo has a sandwich for lunch at school.",
+    "p1": "O Leo almoça um sanduíche na escola.",
+    "e2": "Can I have a sandwich with cheese, please?",
+    "p2": "Posso pedir um sanduíche com queijo, por favor?",
+    "tip": "Soa /ˈsænwitʃ/: o 'd' quase some e termina em 'ch'. Não diga 'sandwiche'."
+   },
+   "cheese": {
+    "e1": "Is there cheese on my roll, or only butter?",
+    "p1": "Tem queijo no meu pão, ou só manteiga?",
+    "e2": "The cheese is next to the bread on the tray.",
+    "p2": "O queijo está ao lado do pão na bandeja.",
+    "tip": "cheese soa /tʃiz/, 'tchiz', com 's' sonoro no fim. É incontável: 'some cheese'."
+   },
+   "red": {
+    "e1": "My sister has a red pencil.",
+    "p1": "Minha irmã tem um lápis vermelho.",
+    "e2": "Is your wallet red or brown?",
+    "p2": "Sua carteira é vermelha ou marrom?",
+    "tip": "A cor vem antes do substantivo: 'a red apple', não 'an apple red'. Soa /red/."
+   },
+   "croissant": {
+    "e1": "My neighbor buys a croissant every morning.",
+    "p1": "Meu vizinho compra um croissant toda manhã.",
+    "e2": "Is this croissant with cheese or with egg?",
+    "p2": "Este croissant é com queijo ou com ovo?",
+    "tip": "Origem francesa, mas nos EUA soa /krwɑˈsɑnt/. Use 'a croissant'."
+   },
+   "cookie": {
+    "e1": "My mother has a cookie for me in her purse.",
+    "p1": "Minha mãe tem um biscoito para mim na bolsa.",
+    "e2": "A cookie and milk, please.",
+    "p2": "Um biscoito e leite, por favor.",
+    "tip": "Em inglês americano é cookie (o britânico usa 'biscuit'). Soa /ˈkuki/, 'oo' curto."
+   },
+   "cake": {
+    "e1": "My sister has a cake for her birthday.",
+    "p1": "Minha irmã tem um bolo de aniversário.",
+    "e2": "Is the cake on the tray or on the counter?",
+    "p2": "O bolo está na bandeja ou no balcão?",
+    "tip": "cake soa /keik/, ditongo 'êi'. 'A piece of cake' é uma fatia de bolo."
+   }
+  },
+  "gchart": {
+   "title": "A ou an",
+   "rule": "Use a antes de som de consoante e an antes de som de vogal; o que conta é o som da palavra seguinte, não a letra.",
+   "table": [
+    [
+     "a + consoante",
+     "a roll",
+     "I have a roll and a cookie.",
+     "Tenho um pãozinho e um biscoito."
+    ],
+    [
+     "a + consoante",
+     "a cake",
+     "Is the cake in a box?",
+     "O bolo está numa caixa?"
+    ],
+    [
+     "an + vogal",
+     "an apple",
+     "An apple is in my bag.",
+     "Uma maçã está na minha bolsa."
+    ],
+    [
+     "an + vogal",
+     "an egg",
+     "Can I have an egg, please?",
+     "Posso pedir um ovo?"
+    ],
+    [
+     "an + vogal",
+     "an orange",
+     "She has an orange for lunch.",
+     "Ela tem uma laranja para o almoço."
+    ],
+    [
+     "muda com o adjetivo",
+     "a red apple / an old roll",
+     "A red apple is next to an old roll.",
+     "Uma maçã vermelha está ao lado de um pão velho."
+    ]
+   ],
+   "notice": [
+    "Can I have **a** cookie and **an** orange, please?",
+    "**An** egg sandwich and **a** roll, please.",
+    "My sister has **a** red apple and **an** egg."
+   ],
+   "mistake": {
+    "wrong": "I have a apple and a orange.",
+    "right": "I have an apple and an orange.",
+    "why": "Antes de apple e orange há som de vogal, então use an. Em português o artigo não muda, por isso o erro é comum."
+   }
+  }
+ },
+ "5": {
+  "vocab": {
+   "muffin": {
+    "e1": "Two muffins are on the tray, next to the cups.",
+    "p1": "Dois muffins estão na bandeja, ao lado dos copos.",
+    "e2": "Can I have a muffin and a tea, please?",
+    "p2": "Posso pedir um muffin e um chá, por favor?",
+    "tip": "Muffin americano é um bolinho individual. Soa /ˈmʌfin/. Plural: muffins."
+   },
+   "cookie": {
+    "e1": "My sister has three cookies in her backpack.",
+    "p1": "Minha irmã tem três biscoitos na mochila.",
+    "e2": "Are the cookies for the class, or for us?",
+    "p2": "Os biscoitos são para a turma ou para nós?",
+    "tip": "Plural simples: cookies. O 's' final soa como /z/."
+   },
+   "two rolls": {
+    "e1": "Can I have two rolls for my brother and me?",
+    "p1": "Posso pedir dois pãezinhos para meu irmão e eu?",
+    "e2": "Two rolls and one cheese sandwich are five dollars.",
+    "p2": "Dois pãezinhos e um sanduíche de queijo custam cinco dólares.",
+    "tip": "Com 'two' o substantivo vai ao plural: 'two rolls', nunca 'two roll'."
+   },
+   "pastry": {
+    "e1": "A pastry is sweet, like a croissant.",
+    "p1": "Um doce de confeitaria é doce, como um croissant.",
+    "e2": "The bakery has many pastries: croissants and muffins.",
+    "p2": "A padaria tem muitas massas doces: croissants e muffins.",
+    "tip": "Plural com mudança: pastry vira 'pastries' (y vira ies). Soa /ˈpeistri/."
+   },
+   "cake": {
+    "e1": "Two cakes are on the counter, next to the cups.",
+    "p1": "Dois bolos estão no balcão, ao lado dos copos.",
+    "e2": "Are the cakes for the party tonight?",
+    "p2": "Os bolos são para a festa de hoje à noite?",
+    "tip": "Plural: cakes. Colocações: 'a birthday cake' e 'a piece of cake'."
+   },
+   "box": {
+    "e1": "Put the cookies in a box, please.",
+    "p1": "Ponha os biscoitos numa caixa, por favor.",
+    "e2": "Three boxes are on the floor in the hallway.",
+    "p2": "Três caixas estão no chão do corredor.",
+    "tip": "Termina em x, então o plural é 'boxes' (+es), pronunciado /ˈbɑksiz/."
+   },
+   "blue": {
+    "e1": "Her backpack is blue, and my bag is red.",
+    "p1": "A mochila dela é azul, e minha bolsa é vermelha.",
+    "e2": "Can I have two blue pencils, please?",
+    "p2": "Posso pegar dois lápis azuis, por favor?",
+    "tip": "A cor não vai ao plural: 'blue boxes', não 'blues boxes'. Soa /blu/."
+   },
+   "green": {
+    "e1": "A green apple is on my desk.",
+    "p1": "Uma maçã verde está na minha mesa.",
+    "e2": "Are the green boxes for the bakery?",
+    "p2": "As caixas verdes são para a padaria?",
+    "tip": "A cor não varia: 'green apples'. Soa /grin/, como 'grin'."
+   },
+   "mango": {
+    "e1": "My neighbor has a mango tree at home.",
+    "p1": "Meu vizinho tem uma mangueira em casa.",
+    "e2": "Can I have four mangoes, please?",
+    "p2": "Posso pedir quatro mangas, por favor?",
+    "tip": "Depois de 'o' o plural usual é 'mangoes' (+es); 'mangos' também existe. Soa /ˈmæŋgou/."
+   },
+   "banana": {
+    "e1": "I have a banana and a roll for lunch.",
+    "p1": "Tenho uma banana e um pão para o almoço.",
+    "e2": "Are the bananas green or yellow?",
+    "p2": "As bananas estão verdes ou amarelas?",
+    "tip": "banana soa /bəˈnænə/, com acento no 'na' do meio, não em 'ba'. Plural: bananas."
+   },
+   "tomato": {
+    "e1": "A tomato and cheese sandwich, please.",
+    "p1": "Um sanduíche de tomate e queijo, por favor.",
+    "e2": "Two tomatoes are in my bag.",
+    "p2": "Dois tomates estão na minha bolsa.",
+    "tip": "Plural: tomatoes (+es). Nos EUA soa /təˈmeitou/, 'to-MEI-tou'."
+   },
+   "pound": {
+    "e1": "I need a pound of tomatoes, please.",
+    "p1": "Preciso de meio quilo de tomates, por favor.",
+    "e2": "Two pounds of cheese are twelve dollars.",
+    "p2": "Dois pounds de queijo custam doze dólares.",
+    "tip": "Nos EUA compra-se por 'pounds' (lb), cerca de 450 g. Diga 'a pound of cheese'."
+   }
+  },
+  "gchart": {
+   "title": "Plural regular com -s",
+   "rule": "Para mais de uma unidade, acrescente -s ao substantivo (-es depois de x, o; y vira ies) e use o número antes dele.",
+   "table": [
+    [
+     "+ s",
+     "muffin → muffins",
+     "Two muffins are on the tray.",
+     "Dois muffins estão na bandeja."
+    ],
+    [
+     "+ s",
+     "banana → bananas",
+     "Are the bananas green?",
+     "As bananas estão verdes?"
+    ],
+    [
+     "+ es",
+     "box → boxes",
+     "Three boxes are in the hallway.",
+     "Três caixas estão no corredor."
+    ],
+    [
+     "+ es",
+     "tomato → tomatoes",
+     "Two tomatoes are in my bag.",
+     "Dois tomates estão na minha bolsa."
+    ],
+    [
+     "y → ies",
+     "pastry → pastries",
+     "The pastries are fresh.",
+     "As massas doces estão fresquinhas."
+    ],
+    [
+     "adjetivo",
+     "não muda",
+     "two blue boxes",
+     "duas caixas azuis"
+    ]
+   ],
+   "notice": [
+    "Can I have **two muffins** and **three cookies**, please?",
+    "**Four mangoes** are in the **green boxes**.",
+    "**Two pounds** of tomatoes are six dollars."
+   ],
+   "mistake": {
+    "wrong": "Two cookie and three banana, please.",
+    "right": "Two cookies and three bananas, please.",
+    "why": "Depois de um número maior que um, o substantivo leva -s. Em português o plural aparece no artigo, mas em inglês precisa estar no substantivo."
+   }
+  }
+ },
+ "6": {
+  "vocab": {
+   "ticket": {
+    "e1": "Maria shows her ticket to the man at the gate.",
+    "p1": "Maria mostra a passagem para o homem no portão.",
+    "e2": "Where is my ticket? It is not in my pocket.",
+    "p2": "Onde está minha passagem? Não está no meu bolso.",
+    "tip": "ticket soa /TI-kit/, com o t final bem leve. Colocação útil: buy a ticket (comprar passagem)."
+   },
+   "one-way": {
+    "e1": "Is this a one-way trip to Boston?",
+    "p1": "Esta é uma viagem só de ida para Boston?",
+    "e2": "My brother wants a one-way ticket, not a round trip.",
+    "p2": "Meu irmão quer uma passagem só de ida, não de ida e volta.",
+    "tip": "one-way se escreve com hífen e funciona como adjetivo: a one-way ticket. Em inglês, 'way' é caminho."
+   },
+   "ticket counter": {
+    "e1": "Please wait at the ticket counter, Sam.",
+    "p1": "Por favor, espere no guichê de passagens, Sam.",
+    "e2": "The ticket counter is next to the coffee shop.",
+    "p2": "O guichê de passagens fica ao lado da cafeteria.",
+    "tip": "Em estações americanas, ticket counter é onde se compra passagem com atendente; ticket machine é a máquina."
+   },
+   "one ticket": {
+    "e1": "One ticket to Chicago, please.",
+    "p1": "Uma passagem para Chicago, por favor.",
+    "e2": "I need one ticket, but my sister needs two.",
+    "p2": "Preciso de uma passagem, mas minha irmã precisa de duas.",
+    "tip": "Com one você fala a quantidade de propósito: 'one ticket, not two'. Sem ênfase, diga a ticket."
+   },
+   "morning": {
+    "e1": "The train to Boston leaves in the morning.",
+    "p1": "O trem para Boston sai de manhã.",
+    "e2": "Good morning! Is the ticket counter open?",
+    "p2": "Bom dia! O guichê está aberto?",
+    "tip": "Diz-se in the morning (de manhã), mas on Tuesday morning (na manhã de terça). A preposição muda."
+   },
+   "happy": {
+    "e1": "My mother is happy. Her train is on time.",
+    "p1": "Minha mãe está feliz. O trem dela está no horário.",
+    "e2": "Are you happy with this seat, Ana?",
+    "p2": "Você está feliz com este assento, Ana?",
+    "tip": "happy soa /HÉ-pi/: o a é como o 'é' de 'pé' aberto, e o final é um i curto."
+   },
+   "tired": {
+    "e1": "Dan is tired after the long trip.",
+    "p1": "Dan está cansado depois da viagem longa.",
+    "e2": "I am not tired. I am hungry!",
+    "p2": "Não estou cansado. Estou com fome!",
+    "tip": "tired tem uma sílaba só: /taierd/. Não diga 'tai-red'. Com be: I am tired."
+   },
+   "Tuesday": {
+    "e1": "The next train to Boston is on Tuesday.",
+    "p1": "O próximo trem para Boston é na terça-feira.",
+    "e2": "Is the ticket counter open on Tuesday?",
+    "p2": "O guichê está aberto na terça-feira?",
+    "tip": "Dias da semana levam letra maiúscula e a preposição on: on Tuesday. Soa /TUZ-dei/, não 'tuesdê'."
+   },
+   "luggage": {
+    "e1": "My luggage is heavy, so I need a cart.",
+    "p1": "Minha bagagem está pesada, então preciso de um carrinho.",
+    "e2": "Where is the luggage for the Boston train?",
+    "p2": "Onde fica a bagagem do trem para Boston?",
+    "tip": "luggage não tem plural: nunca 'luggages'. Fale some luggage ou a bag. Nos EUA também se diz baggage."
+   },
+   "board": {
+    "e1": "Please board the train at the green door.",
+    "p1": "Por favor, embarquem no trem pela porta verde.",
+    "e2": "Can we board now, or is it too early?",
+    "p2": "Já podemos embarcar, ou ainda é cedo?",
+    "tip": "board é 'embarcar' (trem, avião). Soa /bórd/. Aviso comum: Now boarding, ou seja, embarque imediato."
+   },
+   "schedule": {
+    "e1": "The train schedule is on the wall by the counter.",
+    "p1": "O horário dos trens está na parede, perto do guichê.",
+    "e2": "Is Tuesday's schedule different from Wednesday's?",
+    "p2": "O horário de terça é diferente do de quarta?",
+    "tip": "Nos EUA, schedule soa /SKÉ-djul/ (com sk). É o quadro de horários, não 'escola'. Cuidado com o falso amigo visual."
+   },
+   "round trip": {
+    "e1": "A round trip to Boston is forty dollars.",
+    "p1": "Uma passagem de ida e volta para Boston custa quarenta dólares.",
+    "e2": "I want a round trip, please. Is it cheaper?",
+    "p2": "Quero ida e volta, por favor. Fica mais barato?",
+    "tip": "round trip = ida e volta (só 'trip' é viagem). O contrário é one-way. Nos EUA: Round trip or one-way?"
+   }
+  },
+  "gchart": {
+   "title": "One ou a: quantas passagens?",
+   "rule": "Use one quando a quantidade importa e a quando você só pede uma coisa, sem destacar o número.",
+   "table": [
+    [
+     "a / an",
+     "pedido simples",
+     "Can I have a ticket, please?",
+     "Posso pedir uma passagem, por favor?"
+    ],
+    [
+     "one",
+     "quantidade clara",
+     "Can I have one ticket to Boston?",
+     "Posso pedir uma passagem para Boston?"
+    ],
+    [
+     "two",
+     "mais de um (plural)",
+     "Two tickets for Tuesday, please.",
+     "Duas passagens para terça, por favor."
+    ],
+    [
+     "one-way",
+     "tipo de passagem",
+     "One one-way ticket, please.",
+     "Uma passagem só de ida, por favor."
+    ],
+    [
+     "round trip",
+     "tipo de passagem",
+     "A round trip to Chicago, please.",
+     "Ida e volta para Chicago, por favor."
+    ]
+   ],
+   "notice": [
+    "Can I have **one ticket** to Boston, please?",
+    "**A ticket**, please. My sister has hers.",
+    "I need **one** ticket for me and **two** for my brothers."
+   ],
+   "mistake": {
+    "wrong": "Can I have one tickets, please?",
+    "right": "Can I have one ticket, please?",
+    "why": "Depois de one o substantivo fica no singular. O plural -s só vem com dois ou mais."
+   }
+  }
+ },
+ "7": {
+  "vocab": {
+   "cup": {
+    "e1": "Please put the hot tea in a paper cup.",
+    "p1": "Por favor, ponha o chá quente num copo de papel.",
+    "e2": "Can I have a big cup of coffee?",
+    "p2": "Posso pedir um copo grande de café?",
+    "tip": "cup soa /kâp/, nunca 'cupe'. Colocação: a cup of coffee/tea. Para água fria, o comum é glass."
+   },
+   "lid": {
+    "e1": "The lid is on the cup, so it is safe.",
+    "p1": "A tampa está no copo, então está seguro.",
+    "e2": "Can I have a lid for this tea, please?",
+    "p2": "Posso pedir uma tampa para este chá, por favor?",
+    "tip": "lid soa /lid/, com o i curto de 'bit'. Não é 'lide'. Vem junto de cup nos cafés: cup and lid."
+   },
+   "to go": {
+    "e1": "A coffee to go, please. I have a train at nine.",
+    "p1": "Um café para viagem, por favor. Tenho um trem às nove.",
+    "e2": "Is this tea for here or to go?",
+    "p2": "Este chá é para consumir aqui ou para viagem?",
+    "tip": "For here or to go? é a pergunta clássica dos EUA. Em Londres dizem takeaway; nos EUA, to go ou takeout."
+   },
+   "I would like": {
+    "e1": "I would like a small tea and a roll, please.",
+    "p1": "Eu gostaria de um chá pequeno e um pãozinho, por favor.",
+    "e2": "My mother would like a cup with a lid.",
+    "p2": "Minha mãe gostaria de um copo com tampa.",
+    "tip": "would like é mais educado que want. Na fala, I'd like. Sem to no pedido: I would like a coffee, não 'to a coffee'."
+   },
+   "hungry": {
+    "e1": "Tom is hungry. He wants a cheese sandwich.",
+    "p1": "Tom está com fome. Ele quer um sanduíche de queijo.",
+    "e2": "Are you hungry, or do you want only coffee?",
+    "p2": "Você está com fome, ou quer só café?",
+    "tip": "Em inglês, fome usa be: I am hungry (não 'I have hungry'). Soa /HÂN-gri/, com o h aspirado."
+   },
+   "big": {
+    "e1": "A big coffee is two dollars more.",
+    "p1": "Um café grande custa dois dólares a mais.",
+    "e2": "Is that bag big enough for my notebook?",
+    "p2": "Aquela bolsa é grande o bastante para o meu caderno?",
+    "tip": "big soa /big/, com o i curto de 'bit'. Em cafeterias: small, medium, large. Big é mais informal que large."
+   },
+   "sugar": {
+    "e1": "No sugar in my tea, thank you.",
+    "p1": "Sem açúcar no meu chá, obrigado.",
+    "e2": "Do you want sugar with your coffee, Ana?",
+    "p2": "Você quer açúcar no seu café, Ana?",
+    "tip": "sugar soa /SHU-gâr/: começa com 'sh', não 's'. É incontável: sugar, não 'sugars'. Veja a lição seguinte de some."
+   },
+   "work": {
+    "e1": "My father works at the train station.",
+    "p1": "Meu pai trabalha na estação de trem.",
+    "e2": "I have work at nine, so I need a coffee.",
+    "p2": "Tenho trabalho às nove, então preciso de um café.",
+    "tip": "work soa /wârk/, o r puxado e a vogal fechada. É verbo e substantivo; e I go to work não leva artigo."
+   },
+   "order": {
+    "e1": "The barista says, \"Your order is ready, Sam.\"",
+    "p1": "A barista diz: \"Seu pedido está pronto, Sam.\"",
+    "e2": "Can I change my order? I want tea, not coffee.",
+    "p2": "Posso mudar meu pedido? Quero chá, não café.",
+    "tip": "order é o pedido (e o verbo pedir). Em cafés: May I take your order? Soa /ÓR-dâr/. Não é 'ordem' de organizar."
+   },
+   "pickup": {
+    "e1": "Pickup is at the counter by the door.",
+    "p1": "A retirada é no balcão perto da porta.",
+    "e2": "My pickup time is nine. Is my order ready?",
+    "p2": "Meu horário de retirada é nove horas. Meu pedido está pronto?",
+    "tip": "Em pedidos por telefone ou app, pickup é você buscar. O verbo é pick up, separado; o substantivo é pickup, junto."
+   },
+   "delivery": {
+    "e1": "The delivery guy brings the coffee to my building.",
+    "p1": "O entregador traz o café até o meu prédio.",
+    "e2": "Is there a delivery fee for one cup of tea?",
+    "p2": "Tem taxa de entrega para um copo de chá?",
+    "tip": "delivery soa /di-LI-vâ-ri/, com acento em LI. É a entrega; o verbo é deliver. Contraste: pickup ou delivery?"
+   },
+   "bottle": {
+    "e1": "Can I have a bottle of water to go?",
+    "p1": "Posso pedir uma garrafa de água para viagem?",
+    "e2": "The bottle is on the tray next to the cup.",
+    "p2": "A garrafa está na bandeja, ao lado do copo.",
+    "tip": "bottle soa /BÓ-tl/, com o tt como um d rápido nos EUA. Colocação: a bottle of water/juice."
+   }
+  },
+  "gchart": {
+   "title": "I would like: pedido educado",
+   "rule": "Para pedir com educação, use I would like + item; na conversa, quase sempre se encurta para I'd like.",
+   "table": [
+    [
+     "I",
+     "I would like",
+     "I would like a coffee to go.",
+     "Eu gostaria de um café para viagem."
+    ],
+    [
+     "I (curto)",
+     "I'd like",
+     "I'd like a cup with a lid.",
+     "Eu gostaria de um copo com tampa."
+    ],
+    [
+     "you (pergunta)",
+     "Would you like…?",
+     "Would you like sugar?",
+     "Você gostaria de açúcar?"
+    ],
+    [
+     "he / she",
+     "would like",
+     "My sister would like a tea.",
+     "Minha irmã gostaria de um chá."
+    ],
+    [
+     "negativa",
+     "would not like",
+     "I would not like sugar.",
+     "Eu não gostaria de açúcar."
+    ]
+   ],
+   "notice": [
+    "**I would like** a big coffee to go, please.",
+    "**I'd like** one bottle of water for my brother.",
+    "**Would you like** a lid for your cup?"
+   ],
+   "mistake": {
+    "wrong": "I would like to a coffee, please.",
+    "right": "I would like a coffee, please.",
+    "why": "Antes de um substantivo não se usa to. Só use to com verbo: I would like to order."
+   }
+  }
+ },
+ "8": {
+  "vocab": {
+   "printed ticket": {
+    "e1": "Please show your printed ticket at the gate.",
+    "p1": "Por favor, mostre sua passagem impressa no portão.",
+    "e2": "I have a printed ticket in my backpack.",
+    "p2": "Tenho uma passagem impressa na minha mochila.",
+    "tip": "printed soa /PRIN-tid/, com -ed como 'id'. Contraste com e-ticket (passagem no celular), muito comum nos EUA."
+   },
+   "seat number": {
+    "e1": "My seat number is twelve, by the window.",
+    "p1": "O número do meu assento é doze, perto da janela.",
+    "e2": "Is your seat number on the ticket, Ana?",
+    "p2": "O número do seu assento está na passagem, Ana?",
+    "tip": "number soa /NÂM-bâr/; abrevia-se no. ou #. Colocação: What is your seat number?"
+   },
+   "these tickets": {
+    "e1": "These tickets are for Tuesday morning.",
+    "p1": "Estas passagens são para terça de manhã.",
+    "e2": "Are these tickets for the Boston train?",
+    "p2": "Estas passagens são para o trem de Boston?",
+    "tip": "these soa /dhiiz/, com o i longo e o z no fim. É o plural de this: this ticket, these tickets."
+   },
+   "date": {
+    "e1": "The date on my ticket is Wednesday, May ninth.",
+    "p1": "A data na minha passagem é quarta-feira, nove de maio.",
+    "e2": "What is the date today? I need it for this form.",
+    "p2": "Qual é a data de hoje? Preciso dela para este formulário.",
+    "tip": "date também significa 'encontro romântico', mas aqui é a data do calendário. Soa /deit/."
+   },
+   "tomorrow": {
+    "e1": "My train is tomorrow at nine in the morning.",
+    "p1": "Meu trem é amanhã às nove da manhã.",
+    "e2": "Is the tour tomorrow or today?",
+    "p2": "O passeio é amanhã ou hoje?",
+    "tip": "tomorrow tem um só m e dois r: to-mo-rrow. Soa /tâ-MÓ-rou/. Sem preposição: tomorrow morning."
+   },
+   "pocket": {
+    "e1": "My ticket is in my left pocket.",
+    "p1": "Minha passagem está no bolso esquerdo.",
+    "e2": "Is your wallet in your pocket or in your bag?",
+    "p2": "Sua carteira está no bolso ou na bolsa?",
+    "tip": "pocket soa /PÓ-kit/. Colocação: in my pocket. Nos EUA, pants têm pockets (pants = calça, não cueca)."
+   },
+   "check": {
+    "e1": "The man at the gate will check my ticket.",
+    "p1": "O homem no portão vai conferir minha passagem.",
+    "e2": "Can you check the seat number for me, please?",
+    "p2": "Você pode conferir o número do assento para mim, por favor?",
+    "tip": "check = conferir. Também é 'cheque' e, nos EUA, 'a conta' no restaurante: Can I have the check? Soa /tchék/."
+   },
+   "Wednesday": {
+    "e1": "The Boston tour is on Wednesday morning.",
+    "p1": "O passeio por Boston é na quarta-feira de manhã.",
+    "e2": "Is the ticket counter closed on Wednesday?",
+    "p2": "O guichê fica fechado na quarta-feira?",
+    "tip": "A grafia engana: Wednesday soa /UÉNZ-dei/, o d é mudo. Maiúscula sempre e on antes: on Wednesday."
+   },
+   "tour": {
+    "e1": "We have a tour of the city on Wednesday.",
+    "p1": "Temos um passeio pela cidade na quarta-feira.",
+    "e2": "Are these tickets for the museum tour?",
+    "p2": "Estas passagens são para o passeio do museu?",
+    "tip": "tour soa /tur/, quase 'tur' com u curto. Um tour é um passeio guiado; viagem em si é trip."
+   },
+   "adult": {
+    "e1": "One adult ticket is twenty dollars.",
+    "p1": "Uma passagem de adulto custa vinte dólares.",
+    "e2": "Is this tour only for adults, or is it for children?",
+    "p2": "Este passeio é só para adultos, ou também para crianças?",
+    "tip": "adult tem acento na segunda sílaba nos EUA: /â-DÂLT/. Plural regular: adults. Contraste: adult e child."
+   },
+   "child": {
+    "e1": "A child ticket is cheaper than an adult ticket.",
+    "p1": "A passagem de criança é mais barata que a de adulto.",
+    "e2": "My child is tired, so we need seats.",
+    "p2": "Meu filho está cansado, então precisamos de assentos.",
+    "tip": "Plural irregular: one child, two children (soa /TCHIL-drân/). Nunca 'childs'. Nos EUA, kid é mais informal."
+   },
+   "discount": {
+    "e1": "Is there a discount for a child ticket?",
+    "p1": "Tem desconto para passagem de criança?",
+    "e2": "I have a discount on this tour. It is ten percent.",
+    "p2": "Tenho desconto neste passeio. São dez por cento.",
+    "tip": "discount soa /DIS-kaunt/, com acento na 1ª sílaba quando é substantivo. Pergunta útil: Is there a discount?"
+   }
+  },
+  "gchart": {
+   "title": "This e these: perto de mim",
+   "rule": "Use this para uma coisa perto de você e these para duas ou mais; these pede o substantivo no plural.",
+   "table": [
+    [
+     "this",
+     "1 item perto",
+     "This ticket is for Tuesday.",
+     "Esta passagem é para terça."
+    ],
+    [
+     "these",
+     "2+ itens perto",
+     "These tickets are for Tuesday.",
+     "Estas passagens são para terça."
+    ],
+    [
+     "this (sozinho)",
+     "apontando",
+     "Is this my seat?",
+     "Este é o meu assento?"
+    ],
+    [
+     "these (sozinho)",
+     "apontando",
+     "Are these your bags?",
+     "Estas são as suas bolsas?"
+    ],
+    [
+     "this + is",
+     "verbo be",
+     "This is my brother.",
+     "Este é meu irmão."
+    ],
+    [
+     "these + are",
+     "verbo be",
+     "These are my glasses.",
+     "Estes são os meus óculos."
+    ]
+   ],
+   "notice": [
+    "**This** seat number is on my ticket.",
+    "**These** children are with their father.",
+    "Are **these** your printed tickets, Sam?"
+   ],
+   "mistake": {
+    "wrong": "These ticket is for Wednesday.",
+    "right": "This ticket is for Wednesday.",
+    "why": "These só combina com plural. Com um só item use this e is; com vários, these e are."
+   }
+  }
+ },
+ "9": {
+  "vocab": {
+   "plate": {
+    "e1": "Please put the sandwich on the white plate.",
+    "p1": "Por favor, ponha o sanduíche no prato branco.",
+    "e2": "Is that plate clean, or is it dirty?",
+    "p2": "Aquele prato está limpo, ou está sujo?",
+    "tip": "plate soa /pleit/, com ditongo. Cuidado: não é 'prato' de comida só; também é 'placa' (license plate)."
+   },
+   "fork": {
+    "e1": "My brother has a fork but no knife.",
+    "p1": "Meu irmão tem um garfo, mas não tem faca.",
+    "e2": "Can I have a fork for this cake, please?",
+    "p2": "Posso pedir um garfo para este bolo, por favor?",
+    "tip": "fork soa /fórk/, com o o aberto e o r final. Dupla clássica: fork and knife."
+   },
+   "napkin": {
+    "e1": "A napkin is under the fork on the table.",
+    "p1": "Um guardanapo está embaixo do garfo, na mesa.",
+    "e2": "Can I have some napkins, please?",
+    "p2": "Posso pedir alguns guardanapos, por favor?",
+    "tip": "napkin soa /NÉP-kin/. Não confunda com papel higiênico. Nos EUA, os guardanapos costumam ficar à esquerda do garfo."
+   },
+   "glass": {
+    "e1": "There is cold juice in the glass.",
+    "p1": "Tem suco gelado no copo.",
+    "e2": "That glass is for water, and this cup is for tea.",
+    "p2": "Aquele copo é para água, e esta xícara é para chá.",
+    "tip": "glass é o copo de vidro (e também 'vidro'). Soa /glés/. Plural: glasses, que também são 'óculos'."
+   },
+   "spoon": {
+    "e1": "I need a spoon for my soup.",
+    "p1": "Preciso de uma colher para a minha sopa.",
+    "e2": "Is this spoon for the rice or for the dessert?",
+    "p2": "Esta colher é para o arroz ou para a sobremesa?",
+    "tip": "spoon soa /spuun/, com u longo. Não ponha um 'i' antes: é spoon, não 'ispoon'. Colocação: a spoon of sugar."
+   },
+   "knife": {
+    "e1": "Dan cuts the bread with a sharp knife.",
+    "p1": "Dan corta o pão com uma faca afiada.",
+    "e2": "Where is the knife? I only see a fork.",
+    "p2": "Onde está a faca? Só vejo um garfo.",
+    "tip": "knife: o k é mudo, soa /naif/. Plural irregular: knives (f vira v). Nunca 'knifes'."
+   },
+   "bowl": {
+    "e1": "My sister eats rice from a big bowl.",
+    "p1": "Minha irmã come arroz numa tigela grande.",
+    "e2": "Is that bowl for the soup or for the salad?",
+    "p2": "Aquela tigela é para a sopa ou para a salada?",
+    "tip": "bowl soa /boul/, com ditongo; não é 'bol' seco. Colocação: a bowl of rice/soup/cereal."
+   },
+   "cold": {
+    "e1": "The rice is cold. Can I have a hot plate?",
+    "p1": "O arroz está frio. Posso pedir um prato quente?",
+    "e2": "I would like cold water, not hot water.",
+    "p2": "Eu gostaria de água gelada, não água quente.",
+    "tip": "cold soa /kould/. Também é 'resfriado': I have a cold. Com a temperatura de uma pessoa: I am cold (tenho frio)."
+   },
+   "dinner": {
+    "e1": "We have dinner at seven on Tuesday.",
+    "p1": "Jantamos às sete na terça.",
+    "e2": "Is dinner ready, Mom? I am very hungry.",
+    "p2": "O jantar está pronto, mãe? Estou com muita fome.",
+    "tip": "dinner soa /DI-nâr/. Sem artigo: have dinner. Nos EUA, é a refeição principal, em geral à noite."
+   },
+   "chicken": {
+    "e1": "My father makes chicken and rice for dinner.",
+    "p1": "Meu pai faz frango com arroz no jantar.",
+    "e2": "Is the chicken hot or cold?",
+    "p2": "O frango está quente ou frio?",
+    "tip": "chicken soa /TCHI-kin/, o i curto. Incontável como comida (some chicken); contável como animal (a chicken)."
+   },
+   "rice": {
+    "e1": "I would like rice with my chicken, please.",
+    "p1": "Eu gostaria de arroz com o meu frango, por favor.",
+    "e2": "Is there rice in this soup?",
+    "p2": "Tem arroz nesta sopa?",
+    "tip": "rice soa /rais/, com ditongo; não é 'rice' como 'rícê'. Incontável: some rice, a bowl of rice."
+   },
+   "salt": {
+    "e1": "Please pass the salt, Tom. This rice is plain.",
+    "p1": "Por favor, passe o sal, Tom. Este arroz está sem graça.",
+    "e2": "There is salt on the table, but no sugar.",
+    "p2": "Tem sal na mesa, mas não tem açúcar.",
+    "tip": "salt soa /sólt/, com o a aberto como 'ó'. Incontável: some salt. Dupla clássica: salt and pepper."
+   }
+  },
+  "gchart": {
+   "title": "That e those: longe de mim",
+   "rule": "Use that para uma coisa mais longe e those para duas ou mais; those pede plural.",
+   "table": [
+    [
+     "this",
+     "1 item perto",
+     "This fork is clean.",
+     "Este garfo está limpo."
+    ],
+    [
+     "these",
+     "2+ itens perto",
+     "These forks are clean.",
+     "Estes garfos estão limpos."
+    ],
+    [
+     "that",
+     "1 item longe",
+     "That plate is cold.",
+     "Aquele prato está frio."
+    ],
+    [
+     "those",
+     "2+ itens longe",
+     "Those plates are cold.",
+     "Aqueles pratos estão frios."
+    ],
+    [
+     "that is",
+     "contração",
+     "That's my glass.",
+     "Aquele é o meu copo."
+    ],
+    [
+     "those are",
+     "verbo be",
+     "Those are my knives.",
+     "Aquelas são as minhas facas."
+    ]
+   ],
+   "notice": [
+    "Can I have **that** bowl, please?",
+    "**Those** spoons are next to the napkins.",
+    "I would like **those** forks, not **these**."
+   ],
+   "mistake": {
+    "wrong": "Those bowl is hot.",
+    "right": "That bowl is hot.",
+    "why": "Those é plural. Com um só objeto use that e is; com vários, those e are, e o substantivo vai no plural."
+   }
+  }
+ },
+ "10": {
+  "vocab": {
+   "water": {
+    "e1": "Can I have cold water with my dinner?",
+    "p1": "Posso pedir água gelada com o meu jantar?",
+    "e2": "There is no water in this bottle.",
+    "p2": "Não tem água nesta garrafa.",
+    "tip": "water soa /UÓ-râr/ nos EUA, com o t virando um d rápido. Incontável: nunca 'waters'."
+   },
+   "glass of water": {
+    "e1": "My sister drinks a glass of water at dinner.",
+    "p1": "Minha irmã bebe um copo de água no jantar.",
+    "e2": "Can I have a glass of water, please?",
+    "p2": "Posso pedir um copo de água, por favor?",
+    "tip": "Porção = a glass of water; vários = two glasses of water (o glass vai ao plural, water fica igual)."
+   },
+   "ice": {
+    "e1": "Do you want ice in your juice?",
+    "p1": "Você quer gelo no seu suco?",
+    "e2": "No ice, please. My tea is already cold.",
+    "p2": "Sem gelo, por favor. Meu chá já está gelado.",
+    "tip": "ice soa /ais/. Incontável: some ice. Nos EUA, bebidas vêm com muito gelo; peça no ice ou light ice."
+   },
+   "some water": {
+    "e1": "Can I have some water, please? I am tired.",
+    "p1": "Posso pedir um pouco de água, por favor? Estou cansado.",
+    "e2": "We need some water for the rice.",
+    "p2": "Precisamos de um pouco de água para o arroz.",
+    "tip": "some water = quantidade indefinida, sem contar. Em perguntas de oferta e pedido, some é comum: Would you like some?"
+   },
+   "drink": {
+    "e1": "What would you like to drink, Maria?",
+    "p1": "O que você gostaria de beber, Maria?",
+    "e2": "A cold drink is two dollars at the counter.",
+    "p2": "Uma bebida gelada custa dois dólares no balcão.",
+    "tip": "drink é verbo (beber) e substantivo (bebida). Soa /drink/, sem 'i' antes. Pergunta: Anything to drink?"
+   },
+   "hot": {
+    "e1": "The tea is hot, so be careful.",
+    "p1": "O chá está quente, então cuidado.",
+    "e2": "I want a hot drink, not a cold one.",
+    "p2": "Quero uma bebida quente, não uma gelada.",
+    "tip": "hot soa /hót/, com o h aspirado. Não é 'ot'. Contraste com cold. Com pessoas, I am hot é 'estou com calor'."
+   },
+   "lemon": {
+    "e1": "Can I have a slice of lemon in my tea?",
+    "p1": "Posso pedir uma rodela de limão no meu chá?",
+    "e2": "Is there lemon in this cake?",
+    "p2": "Tem limão neste bolo?",
+    "tip": "lemon soa /LÉ-mân/. Cuidado: lemon é o limão amarelo; o verde brasileiro é mais próximo de lime."
+   },
+   "juice": {
+    "e1": "My brother has orange juice with his roll.",
+    "p1": "Meu irmão toma suco de laranja com o pãozinho.",
+    "e2": "Do you want apple juice or lemon juice?",
+    "p2": "Você quer suco de maçã ou suco de limão?",
+    "tip": "juice soa /djus/, com u longo. Incontável: some juice. Colocação: a glass of orange juice."
+   },
+   "refill": {
+    "e1": "Can I have a refill? My glass is empty.",
+    "p1": "Posso pedir uma reposição? Meu copo está vazio.",
+    "e2": "Free refills? The coffee here is hot.",
+    "p2": "Refil grátis? O café aqui está quente.",
+    "tip": "Nos EUA, muitos restaurantes dão free refills de refrigerante e café. Peça: Can I get a refill?"
+   },
+   "glass": {
+    "e1": "Please fill the glass with cold juice.",
+    "p1": "Por favor, encha o copo com suco gelado.",
+    "e2": "My glasses are in my backpack, not in my pocket.",
+    "p2": "Meus óculos estão na mochila, não no bolso.",
+    "tip": "glass (copo/vidro) é contável: a glass, two glasses. Com s no plural, soa /glé-siz/. Já glasses também são óculos."
+   },
+   "napkin": {
+    "e1": "Can I have another napkin? My hands are wet.",
+    "p1": "Posso pedir outro guardanapo? Minhas mãos estão molhadas.",
+    "e2": "The napkins are in a box by the counter.",
+    "p2": "Os guardanapos estão numa caixa perto do balcão.",
+    "tip": "No plural: napkins. Pedido útil: Can I have some napkins, please? Some funciona com plural também."
+   },
+   "fork": {
+    "e1": "This fork is dirty. Can I have a clean one?",
+    "p1": "Este garfo está sujo. Posso pedir um limpo?",
+    "e2": "Do you need a fork or a spoon for the rice?",
+    "p2": "Você precisa de um garfo ou de uma colher para o arroz?",
+    "tip": "Em restaurantes, pedir um clean fork é normal e educado. Depois de a, o 'one' substitui o substantivo."
+   }
+  },
+  "gchart": {
+   "title": "Some: quantidade indefinida",
+   "rule": "Use some com incontáveis (water, rice) e com plurais para pedir ou oferecer uma quantidade sem contar.",
+   "table": [
+    [
+     "some + incontável",
+     "some water",
+     "Can I have some water?",
+     "Posso pedir um pouco de água?"
+    ],
+    [
+     "some + plural",
+     "some napkins",
+     "Can I have some napkins?",
+     "Posso pedir alguns guardanapos?"
+    ],
+    [
+     "a + porção",
+     "a glass of water",
+     "I'd like a glass of water.",
+     "Eu gostaria de um copo de água."
+    ],
+    [
+     "a + contável",
+     "a fork",
+     "Can I have a fork, please?",
+     "Posso pedir um garfo?"
+    ],
+    [
+     "oferta",
+     "Would you like some…?",
+     "Would you like some ice?",
+     "Você gostaria de gelo?"
+    ],
+    [
+     "não",
+     "no + incontável",
+     "No ice, thank you.",
+     "Sem gelo, obrigado."
+    ]
+   ],
+   "notice": [
+    "Can I have **some water**, please?",
+    "Would you like **some juice** with your rice?",
+    "I would like **a glass of water** and **some ice**."
+   ],
+   "mistake": {
+    "wrong": "Can I have a water, please?",
+    "right": "Can I have some water, please?",
+    "why": "Water é incontável e não leva a sozinho. Use some water, ou a glass of water para uma porção."
+   }
+  }
+ }
+}
