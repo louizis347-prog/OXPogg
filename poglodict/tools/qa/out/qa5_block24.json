@@ -1,0 +1,2988 @@
+{
+ "231": {
+  "title": "Perguntas sobre a prova da raiz de dois no quadro",
+  "items": [
+   {
+    "q": "When would you say \"without loss of generality\" in an everyday explanation?",
+    "pt": "Quando você diria \"sem perda de generalidade\" numa explicação do dia a dia?",
+    "focus": [
+     "without loss of generality"
+    ],
+    "a": [
+     {
+      "t": "Rarely.",
+      "pt": "Raramente.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Whenever two cases are mirror images, I'd say \"without loss of generality\" and just pick one.",
+      "pt": "Sempre que dois casos forem imagens espelhadas, eu diria \"sem perda de generalidade\" e escolheria um deles.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Only with fellow mathematicians. Anyone else would assume I was showing off.",
+      "pt": "Só com outros matemáticos. Qualquer outra pessoa acharia que estou me exibindo.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "Say we're splitting a bill: without loss of generality, I'm the one who pays first.",
+      "pt": "Digamos que estamos dividindo a conta: sem perda de generalidade, eu pago primeiro.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "If I wanted to simplify a messy argument, I'd use it, as long as the cases really are symmetric.",
+      "pt": "Se eu quisesse simplificar um argumento confuso, usaria, desde que os casos fossem realmente simétricos.",
+      "tag": "Hipótese"
+     }
+    ]
+   },
+   {
+    "q": "How do you tell when a conclusion truly follows, so that you can say \"it follows that\"?",
+    "pt": "Como você sabe quando uma conclusão realmente decorre das premissas, para poder dizer \"segue-se que\"?",
+    "focus": [
+     "it follows that"
+    ],
+    "a": [
+     {
+      "t": "Check every step.",
+      "pt": "Verificar cada passo.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I retrace the chain of reasoning, and if no step is missing, it follows that the conclusion holds.",
+      "pt": "Refaço a cadeia de raciocínio e, se não falta nenhum passo, segue-se que a conclusão vale.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Honestly, I trust it only when someone skeptical has tried and failed to break it.",
+      "pt": "Sinceramente, só confio quando alguém cético tentou derrubar e não conseguiu.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Be careful, though: people often write \"it follows that\" precisely where the gap is hiding.",
+      "pt": "Mas cuidado: muita gente escreve \"segue-se que\" justamente onde a lacuna está escondida.",
+      "tag": "Enfática"
+     },
+     {
+      "t": "Do you mean in math, or in arguments at the dinner table?",
+      "pt": "Você quer dizer em matemática ou em discussões à mesa de jantar?",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "Why does starting a proof with \"suppose, for contradiction\" feel like cheating to some students?",
+    "pt": "Por que começar uma prova com \"suponha, por contradição\" parece trapaça para alguns alunos?",
+    "focus": [
+     "for contradiction"
+    ],
+    "a": [
+     {
+      "t": "It feels backwards.",
+      "pt": "Parece o contrário.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Assuming something for contradiction means accepting the very thing you want to refute, which seems like sneaking in a falsehood.",
+      "pt": "Assumir algo por contradição é aceitar justamente o que você quer refutar, o que parece introduzir uma falsidade de fininho.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "I felt that way myself at first, until I saw that an assumption made for contradiction must eventually collapse.",
+      "pt": "Eu me senti assim no começo, até perceber que uma suposição feita por contradição acaba desmoronando.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "It isn't cheating at all. Supposing something for contradiction is simply a controlled experiment on logic.",
+      "pt": "Não é trapaça nenhuma. Supor algo por contradição é só um experimento controlado de lógica.",
+      "tag": "Discordando"
+     },
+     {
+      "t": "Perhaps because it proves a statement by showing its opposite is impossible, which is oddly indirect.",
+      "pt": "Talvez porque prove uma afirmação mostrando que o oposto é impossível, o que é estranhamente indireto.",
+      "tag": "Natural"
+     }
+    ]
+   },
+   {
+    "q": "How would you explain to a child why a number divisible by six must have two and three as prime factors?",
+    "pt": "Como você explicaria a uma criança por que um número divisível por seis precisa ter o dois e o três como fatores primos?",
+    "focus": [
+     "prime factor",
+     "divisible"
+    ],
+    "a": [
+     {
+      "t": "With building blocks.",
+      "pt": "Com blocos de montar.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd say six is just two times three, so anything divisible by six carries both prime factors inside it.",
+      "pt": "Eu diria que seis é só dois vezes três, então tudo que é divisível por seis carrega os dois fatores primos dentro.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "If I had a pile of toy blocks, I'd show how every prime factor is a brick you can't break any further.",
+      "pt": "Se eu tivesse uma pilha de blocos, mostraria que cada fator primo é um tijolo que não dá para quebrar mais.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "Frankly, I'd skip the word \"prime\" at first. Kids grasp \"divisible\" faster through sharing sweets.",
+      "pt": "Francamente, eu pularia a palavra \"primo\" no começo. Crianças entendem \"divisível\" mais rápido repartindo doces.",
+      "tag": "Informal"
+     },
+     {
+      "t": "Would a drawing be better than words here? I'd lean toward a drawing of grouped dots.",
+      "pt": "Um desenho não seria melhor que palavras aqui? Eu me inclinaria por um desenho de pontos agrupados.",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "Would you write Q.E.D. at the end of your own proofs, or does it feel pretentious?",
+    "pt": "Você escreveria Q.E.D. no fim das suas provas, ou isso parece pretensioso?",
+    "focus": [
+     "Q.E.D."
+    ],
+    "a": [
+     {
+      "t": "Always, proudly.",
+      "pt": "Sempre, com orgulho.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Yes, Q.E.D. is a small ritual that tells the reader the argument has finally landed.",
+      "pt": "Sim, Q.E.D. é um pequeno ritual que avisa ao leitor que o argumento finalmente chegou ao destino.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "A little pretentious, yes, but I'd happily accept that in exchange for a good flourish.",
+      "pt": "Um pouco pretensioso, sim, mas eu aceitaria numa boa em troca de um belo floreio.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "No, I'd use a small black square instead. Q.E.D. feels dated to me.",
+      "pt": "Não, eu usaria um quadradinho preto. Q.E.D. me parece antiquado.",
+      "tag": "Negativa"
+     },
+     {
+      "t": "It depends on the audience, honestly. In a formal paper I'd skip it, in class I'd write it.",
+      "pt": "Depende do público, sinceramente. Num artigo formal eu omitiria; em sala, eu escreveria.",
+      "tag": "Diplomática"
+     }
+    ]
+   },
+   {
+    "q": "How would you explain proving something by induction to someone who has never seen it?",
+    "pt": "Como você explicaria a prova por indução a alguém que nunca viu isso?",
+    "focus": [
+     "by induction"
+    ],
+    "a": [
+     {
+      "t": "Think of dominoes.",
+      "pt": "Pense em dominós.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd say that proving something by induction means showing the first domino falls and that each one knocks over the next.",
+      "pt": "Eu diria que provar algo por indução é mostrar que o primeiro dominó cai e que cada um derruba o seguinte.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Honestly, the ladder image works better for me: if you can reach the first rung and always climb one more, you reach every rung.",
+      "pt": "Sinceramente, a imagem da escada funciona melhor para mim: se você alcança o primeiro degrau e sempre sobe mais um, alcança todos.",
+      "tag": "Alternativa"
+     },
+     {
+      "t": "Slowly, and with patience. The leap from \"it works for one\" to \"it works for all\" is exactly what people find unsettling.",
+      "pt": "Devagar e com paciência. O salto de \"funciona para um\" para \"funciona para todos\" é justamente o que as pessoas acham perturbador.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "I'd start with a number pattern, say the sum of the first few odd numbers, and prove it by induction together.",
+      "pt": "Eu começaria com um padrão numérico, como a soma dos primeiros ímpares, e o provaria por indução junto com a pessoa.",
+      "tag": "Com detalhe"
+     }
+    ]
+   },
+   {
+    "q": "Has a trivial case ever tripped you up, in math or anywhere else?",
+    "pt": "Algum caso trivial já te derrubou, na matemática ou em outro lugar?",
+    "focus": [
+     "trivial case"
+    ],
+    "a": [
+     {
+      "t": "More than once.",
+      "pt": "Mais de uma vez.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Yes, I once forgot the trivial case of an empty list, and my whole program crashed.",
+      "pt": "Sim, uma vez esqueci o caso trivial de uma lista vazia e meu programa inteiro travou.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "Not really, because I always check the trivial case first. Old habits die hard.",
+      "pt": "Na verdade não, porque eu sempre verifico o caso trivial primeiro. Hábitos antigos custam a morrer.",
+      "tag": "Negativa"
+     },
+     {
+      "t": "Ironically, the \"trivial\" ones are the most dangerous, since nobody bothers to look at them.",
+      "pt": "Ironicamente, os \"triviais\" são os mais perigosos, já que ninguém se dá ao trabalho de olhar.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "I'd say so, yes. The trivial case is exactly where overconfidence tends to bite you.",
+      "pt": "Eu diria que sim. O caso trivial é justamente onde o excesso de confiança costuma te morder.",
+      "tag": "Concordando"
+     }
+    ]
+   },
+   {
+    "q": "When would you choose to prove the contrapositive instead of the original claim?",
+    "pt": "Quando você escolheria provar a contrapositiva em vez da afirmação original?",
+    "focus": [
+     "contrapositive"
+    ],
+    "a": [
+     {
+      "t": "When it's easier.",
+      "pt": "Quando for mais fácil.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Whenever the negated conclusion gives me something concrete to work with, I'd switch to the contrapositive.",
+      "pt": "Sempre que a conclusão negada me der algo concreto para trabalhar, eu passaria para a contrapositiva.",
+      "tag": "Completa"
+     },
+     {
+      "t": "If a direct proof stalls, the contrapositive is my escape hatch, since it's logically the same statement.",
+      "pt": "Se uma prova direta emperra, a contrapositiva é minha rota de fuga, já que é logicamente a mesma afirmação.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "For example, to show that if n squared is even then n is even, I'd prove the contrapositive.",
+      "pt": "Por exemplo, para mostrar que se n ao quadrado é par então n é par, eu provaria a contrapositiva.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Rarely, I'm afraid. I tend to trust the direct route, even when it takes longer.",
+      "pt": "Raramente, infelizmente. Costumo confiar no caminho direto, mesmo quando demora mais.",
+      "tag": "Com ressalva"
+     }
+    ]
+   }
+  ]
+ },
+ "232": {
+  "title": "Perguntas sobre um debate sobre imprensa livre e democracia",
+  "items": [
+   {
+    "q": "Why might a free press be necessary but not sufficient for a healthy democracy?",
+    "pt": "Por que uma imprensa livre poderia ser necessária, mas não suficiente, para uma democracia saudável?",
+    "focus": [
+     "necessary but not sufficient"
+    ],
+    "a": [
+     {
+      "t": "Readers matter too.",
+      "pt": "Os leitores também importam.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A free press is necessary but not sufficient, because citizens also need education and the will to act on what they read.",
+      "pt": "Uma imprensa livre é necessária, mas não suficiente, porque os cidadãos também precisam de educação e de vontade de agir com base no que leem.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "Think of a library: it's necessary but not sufficient if nobody ever opens a book.",
+      "pt": "Pense numa biblioteca: ela é necessária, mas não suficiente, se ninguém nunca abre um livro.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "I'd say the press is only one pillar, and a building needs more than one.",
+      "pt": "Eu diria que a imprensa é só um pilar, e um prédio precisa de mais de um.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Honestly, some people would argue it's not even necessary. I'd politely disagree.",
+      "pt": "Sinceramente, algumas pessoas diriam que nem é necessária. Eu discordaria com educação.",
+      "tag": "Discordando"
+     }
+    ]
+   },
+   {
+    "q": "What would you call a sufficient condition for trusting a news source, and what is merely a necessary condition?",
+    "pt": "O que você chamaria de condição suficiente para confiar numa fonte de notícias, e o que seria apenas uma condição necessária?",
+    "focus": [
+     "sufficient condition",
+     "necessary condition"
+    ],
+    "a": [
+     {
+      "t": "Transparency, mostly.",
+      "pt": "Transparência, principalmente.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A necessary condition is a record of corrections, but a sufficient condition would require much more.",
+      "pt": "Uma condição necessária é um histórico de correções, mas uma condição suficiente exigiria muito mais.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Frankly, I doubt a sufficient condition even exists. Trust is earned slowly and lost quickly.",
+      "pt": "Francamente, duvido que exista uma condição suficiente. A confiança se ganha devagar e se perde rápido.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "If a source names its sources and fixes its mistakes, I'd say that's necessary, though not enough.",
+      "pt": "Se uma fonte cita suas fontes e corrige seus erros, eu diria que isso é necessário, mas não basta.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "Is it fair to ask for a single checklist, though? Reality is messier.",
+      "pt": "É justo pedir uma lista única, porém? A realidade é mais bagunçada.",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "Can you think of something in daily life that holds if and only if something else does?",
+    "pt": "Você consegue pensar em algo do dia a dia que vale se, e somente se, outra coisa valer?",
+    "focus": [
+     "if and only if"
+    ],
+    "a": [
+     {
+      "t": "My alarm clock.",
+      "pt": "Meu despertador.",
+      "tag": "Curta"
+     },
+     {
+      "t": "The lights come on if and only if I flip the switch, assuming the bulb isn't broken.",
+      "pt": "As luzes acendem se, e somente se, eu apertar o interruptor, supondo que a lâmpada não esteja queimada.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "My neighbor's dog barks if and only if somebody walks past, which is annoyingly reliable.",
+      "pt": "O cachorro do meu vizinho late se, e somente se, alguém passa, o que é irritantemente confiável.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "Strictly speaking, very little. Everyday life is full of exceptions to \"if and only if\".",
+      "pt": "A rigor, muito pouco. A vida cotidiana está cheia de exceções ao \"se, e somente se\".",
+      "tag": "Negativa"
+     },
+     {
+      "t": "Well, a year is a leap year, roughly, if and only if the date February 29 exists.",
+      "pt": "Bem, um ano é bissexto, grosso modo, se, e somente se, existe o dia 29 de fevereiro.",
+      "tag": "Com exemplo"
+     }
+    ]
+   },
+   {
+    "q": "Have you ever heard a promise or statement that was technically true but vacuous?",
+    "pt": "Você já ouviu uma promessa ou afirmação que era tecnicamente verdadeira, mas vazia?",
+    "focus": [
+     "vacuous"
+    ],
+    "a": [
+     {
+      "t": "Constantly, in ads.",
+      "pt": "Constantemente, em propagandas.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Yes, \"all our products are the best we have ever made\" is true but entirely vacuous.",
+      "pt": "Sim, \"todos os nossos produtos são os melhores que já fizemos\" é verdade, mas totalmente vazio.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Politicians aside, I'd say corporate apologies are the champions of the vacuous.",
+      "pt": "Deixando os políticos de lado, eu diria que os pedidos de desculpas corporativos são os campeões do vazio.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Once, at a meeting, a manager promised \"results in due course\". That was vacuous, and we all knew it.",
+      "pt": "Certa vez, numa reunião, um gerente prometeu \"resultados no devido tempo\". Era vazio, e todos sabíamos.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "Not that I recall, but I'd be wary of any claim that can never be wrong.",
+      "pt": "Não que eu me lembre, mas desconfiaria de qualquer afirmação que nunca pode estar errada.",
+      "tag": "Diplomática"
+     }
+    ]
+   },
+   {
+    "q": "How would you describe a biconditional to a friend who hates logic?",
+    "pt": "Como você descreveria um bicondicional a um amigo que detesta lógica?",
+    "focus": [
+     "biconditional"
+    ],
+    "a": [
+     {
+      "t": "A two-way street.",
+      "pt": "Uma rua de mão dupla.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd say a biconditional is a promise that works in both directions, like a handshake that must be returned.",
+      "pt": "Eu diria que um bicondicional é uma promessa que funciona nos dois sentidos, como um aperto de mão que precisa ser retribuído.",
+      "tag": "Completa"
+     },
+     {
+      "t": "I'd skip the word entirely. Nobody wants a biconditional with their coffee.",
+      "pt": "Eu pularia a palavra por completo. Ninguém quer um bicondicional junto com o café.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "Good luck, honestly. But try this: \"you get dessert exactly when you finish dinner\".",
+      "pt": "Boa sorte, sinceramente. Mas tente isto: \"você ganha sobremesa exatamente quando termina o jantar\".",
+      "tag": "Informal"
+     },
+     {
+      "t": "Might it help to start with a regular \"if, then\" and then add the reverse?",
+      "pt": "Não ajudaria começar com um \"se, então\" comum e depois acrescentar o inverso?",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "Which two statements that sound different are actually logically equivalent?",
+    "pt": "Quais duas afirmações que parecem diferentes são, na verdade, logicamente equivalentes?",
+    "focus": [
+     "logically equivalent"
+    ],
+    "a": [
+     {
+      "t": "Several, actually.",
+      "pt": "Várias, na verdade.",
+      "tag": "Curta"
+     },
+     {
+      "t": "\"Not everyone passed\" and \"someone failed\" are logically equivalent, though they sound different.",
+      "pt": "\"Nem todos passaram\" e \"alguém reprovou\" são logicamente equivalentes, embora soem diferentes.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Most people don't notice that \"no cats are dogs\" and \"no dogs are cats\" are logically equivalent.",
+      "pt": "A maioria das pessoas não percebe que \"nenhum gato é cachorro\" e \"nenhum cachorro é gato\" são logicamente equivalentes.",
+      "tag": "Natural"
+     },
+     {
+      "t": "An implication and its contrapositive, I'd say, are the classic pair.",
+      "pt": "Uma implicação e sua contrapositiva, eu diria, são o par clássico.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "I can't think of a good one right now, though I'd gladly work one out with you.",
+      "pt": "Não consigo pensar numa boa agora, embora ficasse feliz em elaborar uma com você.",
+      "tag": "Educada"
+     }
+    ]
+   },
+   {
+    "q": "What is an implication that people often draw from headlines but the facts don't support?",
+    "pt": "Que implicação as pessoas costumam tirar de manchetes mesmo sem os fatos a sustentarem?",
+    "focus": [
+     "implication"
+    ],
+    "a": [
+     {
+      "t": "That correlation means cause.",
+      "pt": "Que correlação significa causa.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A headline saying \"coffee drinkers live longer\" carries the implication that coffee is the reason, which is far from proven.",
+      "pt": "Uma manchete dizendo \"quem toma café vive mais\" traz a implicação de que o café é o motivo, o que está longe de provado.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Every time a story says \"linked to\", I suspect the implication is stronger than the evidence.",
+      "pt": "Toda vez que uma matéria diz \"associado a\", suspeito que a implicação é mais forte que a evidência.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "The implication is usually that something is a crisis, because crises sell better than nuance.",
+      "pt": "A implicação geralmente é de que algo é uma crise, porque crises vendem mais que nuances.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "I'd rather not generalize, but readers should always ask what a headline quietly implies.",
+      "pt": "Prefiro não generalizar, mas os leitores deveriam sempre perguntar o que uma manchete insinua.",
+      "tag": "Diplomática"
+     }
+    ]
+   },
+   {
+    "q": "What would a news outlet have to do to satisfy the condition of being called independent?",
+    "pt": "O que um veículo de notícias teria de fazer para satisfazer a condição de ser chamado de independente?",
+    "focus": [
+     "satisfy the condition"
+    ],
+    "a": [
+     {
+      "t": "Disclose its funding.",
+      "pt": "Divulgar seu financiamento.",
+      "tag": "Curta"
+     },
+     {
+      "t": "To satisfy the condition, it would have to publish who pays for it and show it can criticize its own owners.",
+      "pt": "Para satisfazer a condição, teria de publicar quem a financia e mostrar que consegue criticar seus próprios donos.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Frankly, no outlet fully satisfies the condition, but some come closer than others.",
+      "pt": "Francamente, nenhum veículo satisfaz plenamente a condição, mas alguns chegam mais perto que outros.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "If I ran one, I'd let readers audit our decisions. That would satisfy the condition for me.",
+      "pt": "Se eu dirigisse um, deixaria os leitores auditarem nossas decisões. Isso satisfaria a condição para mim.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "It should resist pressure from advertisers, full stop.",
+      "pt": "Deveria resistir à pressão dos anunciantes, ponto final.",
+      "tag": "Enfática"
+     }
+    ]
+   },
+   {
+    "q": "Is one anonymous source, by itself, enough to justify publishing a story?",
+    "pt": "Uma única fonte anônima, por si só, basta para justificar a publicação de uma matéria?",
+    "focus": [
+     "by itself"
+    ],
+    "a": [
+     {
+      "t": "Certainly not.",
+      "pt": "Certamente não.",
+      "tag": "Curta"
+     },
+     {
+      "t": "No, a single source, by itself, can be mistaken or biased, so I'd want confirmation first.",
+      "pt": "Não, uma fonte única, por si só, pode estar errada ou enviesada, então eu exigiria confirmação antes.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "It depends on the stakes. By itself it's too thin for an accusation, but fine for a lead worth following.",
+      "pt": "Depende do que está em jogo. Por si só é fraca demais para uma acusação, mas serve como pista que vale seguir.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "I once saw an editor spike a story for exactly that reason, and I respected the decision.",
+      "pt": "Certa vez vi um editor derrubar uma matéria exatamente por isso, e respeitei a decisão.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "Whether it's enough by itself shouldn't depend on how dramatic the story is, should it?",
+      "pt": "Se basta por si só não deveria depender de quão dramática é a matéria, não é?",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   }
+  ]
+ },
+ "233": {
+  "title": "Perguntas sobre um resultado de 0,06 num ensaio clínico",
+  "items": [
+   {
+    "q": "What does statistical power mean for someone who just wants to know whether a drug works?",
+    "pt": "O que significa poder estatístico para quem só quer saber se um remédio funciona?",
+    "focus": [
+     "statistical power"
+    ],
+    "a": [
+     {
+      "t": "Chance of detection.",
+      "pt": "A chance de detecção.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Statistical power is the probability that a trial will notice a real effect if one exists.",
+      "pt": "Poder estatístico é a probabilidade de um ensaio notar um efeito real, caso ele exista.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Think of it as the sensitivity of a smoke alarm: low statistical power means the fire can burn unnoticed.",
+      "pt": "Pense na sensibilidade de um alarme de fumaça: com baixo poder estatístico, o incêndio pode queimar sem ser notado.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "In plain terms, it tells you whether a quiet result means \"no effect\" or merely \"we couldn't tell\".",
+      "pt": "Em termos simples, diz se um resultado discreto significa \"sem efeito\" ou apenas \"não conseguimos saber\".",
+      "tag": "Natural"
+     },
+     {
+      "t": "Honestly, I wish more headlines mentioned it. It would save everyone a lot of confusion.",
+      "pt": "Sinceramente, queria que mais manchetes o mencionassem. Pouparia muita confusão.",
+      "tag": "Com opinião"
+     }
+    ]
+   },
+   {
+    "q": "Why do so many small trials end up underpowered?",
+    "pt": "Por que tantos ensaios pequenos acabam com poder insuficiente?",
+    "focus": [
+     "underpowered"
+    ],
+    "a": [
+     {
+      "t": "Money and time.",
+      "pt": "Dinheiro e tempo.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Recruiting patients is expensive, so teams settle for fewer participants and the study ends up underpowered.",
+      "pt": "Recrutar pacientes é caro, então as equipes aceitam menos participantes e o estudo acaba com poder insuficiente.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "Optimism, I suspect. Researchers overestimate the effect and then plan for a sample that turns out underpowered.",
+      "pt": "Otimismo, suspeito. Os pesquisadores superestimam o efeito e planejam uma amostra que acaba insuficiente.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Rare diseases are the cruel case: there simply aren't enough patients, however hard you try.",
+      "pt": "Doenças raras são o caso cruel: simplesmente não há pacientes suficientes, por mais que se tente.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Is it always the researchers' fault, though? Funders rarely reward a patient, large study.",
+      "pt": "É sempre culpa dos pesquisadores, porém? Quem financia raramente premia um estudo grande e paciente.",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "Who should decide the significance level for a trial, and why?",
+    "pt": "Quem deveria decidir o nível de significância de um ensaio, e por quê?",
+    "focus": [
+     "significance level"
+    ],
+    "a": [
+     {
+      "t": "Regulators and statisticians.",
+      "pt": "Reguladores e estatísticos.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Ideally the team should set the significance level before the first patient enrolls, so nobody can bend it later.",
+      "pt": "O ideal é a equipe definir o nível de significância antes de o primeiro paciente entrar, para ninguém ajustá-lo depois.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "It depends on the stakes. A safety question deserves a stricter significance level than a pilot study.",
+      "pt": "Depende do que está em jogo. Uma questão de segurança merece um nível de significância mais rígido que um estudo-piloto.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "Frankly, 0.05 has become a habit rather than a decision, and that bothers me.",
+      "pt": "Francamente, o 0,05 virou hábito e não decisão, e isso me incomoda.",
+      "tag": "Informal"
+     },
+     {
+      "t": "A committee that includes patients, I'd propose. They live with the consequences, after all.",
+      "pt": "Um comitê que inclua pacientes, eu proporia. Afinal, são eles que vivem com as consequências.",
+      "tag": "Persuasiva"
+     }
+    ]
+   },
+   {
+    "q": "How would you spot p-hacking in a published paper?",
+    "pt": "Como você identificaria p-hacking num artigo publicado?",
+    "focus": [
+     "p-hacking"
+    ],
+    "a": [
+     {
+      "t": "Suspiciously perfect results.",
+      "pt": "Resultados suspeitosamente perfeitos.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd look for dozens of outcomes tested but only a handful reported, which is a classic sign of p-hacking.",
+      "pt": "Eu procuraria dezenas de desfechos testados, mas só alguns relatados, o que é sinal clássico de p-hacking.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "A cluster of p-values just under 0.05 makes me raise an eyebrow every time.",
+      "pt": "Um monte de valores-p logo abaixo de 0,05 me faz levantar a sobrancelha toda vez.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "Honestly, I'd check whether the analysis was preregistered. If not, p-hacking becomes much harder to rule out.",
+      "pt": "Sinceramente, eu verificaria se a análise foi pré-registrada. Se não, descartar o p-hacking fica bem mais difícil.",
+      "tag": "Natural"
+     },
+     {
+      "t": "Hard to say from the outside, I'm afraid, and that is precisely the problem.",
+      "pt": "Difícil dizer de fora, infelizmente, e esse é justamente o problema.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "Which is worse in a cancer-drug trial, a type I error or a type II error?",
+    "pt": "Qual é pior num ensaio de remédio contra câncer, um erro tipo I ou um erro tipo II?",
+    "focus": [
+     "type I error",
+     "type II error"
+    ],
+    "a": [
+     {
+      "t": "Depends on perspective.",
+      "pt": "Depende da perspectiva.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A type I error approves a useless drug, while a type II error buries a useful one; both cost lives.",
+      "pt": "Um erro tipo I aprova um remédio inútil, enquanto um erro tipo II enterra um útil; ambos custam vidas.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "For a patient with no options left, a type II error feels far crueler than a type I error.",
+      "pt": "Para um paciente sem opções, um erro tipo II parece muito mais cruel que um erro tipo I.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Were I the regulator, I'd fear the type I error more, since false hope can also do harm.",
+      "pt": "Se eu fosse o regulador, temeria mais o erro tipo I, já que falsa esperança também pode causar dano.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "Neither, to be fair. Trading one type of error for the other is the actual dilemma.",
+      "pt": "Nenhum, para ser justo. Trocar um tipo de erro pelo outro é o verdadeiro dilema.",
+      "tag": "Negativa"
+     }
+    ]
+   },
+   {
+    "q": "Is it ever honest to examine a subgroup after the main result disappoints?",
+    "pt": "É alguma vez honesto examinar um subgrupo depois que o resultado principal decepciona?",
+    "focus": [
+     "subgroup"
+    ],
+    "a": [
+     {
+      "t": "Only if declared.",
+      "pt": "Só se for declarado.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Yes, as long as you say clearly that the subgroup analysis was exploratory and needs confirming.",
+      "pt": "Sim, desde que você diga claramente que a análise de subgrupo foi exploratória e precisa de confirmação.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "Slice the data enough and some subgroup will always look wonderful, so I'm deeply skeptical.",
+      "pt": "Fatie os dados o bastante e algum subgrupo sempre parecerá maravilhoso, então sou profundamente cético.",
+      "tag": "Enfática"
+     },
+     {
+      "t": "I once reviewed a paper that rescued a failed trial through a single subgroup, and it didn't hold up.",
+      "pt": "Certa vez revisei um artigo que salvou um ensaio fracassado por um único subgrupo, e não se sustentou.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "It can be honest, but it's rarely convincing. A new trial in that subgroup is the real answer.",
+      "pt": "Pode ser honesto, mas raramente convence. Um novo ensaio nesse subgrupo é a resposta de verdade.",
+      "tag": "Alternativa"
+     }
+    ]
+   },
+   {
+    "q": "How should a journal treat a result that is only borderline significant?",
+    "pt": "Como uma revista deveria tratar um resultado que é só marginalmente significativo?",
+    "focus": [
+     "borderline significant"
+    ],
+    "a": [
+     {
+      "t": "With transparency.",
+      "pt": "Com transparência.",
+      "tag": "Curta"
+     },
+     {
+      "t": "It should publish it, but describe it as borderline significant and avoid dramatic wording.",
+      "pt": "Deveria publicá-lo, mas descrevê-lo como marginalmente significativo e evitar linguagem dramática.",
+      "tag": "Educada"
+     },
+     {
+      "t": "Honestly, \"borderline significant\" is just a polite way of saying \"unclear\", and journals should say so.",
+      "pt": "Sinceramente, \"marginalmente significativo\" é só um jeito educado de dizer \"incerto\", e as revistas deveriam dizer isso.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Provided the methods are sound, a borderline significant finding deserves a fair hearing, not a rejection.",
+      "pt": "Desde que os métodos sejam sólidos, um achado marginalmente significativo merece uma audiência justa, não uma rejeição.",
+      "tag": "Diplomática"
+     },
+     {
+      "t": "Does it matter more how the result is framed, or whether it's published at all?",
+      "pt": "Importa mais como o resultado é apresentado, ou se ele é publicado?",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "What makes an effect clinically meaningful to a patient rather than to a statistician?",
+    "pt": "O que torna um efeito clinicamente relevante para um paciente, e não só para um estatístico?",
+    "focus": [
+     "clinically meaningful"
+    ],
+    "a": [
+     {
+      "t": "Feeling actually better.",
+      "pt": "Sentir-se realmente melhor.",
+      "tag": "Curta"
+     },
+     {
+      "t": "An effect is clinically meaningful when it changes how long you live or how well you feel day to day.",
+      "pt": "Um efeito é clinicamente relevante quando muda quanto tempo você vive ou como se sente no dia a dia.",
+      "tag": "Completa"
+     },
+     {
+      "t": "A statistician might celebrate a tiny shift in blood pressure, whereas a patient wants something clinically meaningful.",
+      "pt": "Um estatístico pode comemorar uma mudança minúscula na pressão arterial, ao passo que o paciente quer algo clinicamente relevante.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "Take a headache pill that works two minutes faster: significant on paper, hardly meaningful in real life.",
+      "pt": "Imagine um comprimido para dor de cabeça que age dois minutos mais rápido: significativo no papel, pouco relevante na vida real.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "In my view, patients should help define what counts as clinically meaningful before the trial begins.",
+      "pt": "Na minha opinião, os pacientes deveriam ajudar a definir o que é clinicamente relevante antes de o ensaio começar.",
+      "tag": "Persuasiva"
+     }
+    ]
+   },
+   {
+    "q": "What would you do if your own study failed to reach significance by a hair?",
+    "pt": "O que você faria se o seu próprio estudo deixasse de alcançar significância por um fio?",
+    "focus": [
+     "reach significance"
+    ],
+    "a": [
+     {
+      "t": "Report it honestly.",
+      "pt": "Relataria com honestidade.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd publish the result as it stands: the study didn't reach significance, and the confidence interval says the rest.",
+      "pt": "Eu publicaria o resultado como está: o estudo não alcançou significância, e o intervalo de confiança diz o resto.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Painful as it is, I'd resist the urge to massage the data until it managed to reach significance.",
+      "pt": "Por mais doloroso que seja, eu resistiria à tentação de massagear os dados até que alcançassem significância.",
+      "tag": "Enfática"
+     },
+     {
+      "t": "I'd probably sulk for a day, then plan a larger follow-up that could actually reach significance.",
+      "pt": "Provavelmente ficaria emburrado por um dia e depois planejaria um estudo de seguimento maior, que pudesse de fato alcançar significância.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "Were the effect size encouraging, I'd argue for replication rather than abandoning the idea.",
+      "pt": "Se o tamanho do efeito fosse animador, eu defenderia a replicação em vez de abandonar a ideia.",
+      "tag": "Hipótese"
+     }
+    ]
+   }
+  ]
+ },
+ "234": {
+  "title": "Perguntas sobre um comentário bloqueante numa revisão de código",
+  "items": [
+   {
+    "q": "When is it right to leave a blocking comment on a teammate's pull request?",
+    "pt": "Quando é certo deixar um comentário bloqueante no pull request de um colega?",
+    "focus": [
+     "blocking comment"
+    ],
+    "a": [
+     {
+      "t": "When it's risky.",
+      "pt": "Quando há risco.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A blocking comment belongs on anything that could break production or open a security hole.",
+      "pt": "Um comentário bloqueante cabe em qualquer coisa que possa quebrar a produção ou abrir uma brecha de segurança.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Sparingly, I'd say. If every remark is a blocking comment, nobody can tell which ones matter.",
+      "pt": "Com parcimônia, eu diria. Se todo comentário for bloqueante, ninguém sabe quais importam.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "I'd block only when I'm willing to explain myself in person, over coffee if necessary.",
+      "pt": "Só bloquearia se estivesse disposto a me explicar pessoalmente, tomando um café se preciso.",
+      "tag": "Natural"
+     },
+     {
+      "t": "Were the change purely stylistic, I'd never use a blocking comment; I'd suggest and move on.",
+      "pt": "Se a mudança fosse puramente estilística, nunca usaria um comentário bloqueante; sugeriria e seguiria em frente.",
+      "tag": "Hipótese"
+     }
+    ]
+   },
+   {
+    "q": "How do you make a nit feel helpful instead of petty?",
+    "pt": "Como você faz um comentário miúdo parecer útil em vez de mesquinho?",
+    "focus": [
+     "nit"
+    ],
+    "a": [
+     {
+      "t": "Label it clearly.",
+      "pt": "Rotulando com clareza.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I prefix it with \"nit:\" so the author knows it's optional and can ignore it without guilt.",
+      "pt": "Eu coloco \"nit:\" na frente para o autor saber que é opcional e poder ignorar sem culpa.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "Keep each nit short, kind and rare. Ten nits in a row feel like a lecture.",
+      "pt": "Cada nit deve ser curto, gentil e raro. Dez nits seguidos parecem um sermão.",
+      "tag": "Enfática"
+     },
+     {
+      "t": "Honestly, I leave a nit only if I'd fix the same thing in my own code.",
+      "pt": "Sinceramente, só deixo um nit se eu corrigiria a mesma coisa no meu próprio código.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Is there a team rule on this, or does everyone improvise?",
+      "pt": "Existe uma regra da equipe para isso, ou cada um improvisa?",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "Have you ever typed LGTM without really reading the code, or pushed a \"ship it\" too early?",
+    "pt": "Você já digitou LGTM sem ler direito o código, ou mandou um \"ship it\" cedo demais?",
+    "focus": [
+     "LGTM",
+     "ship it"
+    ],
+    "a": [
+     {
+      "t": "Guilty, once.",
+      "pt": "Culpado, uma vez.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Yes, on a Friday evening. I wrote LGTM, and Monday brought a very long incident report.",
+      "pt": "Sim, numa sexta à noite. Escrevi LGTM, e a segunda-feira trouxe um relatório de incidente bem longo.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "I try never to. An unread LGTM is a signature on a contract you haven't seen.",
+      "pt": "Procuro nunca fazer isso. Um LGTM sem leitura é uma assinatura num contrato que você não viu.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Let's just say my teammates have said \"ship it\" while the tests were still running. Bold, but not wise.",
+      "pt": "Digamos que colegas meus já disseram \"ship it\" com os testes ainda rodando. Ousado, mas pouco sábio.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "Not that I recall, but if the deadline were tight enough, I can't promise I wouldn't.",
+      "pt": "Não que eu me lembre, mas se o prazo apertasse o bastante, não prometo que não faria.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "What would make you refactor a function that already works?",
+    "pt": "O que faria você refatorar uma função que já funciona?",
+    "focus": [
+     "refactor"
+    ],
+    "a": [
+     {
+      "t": "Painful readability.",
+      "pt": "Legibilidade dolorosa.",
+      "tag": "Curta"
+     },
+     {
+      "t": "If I had to touch it again soon, I'd refactor it first, since clean code is cheaper to change.",
+      "pt": "Se eu tivesse de mexer nela de novo em breve, refatoraria antes, já que código limpo é mais barato de mudar.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "Only when the tests are solid. Without them, I'd rather not refactor anything that still runs.",
+      "pt": "Só quando os testes forem sólidos. Sem eles, prefiro não refatorar nada que ainda roda.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "Frankly, a function nobody can understand is already broken, even if it passes every check.",
+      "pt": "Francamente, uma função que ninguém entende já está quebrada, mesmo que passe em todos os testes.",
+      "tag": "Enfática"
+     },
+     {
+      "t": "Say I spotted three copies of the same logic: I'd refactor them into one, no question.",
+      "pt": "Digamos que eu visse três cópias da mesma lógica: eu as refatoraria em uma só, sem dúvida.",
+      "tag": "Hipótese"
+     }
+    ]
+   },
+   {
+    "q": "What's the nastiest edge case you've ever run into?",
+    "pt": "Qual foi o caso extremo mais traiçoeiro que você já enfrentou?",
+    "focus": [
+     "edge case"
+    ],
+    "a": [
+     {
+      "t": "Leap-year bugs.",
+      "pt": "Bugs de ano bissexto.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A user whose surname contained an apostrophe crashed our form. That edge case taught me a lot.",
+      "pt": "Um usuário com apóstrofo no sobrenome derrubou nosso formulário. Esse caso extremo me ensinou muito.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "Time zones, always. Every edge case seems to hide inside a daylight-saving change.",
+      "pt": "Fusos horários, sempre. Todo caso extremo parece se esconder numa mudança de horário de verão.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Nothing dramatic so far, though I know an edge case is just waiting for me somewhere.",
+      "pt": "Nada dramático até agora, embora eu saiba que um caso extremo está me esperando em algum lugar.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "Does an empty input count as an edge case, or is that simply bad planning?",
+      "pt": "Uma entrada vazia conta como caso extremo, ou é só mau planejamento?",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "How do you convince a manager that tech debt is worth paying down?",
+    "pt": "Como você convence um gerente de que vale a pena quitar a dívida técnica?",
+    "focus": [
+     "tech debt"
+    ],
+    "a": [
+     {
+      "t": "Show the cost.",
+      "pt": "Mostre o custo.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I translate tech debt into money: slower releases, more bugs and engineers who quit out of frustration.",
+      "pt": "Traduzo a dívida técnica em dinheiro: lançamentos mais lentos, mais bugs e engenheiros que pedem demissão por frustração.",
+      "tag": "Lista"
+     },
+     {
+      "t": "I'd compare it to a credit card. Tech debt accrues interest, and eventually the bill arrives.",
+      "pt": "Eu compararia a um cartão de crédito. A dívida técnica gera juros, e uma hora a fatura chega.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "Bring data, not complaints. A chart of incidents tied to old code persuades faster than a rant.",
+      "pt": "Leve dados, não reclamações. Um gráfico de incidentes ligados a código antigo convence mais rápido que um desabafo.",
+      "tag": "Persuasiva"
+     },
+     {
+      "t": "Sometimes you can't, and that's fair. Not all tech debt deserves to be repaid right away.",
+      "pt": "Às vezes não dá, e é justo. Nem toda dívida técnica merece ser paga de imediato.",
+      "tag": "Diplomática"
+     }
+    ]
+   },
+   {
+    "q": "How do you handle a merge conflict with a teammate who disagrees about the fix?",
+    "pt": "Como você lida com um conflito de merge quando o colega discorda da correção?",
+    "focus": [
+     "merge conflict"
+    ],
+    "a": [
+     {
+      "t": "Talk to them.",
+      "pt": "Converse com a pessoa.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd sit down with them, read both versions side by side and resolve the merge conflict together.",
+      "pt": "Eu me sentaria com a pessoa, leria as duas versões lado a lado e resolveríamos o conflito de merge juntos.",
+      "tag": "Completa"
+     },
+     {
+      "t": "A merge conflict is rarely about code alone; it's usually two assumptions colliding, so I'd ask what theirs was.",
+      "pt": "Um conflito de merge raramente é só sobre código; geralmente são duas suposições colidindo, então eu perguntaria qual era a dela.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "If we still couldn't agree, I'd let the tests decide, since a green build settles most arguments.",
+      "pt": "Se ainda não concordássemos, deixaria os testes decidirem, já que um build verde resolve a maioria das discussões.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "Honestly, I'd rather avoid a merge conflict altogether by pulling small, frequent updates.",
+      "pt": "Sinceramente, eu preferiria evitar o conflito de merge por completo, puxando atualizações pequenas e frequentes.",
+      "tag": "Alternativa"
+     }
+    ]
+   },
+   {
+    "q": "Should a unit test be required for every bug fix? Why?",
+    "pt": "Um teste unitário deveria ser obrigatório em toda correção de bug? Por quê?",
+    "focus": [
+     "unit test"
+    ],
+    "a": [
+     {
+      "t": "Almost always.",
+      "pt": "Quase sempre.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Yes, because a unit test makes sure that exact bug never comes back unnoticed.",
+      "pt": "Sim, porque um teste unitário garante que esse bug exato nunca volte sem ser notado.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "Not every time. A trivial typo fix hardly justifies a new unit test.",
+      "pt": "Nem toda vez. Corrigir um erro de digitação trivial dificilmente justifica um novo teste unitário.",
+      "tag": "Discordando"
+     },
+     {
+      "t": "I'd say yes, as long as the unit test is cheap to write. Otherwise, a clear note might do.",
+      "pt": "Eu diria que sim, desde que o teste unitário seja barato de escrever. Senão, uma nota clara pode bastar.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "I made it a rule on my last team, and our regressions dropped dramatically within a few months.",
+      "pt": "Fiz disso uma regra na minha última equipe, e nossas regressões caíram drasticamente em poucos meses.",
+      "tag": "Contando experiência"
+     }
+    ]
+   },
+   {
+    "q": "Why do teams hold on to dead code long after nobody uses it?",
+    "pt": "Por que as equipes mantêm código morto muito depois de ninguém usá-lo?",
+    "focus": [
+     "dead code"
+    ],
+    "a": [
+     {
+      "t": "Fear of deleting.",
+      "pt": "Medo de apagar.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Nobody is sure it's really dead code, and nobody wants to be the person who broke something.",
+      "pt": "Ninguém tem certeza de que é mesmo código morto, e ninguém quer ser quem quebrou alguma coisa.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "Sentimentality, partly. Someone worked hard on it, and deleting it feels like erasing their effort.",
+      "pt": "Sentimentalismo, em parte. Alguém se esforçou naquilo, e apagar parece apagar esse esforço.",
+      "tag": "Natural"
+     },
+     {
+      "t": "Delete it, I say. Version control remembers everything, so dead code is just clutter.",
+      "pt": "Apague, eu digo. O controle de versão lembra de tudo, então código morto é só bagunça.",
+      "tag": "Enfática"
+     },
+     {
+      "t": "Like old clothes in the closet: \"I might need it someday\". Spoiler, you won't.",
+      "pt": "Como roupas velhas no armário: \"vai que eu precise um dia\". Spoiler: não vai.",
+      "tag": "Com humor"
+     }
+    ]
+   }
+  ]
+ },
+ "235": {
+  "title": "Perguntas sobre folhas de café doentes num classificador",
+  "items": [
+   {
+    "q": "How would you explain a training set to someone who has never touched machine learning?",
+    "pt": "Como você explicaria um conjunto de treinamento a alguém que nunca mexeu com aprendizado de máquina?",
+    "focus": [
+     "training set"
+    ],
+    "a": [
+     {
+      "t": "Practice problems.",
+      "pt": "Exercícios de prática.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A training set is the pile of labeled examples a model studies before it ever faces something new.",
+      "pt": "Um conjunto de treinamento é a pilha de exemplos rotulados que o modelo estuda antes de enfrentar algo novo.",
+      "tag": "Completa"
+     },
+     {
+      "t": "It's like the textbook exercises before an exam: you learn from them, but they aren't the exam.",
+      "pt": "É como os exercícios do livro antes de uma prova: você aprende com eles, mas eles não são a prova.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "I'd show leaf photos, each tagged \"healthy\" or \"sick\". That's a training set in a nutshell.",
+      "pt": "Eu mostraria fotos de folhas, cada uma marcada como \"saudável\" ou \"doente\". Isso é um conjunto de treinamento em poucas palavras.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Honestly, I'd begin with the word \"examples\" and introduce the jargon only afterward.",
+      "pt": "Sinceramente, eu começaria com a palavra \"exemplos\" e só depois apresentaria o jargão.",
+      "tag": "Natural"
+     }
+    ]
+   },
+   {
+    "q": "What is the clearest warning sign of overfitting in a model?",
+    "pt": "Qual é o sinal de alerta mais claro de overfitting num modelo?",
+    "focus": [
+     "overfitting"
+    ],
+    "a": [
+     {
+      "t": "Great training scores.",
+      "pt": "Notas ótimas no treino.",
+      "tag": "Curta"
+     },
+     {
+      "t": "When accuracy is excellent on the data it has seen and poor on anything new, that's overfitting.",
+      "pt": "Quando a precisão é excelente nos dados que ele viu e ruim em qualquer coisa nova, isso é overfitting.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "A model that memorizes every leaf instead of learning what sickness looks like, essentially. That's overfitting.",
+      "pt": "Basicamente, um modelo que decora cada folha em vez de aprender como é a doença. Isso é overfitting.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "If it seems too good to be true, I get suspicious. Overfitting often hides behind flattering numbers.",
+      "pt": "Se parece bom demais para ser verdade, fico desconfiado. O overfitting costuma se esconder atrás de números lisonjeiros.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "There's no single sign, I'm afraid, but a widening gap between training and test results comes close.",
+      "pt": "Não há um sinal único, infelizmente, mas uma distância crescente entre treino e teste chega perto.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "Which hyperparameter would you adjust first if your model kept missing the sick leaves?",
+    "pt": "Qual hiperparâmetro você ajustaria primeiro se o modelo continuasse deixando passar as folhas doentes?",
+    "focus": [
+     "hyperparameter"
+    ],
+    "a": [
+     {
+      "t": "The learning rate.",
+      "pt": "A taxa de aprendizado.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd begin with the learning rate, since that hyperparameter often decides whether training works at all.",
+      "pt": "Eu começaria pela taxa de aprendizado, já que esse hiperparâmetro costuma decidir se o treinamento funciona ou não.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "Before touching any hyperparameter, I'd check the data. Most problems start there, not in the settings.",
+      "pt": "Antes de mexer em qualquer hiperparâmetro, eu verificaria os dados. A maioria dos problemas começa lá, não nas configurações.",
+      "tag": "Alternativa"
+     },
+     {
+      "t": "Were I short on time, I'd run a quick search over a few hyperparameter values and let the results talk.",
+      "pt": "Se eu estivesse com pouco tempo, faria uma busca rápida em alguns valores de hiperparâmetros e deixaria os resultados falarem.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "Tuning by hand feels like cooking without a recipe. Sometimes it works, though.",
+      "pt": "Ajustar à mão é como cozinhar sem receita. Às vezes dá certo, porém.",
+      "tag": "Com humor"
+     }
+    ]
+   },
+   {
+    "q": "Why is an ablation study worth the extra effort?",
+    "pt": "Por que um estudo de ablação vale o esforço extra?",
+    "focus": [
+     "ablation"
+    ],
+    "a": [
+     {
+      "t": "It reveals what matters.",
+      "pt": "Revela o que importa.",
+      "tag": "Curta"
+     },
+     {
+      "t": "By removing one component at a time, an ablation shows which parts of the system truly earn their place.",
+      "pt": "Ao remover um componente de cada vez, uma ablação mostra quais partes do sistema realmente merecem seu lugar.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Without an ablation, you may credit the wrong feature for the improvement, and that's embarrassing in a paper.",
+      "pt": "Sem uma ablação, você pode atribuir a melhora ao recurso errado, e isso é constrangedor num artigo.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "In my view, any claim of \"our trick works\" should come with an ablation. Otherwise it's just a story.",
+      "pt": "Na minha opinião, toda afirmação do tipo \"nosso truque funciona\" deveria vir com uma ablação. Senão, é só uma história.",
+      "tag": "Persuasiva"
+     },
+     {
+      "t": "It's worth it when compute is cheap. When each run costs a fortune, I'd be more selective.",
+      "pt": "Vale a pena quando o processamento é barato. Quando cada execução custa uma fortuna, eu seria mais seletivo.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "How would you describe the bias-variance tradeoff to a curious gardener?",
+    "pt": "Como você descreveria o equilíbrio entre viés e variância a um jardineiro curioso?",
+    "focus": [
+     "bias-variance"
+    ],
+    "a": [
+     {
+      "t": "Simple versus fussy.",
+      "pt": "Simples contra exigente.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A rigid model misses the real pattern, while a flexible one chases every wiggle. That's the bias-variance balance.",
+      "pt": "Um modelo rígido perde o padrão real, enquanto um flexível persegue cada oscilação. Esse é o equilíbrio entre viés e variância.",
+      "tag": "Completa"
+     },
+     {
+      "t": "It's like pruning a bush: cut too much and you lose shape, cut too little and it grows wild. Bias-variance, basically.",
+      "pt": "É como podar um arbusto: corte demais e perde a forma, corte de menos e cresce descontrolado. Basicamente, viés e variância.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "I'd start with a hedge trimmed by eye, then explain why no single cut suits every plant.",
+      "pt": "Eu começaria com uma cerca-viva aparada a olho e depois explicaria por que nenhum corte serve para todas as plantas.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "Would a gardener really care about bias-variance? Maybe the soil metaphor is enough.",
+      "pt": "Um jardineiro se importaria mesmo com viés e variância? Talvez a metáfora do solo seja suficiente.",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "Who should be trusted to verify the ground truth when experts disagree about a diseased leaf?",
+    "pt": "Em quem confiar para verificar a verdade de referência quando os especialistas discordam sobre uma folha doente?",
+    "focus": [
+     "ground truth"
+    ],
+    "a": [
+     {
+      "t": "A lab test.",
+      "pt": "Um exame de laboratório.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Ideally, a lab analysis, because ground truth shouldn't depend on whose opinion is the loudest.",
+      "pt": "O ideal é uma análise de laboratório, porque a verdade de referência não deveria depender da opinião mais alta.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "A panel of several agronomists voting independently, I'd say. Ground truth is rarely as clean as people pretend.",
+      "pt": "Um painel de vários agrônomos votando de forma independente, eu diria. A verdade de referência raramente é tão limpa quanto fingem.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Nobody, strictly speaking. Labeling errors lurk everywhere, so I'd keep some humility about the ground truth.",
+      "pt": "Ninguém, a rigor. Erros de rotulagem se escondem por toda parte, então eu manteria humildade sobre a verdade de referência.",
+      "tag": "Negativa"
+     },
+     {
+      "t": "The farmer who sees the plant every day might know more than any dataset, honestly.",
+      "pt": "O agricultor que vê a planta todo dia talvez saiba mais que qualquer conjunto de dados, sinceramente.",
+      "tag": "Alternativa"
+     }
+    ]
+   },
+   {
+    "q": "What is the purpose of a validation set, and what happens if you peek at the held-out data too often?",
+    "pt": "Qual é a finalidade de um conjunto de validação, e o que acontece se você espiar demais os dados reservados?",
+    "focus": [
+     "validation set",
+     "held-out"
+    ],
+    "a": [
+     {
+      "t": "Honest feedback.",
+      "pt": "Um retorno honesto.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A validation set lets you tune choices without touching the final test, so the held-out data stays fair.",
+      "pt": "Um conjunto de validação permite ajustar escolhas sem tocar no teste final, de modo que os dados reservados continuem justos.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Peek too often and the held-out data stops being a surprise; you've quietly trained on it.",
+      "pt": "Espie demais e os dados reservados deixam de ser uma surpresa; você os usou para treinar sem perceber.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "It's like rehearsing with the real exam questions, so the final score means nothing. Hence the validation set.",
+      "pt": "É como ensaiar com as perguntas reais da prova, e aí a nota final não significa nada. Daí o conjunto de validação.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "Do you mean in research, or in a company where deadlines tempt people to cut corners?",
+      "pt": "Você quer dizer em pesquisa, ou numa empresa em que os prazos tentam as pessoas a pegar atalhos?",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "How should a team respond when class imbalance makes the classifier ignore the rarest disease?",
+    "pt": "Como uma equipe deveria reagir quando o desequilíbrio de classes faz o classificador ignorar a doença mais rara?",
+    "focus": [
+     "class imbalance"
+    ],
+    "a": [
+     {
+      "t": "Collect more samples.",
+      "pt": "Coletar mais amostras.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd gather more examples of the rare disease, because class imbalance can't be solved by clever math alone.",
+      "pt": "Eu reuniria mais exemplos da doença rara, porque o desequilíbrio de classes não se resolve só com matemática esperta.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "Reweighting the rare class is a decent start, though I'd watch it doesn't create false alarms.",
+      "pt": "Dar mais peso à classe rara é um bom começo, embora eu vigiasse para não gerar alarmes falsos.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "Accuracy alone is misleading here: a model that always says \"healthy\" looks great under class imbalance.",
+      "pt": "A precisão sozinha engana aqui: um modelo que sempre diz \"saudável\" parece ótimo sob desequilíbrio de classes.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Should we even call it a bug? Sometimes the rare disease is simply rare, and that's reality.",
+      "pt": "Será que devemos chamar isso de bug? Às vezes a doença rara é simplesmente rara, e essa é a realidade.",
+      "tag": "Discordando"
+     }
+    ]
+   },
+   {
+    "q": "What would it mean if a decision boundary looked absurdly twisted on your plot?",
+    "pt": "O que significaria se uma fronteira de decisão parecesse absurdamente retorcida no seu gráfico?",
+    "focus": [
+     "decision boundary"
+    ],
+    "a": [
+     {
+      "t": "Probably overfitting.",
+      "pt": "Provavelmente overfitting.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A twisted decision boundary usually means the model is bending around noise instead of learning a pattern.",
+      "pt": "Uma fronteira de decisão retorcida geralmente significa que o modelo está se curvando em torno do ruído em vez de aprender um padrão.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Funny, isn't it? The decision boundary looks like a squiggle a toddler drew, and yet it scores perfectly.",
+      "pt": "Engraçado, não? A fronteira de decisão parece um rabisco de criança pequena, e mesmo assim tira nota máxima.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "If it happened to me, I'd simplify the model and see whether the decision boundary relaxes.",
+      "pt": "Se acontecesse comigo, eu simplificaria o modelo e veria se a fronteira de decisão relaxa.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "It might also mean the classes are genuinely tangled, in which case the boundary is honest.",
+      "pt": "Também pode significar que as classes estão de fato emaranhadas, e nesse caso a fronteira é honesta.",
+      "tag": "Diplomática"
+     }
+    ]
+   }
+  ]
+ },
+ "236": {
+  "title": "Perguntas sobre um relatório após a queda do app do banco",
+  "items": [
+   {
+    "q": "What is the most surprising failure mode you've seen in an everyday app or device?",
+    "pt": "Qual foi o modo de falha mais surpreendente que você já viu num aplicativo ou aparelho do dia a dia?",
+    "focus": [
+     "failure mode"
+    ],
+    "a": [
+     {
+      "t": "A frozen login.",
+      "pt": "Um login travado.",
+      "tag": "Curta"
+     },
+     {
+      "t": "My bank's app once showed a zero balance after midnight. That failure mode still baffles me.",
+      "pt": "O app do meu banco certa vez mostrou saldo zero depois da meia-noite. Esse modo de falha ainda me intriga.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "Anything that fails silently, I'd say. A quiet failure mode is worse than a loud crash.",
+      "pt": "Qualquer coisa que falhe em silêncio, eu diria. Um modo de falha silencioso é pior que uma queda barulhenta.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Smart thermostats that freeze the house during a firmware update. Peak comedy, really.",
+      "pt": "Termostatos inteligentes que congelam a casa durante uma atualização de firmware. Comédia no auge, sinceramente.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "Hard to pick just one, but any failure mode involving daylight saving time deserves a prize.",
+      "pt": "Difícil escolher só um, mas qualquer modo de falha envolvendo horário de verão merece um prêmio.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "Why does a blameless culture lead to better reports after an outage?",
+    "pt": "Por que uma cultura sem culpados leva a relatórios melhores depois de uma queda?",
+    "focus": [
+     "blameless"
+    ],
+    "a": [
+     {
+      "t": "People speak freely.",
+      "pt": "As pessoas falam livremente.",
+      "tag": "Curta"
+     },
+     {
+      "t": "In a blameless setting, engineers share what really happened instead of protecting themselves.",
+      "pt": "Num ambiente sem culpados, os engenheiros contam o que realmente aconteceu em vez de se protegerem.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "Blameless doesn't mean careless. It means asking how the system allowed the mistake, not who made it.",
+      "pt": "Sem culpados não significa descuidado. Significa perguntar como o sistema permitiu o erro, e não quem o cometeu.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "I worked somewhere that wasn't blameless, and nobody admitted anything. We repeated the same outage twice.",
+      "pt": "Trabalhei num lugar que não era assim, e ninguém admitia nada. Repetimos a mesma queda duas vezes.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "Honestly, I'd defend it on practical grounds alone: a blameless review simply uncovers more facts.",
+      "pt": "Sinceramente, eu defenderia isso só por razões práticas: uma revisão sem culpados simplesmente revela mais fatos.",
+      "tag": "Persuasiva"
+     }
+    ]
+   },
+   {
+    "q": "How would you explain a latency spike to a customer who just sees a spinning wheel?",
+    "pt": "Como você explicaria um pico de latência a um cliente que só vê uma rodinha girando?",
+    "focus": [
+     "latency spike"
+    ],
+    "a": [
+     {
+      "t": "Everything suddenly slowed.",
+      "pt": "Tudo ficou lento de repente.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd say a latency spike is when the system takes far longer than usual to answer, like a long queue at the bank.",
+      "pt": "Eu diria que um pico de latência é quando o sistema demora muito mais que o normal para responder, como uma fila longa no banco.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "I'd keep it short and honest: \"We hit a latency spike, we're fixing it, and your money is safe.\"",
+      "pt": "Eu seria breve e honesto: \"Tivemos um pico de latência, estamos corrigindo, e seu dinheiro está seguro.\"",
+      "tag": "Educada"
+     },
+     {
+      "t": "Customers don't care about the term, in my experience. They care about when the wheel stops spinning.",
+      "pt": "Na minha experiência, os clientes não ligam para o termo. Ligam para quando a rodinha para de girar.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Would an analogy even help in the middle of a crisis? An apology might do more.",
+      "pt": "Uma analogia ajudaria no meio de uma crise? Um pedido de desculpas talvez resolva mais.",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "What belongs in a post-incident review, and how should the timeline of events be written?",
+    "pt": "O que deve constar numa revisão pós-incidente, e como a linha do tempo dos eventos deve ser escrita?",
+    "focus": [
+     "post-incident review",
+     "timeline of events"
+    ],
+    "a": [
+     {
+      "t": "Facts, then lessons.",
+      "pt": "Fatos, depois lições.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A good post-incident review has a clear timeline of events, the impact, the causes and concrete follow-up actions.",
+      "pt": "Uma boa revisão pós-incidente tem uma linha do tempo dos eventos clara, o impacto, as causas e ações de acompanhamento concretas.",
+      "tag": "Lista"
+     },
+     {
+      "t": "Write the timeline of events in plain language with exact timestamps, and resist the urge to interpret yet.",
+      "pt": "Escreva a linha do tempo dos eventos em linguagem simples, com horários exatos, e resista à vontade de interpretar por enquanto.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "Personally, I'd put the human decisions in the post-incident review, since that's where the learning is.",
+      "pt": "Pessoalmente, eu incluiria as decisões humanas na revisão pós-incidente, já que é ali que está o aprendizado.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Keep it readable by non-engineers, too. Otherwise, a post-incident review just becomes a private diary.",
+      "pt": "Mantenha legível também para quem não é engenheiro. Senão, a revisão pós-incidente vira um diário privado.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "What typically sets off a retry storm, and how would you prevent one?",
+    "pt": "O que costuma desencadear uma tempestade de retentativas, e como você evitaria uma?",
+    "focus": [
+     "retry storm"
+    ],
+    "a": [
+     {
+      "t": "Everyone retrying together.",
+      "pt": "Todo mundo tentando de novo ao mesmo tempo.",
+      "tag": "Curta"
+     },
+     {
+      "t": "When a service slows down, clients retry at once, and the extra traffic creates a retry storm.",
+      "pt": "Quando um serviço fica lento, os clientes tentam de novo ao mesmo tempo, e o tráfego extra gera uma tempestade de retentativas.",
+      "tag": "Completa"
+     },
+     {
+      "t": "I'd add exponential backoff with some randomness, so the retry storm never gets started.",
+      "pt": "Eu adicionaria recuo exponencial com um pouco de aleatoriedade, para a tempestade de retentativas nem começar.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "It's like everybody pressing the elevator button repeatedly, as if that would make it come faster.",
+      "pt": "É como todo mundo apertando o botão do elevador várias vezes, como se isso fizesse ele chegar mais rápido.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "Limits on the server side also help. A retry storm needs willing participants, after all.",
+      "pt": "Limites no lado do servidor também ajudam. Afinal, uma tempestade de retentativas precisa de participantes dispostos.",
+      "tag": "Alternativa"
+     }
+    ]
+   },
+   {
+    "q": "How can a team fight alert fatigue without missing a real emergency?",
+    "pt": "Como uma equipe pode combater a fadiga de alertas sem perder uma emergência real?",
+    "focus": [
+     "alert fatigue"
+    ],
+    "a": [
+     {
+      "t": "Fewer, better alerts.",
+      "pt": "Menos alertas, mas melhores.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Page people only when action is needed, and the rest becomes a dashboard, which curbs alert fatigue.",
+      "pt": "Acione as pessoas só quando for preciso agir, e o resto vira painel, o que reduz a fadiga de alertas.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Review every alert monthly and delete the ones nobody acted on. That alone cures much of the alert fatigue.",
+      "pt": "Revise cada alerta todo mês e apague os que ninguém atendeu. Só isso cura boa parte da fadiga de alertas.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "I've had my phone buzz forty times in a night, so I take alert fatigue very personally.",
+      "pt": "Meu celular já vibrou quarenta vezes numa noite, então levo a fadiga de alertas muito a sério.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "Realistically, you can't eliminate the risk entirely. Some emergencies will always hide among the noise.",
+      "pt": "Realisticamente, não dá para eliminar o risco por completo. Algumas emergências sempre vão se esconder no meio do ruído.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "Why is a stale configuration so easy to overlook during an incident?",
+    "pt": "Por que uma configuração desatualizada é tão fácil de ignorar durante um incidente?",
+    "focus": [
+     "stale configuration"
+    ],
+    "a": [
+     {
+      "t": "Nobody remembers it.",
+      "pt": "Ninguém se lembra dela.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A stale configuration looks perfectly normal, so everyone checks the code first and the settings last.",
+      "pt": "Uma configuração desatualizada parece perfeitamente normal, então todos checam o código primeiro e as configurações por último.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "It's the leftover setting from two years ago that nobody documented. A stale configuration is basically a ghost.",
+      "pt": "É aquela configuração restante de dois anos atrás que ninguém documentou. Uma configuração desatualizada é basicamente um fantasma.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "In my experience, it hides behind \"but nothing changed\". Nothing changed, and that was exactly the problem.",
+      "pt": "Na minha experiência, ela se esconde atrás do \"mas nada mudou\". Nada mudou, e esse era exatamente o problema.",
+      "tag": "Natural"
+     },
+     {
+      "t": "Is it overlooked, or simply undervalued? I'd argue teams rarely budget time to audit settings.",
+      "pt": "Ela é ignorada, ou só subestimada? Eu diria que as equipes raramente reservam tempo para auditar configurações.",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "How would you stop a small error from turning into a cascade across services?",
+    "pt": "Como você impediria que um erro pequeno virasse uma cascata entre serviços?",
+    "focus": [
+     "cascade"
+    ],
+    "a": [
+     {
+      "t": "Isolate the failure.",
+      "pt": "Isolar a falha.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd use circuit breakers and timeouts so that one slow service can't drag every other one down in a cascade.",
+      "pt": "Eu usaria disjuntores e limites de tempo para que um serviço lento não arraste todos os outros numa cascata.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Design for failure from day one: assume something will break and keep the cascade contained.",
+      "pt": "Projete para a falha desde o primeiro dia: presuma que algo vai quebrar e mantenha a cascata contida.",
+      "tag": "Enfática"
+     },
+     {
+      "t": "If I could change one thing, I'd limit shared dependencies, because they are the highways a cascade travels on.",
+      "pt": "Se eu pudesse mudar uma coisa, limitaria as dependências compartilhadas, porque elas são as estradas por onde uma cascata viaja.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "Frankly, no design is cascade-proof, but good drills at least shorten the damage.",
+      "pt": "Francamente, nenhum projeto é à prova de cascata, mas bons simulacros pelo menos reduzem o estrago.",
+      "tag": "Negativa"
+     }
+    ]
+   },
+   {
+    "q": "What is the scariest thing about a problem that stays undetected for hours?",
+    "pt": "O que é mais assustador num problema que permanece sem ser detectado por horas?",
+    "focus": [
+     "undetected"
+    ],
+    "a": [
+     {
+      "t": "The silent damage.",
+      "pt": "O dano silencioso.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Left undetected, a small bug can quietly corrupt data, and by the time anyone notices, the cleanup is enormous.",
+      "pt": "Sem ser detectado, um bug pequeno pode corromper dados em silêncio, e quando alguém nota, a limpeza é enorme.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "That customers find it first. Having a problem go undetected by your own monitoring is quite humbling.",
+      "pt": "Que os clientes descobrem primeiro. Ter um problema não detectado pelo seu próprio monitoramento é bem humilhante.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "It's like a slow leak in a ceiling: harmless for weeks, until suddenly it isn't.",
+      "pt": "É como um vazamento lento no teto: inofensivo por semanas, até que de repente não é mais.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "Perhaps the worst part is the doubt it leaves. What else has gone undetected, you wonder.",
+      "pt": "Talvez a pior parte seja a dúvida que deixa. O que mais passou sem ser detectado, você se pergunta.",
+      "tag": "Natural"
+     }
+    ]
+   }
+  ]
+ },
+ "237": {
+  "title": "Perguntas sobre uma faixa de incerteza numa palestra para repórteres",
+  "items": [
+   {
+    "q": "How would you explain an uncertainty envelope to a reporter on a tight deadline?",
+    "pt": "Como você explicaria uma faixa de incerteza a um repórter com prazo apertado?",
+    "focus": [
+     "uncertainty envelope"
+    ],
+    "a": [
+     {
+      "t": "A range of outcomes.",
+      "pt": "Uma faixa de resultados.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd say the uncertainty envelope is the band within which the real answer most likely sits.",
+      "pt": "Eu diria que a faixa de incerteza é a banda dentro da qual a resposta real provavelmente está.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Think of a hurricane's cone: nobody knows the exact path, but the uncertainty envelope shows where it could go.",
+      "pt": "Pense no cone de um furacão: ninguém sabe o caminho exato, mas a faixa de incerteza mostra aonde ele pode ir.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "I'd urge reporters not to ignore the edges. An uncertainty envelope is part of the story, not a footnote.",
+      "pt": "Eu pediria aos repórteres que não ignorassem as bordas. Uma faixa de incerteza faz parte da história, não é nota de rodapé.",
+      "tag": "Persuasiva"
+     },
+     {
+      "t": "Tight deadlines make this hard, honestly, since a wide band doesn't fit into a headline.",
+      "pt": "Prazos apertados dificultam isso, sinceramente, já que uma faixa larga não cabe numa manchete.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "How much weight should the public give a single climate projection?",
+    "pt": "Que peso o público deveria dar a uma única projeção climática?",
+    "focus": [
+     "climate projection"
+    ],
+    "a": [
+     {
+      "t": "Not too much.",
+      "pt": "Não muito.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A single climate projection is one possible path, so I'd treat it as a clue and not a prophecy.",
+      "pt": "Uma única projeção climática é um caminho possível, então eu a trataria como pista, não como profecia.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "It depends on how it was built. A climate projection from many models deserves far more trust.",
+      "pt": "Depende de como foi construída. Uma projeção climática feita com muitos modelos merece muito mais confiança.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "I'd compare them to weather forecasts: useful for planning, never perfect for any specific day.",
+      "pt": "Eu as compararia a previsões do tempo: úteis para planejar, nunca perfeitas para um dia específico.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "What alternative do we have, though? Ignoring every climate projection hardly seems wise.",
+      "pt": "Que alternativa temos, porém? Ignorar toda projeção climática dificilmente parece sensato.",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "Which emissions scenario would you ask a reporter to explain first, and why?",
+    "pt": "Qual cenário de emissões você pediria a um repórter que explicasse primeiro, e por quê?",
+    "focus": [
+     "emissions scenario"
+    ],
+    "a": [
+     {
+      "t": "The middle one.",
+      "pt": "O intermediário.",
+      "tag": "Curta"
+     },
+     {
+      "t": "The middle-of-the-road emissions scenario, because it's the one most readers can relate to.",
+      "pt": "O cenário de emissões intermediário, porque é o que a maioria dos leitores consegue entender.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "I'd start with the highest one, since an emissions scenario that extreme shows what's at stake.",
+      "pt": "Eu começaria pelo mais alto, já que um cenário de emissões tão extremo mostra o que está em jogo.",
+      "tag": "Alternativa"
+     },
+     {
+      "t": "Whichever one the audience keeps asking about. Every emissions scenario is a story about choices.",
+      "pt": "Qualquer um sobre o qual o público não pare de perguntar. Todo cenário de emissões é uma história sobre escolhas.",
+      "tag": "Natural"
+     },
+     {
+      "t": "Honestly, I'd explain two side by side. Comparing emissions scenarios makes the differences vivid.",
+      "pt": "Sinceramente, eu explicaria dois lado a lado. Comparar cenários de emissões deixa as diferenças nítidas.",
+      "tag": "Com detalhe"
+     }
+    ]
+   },
+   {
+    "q": "What is an example of forcing that a non-scientist could easily picture?",
+    "pt": "Qual é um exemplo de forçante que um leigo conseguiria imaginar com facilidade?",
+    "focus": [
+     "forcing"
+    ],
+    "a": [
+     {
+      "t": "Volcanic ash.",
+      "pt": "Cinzas vulcânicas.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A big volcanic eruption is a good example of forcing, because it shades the planet for a while.",
+      "pt": "Uma grande erupção vulcânica é um bom exemplo de forçante, porque sombreia o planeta por um tempo.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "More carbon dioxide in the air is the obvious forcing: it traps heat the way a blanket does.",
+      "pt": "Mais dióxido de carbono no ar é a forçante óbvia: retém calor como um cobertor.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "Changes in the sun's brightness count as natural forcing, though they matter far less today.",
+      "pt": "Mudanças no brilho do sol contam como forçante natural, embora importem bem menos hoje.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "I'd avoid the word \"forcing\" altogether and say \"something that pushes the climate\".",
+      "pt": "Eu evitaria a palavra \"forçante\" por completo e diria \"algo que empurra o clima\".",
+      "tag": "Alternativa"
+     }
+    ]
+   },
+   {
+    "q": "Why does a coarse grid cell make local predictions hard, and how does downscaling help?",
+    "pt": "Por que uma célula de grade grossa dificulta previsões locais, e como a redução de escala ajuda?",
+    "focus": [
+     "grid cell",
+     "downscaling"
+    ],
+    "a": [
+     {
+      "t": "Too blurry locally.",
+      "pt": "Borrado demais localmente.",
+      "tag": "Curta"
+     },
+     {
+      "t": "One grid cell may cover a whole mountain range, so downscaling adds the local detail the model misses.",
+      "pt": "Uma célula de grade pode cobrir uma cordilheira inteira, então a redução de escala acrescenta o detalhe local que o modelo perde.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Picture a low-resolution photo: each grid cell is a pixel, and downscaling is the sharpening filter.",
+      "pt": "Imagine uma foto de baixa resolução: cada célula de grade é um pixel, e a redução de escala é o filtro de nitidez.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "Downscaling helps, but it can't invent information, so I'd treat sharper maps with caution.",
+      "pt": "A redução de escala ajuda, mas não inventa informação, então eu trataria mapas mais nítidos com cautela.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "If a city planner asked me, I'd say never rely on one grid cell for neighborhood decisions.",
+      "pt": "Se um urbanista me perguntasse, eu diria para nunca depender de uma só célula de grade em decisões de bairro.",
+      "tag": "Hipótese"
+     }
+    ]
+   },
+   {
+    "q": "Why is the choice of baseline period so important when reporting a temperature anomaly?",
+    "pt": "Por que a escolha do período de referência é tão importante ao divulgar uma anomalia de temperatura?",
+    "focus": [
+     "baseline period",
+     "temperature anomaly"
+    ],
+    "a": [
+     {
+      "t": "It shifts everything.",
+      "pt": "Muda tudo.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A temperature anomaly is a difference, so the baseline period decides what \"normal\" even means.",
+      "pt": "Uma anomalia de temperatura é uma diferença, então o período de referência define o que \"normal\" sequer significa.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Pick a cooler baseline period and the same temperature anomaly looks dramatic; pick a warmer one and it shrinks.",
+      "pt": "Escolha um período de referência mais frio e a mesma anomalia de temperatura parece dramática; escolha um mais quente e ela diminui.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "Reporters should state the baseline period openly, otherwise readers compare apples with oranges.",
+      "pt": "Os repórteres deveriam declarar o período de referência abertamente; senão, os leitores comparam alhos com bugalhos.",
+      "tag": "Enfática"
+     },
+     {
+      "t": "I find a temperature anomaly easier to grasp than a raw temperature, as long as the baseline period is clear.",
+      "pt": "Acho uma anomalia de temperatura mais fácil de entender que uma temperatura bruta, desde que o período de referência esteja claro.",
+      "tag": "Com opinião"
+     }
+    ]
+   },
+   {
+    "q": "What does it actually mean to run the model, and why can't a lecture audience watch it happen?",
+    "pt": "O que significa de fato rodar o modelo, e por que a plateia de uma palestra não pode assistir a isso?",
+    "focus": [
+     "run the model"
+    ],
+    "a": [
+     {
+      "t": "Weeks on supercomputers.",
+      "pt": "Semanas em supercomputadores.",
+      "tag": "Curta"
+     },
+     {
+      "t": "To run the model is to let a computer step through the equations millions of times, which can take weeks.",
+      "pt": "Rodar o modelo é deixar um computador percorrer as equações milhões de vezes, o que pode levar semanas.",
+      "tag": "Completa"
+     },
+     {
+      "t": "It's not a live show. You press a button, then wait, then spend months making sense of the output.",
+      "pt": "Não é um show ao vivo. Você aperta um botão, espera e depois passa meses interpretando o resultado.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "In a lecture, I'd show a short animation of what happens when we run the model, rather than the real thing.",
+      "pt": "Numa palestra, eu mostraria uma pequena animação do que acontece quando rodamos o modelo, em vez da coisa real.",
+      "tag": "Alternativa"
+     },
+     {
+      "t": "Do you want the technical answer, or the one I'd give a journalist?",
+      "pt": "Você quer a resposta técnica, ou a que eu daria a um jornalista?",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "Which feedback in the climate system do you think the public most underestimates in how it can amplify warming?",
+    "pt": "Que retroalimentação do sistema climático você acha que o público mais subestima em como ela pode amplificar o aquecimento?",
+    "focus": [
+     "amplify"
+    ],
+    "a": [
+     {
+      "t": "Melting ice.",
+      "pt": "O derretimento do gelo.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Melting ice exposes dark water, which absorbs more heat and helps amplify the warming that started it.",
+      "pt": "O gelo derretendo expõe água escura, que absorve mais calor e ajuda a amplificar o aquecimento que o começou.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Thawing permafrost, I'd say. It releases gases that amplify the problem in ways few people picture.",
+      "pt": "O descongelamento do permafrost, eu diria. Libera gases que amplificam o problema de maneiras que poucos imaginam.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Water vapor, strictly speaking, although it's hard to make exciting. It does amplify everything else.",
+      "pt": "O vapor d'água, a rigor, embora seja difícil torná-lo empolgante. Ele amplifica todo o resto.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "Were I giving the talk, I'd pick one feedback loop and explain how it can amplify itself.",
+      "pt": "Se eu fosse dar a palestra, escolheria um ciclo de retroalimentação e explicaria como ele pode se amplificar.",
+      "tag": "Hipótese"
+     }
+    ]
+   }
+  ]
+ },
+ "238": {
+  "title": "Perguntas sobre o resultado de uma tomografia e uma má notícia",
+  "items": [
+   {
+    "q": "What's the kindest way you can think of to break the news to someone?",
+    "pt": "Qual é a maneira mais gentil que você imagina de dar uma má notícia a alguém?",
+    "focus": [
+     "break the news"
+    ],
+    "a": [
+     {
+      "t": "Gently, and in person.",
+      "pt": "Com delicadeza e pessoalmente.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd sit down beside them, speak plainly and let them set the pace once I break the news.",
+      "pt": "Eu me sentaria ao lado da pessoa, falaria com clareza e a deixaria ditar o ritmo depois de dar a notícia.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Without euphemisms, I think. Vague words only make people imagine something worse than the truth.",
+      "pt": "Sem eufemismos, acho. Palavras vagas só fazem as pessoas imaginarem algo pior que a verdade.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "I once had to break the news about a layoff, and the best advice I got was to be brief and human.",
+      "pt": "Uma vez tive de dar a notícia de uma demissão, e o melhor conselho que recebi foi ser breve e humano.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "If possible, never by text. A message can't hold a pause, a hand or a silence.",
+      "pt": "Se possível, nunca por mensagem. Uma mensagem não comporta uma pausa, uma mão ou um silêncio.",
+      "tag": "Enfática"
+     }
+    ]
+   },
+   {
+    "q": "Why do doctors use a warning shot before delivering difficult results?",
+    "pt": "Por que os médicos usam um aviso prévio antes de dar resultados difíceis?",
+    "focus": [
+     "warning shot"
+    ],
+    "a": [
+     {
+      "t": "To prepare the patient.",
+      "pt": "Para preparar o paciente.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A warning shot, such as \"I'm afraid the results are serious\", lets the mind brace before the details arrive.",
+      "pt": "Um aviso prévio, como \"infelizmente os resultados são sérios\", deixa a mente se preparar antes de os detalhes chegarem.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "It gives the patient a moment to breathe, so the warning shot is a kindness more than a technique.",
+      "pt": "Dá ao paciente um momento para respirar, então o aviso prévio é mais uma gentileza que uma técnica.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Some people find it frustrating, honestly. They'd prefer the doctor skipped the warning shot and said it.",
+      "pt": "Algumas pessoas acham frustrante, sinceramente. Prefeririam que o médico pulasse o aviso prévio e dissesse logo.",
+      "tag": "Discordando"
+     },
+     {
+      "t": "If I were the patient, I'd want exactly that: one sentence of warning, then the truth.",
+      "pt": "Se eu fosse o paciente, eu queria exatamente isso: uma frase de aviso e depois a verdade.",
+      "tag": "Hipótese"
+     }
+    ]
+   },
+   {
+    "q": "How would you explain what a tumor is to a frightened teenager?",
+    "pt": "Como você explicaria o que é um tumor a um adolescente assustado?",
+    "focus": [
+     "tumor"
+    ],
+    "a": [
+     {
+      "t": "A group of cells.",
+      "pt": "Um grupo de células.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd say a tumor is a cluster of cells that grew when they shouldn't have, and some are harmless.",
+      "pt": "Eu diria que um tumor é um aglomerado de células que cresceu quando não devia, e alguns são inofensivos.",
+      "tag": "Completa"
+     },
+     {
+      "t": "I'd avoid scary images and explain that not every tumor is cancer, which is usually the first fear.",
+      "pt": "Eu evitaria imagens assustadoras e explicaria que nem todo tumor é câncer, que costuma ser o primeiro medo.",
+      "tag": "Diplomática"
+     },
+     {
+      "t": "Honestly, I'd ask what they already know first. Teenagers often have a whole theory about the tumor.",
+      "pt": "Sinceramente, eu perguntaria primeiro o que já sabem. Adolescentes costumam ter uma teoria inteira sobre o tumor.",
+      "tag": "Natural"
+     },
+     {
+      "t": "Calmly, with a drawing, and with permission to ask anything, however blunt the question.",
+      "pt": "Com calma, com um desenho e com permissão para perguntar qualquer coisa, por mais direta que seja a pergunta.",
+      "tag": "Educada"
+     }
+    ]
+   },
+   {
+    "q": "What do you think a patient hears when a doctor mentions a lymph node?",
+    "pt": "O que você acha que o paciente ouve quando o médico menciona um linfonodo?",
+    "focus": [
+     "lymph node"
+    ],
+    "a": [
+     {
+      "t": "Something frightening.",
+      "pt": "Algo assustador.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Probably \"it has spread\", even though a swollen lymph node can simply mean an infection.",
+      "pt": "Provavelmente \"espalhou\", mesmo que um linfonodo inchado possa significar apenas uma infecção.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "Most people picture a lump in the neck, so I'd explain that a lymph node is part of the body's filtering system.",
+      "pt": "A maioria imagina um caroço no pescoço, então eu explicaria que o linfonodo faz parte do sistema de filtragem do corpo.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Unless they've been through it before, they hear nothing but alarm. Context has to come immediately.",
+      "pt": "A menos que já tenham passado por isso, só ouvem alarme. O contexto precisa vir imediatamente.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "I remember hearing it about my father, and for a minute, I stopped hearing anything else.",
+      "pt": "Lembro de ouvir isso sobre meu pai e, por um minuto, deixei de ouvir qualquer outra coisa.",
+      "tag": "Contando experiência"
+     }
+    ]
+   },
+   {
+    "q": "How much detail about staging should a doctor offer at the first appointment?",
+    "pt": "Quantos detalhes sobre o estadiamento um médico deveria dar na primeira consulta?",
+    "focus": [
+     "staging"
+    ],
+    "a": [
+     {
+      "t": "Only what's asked.",
+      "pt": "Só o que for perguntado.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd say enough to be honest, but not so much that staging numbers overwhelm the whole conversation.",
+      "pt": "Eu diria o suficiente para ser honesto, mas sem tanto que os números do estadiamento sufoquem a conversa inteira.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "It should follow the patient's lead. Some want every figure of the staging; others want just the next step.",
+      "pt": "Deve seguir a vontade do paciente. Alguns querem cada número do estadiamento; outros, só o próximo passo.",
+      "tag": "Alternativa"
+     },
+     {
+      "t": "Frankly, a written summary afterward helps, because nobody remembers staging details from a stressful hour.",
+      "pt": "Francamente, um resumo escrito depois ajuda, porque ninguém lembra dos detalhes do estadiamento numa hora de estresse.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "If the staging isn't final yet, I'd say so clearly and avoid guessing.",
+      "pt": "Se o estadiamento ainda não for definitivo, eu diria isso com clareza e evitaria adivinhar.",
+      "tag": "Hipótese"
+     }
+    ]
+   },
+   {
+    "q": "Why is the word metastasis so heavy, even for people with no medical training?",
+    "pt": "Por que a palavra metástase é tão pesada, mesmo para quem não tem formação médica?",
+    "focus": [
+     "metastasis"
+    ],
+    "a": [
+     {
+      "t": "It sounds final.",
+      "pt": "Soa definitiva.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Because metastasis means the disease has traveled, and people sense instantly that things just got harder.",
+      "pt": "Porque metástase significa que a doença viajou, e as pessoas percebem na hora que ficou mais difícil.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "It's a long, clinical word, and clinical words tend to feel colder, which makes metastasis sound like a verdict.",
+      "pt": "É uma palavra longa e clínica, e palavras clínicas parecem mais frias, o que faz metástase soar como sentença.",
+      "tag": "Natural"
+     },
+     {
+      "t": "Though honestly, metastasis isn't always the end of the road, and doctors should say so.",
+      "pt": "Embora, sinceramente, a metástase nem sempre seja o fim da linha, e os médicos deveriam dizer isso.",
+      "tag": "Discordando"
+     },
+     {
+      "t": "Our culture has taught us to fear it. Perhaps better explanations could soften that fear.",
+      "pt": "Nossa cultura nos ensinou a temê-la. Talvez explicações melhores pudessem suavizar esse medo.",
+      "tag": "Com opinião"
+     }
+    ]
+   },
+   {
+    "q": "When a patient asks, \"What does this mean for me,\" how should a doctor respond?",
+    "pt": "Quando o paciente pergunta \"O que isso significa para mim\", como o médico deveria responder?",
+    "focus": [
+     "what does this mean for me"
+    ],
+    "a": [
+     {
+      "t": "Honestly, and kindly.",
+      "pt": "Com honestidade e gentileza.",
+      "tag": "Curta"
+     },
+     {
+      "t": "By answering the personal question first: what happens next, what changes day to day and who will help.",
+      "pt": "Respondendo primeiro à pergunta pessoal: o que acontece agora, o que muda no dia a dia e quem vai ajudar.",
+      "tag": "Lista"
+     },
+     {
+      "t": "When someone asks \"what does this mean for me\", they're really asking if they will be okay, so I'd address that fear gently.",
+      "pt": "Quando alguém pergunta \"o que isso significa para mim\", está perguntando se vai ficar bem, então eu abordaria esse medo com delicadeza.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "I'd pause before answering. Rushing past that question wastes the most important moment of the visit.",
+      "pt": "Eu faria uma pausa antes de responder. Passar apressado por essa pergunta desperdiça o momento mais importante da consulta.",
+      "tag": "Enfática"
+     },
+     {
+      "t": "Is there ever a perfect answer to \"what does this mean for me\", though? I doubt it.",
+      "pt": "Existe uma resposta perfeita para \"o que isso significa para mim\"? Duvido.",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "What helps a person take it in, and how long should the doctor let it sink in?",
+    "pt": "O que ajuda uma pessoa a assimilar, e quanto tempo o médico deveria deixar a notícia assentar?",
+    "focus": [
+     "take it in",
+     "let it sink in"
+    ],
+    "a": [
+     {
+      "t": "Silence and time.",
+      "pt": "Silêncio e tempo.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A quiet pause helps; people need a few minutes to take it in before any new information makes sense.",
+      "pt": "Uma pausa silenciosa ajuda; as pessoas precisam de alguns minutos para assimilar antes que qualquer informação nova faça sentido.",
+      "tag": "Completa"
+     },
+     {
+      "t": "I'd let it sink in for as long as the patient wants, even if the appointment runs over.",
+      "pt": "Eu deixaria assentar pelo tempo que o paciente quisesse, mesmo que a consulta passasse do horário.",
+      "tag": "Educada"
+     },
+     {
+      "t": "Having someone beside you helps take it in, so I'd encourage bringing a relative or a friend.",
+      "pt": "Ter alguém ao lado ajuda a assimilar, então eu incentivaria levar um parente ou amigo.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "Every person is different. Some need hours to let it sink in, and others cry right away.",
+      "pt": "Cada pessoa é diferente. Algumas precisam de horas para deixar assentar, e outras choram na hora.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "Who should have the final say in choosing among treatment options, the doctor or the patient?",
+    "pt": "Quem deveria ter a palavra final na escolha entre as opções de tratamento, o médico ou o paciente?",
+    "focus": [
+     "treatment options"
+    ],
+    "a": [
+     {
+      "t": "Both, together.",
+      "pt": "Os dois, juntos.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Ideally the choice is shared: the doctor explains the treatment options, and the patient weighs what matters to them.",
+      "pt": "O ideal é uma escolha compartilhada: o médico explica as opções de tratamento, e o paciente pondera o que importa para si.",
+      "tag": "Completa"
+     },
+     {
+      "t": "The patient, in my view, since they live with the outcome. The doctor's job is to make the treatment options clear.",
+      "pt": "O paciente, na minha opinião, já que é ele quem vive com o resultado. A tarefa do médico é deixar as opções de tratamento claras.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "In an emergency, I'd lean on the doctor. With time to think, the treatment options belong to the patient.",
+      "pt": "Numa emergência, eu confiaria no médico. Com tempo para pensar, as opções de tratamento pertencem ao paciente.",
+      "tag": "Alternativa"
+     },
+     {
+      "t": "I'd hope for a second opinion, whichever way it goes. Different doctors sometimes see different treatment options.",
+      "pt": "Eu esperaria uma segunda opinião, seja como for. Médicos diferentes às vezes veem opções de tratamento diferentes.",
+      "tag": "Diplomática"
+     }
+    ]
+   }
+  ]
+ },
+ "239": {
+  "title": "Perguntas sobre um episódio de podcast sobre o elétron indeciso",
+  "items": [
+   {
+    "q": "How would you describe quantum physics in layman's terms during a podcast intro?",
+    "pt": "Como você descreveria a física quântica em termos leigos na abertura de um podcast?",
+    "focus": [
+     "in layman's terms"
+    ],
+    "a": [
+     {
+      "t": "Weird tiny stuff.",
+      "pt": "Coisas minúsculas e estranhas.",
+      "tag": "Curta"
+     },
+     {
+      "t": "In layman's terms, it's the rulebook for very small things, and the rules are stranger than you'd expect.",
+      "pt": "Em termos leigos, é o livro de regras das coisas muito pequenas, e as regras são mais estranhas do que se espera.",
+      "tag": "Completa"
+     },
+     {
+      "t": "I'd promise to explain everything in layman's terms and then spend an hour failing gloriously.",
+      "pt": "Eu prometeria explicar tudo em termos leigos e depois passaria uma hora fracassando gloriosamente.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "Honestly, I'd say that atoms don't behave like billiard balls, and leave it at that for the opening.",
+      "pt": "Sinceramente, eu diria que os átomos não se comportam como bolas de bilhar, e deixaria assim para a abertura.",
+      "tag": "Natural"
+     },
+     {
+      "t": "Without equations, but with a straight face. Layman's terms shouldn't mean childish ones.",
+      "pt": "Sem equações, mas com seriedade. Termos leigos não deveriam significar termos infantis.",
+      "tag": "Com opinião"
+     }
+    ]
+   },
+   {
+    "q": "What picture of the wavefunction would you use for listeners who can't see anything?",
+    "pt": "Que imagem da função de onda você usaria para ouvintes que não podem ver nada?",
+    "focus": [
+     "wavefunction"
+    ],
+    "a": [
+     {
+      "t": "A spreading ripple.",
+      "pt": "Uma ondulação que se espalha.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd describe the wavefunction as a cloud of possibilities, thicker where the electron is more likely to be.",
+      "pt": "Eu descreveria a função de onda como uma nuvem de possibilidades, mais densa onde o elétron é mais provável.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Think of a ripple on a pond, but one that tells you where to look, not what is there. That's the wavefunction.",
+      "pt": "Pense numa ondulação num lago, mas que diz onde procurar, não o que há ali. Essa é a função de onda.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "Honestly, audio is a gift: I'd ask listeners to close their eyes and imagine the wavefunction as a sound.",
+      "pt": "Sinceramente, o áudio é uma dádiva: eu pediria aos ouvintes que fechassem os olhos e imaginassem a função de onda como um som.",
+      "tag": "Persuasiva"
+     },
+     {
+      "t": "No picture is faithful, I'm afraid. Any image of the wavefunction is a convenient lie.",
+      "pt": "Nenhuma imagem é fiel, infelizmente. Qualquer imagem da função de onda é uma mentira conveniente.",
+      "tag": "Negativa"
+     }
+    ]
+   },
+   {
+    "q": "Can you explain superposition and a quantum state without using the word cat?",
+    "pt": "Você consegue explicar superposição e estado quântico sem usar a palavra gato?",
+    "focus": [
+     "superposition",
+     "quantum state"
+    ],
+    "a": [
+     {
+      "t": "Challenge accepted.",
+      "pt": "Desafio aceito.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A quantum state describes everything we can know about a particle, and superposition means it carries several options at once.",
+      "pt": "Um estado quântico descreve tudo que podemos saber sobre uma partícula, e superposição significa que ela carrega várias opções ao mesmo tempo.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Picture a coin spinning in the air: until it lands, it's neither heads nor tails. That's superposition, roughly.",
+      "pt": "Imagine uma moeda girando no ar: até cair, ela não é cara nem coroa. Isso é superposição, grosso modo.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Frankly, the cat is the best illustration, but I'd try a spinning coin to keep the quantum state intuitive.",
+      "pt": "Francamente, o gato é a melhor ilustração, mas eu tentaria uma moeda girando para manter o estado quântico intuitivo.",
+      "tag": "Informal"
+     },
+     {
+      "t": "Sure, though every metaphor for a quantum state bends the truth somewhere.",
+      "pt": "Claro, embora toda metáfora para um estado quântico distorça a verdade em algum ponto.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "Do you think the measurement problem or the observer effect is the harder idea to explain to a general audience?",
+    "pt": "Você acha que o problema da medição ou o efeito do observador é a ideia mais difícil de explicar ao grande público?",
+    "focus": [
+     "measurement problem",
+     "observer effect"
+    ],
+    "a": [
+     {
+      "t": "The measurement problem.",
+      "pt": "O problema da medição.",
+      "tag": "Curta"
+     },
+     {
+      "t": "The measurement problem, I'd say, because nobody agrees on why measuring changes anything at all.",
+      "pt": "O problema da medição, eu diria, porque ninguém concorda sobre por que medir muda alguma coisa.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "The observer effect is trickier in practice, since people confuse it with a conscious mind watching.",
+      "pt": "O efeito do observador é mais complicado na prática, já que as pessoas o confundem com uma mente consciente olhando.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "Both are slippery, but the observer effect has the advantage of a simple everyday example, like checking a tire's pressure.",
+      "pt": "Os dois são escorregadios, mas o efeito do observador tem a vantagem de um exemplo cotidiano simples, como medir a pressão de um pneu.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Neither is easy, and I'd be suspicious of anyone who says the measurement problem is simple.",
+      "pt": "Nenhum é fácil, e eu desconfiaria de quem dissesse que o problema da medição é simples.",
+      "tag": "Discordando"
+     }
+    ]
+   },
+   {
+    "q": "What is the most intuitive way you've heard entanglement described?",
+    "pt": "Qual foi a maneira mais intuitiva que você já ouviu de descrever o emaranhamento?",
+    "focus": [
+     "entanglement"
+    ],
+    "a": [
+     {
+      "t": "A pair of gloves.",
+      "pt": "Um par de luvas.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Two particles share a fate so tightly that measuring one tells you about the other. That's entanglement.",
+      "pt": "Duas partículas compartilham um destino tão de perto que medir uma diz algo sobre a outra. Isso é emaranhamento.",
+      "tag": "Completa"
+     },
+     {
+      "t": "The glove analogy is popular, although purists object that real entanglement is far stranger.",
+      "pt": "A analogia das luvas é popular, embora os puristas objetem que o emaranhamento de verdade é bem mais estranho.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "A podcast host once compared entanglement to twins finishing each other's sentences. It stuck with me.",
+      "pt": "Uma apresentadora de podcast uma vez comparou o emaranhamento a gêmeos que terminam as frases um do outro. Ficou na minha cabeça.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "Honestly, none really works. I think entanglement resists comfortable images.",
+      "pt": "Sinceramente, nenhuma funciona de verdade. Acho que o emaranhamento resiste a imagens confortáveis.",
+      "tag": "Negativa"
+     }
+    ]
+   },
+   {
+    "q": "Why did Einstein call it spooky action, and do you share his unease?",
+    "pt": "Por que Einstein chamou isso de ação fantasmagórica, e você compartilha o desconforto dele?",
+    "focus": [
+     "spooky action"
+    ],
+    "a": [
+     {
+      "t": "Partly, yes.",
+      "pt": "Em parte, sim.",
+      "tag": "Curta"
+     },
+     {
+      "t": "He disliked that two distant particles seemed to coordinate instantly, which felt like spooky action to him.",
+      "pt": "Ele não gostava de que duas partículas distantes parecessem se coordenar instantaneamente, o que lhe soava como ação fantasmagórica.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "A bit, yes. Spooky action at a distance sounds like a ghost story, even if experiments keep confirming it.",
+      "pt": "Um pouco, sim. Ação fantasmagórica à distância soa como história de fantasma, mesmo que os experimentos continuem confirmando.",
+      "tag": "Concordando"
+     },
+     {
+      "t": "Not at all. I find the spooky action thrilling, and a reminder that nature owes us no common sense.",
+      "pt": "De jeito nenhum. Acho a ação fantasmagórica empolgante e um lembrete de que a natureza não nos deve senso comum.",
+      "tag": "Enfática"
+     },
+     {
+      "t": "If he'd seen today's experiments, I wonder whether he'd still call it spooky action.",
+      "pt": "Se ele tivesse visto os experimentos de hoje, me pergunto se ainda chamaria de ação fantasmagórica.",
+      "tag": "Hipótese"
+     }
+    ]
+   },
+   {
+    "q": "What would you say to a listener who finds the probabilistic nature of the quantum world offensive?",
+    "pt": "O que você diria a um ouvinte que acha ofensiva a natureza probabilística do mundo quântico?",
+    "focus": [
+     "probabilistic"
+    ],
+    "a": [
+     {
+      "t": "You're in good company.",
+      "pt": "Você está em boa companhia.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd say you're in good company, since Einstein also hated a probabilistic universe.",
+      "pt": "Eu diria que você está em boa companhia, já que Einstein também detestava um universo probabilístico.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Probabilistic doesn't mean random chaos. The odds are astonishingly precise, and that is the remarkable part.",
+      "pt": "Probabilístico não significa caos aleatório. As chances são espantosamente precisas, e essa é a parte notável.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "Fair enough, I'd tell them. It is unsettling that nature would be probabilistic at its very core.",
+      "pt": "Justo, eu diria. É perturbador que a natureza seja probabilística em seu próprio cerne.",
+      "tag": "Diplomática"
+     },
+     {
+      "t": "Does it truly offend you, or does it just offend your intuition? Those are different complaints.",
+      "pt": "Isso realmente ofende você, ou só ofende sua intuição? São reclamações diferentes.",
+      "tag": "Pergunta de volta"
+     }
+    ]
+   },
+   {
+    "q": "What helps you wrap your head around ideas that contradict everyday experience?",
+    "pt": "O que ajuda você a entender ideias que contradizem a experiência cotidiana?",
+    "focus": [
+     "wrap your head around"
+    ],
+    "a": [
+     {
+      "t": "Patience, mostly.",
+      "pt": "Paciência, principalmente.",
+      "tag": "Curta"
+     },
+     {
+      "t": "Analogies help, as long as you remember where each one breaks down; that is how you wrap your head around them.",
+      "pt": "Analogias ajudam, desde que você lembre onde cada uma deixa de funcionar; é assim que se entende.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Sleeping on it, honestly. It's hard to wrap your head around anything when you're tired.",
+      "pt": "Dormir sobre o assunto, sinceramente. É difícil entender qualquer coisa quando se está cansado.",
+      "tag": "Informal"
+     },
+     {
+      "t": "Hearing it explained three different ways. Somewhere around the third, you can finally wrap your head around it.",
+      "pt": "Ouvir explicado de três maneiras diferentes. Lá pela terceira, você finalmente entende.",
+      "tag": "Com detalhe"
+     },
+     {
+      "t": "A good podcast, a long walk and a willingness to feel confused for a while.",
+      "pt": "Um bom podcast, uma longa caminhada e disposição para ficar confuso por um tempo.",
+      "tag": "Lista"
+     }
+    ]
+   }
+  ]
+ },
+ "240": {
+  "title": "Perguntas sobre uma bancada de sensor na feira de ciências da universidade",
+  "items": [
+   {
+    "q": "What makes a science fair project stand out from fifty others on the same floor?",
+    "pt": "O que faz um projeto de feira de ciências se destacar entre outros cinquenta no mesmo salão?",
+    "focus": [
+     "science fair"
+    ],
+    "a": [
+     {
+      "t": "A clear story.",
+      "pt": "Uma história clara.",
+      "tag": "Curta"
+     },
+     {
+      "t": "At a science fair, the winners are usually the ones who can explain a real problem in one breath.",
+      "pt": "Numa feira de ciências, os vencedores costumam ser os que explicam um problema real em um fôlego só.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Enthusiasm, I'd say. A science fair rewards people who clearly can't stop thinking about their idea.",
+      "pt": "Entusiasmo, eu diria. Uma feira de ciências premia quem claramente não consegue parar de pensar na própria ideia.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Something you can touch. I still remember the one project at my science fair that let visitors play.",
+      "pt": "Algo que se possa tocar. Ainda lembro do único projeto da minha feira de ciências que deixava os visitantes brincar.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "Honestly, not a flashy poster. A good question beats decoration every time.",
+      "pt": "Sinceramente, não um cartaz chamativo. Uma boa pergunta vence a decoração sempre.",
+      "tag": "Negativa"
+     }
+    ]
+   },
+   {
+    "q": "How would you keep your nerves under control during a live demo with judges watching?",
+    "pt": "Como você manteria os nervos sob controle numa demonstração ao vivo com jurados assistindo?",
+    "focus": [
+     "live demo"
+    ],
+    "a": [
+     {
+      "t": "Rehearse until bored.",
+      "pt": "Ensaiar até enjoar.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd practice the live demo until my hands knew it, and then add a backup plan for the worst moment.",
+      "pt": "Eu praticaria a demonstração ao vivo até as mãos saberem de cor e depois criaria um plano reserva para o pior momento.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Breathe, smile and accept that a live demo can fail. A calm recovery impresses judges more than perfection.",
+      "pt": "Respirar, sorrir e aceitar que uma demonstração ao vivo pode falhar. Uma recuperação calma impressiona os jurados mais que a perfeição.",
+      "tag": "Com opinião"
+     },
+     {
+      "t": "Humor helps. If the live demo crashes, I'd joke that it's now a demonstration of failure modes.",
+      "pt": "O humor ajuda. Se a demonstração ao vivo travar, eu brincaria que agora é uma demonstração de modos de falha.",
+      "tag": "Com humor"
+     },
+     {
+      "t": "A video backup, I think, since a live demo without a safety net is just a gamble.",
+      "pt": "Um vídeo de reserva, acho, já que uma demonstração ao vivo sem rede de segurança é só uma aposta.",
+      "tag": "Alternativa"
+     }
+    ]
+   },
+   {
+    "q": "Why should every team do a trial run the night before?",
+    "pt": "Por que toda equipe deveria fazer um ensaio geral na noite anterior?",
+    "focus": [
+     "trial run"
+    ],
+    "a": [
+     {
+      "t": "To catch problems.",
+      "pt": "Para pegar problemas.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A trial run exposes the missing cable, the dead battery and the sentence you can't pronounce.",
+      "pt": "Um ensaio geral expõe o cabo que faltava, a bateria descarregada e a frase que você não consegue pronunciar.",
+      "tag": "Lista"
+     },
+     {
+      "t": "Because surprises belong in rehearsal, not in front of judges. A trial run is cheap insurance.",
+      "pt": "Porque surpresas pertencem ao ensaio, não à frente dos jurados. Um ensaio geral é um seguro barato.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "We skipped one last year, and the projector refused to talk to my laptop. Never again.",
+      "pt": "Pulamos um no ano passado, e o projetor se recusou a conversar com meu notebook. Nunca mais.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "I'd go further and invite a friendly stranger to watch the trial run and ask awkward questions.",
+      "pt": "Eu iria além e convidaria um estranho amistoso para assistir ao ensaio geral e fazer perguntas desconfortáveis.",
+      "tag": "Persuasiva"
+     }
+    ]
+   },
+   {
+    "q": "When is a scale model better than the real thing for explaining an idea?",
+    "pt": "Quando uma maquete em escala é melhor que a coisa real para explicar uma ideia?",
+    "focus": [
+     "scale model"
+    ],
+    "a": [
+     {
+      "t": "When size is impractical.",
+      "pt": "Quando o tamanho é impraticável.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A scale model works best when the real object is too big, too fragile or too expensive to bring along.",
+      "pt": "Uma maquete em escala funciona melhor quando o objeto real é grande, frágil ou caro demais para levar.",
+      "tag": "Completa"
+     },
+     {
+      "t": "For a bridge or a wind turbine, a scale model lets visitors see how the parts fit together.",
+      "pt": "Para uma ponte ou uma turbina eólica, uma maquete em escala permite aos visitantes ver como as peças se encaixam.",
+      "tag": "Com exemplo"
+     },
+     {
+      "t": "Often, honestly. A scale model strips away the noise and shows only the idea.",
+      "pt": "Muitas vezes, sinceramente. Uma maquete em escala tira o ruído e mostra só a ideia.",
+      "tag": "Concordando"
+     },
+     {
+      "t": "Never as convincing as the real thing, though. A scale model always begs the question of whether it would hold up.",
+      "pt": "Nunca tão convincente quanto a coisa real, porém. Uma maquete em escala sempre levanta a dúvida se aguentaria.",
+      "tag": "Com ressalva"
+     }
+    ]
+   },
+   {
+    "q": "What's the best tabletop setup for a project that visitors will want to touch?",
+    "pt": "Qual é a melhor montagem de bancada para um projeto que os visitantes vão querer tocar?",
+    "focus": [
+     "tabletop"
+    ],
+    "a": [
+     {
+      "t": "Sturdy and simple.",
+      "pt": "Firme e simples.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd keep the tabletop uncluttered, with one hands-on item in front and the explanation behind it.",
+      "pt": "Eu manteria a bancada limpa, com um item interativo na frente e a explicação atrás.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Anything fragile goes out of reach. On a crowded tabletop, somebody always knocks something over.",
+      "pt": "Tudo que for frágil fica fora do alcance. Numa bancada cheia, sempre alguém derruba alguma coisa.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "If I had the space, I'd make the tabletop a small stage: clear lighting, a label and a place to put a coffee.",
+      "pt": "Se eu tivesse espaço, faria da bancada um pequeno palco: boa iluminação, uma etiqueta e um lugar para pôr um café.",
+      "tag": "Hipótese"
+     },
+     {
+      "t": "A tabletop at standing height, I'd say, so visitors lean in instead of looking down.",
+      "pt": "Uma bancada na altura em pé, eu diria, para os visitantes se inclinarem em vez de olhar de cima.",
+      "tag": "Com detalhe"
+     }
+    ]
+   },
+   {
+    "q": "What does the rig behind a good sensor demo usually look like, and how pretty does it need to be?",
+    "pt": "Como costuma ser a estrutura por trás de uma boa demonstração de sensor, e quão bonita ela precisa ser?",
+    "focus": [
+     "rig"
+    ],
+    "a": [
+     {
+      "t": "Functional first.",
+      "pt": "Primeiro funcional.",
+      "tag": "Curta"
+     },
+     {
+      "t": "A rig is usually a frame, a few clamps, some wires and a laptop, and it only needs to be reliable.",
+      "pt": "Uma estrutura costuma ser um suporte, algumas presilhas, uns fios e um notebook, e só precisa ser confiável.",
+      "tag": "Completa"
+     },
+     {
+      "t": "Pretty is optional, though a tidy rig tells judges you respect your own work.",
+      "pt": "Bonita é opcional, embora uma estrutura organizada mostre aos jurados que você respeita o próprio trabalho.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "Mine looked like a spaghetti disaster, and yet the rig worked. I labeled every cable afterward.",
+      "pt": "A minha parecia um desastre de espaguete, e mesmo assim a estrutura funcionou. Depois etiquetei todos os cabos.",
+      "tag": "Contando experiência"
+     },
+     {
+      "t": "Frankly, a rig held together with duct tape has a certain charm, as long as it doesn't wobble.",
+      "pt": "Francamente, uma estrutura presa com fita adesiva tem seu charme, desde que não balance.",
+      "tag": "Com humor"
+     }
+    ]
+   },
+   {
+    "q": "How would you react if your team won an honorable mention instead of first place?",
+    "pt": "Como você reagiria se sua equipe ganhasse uma menção honrosa em vez do primeiro lugar?",
+    "focus": [
+     "honorable mention"
+    ],
+    "a": [
+     {
+      "t": "Gracefully, I hope.",
+      "pt": "Com elegância, espero.",
+      "tag": "Curta"
+     },
+     {
+      "t": "I'd be proud, honestly. An honorable mention means experts saw real merit in the work.",
+      "pt": "Eu ficaria orgulhoso, sinceramente. Uma menção honrosa significa que especialistas viram mérito real no trabalho.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "A little disappointed at first, I admit, but I'd frame the honorable mention on the wall regardless.",
+      "pt": "Um pouco decepcionado no começo, admito, mas emolduraria a menção honrosa na parede de qualquer jeito.",
+      "tag": "Com ressalva"
+     },
+     {
+      "t": "Would I be happy? Yes, if the feedback came with it. An honorable mention without comments is just paper.",
+      "pt": "Eu ficaria feliz? Sim, se viesse com retorno. Uma menção honrosa sem comentários é só papel.",
+      "tag": "Pergunta de volta"
+     },
+     {
+      "t": "I'd treat it as motivation: we nearly made it, so next year we'd aim higher.",
+      "pt": "Eu trataria como motivação: quase conseguimos, então no ano que vem miraríamos mais alto.",
+      "tag": "Persuasiva"
+     }
+    ]
+   },
+   {
+    "q": "Would you rather win a blue ribbon or the grand prize, and what does each one signal?",
+    "pt": "Você preferiria ganhar uma fita azul ou o grande prêmio, e o que cada um sinaliza?",
+    "focus": [
+     "blue ribbon",
+     "grand prize"
+    ],
+    "a": [
+     {
+      "t": "The grand prize.",
+      "pt": "O grande prêmio.",
+      "tag": "Curta"
+     },
+     {
+      "t": "The grand prize, obviously, but a blue ribbon says the work stands on its own, which means a lot.",
+      "pt": "O grande prêmio, obviamente, mas uma fita azul diz que o trabalho se sustenta sozinho, o que significa muito.",
+      "tag": "Com motivo"
+     },
+     {
+      "t": "Honestly, the blue ribbon feels more personal, whereas the grand prize feels like a competition result.",
+      "pt": "Sinceramente, a fita azul parece mais pessoal, ao passo que o grande prêmio parece resultado de competição.",
+      "tag": "Comparando"
+     },
+     {
+      "t": "I'd take the grand prize and share the blue ribbon feeling with my team. Why choose?",
+      "pt": "Eu ficaria com o grande prêmio e dividiria a sensação da fita azul com minha equipe. Por que escolher?",
+      "tag": "Com humor"
+     },
+     {
+      "t": "If I won only a blue ribbon, I wouldn't complain. The grand prize can wait for next year.",
+      "pt": "Se eu ganhasse só uma fita azul, não reclamaria. O grande prêmio pode esperar até o ano que vem.",
+      "tag": "Hipótese"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+/* Tela de perguntas e respostas: respirada, uma pergunta por vez, sem ilustração extra */
+html body.lwp .pb.lq{display:flex;align-items:center;justify-content:center;padding:18px 22px}
+.lq-wrap{width:100%;max-width:980px;margin:0 auto;display:grid;gap:18px}
+.lq-ask{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center}
+.lq-face{width:96px;height:96px;border-radius:50%;overflow:hidden;background:#fff;border:4px solid #fff;box-shadow:0 8px 22px #0b3d3433}
+.lq-face svg{width:100%;height:100%;display:block}
+.lq-bubble{background:#fff;border:3px solid #12352e;border-radius:22px;box-shadow:4px 4px 0 #12352e;padding:16px 20px}
+.lq-eye{display:block;font:800 12px/1.2 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#0c7d6f;margin-bottom:6px}
+.lq-bubble h3{margin:0;font:800 clamp(22px,3.2vw,32px)/1.2 system-ui,sans-serif;color:#12352e}
+.lq-pt{margin:6px 0 10px;color:#456159;font-weight:600;font-size:16px}
+.lq-say{border:0;border-radius:99px;padding:8px 16px;font:800 14px system-ui,sans-serif;color:#fff;background:linear-gradient(135deg,#0c7d6f,#12a38f);cursor:pointer}
+.lq-ans{background:#ffffffcc;border:2px solid #fff;border-radius:22px;padding:16px 18px}
+.lq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:6px}
+.lq-a{text-align:left;cursor:pointer;background:#fff;border:3px solid #cfe9e0;border-radius:18px;padding:12px 14px 12px;display:grid;gap:3px;font-family:system-ui,sans-serif;transition:transform .12s,border-color .12s}
+.lq-a:hover{transform:translateY(-2px);border-color:#0c7d6f}
+.lq-a.on{border-color:#d43a74;background:#fff5f8;box-shadow:0 6px 16px #d43a7433}
+.lq-tag{justify-self:start;font:800 11px/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:4px 9px;border-radius:99px;background:#e2f6ef;color:#09574d}
+.lq-a.on .lq-tag{background:#d43a74;color:#fff}
+.lq-a b{font:800 17px/1.3 system-ui,sans-serif;color:#12352e}
+.lq-a small{color:#456159;font-weight:600;font-size:14px}
+.lq-foot{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.lq-hint{color:#456159;font-weight:700}
+.lq-done{border:0;border-radius:99px;padding:12px 22px;font:800 16px system-ui,sans-serif;color:#fff;background:linear-gradient(135deg,#d43a74,#e0573b);cursor:pointer}
+.lq-done:disabled{opacity:.45;cursor:default}
+@media(max-width:640px){.lq-ask{grid-template-columns:64px 1fr}.lq-face{width:64px;height:64px}.lq-grid{grid-template-columns:1fr}}
+.lq>.qstrip,.lq .ps-stage{display:none!important}
+html body.lwp .pb.lq{align-items:flex-start;padding:8px 20px}
+.lq-wrap{gap:12px}.lq-face{width:80px;height:80px}.lq-ask{grid-template-columns:80px 1fr}
+.lq-bubble{padding:12px 18px}.lq-bubble h3{font-size:clamp(20px,2.6vw,28px)}.lq-pt{margin:4px 0 8px}
+.lq-ans{padding:12px 16px}.lq-a{padding:9px 12px}
+
+/* Falando como um local */
+.ll-head h3{margin:2px 0 0;font:800 clamp(22px,2.8vw,30px)/1.2 system-ui,sans-serif;color:#12352e}
+.ll-chat{display:grid;gap:9px;background:#ffffffcc;border:2px solid #fff;border-radius:22px;padding:14px 16px}
+.ll-row{display:flex;gap:10px;align-items:center}.ll-row.r{flex-direction:row-reverse}
+.ll-av{width:50px;height:50px;flex:none;border-radius:50%;overflow:hidden;background:#fff;border:3px solid #fff;box-shadow:0 4px 12px #0b3d3433}.ll-av svg{width:100%;height:100%;display:block}
+.ll-b{cursor:pointer;text-align:left;border:3px solid #cfe9e0;background:#fff;border-radius:18px;padding:9px 14px;display:grid;gap:2px;font-family:system-ui,sans-serif;max-width:78%}
+.ll-row.r .ll-b{border-color:#f4c3d6;background:#fff5f8}
+.ll-b:hover{border-color:#0c7d6f}.ll-b b{font:800 18px/1.3 system-ui,sans-serif;color:#12352e}.ll-b small{color:#456159;font-weight:600;font-size:14px}
+.ll-exg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:6px}
+.ll-e{cursor:pointer;text-align:left;border:3px dashed #d43a74;background:#fff;border-radius:16px;padding:10px 14px;display:grid;gap:2px;font-family:system-ui,sans-serif}
+.ll-e b{font:800 18px/1.25 system-ui,sans-serif;color:#d43a74}.ll-e span{font-weight:800;color:#12352e;font-size:15px}.ll-e small{color:#456159;font-size:13px;font-weight:600}
+.ll-ex{background:#ffffffcc;border:2px solid #fff;border-radius:22px;padding:12px 16px}

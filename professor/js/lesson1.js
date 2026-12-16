@@ -75,7 +75,7 @@ window.RL_REGISTER=function(R,A){
   else if(kind==='reading'){
    var words=(p.paragraphs||[]).join(' ').replace(/\*\*/g,'').split(/\s+/).length;
    var gloss=p.glossary.slice((p.part-1)*3,p.part*3).map(function(g){return '<button type="button" data-word="'+H(g.w)+'"><b>'+H(g.w)+'</b><span>'+H(g.pt)+'</span></button>'}).join('');
-   b.innerHTML='<div class="q1-reading">'+card('<span class="q1-eyebrow">História · Parte '+p.part+' de 3 · '+words+' palavras</span>'+p.paragraphs.map(function(t){return '<p>'+rich(t)+'</p>'}).join('')+
+   b.innerHTML='<div class="q1-reading">'+card('<span class="q1-eyebrow">'+(p.of===0?'Leitura':'História · Parte '+p.part+' de 3')+' · '+words+' palavras</span>'+p.paragraphs.map(function(t){return '<p>'+rich(t)+'</p>'}).join('')+
     '<div class="q1-actions"><button type="button" id="q1-hear">Ouvir este trecho</button><button type="button" id="q1-slow">Ouvir devagar</button></div><details class="q1-gloss-mobile"><summary>Palavras deste trecho</summary><div class="q1-gloss">'+gloss+'</div></details>','q1-text')+
     card('<b>Encontre na história</b><p>'+H(p.prompt)+'</p><div class="q1-gloss">'+gloss+'</div>','q1-reading-side')+'</div>';
    $('#q1-hear',b).onclick=function(){A.say(p.paragraphs.join(' ').replace(/\*\*/g,''))};$('#q1-slow',b).onclick=function(){A.sayP(p.paragraphs.join(' ').replace(/\*\*/g,''),.72)};

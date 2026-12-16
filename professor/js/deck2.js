@@ -173,7 +173,7 @@ R.teamquiz=function(p,b){var k=0,sc={A:0,B:0},rev=false;
   b.querySelector('#rv').onclick=function(){rev=true;draw()};b.querySelector('#a1').onclick=function(e){sc.A++;gain(10,true,e);rev=false;k++;draw()};b.querySelector('#b1').onclick=function(e){sc.B++;gain(10,true,e);rev=false;k++;draw()};b.querySelector('#nx').onclick=function(){rev=false;k++;draw()}};draw()};
 /* ---------- navegação ---------- */
 function build(p,i){var s=SEC[p.t]||['vocab',p.t],sec=document.createElement('section');sec.className='pg';sec.dataset.sec=s[0];sec.dataset.stage=p.stage||'';var title=p.title||s[1];
- if(p.t==='q1'){s=[{mission:'open',culture:'read',read:'listen',talk:'photo',lab:'gram',arcade:'game',boss:'speak',write:'write',wrap:'review'}[p.stage]||'open',p.label||'Aula em ação'];sec.dataset.sec=s[0]}
+ if(p.t==='q1'){s=[{mission:'open',culture:'read',read:'listen',talk:'photo',lab:'gram',arcade:'game',boss:'speak',write:'write',wrap:'review',words:'gram',grammar:'gram',sounds:'gram',practice:'game',qa:'photo',local:'photo'}[p.stage]||'open',p.label||'Aula em ação'];sec.dataset.sec=s[0]}
  var badge=p.for==='group'?'<span class="mb">👥 Group</span>':p.for==='solo'?'<span class="mb">1-to-1</span>':'';
  sec.innerHTML='<div class="ph"><span class="tag">'+esc(s[1])+'</span><h2>'+esc(title)+'</h2>'+badge+'<span class="xpc">XP <b class="xpv">'+xp+'</b></span><span class="pn">'+(i+1)+' / '+PG.length+'</span><button class="hb" id="hb" aria-label="Menu">⋯</button></div><div class="pb"></div>';var body=sec.querySelector('.pb');try{(R[p.t]||function(){})(p,body)}catch(e){console.error(p.t,e);body.textContent='(erro de renderização)'}
  sec.querySelectorAll('[data-say]').forEach(function(x){x.addEventListener('click',function(){say(x.dataset.say)})});var hb=sec.querySelector('#hb');if(hb)hb.onclick=function(){var h=$('#hudp');h.hidden=!h.hidden};return sec}
@@ -184,7 +184,7 @@ function draw(){AC++;try{speechSynthesis.cancel()}catch(e){}var p=PG[I],st=$('#s
 function go(d){I=Math.max(0,Math.min(PG.length-1,I+d));draw()}
 function rail(){
  if(document.body.classList.contains('quest-l1')){
-  var names={mission:'Missão',culture:'Cultura',read:'Leitura',talk:'Conversa',lab:'Linguagem',arcade:'Prática',boss:'Interação',write:'Escrita',wrap:'Revisão'};
+  var names={mission:'Missão',culture:'Cultura',read:'Leitura',talk:'Conversa',lab:'Linguagem',arcade:'Prática',boss:'Interação',write:'Escrita',wrap:'Revisão',words:'Palavras',grammar:'Gramática',sounds:'Pronúncia',practice:'Prática',qa:'Perguntas',local:'Como um local'};
   var stages=[];PG.forEach(function(p,i){if(!stages.some(function(s){return s.key===p.stage}))stages.push({key:p.stage,start:i})});
   var current=PG[I]&&PG[I].stage;
   var trail='M27 10 C8 40 46 65 27 95 S8 150 27 180 S46 245 27 320',pct=Math.round((I+1)/PG.length*330);
@@ -199,7 +199,7 @@ function exportNotes(){var o={aula:N,titulo:L.title,notas:L.pages.map(function(s
 function setMode(m,keep){MODE=m;LS.set('pgx-mode',m);var cur=PG[I]?PG[I]._i:0;PG=L.pages.filter(function(p){return !p.for||p.for===m});PG.forEach(function(p){});var j=PG.findIndex(function(p){return p._i>=cur});I=keep?Math.max(0,j<0?PG.length-1:j):0;document.querySelectorAll('#mode button').forEach(function(b){b.classList.toggle('on',b.dataset.m===m)});var t=$('#teams');if(t)t.style.display=m==='group'?'flex':'none';$('#obj').textContent=(m==='group'?'Aula em grupo':'Aula particular')+': '+PG.length+' páginas (~'+L.minutes+' min). Notas ficam salvas neste navegador.';draw()}
 function printAll(){document.body.innerHTML='';var app=document.createElement('div');app.className='app';document.body.appendChild(app);PG.forEach(function(p,i){I=i;var st=document.createElement('div');st.className='stage';st.style.height='auto';st.appendChild(build(p,i));app.appendChild(st)});document.querySelectorAll('.hb').forEach(function(x){x.remove()});setTimeout(function(){print()},500)}
 Promise.all([fetch('data/'+(window.DECK_DIR||'v2')+'/'+String(N).padStart(3,'0')+'.json').then(function(r){return r.json()}),fetch('data/elenco.json').then(function(r){return r.json()}),fetch('data/pd_links.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}})]).then(function(r){L=r[0];if(window.PDLINK)PDLINK.inject(L,r[2]);L.pages.forEach(function(p,i){p._i=i});r[1].forEach(function(p){PEOPLE[p.name]=p});window.PGPEOPLE=PEOPLE;
- if(window.DECK_DIR==='v4'&&L.fmt==='quest-focus-v1')document.body.classList.add('quest-l1');
+ if((window.DECK_DIR==='v4'||window.DECK_DIR==='c25')&&L.fmt==='quest-focus-v1')document.body.classList.add('quest-l1');
  document.title=L.title+' · Aula '+L.n;done=LS.get(KEY+'-done',{});xp=LS.get(KEY+'-xp',0);document.querySelectorAll('.xpv').forEach(function(e){e.textContent=xp});
  var saved=LS.get(KEY+'-i',0);PG=L.pages.filter(function(p){return !p.for||p.for===MODE});var j=PG.findIndex(function(p){return p._i>=saved});I=PRINT?0:Math.max(0,j<0?0:j);
  document.querySelectorAll('#mode button').forEach(function(b){b.classList.toggle('on',b.dataset.m===MODE);b.onclick=function(){setMode(b.dataset.m,true)}});

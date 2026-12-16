@@ -3,7 +3,7 @@
 (function(){
 'use strict';
 window.PDLINK={inject:function(L,all){
- var e=all&&all[String(L.n)];if(!e||!L.pages||L.pages.some(function(p){return p.kind==='pdlink'}))return;
+ if(window.DECK_DIR==='c25')return;var e=all&&all[String(L.n)];if(!e||!L.pages||L.pages.some(function(p){return p.kind==='pdlink'}))return;
  var pages=L.pages,at=pages.findIndex(function(p){return p.kind==='cover'});at=at<0?0:at+1;
  var add=[{t:'q1',stage:'mission',kind:'pdlink',mode:'antes',title:'PoggloDict · antes da aula',pd:e}];
  if((e.quiz||[]).length)add.push({t:'q1',stage:'mission',kind:'quiz',title:'Aquecimento · PoggloDict',instruction:'Revise em poucos minutos o que você viu nas mini lições do PoggloDict.',items:e.quiz});

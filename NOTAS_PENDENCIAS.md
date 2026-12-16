@@ -244,3 +244,12 @@ Pendências conhecidas:
 - O plano gratuito aceita no máximo **20.000 arquivos de ativos estáticos por versão** (erro 10304). Em 25/11/2026 o deploy tinha 21.486 e falhava desde a lição B2 4473.
 - `.assetsignore` agora também exclui `professor/src` (código-fonte de geração das aulas, 8,5 mil arquivos, que nenhuma página usa) e `professor/extras_nao_publicadas`. Contagem depois: ~12,9 mil.
 - Antes de subir muitos arquivos novos, rode `python3 tools/count_assets.py` (precisa de `pip install pathspec`). Se chegar perto de 20.000, exclua mais pastas só de geração em `.assetsignore` ou passe para o plano Workers Paid (limite 100.000).
+
+## Lembrete: ligar o Learning with Poggie ao Supabase (homework e tutor entre aparelhos)
+Hoje o homework e o painel do tutor funcionam sem servidor (localStorage + link com o relatório dentro). Para o aluno e o tutor verem os mesmos dados em qualquer aparelho:
+1. No Supabase (o mesmo projeto do `config.js`), abrir o SQL Editor e criar as tabelas `lwp_students`, `lwp_homework` (aluno, aula `n`, JSON das tarefas, datas) e `lwp_feedback` (homework, texto, tutor, data). Ligar o RLS: o aluno só lê e grava o que é dele; o tutor só lê os alunos vinculados a ele.
+2. Criar o vínculo aluno-tutor (tabela `lwp_links` com código de convite, que o aluno digita ou abre por link).
+3. Em Authentication, usar login por e-mail (link mágico) para aluno e tutor; marcar o tutor com um papel (`role = 'tutor'`) em `user_metadata` ou em uma tabela de perfis.
+4. No código: em `homework.html` trocar `LWP.hwSave` / `LWP.hw` (arquivo `js/lwp-share.js`) por leitura e gravação no Supabase (mantendo o localStorage como cópia offline); em `tutor.html` trocar a lista local (`lwp-tutor`) por consulta aos alunos vinculados; manter o link atual como plano B.
+5. Testar com duas contas (aluno e tutor) em navegadores diferentes e só então publicar.
+Peça ao Claude para lembrar disso quando for o momento.
