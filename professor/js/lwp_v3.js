@@ -3,8 +3,8 @@
 (function(){
 'use strict';
 if(!/[?&]aluno=1(&|$)/.test(location.search))return;
-var NM={mission:'Missão',words:'Palavras',read:'Leitura',talk:'Conversa',grammar:'Gramática',sounds:'Pronúncia',practice:'Prática',qa:'Perguntas e respostas',local:'Falando como um local',culture:'Cultura',boss:'Missão ao vivo',write:'Agora é sua vez',wrap:'Fechamento'};
-var ICON={mission:'🎯',words:'🔤',read:'📖',talk:'💬',grammar:'🧩',sounds:'👂',practice:'✏️',qa:'❓',local:'🗣️',culture:'🌎',boss:'🏆',write:'✍️',wrap:'⭐'};
+var NM={mission:'Missão',words:'Palavras',read:'Leitura',talk:'Conversa',grammar:'Gramática',sounds:'Pronúncia',practice:'Prática',qa:'Perguntas e respostas',local:'Falando como um local',culture:'Cultura · Matéria',boss:'Missão ao vivo',daily:'No dia a dia',write:'Agora é sua vez',wrap:'Fechamento'};
+var ICON={mission:'🎯',words:'🔤',read:'📖',talk:'💬',grammar:'🧩',sounds:'👂',practice:'✏️',qa:'❓',local:'🗣️',culture:'📰',boss:'🏆',daily:'🌟',write:'✍️',wrap:'⭐'};
 /* ---------- barra de progresso por etapa + etiqueta ---------- */
 var bar,chip;
 function ensureUi(){
@@ -99,6 +99,77 @@ window.RL_REGISTER=function(R,A){
   ok.addEventListener('click',function(e){ok.disabled=true;ok.textContent='✅ Boa!';try{A.gain(10,true,e)}catch(x){}});
   try{A.mark()}catch(e){}
  }
- R.q1=function(p,b){if(p.kind==='gchart')return gchart(p,b);return orig(p,b)};
+
+ /* ---------- matéria de jornal (cultura) ---------- */
+ function heroHtml(p){
+  try{var art=p.art;if(!art){var L=A.lesson&&A.lesson();var cv=L&&L.pages&&L.pages.filter(function(q){return q.art})[0];art=cv&&cv.art}
+   if(!art||!window.L1VIS)return '';var a=art.pair?art.pair[1]:art;return '<div class="q1v-hero">'+window.L1VIS.stage(a,'scene')+'</div>'}catch(e){return ''}
+ }
+ function news(p,b){
+  try{orig(Object.assign({},p,{kind:'qa'}),b)}catch(e){}
+  b.className='pb q1-body v3n';
+  var n=p.news||{},paras=(n.paras||[]).map(function(t){return '<p>'+mk(t)+'</p>'}).join('');
+  var gl=(n.glossary||[]).map(function(g){return '<button type="button" class="v3n-g" data-say="'+H(g[0])+'"><b>'+H(g[0])+'</b><small>'+H(g[1])+'</small></button>'}).join('');
+  b.innerHTML='<div class="v3n-wrap">'+
+   '<header class="v3n-head"><div class="v3n-top"><span class="v3n-sec">📰 '+H(n.section||'Cultura')+'</span><span class="v3n-tag">Leitura</span></div>'+
+   '<h2>'+H(n.headline||'')+'</h2><p class="v3n-deck">'+H(n.deck||'')+'</p><p class="v3n-by">'+H(n.byline||'')+'</p></header>'+
+   '<div class="v3n-cols"><aside class="v3n-art">'+heroHtml(p)+(n.pull?'<blockquote class="v3n-pull">“'+H(String(n.pull).replace(/^[“"'\s]+|[”"'\s]+$/g,''))+'”</blockquote>':'')+
+   '<p class="v3n-pt" hidden><b>Em português:</b> '+H(n.headline_pt||'')+'</p></aside><article class="v3n-body">'+paras+'</article></div>'+
+   '<footer class="v3n-foot"><div class="v3n-gl"><span class="v3n-glh">Palavras da matéria</span>'+gl+'</div>'+
+   '<div class="v3n-act"><button type="button" class="v3n-b" data-listen>🔊 Ouvir a matéria</button><button type="button" class="v3n-b ghost" data-pt>PT</button></div></footer></div>';
+  [].forEach.call(b.querySelectorAll('.v3n-g'),function(x){x.addEventListener('click',function(){try{A.say(x.dataset.say)}catch(e){}})});
+  b.querySelector('[data-listen]').addEventListener('click',function(){try{A.say([n.headline,n.deck].concat(n.paras||[]).join(' ').replace(/\*\*/g,''))}catch(e){}});
+  b.querySelector('[data-pt]').addEventListener('click',function(){var el=b.querySelector('.v3n-pt');el.hidden=!el.hidden});
+  try{A.mark()}catch(e){}
+ }
+ function newscheck(p,b){
+  try{orig(Object.assign({},p,{kind:'qa'}),b)}catch(e){}
+  b.className='pb q1-body v3n v3nc';
+  var items=p.check||[],done=0,right=0;
+  b.innerHTML='<div class="v3c-wrap"><header class="v3c-head"><span class="v3n-sec">📰 '+H(p.headline||'Matéria')+'</span><h3>Entendeu a matéria?</h3><p>Escolha a resposta certa. Se errar, leia a explicação e tente de novo na próxima.</p></header>'+
+   '<div class="v3c-list">'+items.map(function(c,i){return '<section class="v3c-q" data-i="'+i+'"><b class="v3c-n">'+(i+1)+'</b><div><h4>'+H(c.q)+'</h4><div class="v3c-o">'+c.opts.map(function(o,k){return '<button type="button" class="v3c-opt" data-k="'+k+'"><i>'+'ABC'[k]+'</i>'+H(o)+'</button>'}).join('')+'</div><p class="v3c-why" hidden>'+H(c.why||'')+'</p></div></section>'}).join('')+'</div>'+
+   '<div class="v3c-foot"><span class="v3c-sum" aria-live="polite">0 de '+items.length+' respondidas</span></div></div>';
+  [].forEach.call(b.querySelectorAll('.v3c-q'),function(q){
+   var c=items[+q.dataset.i];
+   [].forEach.call(q.querySelectorAll('.v3c-opt'),function(o){o.addEventListener('click',function(e){
+    if(q.classList.contains('done'))return;q.classList.add('done');done++;
+    var ok=+o.dataset.k===c.ans;if(ok)right++;o.classList.add(ok?'ok':'bad');
+    var good=q.querySelectorAll('.v3c-opt')[c.ans];good.classList.add('ok');q.querySelector('.v3c-why').hidden=false;
+    b.querySelector('.v3c-sum').textContent=done+' de '+items.length+' respondidas'+(done===items.length?' · '+right+' certas':'');
+    try{if(ok)A.gain(8,true,e)}catch(x){}
+    if(done===items.length){try{A.mark()}catch(x){}}
+   })});
+  });
+ }
+ function daily(p,b){
+  try{orig(Object.assign({},p,{kind:'qa'}),b)}catch(e){}
+  b.className='pb q1-body v3d';
+  var ts=p.tasks||[],cnt=0;
+  b.innerHTML='<div class="v3d-wrap"><header class="v3d-head"><span class="v3n-sec">🌟 No dia a dia</span><h3>Use o inglês hoje: 3 desafios rápidos</h3><p>O que você aprendeu só vira hábito quando sai do app. Escolha um e faça ainda hoje.</p></header>'+
+   '<div class="v3d-grid">'+ts.map(function(t,i){var q=(t.task.match(/[“"]([^”"]+)[”"]/)||[])[1]||'';
+    return '<article class="v3d-card c'+i+'"><div class="v3d-ic">'+H(t.icon||'✨')+'</div><h4>'+H(t.title)+'</h4><p>'+H(t.task)+'</p>'+
+    (q?'<button type="button" class="v3d-say" data-say="'+H(q)+'">🔊 Ouvir “'+H(q)+'”</button>':'')+
+    '<label class="v3d-do"><input type="checkbox"> Vou fazer hoje</label></article>'}).join('')+'</div></div>';
+  [].forEach.call(b.querySelectorAll('.v3d-say'),function(x){x.addEventListener('click',function(){try{A.say(x.dataset.say)}catch(e){}})});
+  [].forEach.call(b.querySelectorAll('.v3d-do input'),function(x){x.addEventListener('change',function(e){x.closest('.v3d-card').classList.toggle('on',x.checked);if(x.checked){cnt++;try{A.gain(6,true,e)}catch(z){}}else cnt=Math.max(0,cnt-1);if(cnt>=1){try{A.mark()}catch(z){}}})});
+ }
+ function addHero(p,b){
+  try{
+   var art=p.art;if(!art){var L=A.lesson&&A.lesson();var cv=L&&L.pages&&L.pages.filter(function(q){return q.art})[0];art=cv&&cv.art}
+   if(!art||!window.L1VIS)return;
+   var a=art.pair?art.pair[1]:art,h=document.createElement('div');h.className='q1v-hero';h.innerHTML=window.L1VIS.stage(a,'scene');
+   var main=document.createElement('div');main.className='v3-lmain';while(b.firstChild)main.appendChild(b.firstChild);
+   var sp=document.createElement('div');sp.className='v3-lsplit';sp.appendChild(h);sp.appendChild(main);b.appendChild(sp);
+  }catch(e){console.error(e)}
+ }
+ R.q1=function(p,b){
+  if(p.kind==='gchart')return gchart(p,b);
+  if(p.kind==='news')return news(p,b);
+  if(p.kind==='newscheck')return newscheck(p,b);
+  if(p.kind==='daily')return daily(p,b);
+  var r=orig(p,b);
+  if(p.kind==='local')addHero(p,b);
+  return r;
+ };
 };
 })();

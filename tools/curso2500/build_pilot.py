@@ -57,6 +57,7 @@ for n in range(1, 11):
         return o
     c = deep(c); plan = deep(plan)
     reading, dialogue, tip, gap, uses, quiz = c
+    NEWS = (SL.get(str(n)) or {}).get('news'); DAILY = (SL.get(str(n)) or {}).get('daily')
     art = first(pages, 'cover')['art']
     words = plan['words']
     sents = [x for x in reading + dialogue]
@@ -71,7 +72,7 @@ for n in range(1, 11):
         found = [x[0] for x in sents if re.search(r'(?<!\w)%s(?!\w)' % re.escape(key), x[0], re.I)] if key else []
         if key in extras: found = [extras[key][0]] + found
         return found[:2]
-    ORDER = ['mission', 'words', 'read', 'talk', 'grammar', 'sounds', 'practice', 'qa', 'local', 'culture', 'boss', 'write', 'wrap']
+    ORDER = ['mission', 'words', 'read', 'talk', 'grammar', 'sounds', 'practice', 'qa', 'local', 'culture', 'boss', 'daily', 'write', 'wrap']
     PDP = {k: [] for k in ORDER}; LWP = {k: [] for k in ORDER}
     # ---- Learning with Poggie: só o que NÃO repete o PoggloDict ----
     cnt = {}
@@ -89,8 +90,8 @@ for n in range(1, 11):
         elif k == 'soundlab' and take('sound', 1): dest = 'sounds'
         elif k == 'quiz' and st == 'arcade' and take('arc', 1): dest = 'practice'
         elif k == 'quiz' and st == 'read' and take('qread', 1): dest = 'read'
-        elif k in ('compare', 'story') and take(k, 1): dest = 'culture'
-        elif k == 'quiz' and st == 'culture' and take('qcul', 1): dest = 'culture'
+        elif k in ('compare', 'story') and not NEWS and take(k, 1): dest = 'culture'
+        elif k == 'quiz' and st == 'culture' and not NEWS and take('qcul', 1): dest = 'culture'
         elif k == 'role': dest = 'boss'
         elif k == 'writing': dest = 'write'
         elif k in ('exit', 'finish'): dest = 'wrap'
@@ -105,6 +106,7 @@ for n in range(1, 11):
     # ---- palavras: um só bloco (PoggloDict + as do Learning with Poggie que faltam), sem repetir ----
     wl = []; seen = set()
     SV = (SL.get(str(n)) or {}).get('vocab', {})
+    NEWS = (SL.get(str(n)) or {}).get('news'); DAILY = (SL.get(str(n)) or {}).get('daily')
     def add(w, pt, e1, e2, em):
         if w.lower() in seen or len(wl) >= LIMIT_WORDS: return
         seen.add(w.lower()); row = [w, pt, e1, e2, 'prop:cup', em]
@@ -173,7 +175,12 @@ for n in range(1, 11):
                     'answers': qq['a'][:4], 'npc': who[0], 'position': i + 1, 'total': len(qa)})
     for i, (ttl_, scene, lines, expr) in enumerate(LOCAL[n]):
         PDP['local'].append({'t': 'q1', 'stage': 'local', 'kind': 'local', 'title': ttl_, 'scene': scene, 'lines': [list(x) for x in lines], 'expr': [list(x) for x in expr],
-                    'who': who, 'position': i + 1, 'total': len(LOCAL[n])})
+                    'who': who, 'position': i + 1, 'total': len(LOCAL[n]), 'art': art})
+    if NEWS:
+        PDP['culture'].append({'t': 'q1', 'stage': 'culture', 'kind': 'news', 'title': 'Matéria · ' + NEWS['headline'], 'news': NEWS, 'art': art})
+        PDP['culture'].append({'t': 'q1', 'stage': 'culture', 'kind': 'newscheck', 'title': 'Entendeu a matéria?', 'check': NEWS['check'], 'headline': NEWS['headline'], 'art': art})
+    if DAILY:
+        PDP['daily'].append({'t': 'q1', 'stage': 'daily', 'kind': 'daily', 'title': 'Use o inglês hoje', 'tasks': DAILY, 'art': art})
     out = []
     for st in ORDER:
         out += (LWP[st] + PDP[st]) if st in ('mission', 'write', 'wrap') else (PDP[st] + LWP[st])
@@ -183,7 +190,7 @@ for n in range(1, 11):
                 'src': {'pd': 'poglodict A1 #%d' % n, 'lwp': MAP[n]}, 'fmt': 'quest-focus-v1'})
     spk = dict(L['dialog']['speakers']); spk.update({who[0]: {'name': who[0]}, who[1]: {'name': who[1]}})
     new['dialog'] = {'speakers': spk, 'lines': [{'who': who[i % 2], 'en': x[0], 'pt': x[1]} for i, x in enumerate(dialogue)]}
-    NM = {'mission': 'Missão', 'words': 'Palavras', 'read': 'Leitura', 'talk': 'Conversa', 'grammar': 'Gramática', 'sounds': 'Pronúncia', 'practice': 'Prática', 'qa': 'Perguntas', 'local': 'Como um local', 'culture': 'Cultura', 'boss': 'Interação', 'write': 'Escrita', 'wrap': 'Revisão'}
+    NM = {'mission': 'Missão', 'words': 'Palavras', 'read': 'Leitura', 'talk': 'Conversa', 'grammar': 'Gramática', 'sounds': 'Pronúncia', 'practice': 'Prática', 'qa': 'Perguntas', 'local': 'Como um local', 'culture': 'Cultura', 'boss': 'Interação', 'daily': 'No dia a dia', 'write': 'Escrita', 'wrap': 'Revisão'}
     cn = {k: sum(1 for pg in out if pg['stage'] == k) for k in ORDER}
     new['plan'] = {m: [{'id': k, 'name': NM[k], 'min': max(1, round(cn[k] * 1.0))} for k in ORDER if cn[k]] for m in ('solo', 'group')}
     new['minutes'] = sum(max(1, round(cn[k] * 1.0)) for k in ORDER)
