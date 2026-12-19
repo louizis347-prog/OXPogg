@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learning with Poggie · Mural da aula</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+<link rel="stylesheet" href="mural.css?v=1">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="spk" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z" fill="#fff"/><path d="M16 9q3 3 0 6M18.5 6.5q5 5.5 0 11" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M9 7l8 5-8 5z" fill="currentColor"/></symbol>
+</svg>
+<div class="stage" id="stage"><div class="wall" id="wall">
+<div class="veil" id="veil"></div>
+<div class="head">
+ <img class="pog" src="img/pog.png" alt="Poggie">
+ <div class="titles"><div class="tag" id="tag"></div><h1 id="title"></h1></div>
+ <div class="journey" id="journey"><div class="dots"></div></div>
+ <div class="ctl">
+  <div class="pill"><select id="lv" aria-label="Nível"></select><input id="nn" type="number" min="1" max="350" aria-label="Número da aula"><button class="go2" id="go">Ir</button><span class="seg" id="seg"></span></div>
+  <div style="display:flex;gap:10px">
+   <button id="prev" aria-label="Painel anterior"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E2A4A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
+   <button id="next"><span id="nextLabel"></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+ </div>
+</div>
+<div class="grid" id="grid"></div>
+</div></div>
+<script src="mural.js?v=1"></script>
+</body>
+</html>
