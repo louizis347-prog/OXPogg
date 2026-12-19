@@ -261,7 +261,12 @@
     var done = function (arr) {
       L = arr[n - 1]; L.id = level + '-' + String(n).padStart(3, '0'); $('#lv').value = level; $('#nn').value = n;
       try { history.replaceState(null, '', '?l=' + level + '&n=' + n); } catch (e) {}
-      document.title = 'Aula ' + level + ' · ' + n + ' — Learning with Poggie'; render();
+      document.title = 'Aula ' + level + ' · ' + n + ' — Learning with Poggie';
+      if (level === 'A1' && window.poggieA1?.[n - 1] && window.startPoggieA1) {
+        window.startPoggieA1(L, window.poggieA1[n - 1], esc, shuffle);
+        return;
+      }
+      render();
     };
     if (cache[level]) return done(cache[level]);
     fetch('data/' + level + '.json').then(function (r) { return r.json(); }).then(function (j) { cache[level] = j; done(j); })
