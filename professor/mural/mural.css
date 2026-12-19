@@ -5,8 +5,8 @@ body{margin:0;background:var(--bg);font-family:Inter,system-ui,sans-serif;color:
 button{font-family:inherit;cursor:pointer;color:inherit}
 button:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #2F6FE0;outline-offset:2px}
 [hidden]{display:none!important}
-.stage{overflow:hidden}
-.wall{position:relative;width:1600px;height:990px;padding:22px 28px;background-color:var(--bg);background-image:radial-gradient(#DCE5F8 2.5px,transparent 2.6px);background-size:34px 34px;transform-origin:top left;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.stage{position:fixed;inset:0;overflow:hidden;background-color:var(--bg);background-image:radial-gradient(#DCE5F8 2.5px,transparent 2.6px);background-size:34px 34px}
+.wall{position:relative;width:1600px;height:990px;padding:22px 28px;background-color:var(--bg);background-image:radial-gradient(#DCE5F8 2.5px,transparent 2.6px);background-size:34px 34px;transform-origin:top left;display:flex;flex-direction:column;gap:16px;overflow:hidden;position:absolute}
 .veil{position:absolute;inset:0;background:rgba(242,246,255,.94);opacity:0;pointer-events:none;transition:opacity .5s;z-index:5}.veil.on{opacity:1;pointer-events:auto}
 .head{position:relative;z-index:7;display:flex;align-items:center;gap:18px;height:104px}
 .head img.pog{width:104px;height:104px;object-fit:contain;flex:none}
@@ -119,3 +119,4 @@ h2{margin:0;font:700 24px Poppins,sans-serif;white-space:nowrap}
 .rtext .pt{display:none}.rtext.showpt .pt{display:block}
 
 .back{position:absolute;left:14px;top:4px;z-index:8;font:600 12px Inter,sans-serif;color:var(--mute);text-decoration:none;padding:2px 8px}.back:hover{color:var(--ink)}
+#fs{width:50px;height:50px;border-radius:25px;border:1.5px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center}
