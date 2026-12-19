@@ -9,7 +9,7 @@ window.startPoggieA1 = function (lesson, data, esc, shuffle) {
   const [source, oldWord, replacement, topic] = data.change;
   const [quote, variant, gap, right, wrong, rule, before, after, task, sample, change] = data.grammar;
   const [mission, hint, model, surprise, adapt, reply, live] = data.mission;
-  const [turn, offTopic, why] = [
+  const [turn, offTopic, why] = data.turn || [
     [3,'My name is Ben.','Ana pergunta quem é o homem. Ben apresenta o pai.'],
     [2,'My sister is Mia.','A pergunta é sobre o lápis. Tom explica onde está o dele.'],
     [4,'The coffee is hot.','Leo pergunta onde está o amigo. A resposta localiza Ben.'],
@@ -21,6 +21,8 @@ window.startPoggieA1 = function (lesson, data, esc, shuffle) {
     [6,'The glass is cold.','A pergunta é sobre os pães. Dan confirma que o jantar está pronto.'],
     [2,'The menu is here.','O garçom oferece gelo. A resposta indica em qual copo colocar.']
   ][lesson.n - 1];
+  const extra = data.examples || {};
+  lesson.words.forEach(w => { if (!w.ex && extra[w.en]) w.ex = extra[w.en]; });
   const audio = (text, label='Ouvir') => `<button data-voice="${esc(text)}">▶ ${label}</button>`;
   const next = label => `<button class="primary" data-forward>${label}</button>`;
   const write = label => `<label>${label}<textarea rows="3" lang="en" spellcheck="false"></textarea></label>`;

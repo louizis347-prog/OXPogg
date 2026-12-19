@@ -1,0 +1,162 @@
+[
+ {
+  "n": 21,
+  "listen": {"index": 5, "fact": "O primeiro trem sai às sete.", "distractor": "O primeiro trem sai às três.", "question": "Em que horário sai o primeiro trem para Boston?"},
+  "change": {"source": 5, "old": "seven", "new": "eight", "topic": "A hora do primeiro trem"},
+  "grammar": {"quote": "The first train is at seven.", "variant": "There is one train at three.", "gap": "The train is ___ seven.", "right": "at", "wrong": "on", "rule": "Para horas exatas usamos at: at seven, at three, at noon. Não usamos on com horas.", "before": "The train is at seven.", "after": "The train is at eight.", "task": "Escreva uma frase dizendo a que horas sai o seu trem ou ônibus.", "sample": "My train is at nine.", "change": "Reescreva a frase de outro jeito: diga que há um trem às três, usando There is."},
+  "story": "Nina is a conductor at a small station. On Thursday morning, an old man comes to the departure board. He looks worried. “Excuse me, I have a ticket for Boston. Is my train on time?” Nina reads the schedule. “Yes, it is. Your train is at seven.” The man smiles, but then he looks at his watch. It is ten to seven! Nina takes his bag and says, “Go to platform two. Hurry!” The old man runs, and the train leaves at seven. Later, Nina finds a note on the board. It says, “Thank you, conductor!” She puts the note in her pocket and smiles.",
+  "words": "conductor = condutor · worried = preocupado · hurry = depressa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Nina ajuda um senhor a pegar o trem.", "wrong": "Nina compra uma passagem para Boston.", "why": "Nina lê o horário, leva a mala do senhor e o manda correr para a plataforma. Quem tem a passagem para Boston é o senhor, não ela."},
+   {"q": "A que horas o trem do senhor sai?", "right": "Às sete.", "wrong": "Às dez.", "why": "Nina diz: “Your train is at seven.” O “ten to seven” é a hora em que o senhor olha o relógio, quase na hora da partida."},
+   {"q": "Por que Nina leva a mala do senhor?", "right": "Para ele chegar a tempo no trem.", "wrong": "Porque a mala está pesada para ele.", "why": "O senhor percebe que são quase sete horas, então Nina o ajuda e diz “Hurry!”. O texto não fala que a mala é pesada."}
+  ],
+  "mission": {"mission": "Você está numa estação nova. Pergunte a um condutor se o trem para Boston está no horário e diga a que horas você quer viajar.", "hint": "Comece com Excuse me e use at antes da hora, como at seven ou at three. É a preposição das horas.", "model": "Excuse me, is the train to Boston on time? I want the train at seven.", "surprise": "Sorry, the seven o’clock train is full. Is there another time for you?", "adapt": "Responda ao condutor aceitando outro horário e dizendo a hora com at.", "reply": "Yes, please. Is there a train at eight?", "live": "Na aula ao vivo, simule a compra de uma passagem de trem e pergunte dois horários usando at."},
+  "turn": {"index": 4, "offTopic": "I like the blue jacket.", "why": "A pergunta é se o primeiro trem está no horário. Falar de uma jaqueta não responde nada sobre o trem."},
+  "examples": {"conductor": ["The conductor checks my ticket.", "O condutor confere minha passagem."], "Thursday": ["The train to Boston is on Thursday.", "O trem para Boston é na quinta-feira."]}
+ },
+ {
+  "n": 22,
+  "listen": {"index": 3, "fact": "O ônibus é às seis e meia.", "distractor": "O ônibus é ao meio-dia.", "question": "A que horas é o ônibus para a estação?"},
+  "change": {"source": 1, "old": "noon", "new": "ten", "topic": "A hora no relógio"},
+  "grammar": {"quote": "What time is the bus to the station?", "variant": "What time is the train to the city?", "gap": "What time ___ the bus to the station?", "right": "is", "wrong": "are", "rule": "What time começa a pergunta sobre horário. Com um só ônibus ou trem usamos is. A resposta vem com at: It is at two.", "before": "What time is the bus?", "after": "What time is the train?", "task": "Pergunte a um amigo a que horas é a aula de inglês.", "sample": "What time is the English class?", "change": "Reescreva a pergunta para falar do próximo ônibus, usando next."},
+  "story": "Mei is at the bus stop. There is fog this morning, and she cannot see the clock on the wall. She has no breakfast and she is cold. An old man sits next to her. “Excuse me, what time is it?” she asks. “It is noon,” he says. “Noon?” Mei is surprised. “My bus is at half past six!” The man laughs. “The clock is wrong. It is six o’clock. You wait one more hour for your bus.” Mei smiles and buys a hot coffee. Then the fog goes away, and she sees her bus. It is on time!",
+  "words": "fog = neblina · wrong = errado · surprised = surpresa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Mei descobre a hora certa enquanto espera o ônibus.", "wrong": "Mei perde o ônibus por causa da neblina.", "why": "Mei pergunta as horas, descobre que o relógio está errado e espera. No fim, o ônibus chega no horário, então ela não o perde."},
+   {"q": "A que horas é o ônibus de Mei?", "right": "Às seis e meia.", "wrong": "Ao meio-dia.", "why": "Mei diz “My bus is at half past six”. O meio-dia é a hora errada que o relógio mostra."},
+   {"q": "O que podemos concluir sobre o relógio da parede?", "right": "Ele está mostrando a hora errada.", "wrong": "Ele está certo, mas Mei lê mal.", "why": "O senhor diz “The clock is wrong” e informa que são seis horas. Isso mostra que o problema é o relógio, não Mei."}
+  ],
+  "mission": {"mission": "Você está num ponto de ônibus e não sabe a hora. Pergunte as horas a uma pessoa e depois a que horas passa o próximo ônibus.", "hint": "Use What time is it? e depois What time is the next bus? Responda com at.", "model": "Excuse me, what time is it? And what time is the next bus?", "surprise": "It is half past six. The next bus is at seven. Is that good for you?", "adapt": "Diga que o horário serve e agradeça, repetindo a hora do ônibus.", "reply": "Yes, thank you. The bus is at seven.", "live": "Na aula ao vivo, combine com um colega a hora de se encontrar no ponto de ônibus, usando What time e at."},
+  "turn": {"index": 4, "offTopic": "I like my red jacket.", "why": "A pergunta é sobre a hora do próximo ônibus. Falar de uma jaqueta não dá nenhuma informação sobre o horário."},
+  "examples": {"hour": ["The bus comes in one hour.", "O ônibus chega em uma hora."], "breakfast": ["I have breakfast at seven.", "Eu tomo café da manhã às sete."], "fog": ["There is fog in the city today.", "Há neblina na cidade hoje."]}
+ },
+ {
+  "n": 23,
+  "listen": {"index": 3, "fact": "O jantar é no dia 12 de junho.", "distractor": "O jantar é no dia 2 de junho.", "question": "Qual é a data que Lee diz?"},
+  "change": {"source": 4, "old": "seven", "new": "eight", "topic": "A hora do jantar"},
+  "grammar": {"quote": "Dinner is on Friday at seven.", "variant": "Dinner is at seven on Friday.", "gap": "Dinner is ___ Friday.", "right": "on", "wrong": "at", "rule": "Usamos on com dias e datas: on Friday, on June twelve. Usamos at com horas: at seven.", "before": "Dinner is on Friday.", "after": "Dinner is on Saturday.", "task": "Diga em que dia e a que horas você está livre esta semana.", "sample": "I am free on Friday at six.", "change": "Reescreva a frase trocando a ordem: primeiro a hora, depois o dia."},
+  "story": "Rosa wants a dinner with her friends. She opens her calendar on Monday. Saturday is busy, because she has a class. Sunday is busy, too. Only Friday is free. She calls her friend Lee. “Is Friday free for you?” she asks. “Yes, it is. What is the date?” “It is June twelve.” Lee writes the date on his calendar. “Dinner on Friday at seven,” says Rosa. “Good,” says Lee. “I like the weekend, but Friday is great.” Rosa smiles and sends a message to three more friends. On Friday, everybody is on time.",
+  "words": "calendar = calendário · busy = ocupado · weekend = fim de semana",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Rosa escolhe um dia livre para o jantar.", "wrong": "Rosa cancela o jantar com os amigos.", "why": "Rosa olha o calendário, vê que só a sexta está livre e marca o jantar com Lee e os outros. Ninguém cancela nada."},
+   {"q": "Quais dias estão ocupados no calendário de Rosa?", "right": "Sábado e domingo.", "wrong": "Sexta e sábado.", "why": "O texto diz que Saturday e Sunday estão busy. A sexta é o único dia livre."},
+   {"q": "Por que Rosa escolhe a sexta-feira?", "right": "Porque é o único dia livre dela.", "wrong": "Porque Lee só gosta de sexta.", "why": "Rosa diz que “only Friday is free”. Lee aceita a sexta, mas a escolha vem do calendário dela."}
+  ],
+  "mission": {"mission": "Convide um amigo para jantar. Pergunte se a sexta está livre, diga a data e a hora do jantar.", "hint": "Use on antes do dia ou da data e at antes da hora: on Friday, at seven.", "model": "Is Friday free? Dinner is on Friday, June twelve, at seven.", "surprise": "I am busy on Friday at seven. Is Saturday free for you?", "adapt": "Responda ao amigo oferecendo outra hora na sexta ou aceitando o sábado.", "reply": "Okay, Saturday is free. Dinner is on Saturday at seven.", "live": "Na aula ao vivo, marque um encontro com o professor: diga o dia com on e a hora com at, sem usar tradução."},
+  "turn": {"index": 2, "offTopic": "I want to swim at the beach.", "why": "Lee pergunta se a sexta está livre e qual é a data. Falar de nadar na praia não responde a nenhuma das duas perguntas."},
+  "examples": {"weekend": ["I am free on the weekend.", "Estou livre no fim de semana."]}
+ },
+ {
+  "n": 24,
+  "listen": {"index": 2, "fact": "O pôr do sol é às sete.", "distractor": "O pôr do sol é às nove.", "question": "A que horas é o pôr do sol?"},
+  "change": {"source": 4, "old": "jacket", "new": "hat", "topic": "O que levar para o passeio"},
+  "grammar": {"quote": "I read a book before dinner", "variant": "I sleep after dinner.", "gap": "Go ___ dark, so you can see the park.", "right": "before", "wrong": "after", "rule": "Before significa antes e after significa depois. Os dois vêm antes de um horário ou evento: before dark, after dinner.", "before": "I read a book before dinner.", "after": "I read a book after dinner.", "task": "Diga o que você faz antes do café da manhã.", "sample": "I read a book before breakfast.", "change": "Reescreva a frase dizendo o que você faz depois do jantar, usando after."},
+  "story": "Tom lives near a big park. Every evening he wants to go for a walk, but he is always late. Today he is early. The sunset is at six, and he has one hour. He takes his jacket and goes to the park before dark. There are brown leaves on the path. A fat pigeon walks next to him. Tom sits on a bench and looks at the sky. It is red and orange. “This is great,” he thinks. After the walk, he goes home and has dinner. That night, he sleeps well. Tomorrow he wants to walk again.",
+  "words": "path = trilha · fat = gordo · sky = céu",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Tom faz uma caminhada no parque antes de escurecer.", "wrong": "Tom se perde no parque à noite.", "why": "Tom vai ao parque antes do escuro, vê o céu e depois volta para jantar. Em nenhum momento ele se perde."},
+   {"q": "O que Tom leva para o passeio?", "right": "Uma jaqueta.", "wrong": "Um livro.", "why": "O texto diz “He takes his jacket”. O livro não aparece na história."},
+   {"q": "Por que Tom dorme bem naquela noite?", "right": "Porque fez uma caminhada agradável.", "wrong": "Porque jantou muito tarde.", "why": "O texto liga a caminhada ao bom sono: depois do passeio ele janta em casa e dorme bem. O jantar não foi tarde."}
+  ],
+  "mission": {"mission": "Convide um amigo para uma caminhada no parque. Diga a hora do pôr do sol e combine de ir antes de escurecer.", "hint": "Use go for a walk, before dark e at para a hora do pôr do sol.", "model": "Let’s go for a walk. The sunset is at seven, so we go before dark.", "surprise": "Sorry, I have dinner at six. Can we walk after dinner?", "adapt": "Responda ao amigo e explique que depois do jantar já está escuro.", "reply": "After dinner it is dark. Can you come before dinner?", "live": "Na aula ao vivo, combine uma atividade com um colega dizendo o que vocês fazem before e after o jantar."},
+  "turn": {"index": 0, "offTopic": "The train is on time.", "why": "Ele convida o amigo para ir ao parque. Falar do trem não aceita nem recusa o convite."},
+  "examples": {"leaf": ["There is a brown leaf on the path.", "Há uma folha marrom na trilha."], "pigeon": ["A pigeon sits on the bench.", "Um pombo está sentado no banco."]}
+ },
+ {
+  "n": 25,
+  "listen": {"index": 3, "fact": "A reserva é na sexta às seis e meia.", "distractor": "A reserva é no sábado às sete.", "question": "Quando é a reserva do cliente?"},
+  "change": {"source": 4, "old": "window", "new": "door", "topic": "Onde fica a mesa"},
+  "grammar": {"quote": "a small table for two", "variant": "a table for four", "gap": "A table ___ two, please.", "right": "for", "wrong": "at", "rule": "For mostra para quem ou para quantas pessoas é algo: a table for two, a table for four. Com a pessoa que é a reserva não usamos at.", "before": "A table for two, please.", "after": "A table for four, please.", "task": "Peça uma mesa para o número de pessoas do seu grupo.", "sample": "A table for three, please.", "change": "Reescreva o pedido para um grupo de quatro pessoas, usando for."},
+  "story": "Pablo and his wife are at a small restaurant near the sea. There is no reservation, and the room is full. A friendly server comes. “A table for two?” she asks. “Yes, please,” says Pablo. She takes them to a table near the fountain. A seagull sits on the wall. Pablo likes the view. The waiter brings a menu and water. Pablo wants the crab, but his wife wants fish. “Can we have one crab and one fish?” he asks. “Of course,” says the waiter. They talk, eat, and laugh for two hours. It is a great dinner. Pablo says, “Next time we make a reservation.”",
+  "words": "view = vista · friendly = simpática · laugh = rir",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Pablo e a esposa conseguem uma mesa e jantam bem.", "wrong": "Pablo e a esposa vão embora sem jantar.", "why": "Mesmo sem reserva, a atendente leva o casal a uma mesa e eles têm um ótimo jantar. Eles não vão embora."},
+   {"q": "O que a esposa de Pablo quer comer?", "right": "Peixe.", "wrong": "Caranguejo.", "why": "Pablo quer o crab, mas a esposa quer fish. Por isso eles pedem um de cada."},
+   {"q": "O que Pablo aprende com a noite?", "right": "Que é melhor fazer reserva da próxima vez.", "wrong": "Que o restaurante é sempre vazio.", "why": "No final ele diz “Next time we make a reservation”, porque desta vez o salão estava cheio e eles tiveram sorte."}
+  ],
+  "mission": {"mission": "Você chega a um restaurante sem reserva. Peça uma mesa para o seu grupo e pergunte se pode ter um cardápio.", "hint": "Use a table for + número e a palavra please. Para o cardápio, use Can I have…?", "model": "Good evening. A table for two, please. Can I have a menu?", "surprise": "We have a table near the window. Is that okay, or do you want a table near the fountain?", "adapt": "Escolha uma das mesas e agradeça à atendente.", "reply": "The table near the window is fine. Thank you.", "live": "Na aula ao vivo, represente com um colega a chegada a um restaurante e peça uma mesa para três pessoas."},
+  "turn": {"index": 1, "offTopic": "My train is at seven.", "why": "O cliente pergunta se há uma mesa pequena para duas pessoas. Falar de trem não responde ao pedido."},
+  "examples": {"waiter": ["The waiter brings the menu.", "O garçom traz o cardápio."], "crab": ["I want the crab, please.", "Eu quero o caranguejo, por favor."], "fountain": ["There is a fountain near the table.", "Há uma fonte perto da mesa."], "seagull": ["A seagull sits on the wall.", "Uma gaivota está sentada no muro."]}
+ },
+ {
+  "n": 26,
+  "listen": {"index": 4, "fact": "A aula é às nove e ela não tem lápis.", "distractor": "A aula é às nove e ela não tem borracha.", "question": "O que a aluna diz que não tem?"},
+  "change": {"source": 5, "old": "two", "new": "three", "topic": "Quantos lápis ele tem"},
+  "grammar": {"quote": "Do you have an eraser, too?", "variant": "Do you have a pen?", "gap": "___ you have an eraser?", "right": "Do", "wrong": "Are", "rule": "Para perguntar se alguém tem algo usamos Do you have…? A resposta curta é Yes, I do ou No, I do not.", "before": "Do you have a pencil?", "after": "Do you have a pen?", "task": "Peça emprestado um objeto escolar a um colega usando Do you have…?", "sample": "Do you have a notebook?", "change": "Reescreva a pergunta como resposta curta: diga que você tem, usando I do."},
+  "story": "Lena is in the classroom. It is Friday, and the school year is almost over. She looks at the board, and there is a homework list in white chalk. Lena opens her bag, but there is no notebook. “Oh no!” she says. Her friend Omar sits at the next desk. “Do you have a notebook?” she asks him. “Yes, I do,” says Omar. “I have two.” He gives one to Lena. “Thank you!” she says. Now she can write her homework. After class, Lena has a gift for Omar. It is a red eraser. “You are a great friend,” she says.",
+  "words": "gift = presente · almost = quase · over = terminado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Lena pede um caderno emprestado a um colega.", "wrong": "Lena esquece a lição de casa em casa.", "why": "Lena perde o caderno na mochila e Omar lhe empresta um. A lição ainda é feita, só que com o caderno dele."},
+   {"q": "Quantos cadernos Omar tem?", "right": "Dois.", "wrong": "Um.", "why": "Omar diz “I have two” e dá um a Lena. Ele fica com o outro."},
+   {"q": "Por que Lena dá uma borracha a Omar?", "right": "Para agradecer pela ajuda.", "wrong": "Porque a borracha dela quebrou.", "why": "Ela diz “You are a great friend” depois que ele lhe dá o caderno. O presente é um agradecimento."}
+  ],
+  "mission": {"mission": "Você está na sala de aula e esqueceu um material. Peça emprestado a um colega e agradeça.", "hint": "Comece com Do you have…? e termine agradecendo. A pergunta é curta, sem verbo extra.", "model": "Do you have a pencil? I do not have one. Thank you!", "surprise": "I have a pen, but I do not have a pencil. Do you want the pen?", "adapt": "Responda ao colega aceitando a caneta e agradecendo.", "reply": "Yes, please. A pen is fine. Thank you!", "live": "Na aula ao vivo, peça dois objetos diferentes a um colega usando Do you have…?"},
+  "turn": {"index": 3, "offTopic": "The bus is at two.", "why": "Ela pergunta a que horas é a aula na sexta. Falar do ônibus não responde à hora da aula."},
+  "examples": {"chalk": ["There is white chalk on the board.", "Há giz branco no quadro."], "homework": ["I do my homework after dinner.", "Eu faço minha lição de casa depois do jantar."]}
+ },
+ {
+  "n": 27,
+  "listen": {"index": 0, "fact": "O total é oito dólares.", "distractor": "O total é cinco dólares.", "question": "Qual é o valor da conta do cliente?"},
+  "change": {"source": 6, "old": "receipt", "new": "ticket", "topic": "O que o atendente entrega"},
+  "grammar": {"quote": "Can I pay by card, please?", "variant": "Can we pay by cash?", "gap": "___ I pay by card, please?", "right": "Can", "wrong": "Do", "rule": "Can antes da pessoa pede permissão ou pergunta se algo é possível: Can I pay by card? A resposta é Yes, you can ou No, you cannot.", "before": "Can I pay by card?", "after": "Can I pay by cash?", "task": "Pergunte se pode pagar com cartão em uma loja.", "sample": "Can I pay by card here?", "change": "Reescreva a pergunta para um grupo, usando Can we."},
+  "story": "Marco is in a small bookstore. He wants a book about the world. It is a big globe with a book in a box, and it costs twenty dollars. Marco looks in his pocket. He has only ten dollars in cash. “Oh no,” he thinks. Then he sees a card reader on the desk. “Can I pay by card?” he asks. The woman uses a calculator, and then she says, “Yes, you can. Please put your card in the card reader.” Marco pays and takes a receipt. “It is easy to pay by card,” he says. Now he can read the book at home.",
+  "words": "pocket = bolso · costs = custa · easy = fácil",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Marco paga um livro com cartão porque não tem dinheiro suficiente.", "wrong": "Marco paga um livro com dinheiro em espécie.", "why": "O livro custa vinte dólares e ele só tem dez em dinheiro. Por isso a solução é pagar com cartão."},
+   {"q": "Quanto dinheiro Marco tem no bolso?", "right": "Dez dólares.", "wrong": "Vinte dólares.", "why": "Marco tem “only ten dollars in cash”. Vinte dólares é o preço do livro."},
+   {"q": "Por que Marco diz “It is easy to pay by card”?", "right": "Porque o cartão resolve o problema dele.", "wrong": "Porque o leitor de cartão está quebrado.", "why": "Depois de pagar com cartão ele pode levar o livro, então a frase mostra alívio. O leitor funciona normalmente."}
+  ],
+  "mission": {"mission": "Você está numa loja e não tem dinheiro suficiente. Pergunte se pode pagar com cartão e peça um recibo.", "hint": "Use Can I…? duas vezes: uma para o cartão e outra para o recibo.", "model": "I do not have cash. Can I pay by card? And can I have a receipt, please?", "surprise": "Sorry, the card reader is off. Can you pay by cash?", "adapt": "Diga que não tem dinheiro e pergunte se pode esperar o leitor.", "reply": "I do not have cash. Can I wait for the card reader?", "live": "Na aula ao vivo, simule uma compra: pergunte o preço, pague com cartão e peça o recibo."},
+  "turn": {"index": 1, "offTopic": "It is a sunny day.", "why": "O cliente quer saber se pode pagar com cartão. Falar do tempo não responde se pode ou não."},
+  "examples": {"calculator": ["The woman uses a calculator.", "A mulher usa uma calculadora."], "globe": ["There is a big globe on the shelf.", "Há um globo grande na prateleira."]}
+ },
+ {
+  "n": 28,
+  "listen": {"index": 6, "fact": "Há água perto do balcão.", "distractor": "Há água perto da porta.", "question": "Onde há água na sala de espera?"},
+  "change": {"source": 4, "old": "table", "new": "window", "topic": "Onde fica a cadeira"},
+  "grammar": {"quote": "But you cannot use a phone here.", "variant": "You can wait here.", "gap": "You ___ use a phone here.", "right": "cannot", "wrong": "can", "rule": "Can mostra que algo é permitido e cannot mostra que não é. Cannot é a forma completa de can’t.", "before": "You can wait here.", "after": "You can sit here.", "task": "Diga uma coisa que você não pode fazer em uma sala de espera.", "sample": "You cannot run here.", "change": "Reescreva a frase dizendo que você pode esperar aqui, usando can."},
+  "story": "Ivo is a patient at a small clinic. The nurse says, “Please take a seat in the waiting room.” Ivo takes a form and a clipboard. He writes his name, the date, and his phone number. The room is quiet. A child has a pillow and sleeps in a chair. Ivo wants to call his sister, but there is a sign on the wall. It says, “You cannot use a phone here.” So he reads a magazine and waits. After twenty minutes, the nurse says, “Ivo, you can come now.” He puts the clipboard on the desk and smiles. “Thank you for waiting,” she says.",
+  "words": "clinic = clínica · quiet = silenciosa · sign = placa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Ivo espera na sala de espera e segue as regras.", "wrong": "Ivo discute com a enfermeira sobre o celular.", "why": "Ele preenche o formulário, lê a placa e espera sem usar o celular. Em nenhum momento ele discute."},
+   {"q": "O que a placa na parede diz?", "right": "Que não se pode usar celular.", "wrong": "Que não se pode comer.", "why": "A placa diz “You cannot use a phone here”. Comida não é mencionada."},
+   {"q": "Por que Ivo lê uma revista?", "right": "Porque não pode usar o celular.", "wrong": "Porque a enfermeira lhe pede.", "why": "Ele quer ligar para a irmã, mas a regra proíbe o celular. A revista é a forma de passar o tempo."}
+  ],
+  "mission": {"mission": "Você chegou a uma clínica. Pergunte se pode esperar perto da janela e se há água, e diga o que você não pode fazer.", "hint": "Use Can I wait…? e Is there…? Para a regra, use cannot.", "model": "Can I wait near the window? Is there water here? I cannot use my phone, right?", "surprise": "Yes, you can wait there. The water is by the desk. Do you need a form?", "adapt": "Responda à enfermeira dizendo que precisa do formulário e agradeça.", "reply": "Yes, please. Can I have a form? Thank you.", "live": "Na aula ao vivo, represente a chegada a uma sala de espera e faça duas perguntas com Can I."},
+  "turn": {"index": 3, "offTopic": "Our dinner is on Friday.", "why": "Ele pergunta se há uma cadeira para a irmã. Falar do jantar não diz se há cadeira."},
+  "examples": {"form": ["Please fill in this form.", "Por favor, preencha este formulário."], "clipboard": ["The nurse has a clipboard.", "A enfermeira tem uma prancheta."], "pillow": ["The child has a small pillow.", "A criança tem um travesseiro pequeno."]}
+ },
+ {
+  "n": 29,
+  "listen": {"index": 3, "fact": "A tarifa é de quarenta dólares.", "distractor": "A tarifa é de quatorze dólares.", "question": "Qual é o valor da tarifa?"},
+  "change": {"source": 3, "old": "forty", "new": "thirty", "topic": "O valor da tarifa"},
+  "grammar": {"quote": "Can we come back on Monday, too?", "variant": "Can we pay by card?", "gap": "___ we come back on Sunday?", "right": "Can", "wrong": "Are", "rule": "Can we pergunta se um grupo pode fazer algo. Depois de Can we usamos o verbo na forma base: come, buy, pay.", "before": "Can we come back on Monday?", "after": "Can we come back on Sunday?", "task": "Pergunte se você e um amigo podem comprar um bilhete de volta.", "sample": "Can we buy a return ticket, please?", "change": "Reescreva a pergunta usando Can I em vez de Can we."},
+  "story": "Dana and Leo want to visit the city for the weekend. They go to the ticket office. “Can we buy a round-trip ticket?” Dana asks. “Yes. When do you want to come back?” “On Sunday,” says Leo. The woman looks at the return train. It is full, but there is a seat on Monday. The fare is the same. “Can we come back on Monday?” Dana asks Leo. “Yes, I can take a day off,” he says. They pay by card. In the city, they walk to the market, and they buy bread and a small bus map. It is a great weekend.",
+  "words": "ticket office = bilheteria · seat = lugar · day off = dia de folga",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dana e Leo compram uma passagem e mudam a volta para segunda.", "wrong": "Dana e Leo perdem o trem para a cidade.", "why": "O trem de domingo está lotado, então eles escolhem a segunda e compram a passagem. Ninguém perde o trem."},
+   {"q": "Por que eles não voltam no domingo?", "right": "Porque o trem de volta está cheio.", "wrong": "Porque a tarifa é mais cara no domingo.", "why": "O texto diz que o return train está full e a tarifa é a mesma. O preço não muda."},
+   {"q": "O que podemos concluir sobre Leo?", "right": "Ele pode tirar um dia de folga.", "wrong": "Ele não trabalha na segunda.", "why": "Leo diz “I can take a day off”, o que mostra que ele normalmente trabalha, mas pode faltar nesse dia."}
+  ],
+  "mission": {"mission": "Você está numa estação com um amigo. Compre uma passagem de ida e volta e pergunte se podem voltar em outro dia.", "hint": "Use Can we…? para a passagem e para o dia da volta.", "model": "Can we buy a round-trip ticket to Chicago? Can we come back on Monday?", "surprise": "The Monday train is at eight. Can you come back at eight?", "adapt": "Diga que sim e pergunte se podem pagar com cartão.", "reply": "Yes, we can. Can we pay by card?", "live": "Na aula ao vivo, compre com um colega uma passagem de ida e volta e combine o dia e a hora da volta, usando Can we. Pergunte também pela tarifa."},
+  "turn": {"index": 4, "offTopic": "I want to swim in the sea.", "why": "Ele pergunta se podem pagar com cartão. Falar de nadar não responde se o cartão é aceito."},
+  "examples": {"bus": ["The bus is at seven.", "O ônibus é às sete."], "market": ["We go to the market on Sunday.", "Nós vamos ao mercado no domingo."]}
+ },
+ {
+  "n": 30,
+  "listen": {"index": 6, "fact": "Ele quer sentar na areia e ler.", "distractor": "Ele quer nadar no mar.", "question": "O que o rapaz quer fazer na praia?"},
+  "change": {"source": 2, "old": "red", "new": "blue", "topic": "A cor da toalha"},
+  "grammar": {"quote": "I want to swim.", "variant": "I want to sit on the sand.", "gap": "I want ___ swim.", "right": "to", "wrong": "for", "rule": "Depois de want usamos to e o verbo na forma base: want to swim, want to read. Não usamos for nem o verbo com -ing.", "before": "I want to swim.", "after": "I want to read.", "task": "Diga o que você quer fazer na praia.", "sample": "I want to walk on the sand.", "change": "Reescreva a frase em forma de pergunta, usando Do you want to…?"},
+  "story": "Bo and his sister Ana want to go to the beach on Saturday. It is hot, and the sun is big. Bo takes a red towel and a yellow hat. Ana has a new color for her hat: green. “I want to swim all day,” says Ana. “I want to sit on the sand and read,” says Bo. At nine they take the train. At the beach, a boy sells cold juice, and they buy two. Ana swims in the sea, and Bo reads his book. At six they come back on the return train. “It is a great plan,” says Bo. “Next Saturday we go to the beach again.”",
+  "words": "juice = suco · sells = vende · all day = o dia todo",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Bo e Ana passam um dia de verão na praia.", "wrong": "Bo e Ana ficam em casa por causa do calor.", "why": "Eles pegam o trem, nadam, leem e voltam às seis. Eles não ficam em casa."},
+   {"q": "O que Ana quer fazer na praia?", "right": "Nadar o dia todo.", "wrong": "Sentar na areia e ler.", "why": "Ana diz “I want to swim all day”. Ler na areia é o plano de Bo."},
+   {"q": "O que podemos concluir sobre o dia deles?", "right": "Eles gostam do plano e querem repeti-lo.", "wrong": "Eles não gostam do calor.", "why": "Bo diz “It is a great plan” e quer voltar no próximo sábado. O calor não é um problema para eles."}
+  ],
+  "mission": {"mission": "Convide um amigo para a praia. Diga o que você quer fazer e a que horas o trem sai.", "hint": "Use I want to + ação e at para a hora do trem.", "model": "Do you want to go to the beach? I want to swim. The train is at nine.", "surprise": "I want to go, but I do not have a towel. What do I take?", "adapt": "Diga ao amigo o que ele deve levar para a praia.", "reply": "Take a towel and a hat. The sun is big.", "live": "Na aula ao vivo, conte a um colega o seu plano para o fim de semana, usando I want to e at. Fale de duas ações."},
+  "turn": {"index": 5, "offTopic": "I do not have a card.", "why": "Ele pergunta a que horas é o trem para a praia. Falar de cartão não dá a hora."},
+  "examples": {}
+ }
+]
