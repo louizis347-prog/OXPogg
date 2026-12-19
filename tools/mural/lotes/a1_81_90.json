@@ -1,0 +1,216 @@
+[
+ {
+  "n": 81,
+  "listen": {"index": 3, "fact": "Presunto de um lado e queijo do outro.", "distractor": "Presunto de um lado e cogumelo do outro.", "question": "O que vai em cada lado da pizza?"},
+  "change": {"source": 1, "old": "large", "new": "small", "topic": "O tamanho da pizza"},
+  "grammar": {"quote": "a bottle of water", "variant": "a glass of water", "gap": "A ___ of cake, please.", "right": "slice", "wrong": "bottle",
+   "rule": "Usamos a slice of ou a piece of para comida (cake, pizza) e a bottle of para líquidos em garrafa (water, juice). A estrutura é sempre a + medida + of + coisa.",
+   "before": "I want a slice of cake.", "after": "I want a piece of cake.",
+   "task": "Você está ao telefone com uma pizzaria. Peça uma garrafa de água e uma fatia de bolo.",
+   "sample": "Can I have a bottle of water and a slice of cake, please?",
+   "change": "Troque a bottle of water por a glass of juice na frase."},
+  "story": "Marta has a movie night with her brother Caio. She calls a pizza place and asks for delivery. Caio wants ham, but Marta wants mushrooms. “Let’s do half and half,” she says. They pay for one large pizza and a bottle of juice. Thirty minutes later, the doorbell rings. The man gives Marta the box with a big smile. Inside, there is no sauce for the garlic bread. Marta calls again, and the man says sorry. He brings a small cup of sauce. Caio eats a slice of ham pizza. Marta takes a slice with mushrooms. Then they share the last piece and start the movie.",
+  "words": "mushroom = cogumelo · doorbell = campainha · box = caixa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Marta e Caio pedem uma pizza dividida para a noite de cinema.", "wrong": "Marta aprende a fazer pizza em casa.", "why": "Eles ligam para a pizzaria, pedem metade e metade e comem juntos antes do filme."},
+   {"q": "O que faltava na entrega?", "right": "O molho para o pão de alho.", "wrong": "A garrafa de suco.", "why": "O texto diz “there is no sauce for the garlic bread”. O suco foi pago e chegou."},
+   {"q": "Por que eles pedem metade e metade?", "right": "Cada um quer uma cobertura diferente.", "wrong": "Eles querem duas pizzas pequenas.", "why": "Caio quer presunto e Marta quer cogumelos, então uma pizza grande dividida resolve."}
+  ],
+  "mission": {"mission": "Você liga para uma pizzaria. Peça uma pizza grande para entrega e uma garrafa de água.", "hint": "Comece com I would like e use a bottle of para a água. Não esqueça o please.", "model": "I would like a large pizza for delivery, please. And a bottle of water.", "surprise": "Do you want a slice of cake too?", "adapt": "O atendente oferece sobremesa. Aceite ou recuse com educação.", "reply": "Yes, please. A slice of chocolate cake.", "live": "Com o professor, simule um pedido de pizza para três pessoas, com bebida e sobremesa."},
+  "turn": {"index": 4, "offTopic": "My bus is late today.", "why": "O atendente ofereceu uma garrafa de água. Falar do ônibus não responde à oferta."},
+  "examples": {}
+ },
+ {
+  "n": 82,
+  "listen": {"index": 4, "fact": "A cárie é pequena.", "distractor": "A cárie é grande.", "question": "Como é a cárie de Ben?"},
+  "change": {"source": 1, "old": "pizza", "new": "candy", "topic": "O que Ben não consegue comer"},
+  "grammar": {"quote": "My tooth hurts a lot", "variant": "My head hurts.", "gap": "My stomach ___.", "right": "hurts", "wrong": "hurt",
+   "rule": "Com uma parte do corpo no singular (my head, my tooth), o verbo leva s: hurts. Com duas partes, usamos hurt: my feet hurt.",
+   "before": "My head hurts a lot.", "after": "My tooth hurts a lot.",
+   "task": "Você está no médico. Diga que sua cabeça e sua barriga doem.",
+   "sample": "My head hurts, and my stomach hurts too.",
+   "change": "Troque My tooth por My head na frase."},
+  "story": "Rafa is nervous. His tooth hurts, and today he is at the dentist. His mother sits near the door. “Open wide,” says Dr. Lee. Rafa opens his mouth and holds his mother’s bag. He feels no pain, only a little noise. “You have a small cavity,” says the dentist. “I can fix it now.” Rafa’s head hurts a little and his stomach hurts too, because he is scared. Dr. Lee shows him a mirror. Rafa sees a clean tooth and smiles. “No candy tonight,” says his mother. Rafa laughs. Now he knows he must brush his teeth every night.",
+  "words": "nervous = nervoso · scared = com medo · mirror = espelho",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Rafa tem medo, mas o dentista resolve o problema.", "wrong": "Rafa ganha doces do dentista.", "why": "Rafa chega nervoso, a cárie é consertada e ele sai sorrindo. A mãe até proíbe doces."},
+   {"q": "O que Dr. Lee encontra?", "right": "Uma cárie pequena.", "wrong": "Um dente quebrado.", "why": "O texto diz “You have a small cavity”."},
+   {"q": "Por que a barriga de Rafa dói?", "right": "Ele está com medo.", "wrong": "Ele comeu muito doce.", "why": "O texto explica: a cabeça e a barriga doem “because he is scared”."}
+  ],
+  "mission": {"mission": "Você está no consultório. Diga ao médico ou dentista onde dói.", "hint": "Use My + parte do corpo + hurts. Diga também se dói muito.", "model": "My tooth hurts a lot. My head hurts too.", "surprise": "Does it hurt when you eat cold food?", "adapt": "O dentista pergunta sobre comida gelada. Responda com sinceridade.", "reply": "Yes, it hurts a little with ice cream.", "live": "Com o professor, simule uma consulta: diga duas partes do corpo que doem e peça ajuda."},
+  "turn": {"index": 3, "offTopic": "I go to school by bus.", "why": "Ben perguntou sobre o tamanho da cárie. Falar do ônibus não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 83,
+  "listen": {"index": 8, "fact": "Ônibus 5 e descer na Pine Street.", "distractor": "Ônibus 5 e descer na Main Street.", "question": "Onde Tom deve descer?"},
+  "change": {"source": 2, "old": "taxi", "new": "subway", "topic": "O transporte de Mia"},
+  "grammar": {"quote": "I go downtown by bus", "variant": "I go to school by car.", "gap": "I go to work ___ taxi.", "right": "by", "wrong": "on",
+   "rule": "Para dizer o meio de transporte, usamos by + transporte, sem artigo: by bus, by car, by taxi. A exceção é on foot.",
+   "before": "I go downtown by bus.", "after": "I go downtown by taxi.",
+   "task": "Diga a um colega como você vai à escola ou ao trabalho e como seu amigo vai.",
+   "sample": "I go to work by bus. My friend goes by car.",
+   "change": "Troque by bus por by car na frase."},
+  "story": "Elena is a commuter. Every day she goes downtown by tram. Today there is a problem on her route. The tram is stopped, and a sign says, “Take the bus.” Elena is late for work. She sees a man with a scooter. “How do I get downtown?” she asks. “Take Bus 12 and make a transfer at the park,” he says. The bus is crowded. Elena holds the handle and looks at the street. At the park, the driver says, “Get off here!” She runs to the second bus and sits near the window. She arrives at work only ten minutes late.",
+  "words": "sign = placa · crowded = lotado · late = atrasada",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Elena muda de transporte para chegar ao trabalho.", "wrong": "Elena compra um patinete novo.", "why": "O bonde para e ela segue de ônibus, com uma baldeação, e chega só dez minutos atrasada."},
+   {"q": "Onde Elena faz a baldeação?", "right": "No parque.", "wrong": "No centro.", "why": "O homem diz “make a transfer at the park”. O centro é o destino final."},
+   {"q": "Por que Elena segura a alça?", "right": "O ônibus está lotado.", "wrong": "Ela quer descer logo.", "why": "O texto diz “The bus is crowded”, então ela precisa se segurar em pé."}
+  ],
+  "mission": {"mission": "Você está num ponto de ônibus e quer ir ao centro. Pergunte como chegar e diga como costuma ir ao trabalho.", "hint": "Use How do I get...? e by + transporte para falar da sua rotina.", "model": "How do I get downtown? I go to work by bus.", "surprise": "The tram is stopped today. Can you take the bus?", "adapt": "A linha do bonde está parada. Diga que pode ir de ônibus.", "reply": "Yes, I can. I go by bus.", "live": "Com o professor, conte como você vai a três lugares da cidade e por qual transporte."},
+  "turn": {"index": 7, "offTopic": "I like pizza with ham.", "why": "Tom perguntou sobre a baldeação. Falar de pizza não responde à dúvida do trajeto."},
+  "examples": {
+   "tram": ["The tram goes through the old city.", "O bonde passa pela cidade antiga."],
+   "scooter": ["My brother rides a scooter to school.", "Meu irmão vai de patinete para a escola."],
+   "handle": ["Hold the handle when the bus moves.", "Segure a alça quando o ônibus anda."]
+  }
+ },
+ {
+  "n": 84,
+  "listen": {"index": 5, "fact": "O saco de dormir ficou na garagem.", "distractor": "O saco de dormir ficou no carro.", "question": "Onde está o saco de dormir?"},
+  "change": {"source": 7, "old": "wood", "new": "paper", "topic": "O que ele precisa para a fogueira"},
+  "grammar": {"quote": "I need the rope and the flashlight too", "variant": "I need a tent.", "gap": "I ___ a blanket.", "right": "need", "wrong": "needs",
+   "rule": "Com I, o verbo fica na forma básica: I need. Só com he, she e it usamos needs. Depois de need vem o objeto: I need a tent.",
+   "before": "I need a blanket.", "after": "I need a tent.",
+   "task": "Você vai acampar. Diga a um amigo duas coisas de que precisa.",
+   "sample": "I need a flashlight and a sleeping bag.",
+   "change": "Troque the rope por the tent na frase."},
+  "story": "Dani and her uncle Joe go camping in the forest. They find a nice spot near a river. “First, the tent,” says Joe. Dani needs the rope, but it is in the car. Joe needs the flashlight because it is getting dark. Then Dani sees a big bug on her sleeping bag. “Ahh!” she says. Joe laughs and takes the bug away. Now they need wood for the campfire. Dani finds some near the trees. At night they sit by the fire and eat marshmallows. A bird sings in the forest. Dani says, “This is the best night.”",
+  "words": "river = rio · dark = escuro · bird = pássaro",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dani e o tio montam o acampamento e curtem a noite.", "wrong": "Dani se perde na floresta.", "why": "Eles escolhem um lugar, montam a barraca, acendem a fogueira e comem marshmallows."},
+   {"q": "O que Dani vê no saco de dormir?", "right": "Um inseto grande.", "wrong": "Uma corda.", "why": "O texto diz “a big bug on her sleeping bag”. A corda está no carro."},
+   {"q": "Por que Joe precisa da lanterna?", "right": "Está escurecendo.", "wrong": "Ele perdeu o carro.", "why": "O texto explica: “because it is getting dark”."}
+  ],
+  "mission": {"mission": "Você vai acampar no fim de semana. Diga a um amigo o que você precisa levar.", "hint": "Use I need + substantivo e ligue os itens com and.", "model": "I need a tent, a flashlight and a sleeping bag.", "surprise": "We have only one blanket. What else do you need?", "adapt": "O amigo pergunta o que mais falta. Diga mais dois itens.", "reply": "I need a rope and some wood for the campfire.", "live": "Com o professor, monte uma lista de cinco coisas para uma noite de camping."},
+  "turn": {"index": 5, "offTopic": "My phone has no battery.", "why": "Noah disse que precisa de um cobertor. Falar do celular não responde nem ajuda."},
+  "examples": {}
+ },
+ {
+  "n": 85,
+  "listen": {"index": 1, "fact": "O tanque está muito vazio.", "distractor": "O tanque está quase cheio.", "question": "Como está o tanque do carro?"},
+  "change": {"source": 2, "old": "premium", "new": "diesel", "topic": "O tipo de combustível"},
+  "grammar": {"quote": "the price is too high today", "variant": "The coffee is very hot.", "gap": "This bag is ___ heavy. I can not carry it.", "right": "too", "wrong": "very",
+   "rule": "Very só reforça o adjetivo: very heavy. Too indica excesso e problema: too heavy significa pesado demais para carregar.",
+   "before": "The price is too high.", "after": "The price is very high.",
+   "task": "Você está no posto. Diga que o preço está alto demais e que a gasolina está muito cara.",
+   "sample": "The price is too high. Gas is very expensive.",
+   "change": "Troque too high por very high e veja como o sentido muda."},
+  "story": "Hugo is on the highway with his old car. The tank is almost empty, so he stops at a gas station. Pump two is free. He takes the hose and asks the worker for twenty dollars of gas. Then he sees the price on the pump. “Gas is very expensive today,” he thinks. “Forty dollars is too much for me!” He puts only twenty dollars of fuel in the car. The worker smiles. “Next time, check the price on the sign before the highway exit,” he says. Hugo laughs and thanks him. Now the car is ready, and he drives to his sister’s house.",
+  "words": "worker = frentista · sign = placa · exit = saída",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Hugo abastece só o que cabe no seu orçamento.", "wrong": "Hugo compra um carro novo.", "why": "O preço o surpreende e ele coloca apenas vinte dólares de combustível."},
+   {"q": "Quanto Hugo coloca no carro?", "right": "Vinte dólares de gasolina.", "wrong": "O tanque cheio.", "why": "Ele diz “only twenty dollars of fuel”. Quarenta dólares seria o tanque cheio, que ele acha demais."},
+   {"q": "Por que Hugo diz que quarenta dólares é too much?", "right": "O preço está alto para o orçamento dele.", "wrong": "O tanque dele é pequeno demais.", "why": "Ele acha a gasolina “very expensive today”; por isso, enche só um pouco."}
+  ],
+  "mission": {"mission": "Você está num posto de gasolina. Peça vinte dólares de gasolina e comente o preço.", "hint": "Use too para dizer alto demais e very para reforçar o adjetivo.", "model": "Twenty dollars of gas, please. The price is too high today.", "surprise": "Do you want me to check the tires too?", "adapt": "O frentista oferece conferir os pneus. Responda e explique por quê.", "reply": "Yes, please. They look very old.", "live": "Com o professor, simule uma parada no posto e comente três preços usando too e very."},
+  "turn": {"index": 3, "offTopic": "I like swimming on Sundays.", "why": "A cliente comentou o preço da gasolina. Falar de natação não responde ao comentário."},
+  "examples": {"highway": ["The highway is busy in the morning.", "A rodovia fica movimentada de manhã."]}
+ },
+ {
+  "n": 86,
+  "listen": {"index": 5, "fact": "Ele deve pôr as joelheiras.", "distractor": "Ele deve pôr o capacete.", "question": "O que Ben deve vestir?"},
+  "change": {"source": 1, "old": "Sunday", "new": "Saturday", "topic": "O dia em que Ben vai à pista"},
+  "grammar": {"quote": "I come here every Sunday morning", "variant": "I skate every day.", "gap": "I skate here ___ morning.", "right": "every", "wrong": "everyday",
+   "rule": "Every + período de tempo (every morning, every Sunday) mostra o que você faz sempre. Everyday, junto, é adjetivo e não serve nesse lugar.",
+   "before": "I skate every morning.", "after": "I skate every Sunday.",
+   "task": "Conte sua rotina de esporte: diga o que você faz todo sábado e toda manhã.",
+   "sample": "I play soccer every Saturday. I run every morning.",
+   "change": "Troque every Sunday morning por every Saturday afternoon na frase."},
+  "story": "Every Saturday, Bia goes to the skate park with her skateboard. She loves to ride fast, but the big ramp is scary. Today her friend Theo says, “Put on your knee pads, Bia. Be safe.” Bia has knee pads, but she has no elbow pads. She climbs the ramp, takes a breath, and goes down. Oh no! She falls and hurts her elbow. Theo runs to help. “Are you okay?” “Yes,” says Bia. “But next Saturday I need elbow pads.” They laugh. Every weekend they practice, and now Bia can jump a little.",
+  "words": "breath = respiração · hurt = machucar · practice = praticar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Bia aprende que precisa de proteção para andar de skate.", "wrong": "Bia desiste de andar de skate.", "why": "Ela cai, machuca o cotovelo e decide usar cotoveleiras. Continua treinando todo fim de semana."},
+   {"q": "Qual parte do corpo Bia machuca?", "right": "O cotovelo.", "wrong": "O joelho.", "why": "O texto diz “hurts her elbow”. Os joelhos estavam protegidos pelas joelheiras."},
+   {"q": "Por que Bia precisa de cotoveleiras na próxima vez?", "right": "Ela se machucou sem elas.", "wrong": "Theo exige que todos usem.", "why": "Ela tinha joelheiras, mas não cotoveleiras, e por isso se machucou ao cair."}
+  ],
+  "mission": {"mission": "Um amigo pergunta sobre seus esportes. Conte o que você faz toda semana.", "hint": "Use every + período: every Saturday, every morning.", "model": "I skate every Saturday morning with my brother.", "surprise": "Do you fall a lot?", "adapt": "O amigo pergunta se você cai muito. Responda e diga como se protege.", "reply": "Not every day, but I always wear knee pads.", "live": "Com o professor, descreva sua rotina de uma semana com três frases usando every."},
+  "turn": {"index": 4, "offTopic": "My sister has a red bike.", "why": "Ben pediu que o amigo olhasse seu pulo. Falar da bicicleta da irmã não responde ao pedido."},
+  "examples": {"elbow": ["I hit my elbow on the door.", "Eu bati o cotovelo na porta."]}
+ },
+ {
+  "n": 87,
+  "listen": {"index": 5, "fact": "Lia é tímida e muito inteligente.", "distractor": "Lia é engraçada e muito alta.", "question": "Como é a colega Lia?"},
+  "change": {"source": 3, "old": "soccer", "new": "basketball", "topic": "O esporte de Noah"},
+  "grammar": {"quote": "Noah is very funny", "variant": "Lia is really smart.", "gap": "Noah is ___ funny.", "right": "very", "wrong": "much",
+   "rule": "Very e really vêm antes do adjetivo para reforçar: very funny, really smart. Much não combina com adjetivo nessa posição.",
+   "before": "Noah is very funny.", "after": "Noah is very kind.",
+   "task": "Descreva um colega de trabalho ou de escola usando very ou really.",
+   "sample": "My colleague Sam is very kind and really funny.",
+   "change": "Troque very funny por really smart na frase."},
+  "story": "Paulo has a new job at a bookstore. On Monday he meets his colleagues. Rita is very friendly. She says, “Welcome!” and gives him a cup of coffee. Dan is funny. He tells jokes at the register. A woman named Sue is shy, but she is really smart and very kind. She shows Paulo the computer. At lunch Paulo is polite and says, “Thank you for your help.” He thinks, “I think we can get along well.” In the afternoon a customer asks for a rare book. Sue finds it in one minute. Paulo smiles. His first day is great.",
+  "words": "bookstore = livraria · rare = raro · customer = cliente",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Paulo conhece os colegas e gosta do primeiro dia.", "wrong": "Paulo discute com os colegas.", "why": "Ele conhece pessoas simpáticas, engraçadas e gentis e termina o dia sorrindo."},
+   {"q": "Quem encontra o livro raro?", "right": "Sue.", "wrong": "Rita.", "why": "O texto diz “Sue finds it in one minute”. Rita é quem dá as boas-vindas e o café."},
+   {"q": "O que mostra que Sue é muito inteligente?", "right": "Ela acha o livro raro em um minuto.", "wrong": "Ela fala alto com os clientes.", "why": "Sue é tímida, mas encontra o livro rapidamente, e isso mostra que ela é really smart."}
+  ],
+  "mission": {"mission": "Você conta a um amigo sobre dois colegas do seu trabalho ou da sua escola. Descreva cada um.", "hint": "Use is + very ou really + adjetivo, como very funny e really kind.", "model": "My friend Ana is very funny. My colleague Leo is shy, but he is really kind.", "surprise": "Do you get along well with them?", "adapt": "O amigo pergunta se vocês se dão bem. Responda com um adjetivo.", "reply": "Yes, we get along well. They are very friendly.", "live": "Com o professor, descreva três pessoas que você conhece com adjetivos diferentes."},
+  "turn": {"index": 4, "offTopic": "My phone is on the table.", "why": "Rosa perguntou sobre a mulher perto da janela. Falar do celular não responde à pergunta."},
+  "examples": {"friendly": ["My neighbor is very friendly.", "Minha vizinha é muito simpática."]}
+ },
+ {
+  "n": 88,
+  "listen": {"index": 3, "fact": "A senha está num bilhete perto da impressora.", "distractor": "A senha está num bilhete perto da janela.", "question": "Onde está a senha do wifi?"},
+  "change": {"source": 6, "old": "work", "new": "game", "topic": "O aplicativo que Ana quer abrir"},
+  "grammar": {"quote": "How do I connect to wifi?", "variant": "How do I open the app?", "gap": "How do I ___ the app?", "right": "open", "wrong": "opens",
+   "rule": "Para pedir instruções, usamos How do I + verbo na forma básica: How do I open...? How do I charge...? O verbo não leva s depois de do I.",
+   "before": "How do I open the app?", "after": "How do I close the app?",
+   "task": "Peça a um colega que explique como conectar ao wifi e como carregar o celular.",
+   "sample": "How do I connect to wifi? And how do I charge my phone?",
+   "change": "Troque connect to wifi por charge the phone na pergunta."},
+  "story": "Grandma Lucia has a new phone. Her grandson Pedro visits, and she asks, “How do I send a message?” Pedro smiles and opens the app. The battery is low, so he looks for a charger. He plugs the cable near the sofa. “How do I connect to wifi?” asks Lucia. “Open settings and tap wifi,” says Pedro. “The password is on the router.” Lucia writes it on a paper and enters it. Wifi works! She writes a message to her sister: “Hello from my new phone!” Her sister answers in a minute. Lucia laughs. “Now I can talk with everyone.”",
+  "words": "router = roteador · plug in = ligar na tomada · tap = tocar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Pedro ajuda a avó a usar o celular novo.", "wrong": "Lucia compra um carregador novo.", "why": "Pedro mostra como carregar, conectar ao wifi e mandar mensagem."},
+   {"q": "Onde está a senha do wifi?", "right": "No roteador.", "wrong": "Na bateria do celular.", "why": "Pedro diz “The password is on the router”."},
+   {"q": "Por que Lucia fica feliz no final?", "right": "Ela manda uma mensagem e a irmã responde.", "wrong": "Ela ganha um carregador novo.", "why": "O wifi funciona, a mensagem chega e a irmã responde em um minuto. Por isso ela diz que já pode falar com todos."}
+  ],
+  "mission": {"mission": "Seu celular é novo e você precisa de ajuda. Pergunte a um amigo como conectar ao wifi e como abrir um aplicativo.", "hint": "Comece cada pergunta com How do I e um verbo na forma básica.", "model": "How do I connect to wifi? And how do I open this app?", "surprise": "Do you have the password?", "adapt": "O amigo pergunta pela senha. Diga que não tem e peça ajuda.", "reply": "No, I do not. Can you help me find it?", "live": "Com o professor, faça três perguntas de como fazer algo no celular e anote as respostas."},
+  "turn": {"index": 4, "offTopic": "I am hungry today.", "why": "Ana perguntou como carregar o celular. Falar de fome não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 89,
+  "listen": {"index": 1, "fact": "Futebol no sábado e tênis no domingo.", "distractor": "Tênis no sábado e futebol no domingo.", "question": "Quando Noah joga futebol e quando joga tênis?"},
+  "change": {"source": 3, "old": "skateboard", "new": "bike", "topic": "Como Noah vai ao campo"},
+  "grammar": {"quote": "I play soccer on Saturday", "variant": "I go running on Sunday.", "gap": "I ___ running before the game.", "right": "go", "wrong": "play",
+   "rule": "Usamos play com esportes de bola e jogos (play soccer, play tennis). Usamos go com atividades terminadas em -ing (go running, go swimming).",
+   "before": "I play soccer on Saturday.", "after": "I play tennis on Saturday.",
+   "task": "Diga qual esporte você joga e qual atividade você faz com go.",
+   "sample": "I play tennis on Friday. I go swimming on Sunday.",
+   "change": "Troque play soccer por go running na frase."},
+  "story": "Kenji plays tennis on Saturday and goes running on Sunday, but today he plays soccer with his school team. The field is big and green. In the first half, the other team scores. Kenji is nervous. He kicks the ball hard, but it goes out. His coach says, “Do not worry. Try again.” In the second half, Kenji sees his friend Lia near the goal. He passes the ball to her, and she scores a goal! Then Kenji scores too. The score is two to one. They win! After the game, Kenji says, “Next week, I want to play basketball.”",
+  "words": "coach = técnico · half = tempo (de jogo) · goal = gol",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "O time de Kenji vira o jogo e vence.", "wrong": "Kenji deixa o time depois de perder.", "why": "O outro time faz o primeiro gol, mas Lia e Kenji marcam no segundo tempo e vencem por dois a um."},
+   {"q": "Quem marca o primeiro gol do time de Kenji?", "right": "Lia.", "wrong": "Kenji.", "why": "Kenji passa a bola e “she scores a goal”. Só depois Kenji marca também."},
+   {"q": "Por que Kenji passa a bola para Lia?", "right": "Ela está perto do gol.", "wrong": "Ele está cansado de jogar.", "why": "O texto diz que Kenji vê Lia perto do gol, e por isso ela está em boa posição para marcar."}
+  ],
+  "mission": {"mission": "Um colega quer saber quais esportes você pratica. Diga o que você joga e o que você faz com go.", "hint": "Use play com esportes de bola e go com running ou swimming.", "model": "I play soccer on Saturday and go running on Sunday.", "surprise": "Can you play with our team today?", "adapt": "O colega convida você para o time. Responda e pergunte onde é o jogo.", "reply": "Yes, I can. Where is the field?", "live": "Com o professor, fale de três esportes: dois com play e um com go."},
+  "turn": {"index": 5, "offTopic": "The bank is closed today.", "why": "Noah pediu para chutar a bola primeiro. Falar do banco não responde ao pedido."},
+  "examples": {"basketball": ["My brother plays basketball at school.", "Meu irmão joga basquete na escola."]}
+ },
+ {
+  "n": 90,
+  "listen": {"index": 7, "fact": "O caixa dá notas, mas não dá moedas.", "distractor": "O caixa dá moedas, mas não dá notas.", "question": "O que o caixa eletrônico entrega?"},
+  "change": {"source": 7, "old": "fifty", "new": "twenty", "topic": "A quantia do exemplo"},
+  "grammar": {"quote": "How do I see my balance?", "variant": "How do I use this machine?", "gap": "First, put your card in. ___, enter your pin.", "right": "Then", "wrong": "First",
+   "rule": "First abre a sequência e then vem depois. Para pedir instruções, usamos How do I + verbo, e para quantidade, how much.",
+   "before": "How much money can I take?", "after": "How much money can I get?",
+   "task": "Explique a um amigo os dois primeiros passos para usar o caixa eletrônico.",
+   "sample": "First, put your card in the machine. Then enter your pin.",
+   "change": "Troque see my balance por use this machine na pergunta."},
+  "story": "Mr. Silva is at the ATM for the first time. His granddaughter Bia stands next to him. “First, put your card in the machine,” she says. Then the screen asks for his pin. He presses the numbers slowly, and nobody sees them. Mr. Silva wants to make a deposit. He has one bill of fifty dollars and some coins. Bia says, “The machine takes bills, but it does not take coins.” He puts the bill in the slot and presses the amount. Then he asks, “How much money is in my account?” Bia smiles. “Press balance and see.” Mr. Silva laughs. Now he is not afraid of the machine.",
+  "words": "slot = abertura · account = conta · afraid = com medo",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Mr. Silva aprende a usar o caixa passo a passo.", "wrong": "Mr. Silva compra uma máquina nova.", "why": "Bia guia o avô: cartão, senha, depósito e saldo. No fim ele perde o medo da máquina."},
+   {"q": "O que a máquina não aceita?", "right": "Moedas.", "wrong": "Notas.", "why": "Bia diz “it does not take coins”. A nota de cinquenta dólares entra pela abertura."},
+   {"q": "Por que Bia fica ao lado do avô?", "right": "Para ajudar com os passos da primeira vez.", "wrong": "Para usar o cartão dele.", "why": "É a primeira vez de Mr. Silva, e Bia explica cada passo, mas é ele quem usa o cartão."}
+  ],
+  "mission": {"mission": "Um amigo nunca usou um caixa eletrônico. Explique os primeiros passos para sacar dinheiro.", "hint": "Use First, Then e verbos como put, enter e press.", "model": "First, put your card in the machine. Then enter your pin. Press the amount.", "surprise": "Can I take coins from the ATM?", "adapt": "O amigo pergunta se pode tirar moedas. Responda com o que o caixa entrega.", "reply": "No, you can not. The ATM gives only bills.", "live": "Com o professor, explique em cinco passos como fazer um depósito."},
+  "turn": {"index": 4, "offTopic": "My dog is very big.", "why": "O amigo perguntou como ver o saldo. Falar do cachorro não responde à pergunta."},
+  "examples": {}
+ }
+]
