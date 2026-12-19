@@ -41,8 +41,8 @@
   <img class="mascot" src="poglodict/platypus.svg" alt="Poggie, o mascote da Pogglot" width="96" height="78">
   <span class="eye">Universo Autodidata</span>
   <h1>Learning <em>with Poggie</em></h1>
-  <p>Aulas guiadas em forma de missão, do A1 ao B2. Você vive a cena, pratica, e depois faz o homework. Se tiver um tutor, ele acompanha o seu caminho.</p>
-  <div class="acts" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="#aulas">🚀 Escolher uma aula</a><a class="btn ghost" href="homework.html">📝 Meu homework</a></div>
+  <p>Aulas em forma de mural, do A1 ao C2. Cada parte da aula abre, você pratica e ela se guarda no mural, até a aula ficar completa. Se tiver um tutor, ele acompanha o seu caminho.</p>
+  <div class="acts" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="#aulas">🚀 Escolher uma aula</a></div>
 </div>
 
 <main>
@@ -50,7 +50,7 @@
     <h2 class="sec">Como <em>funciona</em></h2>
     <p class="sub">Três passos que se repetem a cada aula.</p>
     <div class="how">
-      <div class="card"><i>1</i><span class="em">🎬</span><h3>Aula-missão</h3><p>Uma cena da vida real, com conversa, vocabulário, gramática, pronúncia e jogo de papéis. Cerca de 30 minutos, no seu ritmo.</p></div>
+      <div class="card"><i>1</i><span class="em">🎬</span><h3>Aula em mural</h3><p>Palavras, diálogo, gramática, leitura e prática, uma parte de cada vez. Cada painel abre, você pratica e ele volta para o mural.</p></div>
       <div class="card"><i>2</i><span class="em">📝</span><h3>Homework</h3><p>Tarefas curtas feitas a partir da própria aula: repetir, lembrar, usar o molde, escrever e falar. Depois, revisão em 1, 3 e 7 dias.</p></div>
       <div class="card"><i>3</i><span class="em">🎓</span><h3>Acompanhamento</h3><p>Opcional: envie o homework a um tutor por link. Ele vê as respostas, devolve o retorno e acompanha a evolução.</p></div>
     </div>
@@ -75,24 +75,26 @@
 <script src="js/lwp-share.js?v=1"></script>
 <script>
 (function(){
-var E=LWP.esc,$=function(s){return document.querySelector(s)},CUR=[],lvl='A1',unit=0,q='',shown=24;
-var LV=['A1','A2','B1','B2'];
+var E=LWP.esc,$=function(s){return document.querySelector(s)},CUR=[],lvl='A1',unit=0,q='',shown=24,CACHE={};
+var LV=['A1','A2','B1','B2','C1','C2'];
 $('#lv').innerHTML=LV.map(function(l){return'<button type="button" data-l="'+l+'" aria-pressed="'+(l==='A1')+'">'+l+'</button>'}).join('');
-function pool(){return CUR.filter(function(c){return LWP.level(c.n)===lvl})}
-function units(){var m=new Map();pool().forEach(function(c){if(!m.has(c.unit.n))m.set(c.unit.n,c.unit.name.replace(/^Quest \d+ · /,''))});
- $('#un').innerHTML='<option value="0">Todas as unidades</option>'+[...m].map(function(x){return'<option value="'+x[0]+'">'+E(x[1])+'</option>'}).join('')}
-function draw(){var f=pool().filter(function(c){return(!unit||c.unit.n===unit)&&(!q||(c.title+' '+c.pt+' '+c.unit.name).toLowerCase().indexOf(q)>-1)});
+function pad(n){return String(n).padStart(3,'0')}
+function units(){var o='<option value="0">Todas as aulas</option>';for(var i=0;i<CUR.length;i+=10)o+='<option value="'+(i/10+1)+'">Aulas '+(i+1)+' a '+Math.min(i+10,CUR.length)+'</option>';$('#un').innerHTML=o}
+function draw(){var f=CUR.filter(function(c){return(!unit||Math.ceil(c.n/10)===unit)&&(!q||(c.title+' '+c.goal+' '+c.grammar).toLowerCase().indexOf(q)>-1)});
  var part=f.slice(0,shown),last=-1,h='',open=false;
- part.forEach(function(c){if(c.unit.n!==last){if(open)h+='</div>';last=c.unit.n;open=true;h+='<div class="uh"><b>'+E(c.unit.name.replace(/^Quest \d+ · /,''))+'</b></div><div class="tiles">'}
-  var hw=LWP.hw(c.n),pl=LWP.played(c.n),hd=hw?Object.keys(hw.tasks||{}).length:0;
-  h+='<article class="card tile"><div class="im"><img loading="lazy" src="'+LWP.cover(c.n)+'" alt="" onerror="this.style.visibility=\'hidden\'"><span class="num">'+LWP.label(c.n)+'</span>'+(pl?'<span class="st">✔ feita</span>':'')+'</div><div class="bd"><h3>'+E(c.title)+'</h3><p>'+E(c.pt)+'</p><div class="ac"><a class="btn teal" href="'+(c.n>=5000?'professor/aula5.html?n='+c.k:'professor/aula4.html?n='+c.n)+'&aluno=1">▶ Aula</a><a class="btn ghost" href="homework.html?n='+c.n+'">📝 Homework'+(hw?' ✓':'')+'</a></div></div></article>'});
+ part.forEach(function(c){var b=Math.ceil(c.n/10);if(b!==last){if(open)h+='</div>';last=b;open=true;h+='<div class="uh"><b>Aulas '+((b-1)*10+1)+' a '+Math.min(b*10,CUR.length)+'</b></div><div class="tiles">'}
+  var id=lvl+'-'+pad(c.n);
+  h+='<article class="card tile"><div class="im"><img loading="lazy" src="professor/mural/img/'+id+'/cena.webp" alt="" onerror="this.style.visibility=\'hidden\'"><span class="num">'+lvl+' · Lição '+pad(c.n)+'</span></div><div class="bd"><h3>'+E(c.title)+'</h3><p>'+E(c.goal)+'</p><div class="ac"><a class="btn teal" href="professor/mural/index.html?l='+lvl+'&n='+c.n+'">▶ Aula</a></div></div></article>'});
  if(open)h+='</div>';$('#out').innerHTML=h||'<div class="empty">Nenhuma aula encontrada.</div>';
- $('#more').hidden=f.length<=shown;$('#cnt').textContent=f.length+' aula'+(f.length===1?'':'s')+' no '+lvl+(q?' para “'+q+'”':'')+'. Total no universo: '+CUR.length+' aulas.'}
-$('#lv').onclick=function(e){var b=e.target.closest('button');if(!b)return;lvl=b.dataset.l;unit=0;shown=24;[].forEach.call($('#lv').children,function(x){x.setAttribute('aria-pressed',x===b)});units();draw()};
+ $('#more').hidden=f.length<=shown;$('#cnt').textContent=f.length+' aula'+(f.length===1?'':'s')+' no '+lvl+(q?' para “'+q+'”':'')+'. Total: 2.100 aulas, do A1 ao C2.'}
+function load(l){if(CACHE[l]){CUR=CACHE[l];units();draw();return}
+ $('#cnt').textContent='Carregando as aulas…';
+ fetch('professor/mural/data/'+l+'.json').then(function(r){return r.json()}).then(function(d){CACHE[l]=d;if(l===lvl){CUR=d;units();draw()}}).catch(function(){$('#cnt').textContent='Não consegui carregar as aulas agora. Tente de novo em instantes.'})}
+$('#lv').onclick=function(e){var b=e.target.closest('button');if(!b)return;lvl=b.dataset.l;unit=0;shown=24;[].forEach.call($('#lv').children,function(x){x.setAttribute('aria-pressed',x===b)});load(lvl)};
 $('#q').oninput=function(e){q=e.target.value.trim().toLowerCase();shown=24;draw()};
 $('#un').onchange=function(e){unit=+e.target.value;shown=24;draw()};
 $('#more').onclick=function(){shown+=24;draw()};
-Promise.all([fetch('professor/data/v4/curriculum.json').then(function(r){return r.json()}),fetch('professor/data/c25/index.json').then(function(r){return r.ok?r.json():[]}).catch(function(){return[]})]).then(function(a){var d=a[0],nw=a[1],gone={};nw.forEach(function(x){gone[x.lwp]=1});CUR=nw.concat(d.filter(function(c){return !gone[c.n]}));units();draw()}).catch(function(){$('#cnt').textContent='Não consegui carregar as aulas agora. Tente de novo em instantes.'});
+load(lvl);
 })();
 </script>
 <script src="js/home-art.js"></script><script src="js/poggie-chat.js?v=1"></script>

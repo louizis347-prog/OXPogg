@@ -5,7 +5,7 @@
   'use strict';
   var LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   var STEPS = [['Palavras', '#1FA971'], ['Diálogo', '#2F6FE0'], ['Gramática', '#F07F3C'], ['Leitura', '#7A5AE0'], ['Sua vez', '#E0527A']];
-  var LABELS = ['Começar o mural', 'Próximo: diálogo', 'Próximo: gramática', 'Próximo: leitura', 'Próximo: sua vez', 'Concluir a aula', 'Recomeçar'];
+  var LABELS = ['Começar o mural', 'Próximo: diálogo', 'Próximo: gramática', 'Próximo: leitura', 'Próximo: sua vez', 'Concluir a aula', 'Próxima aula'];
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
   var esc = function (t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
@@ -251,7 +251,7 @@
     else if (a === 'again') { $('#txt').value = ''; stopRec(true); feedback('Pronto?', 'Tente mais uma vez, com calma.'); }
     else if (a === 'other') { ci = (ci + 1) % cand.length; $('#txt').value = ''; stopRec(true); setPrompt(); feedback('Novo exemplo', 'Vamos praticar outra frase!'); }
   });
-  $('#next').addEventListener('click', function () { if (step >= 6) { render(); return; } step++; paint(); });
+  $('#next').addEventListener('click', function () { if (step >= 6) { if (L.n < 350) open(L.level, L.n + 1); else render(); return; } step++; paint(); });
   $('#prev').addEventListener('click', function () { step = Math.max(0, step - 1); paint(); });
   $('#go').addEventListener('click', function () { open($('#lv').value, +$('#nn').value || 1); });
   $('#nn').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('#go').click(); });
