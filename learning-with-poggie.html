@@ -34,14 +34,14 @@
 <body>
 <header class="top">
   <a class="logo" href="./" aria-label="Pogglot, início"><span>P</span>Pogg<b>lot</b></a>
-  <nav aria-label="Seções"><a href="./">← Início</a><a href="universo.html">🌌 Universo</a><a href="learning-with-poggie.html" class="on">🦫 Learning with Poggie</a><a href="homework.html">📝 Homework</a><a href="poglodict.html">🔎 PoggloDict</a><a href="tutor.html">🎓 Tutor</a></nav>
+  <nav aria-label="Seções"><a href="./">← Início</a><a href="universo.html">🌌 Universo</a><a href="learning-with-poggie.html" class="on">🦫 Learning with Poggie</a><a hidden style="display:none" href="homework.html">📝 Homework</a><a href="poglodict.html">🔎 PoggloDict</a><a hidden style="display:none" href="tutor.html">🎓 Tutor</a></nav>
 </header>
 
 <div class="hero">
   <img class="mascot" src="poglodict/platypus.svg" alt="Poggie, o mascote da Pogglot" width="96" height="78">
   <span class="eye">Universo Autodidata</span>
   <h1>Learning <em>with Poggie</em></h1>
-  <p>Aulas em forma de mural, do A1 ao C2. Cada parte da aula abre, você pratica e ela se guarda no mural, até a aula ficar completa. Se tiver um tutor, ele acompanha o seu caminho.</p>
+  <p>Aulas em forma de mural, do A1 ao C2. Cada parte da aula abre, você pratica e ela se guarda no mural, até a aula ficar completa. </p>
   <div class="acts" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="#aulas">🚀 Escolher uma aula</a></div>
 </div>
 
@@ -51,8 +51,8 @@
     <p class="sub">Três passos que se repetem a cada aula.</p>
     <div class="how">
       <div class="card"><i>1</i><span class="em">🎬</span><h3>Aula em mural</h3><p>Palavras, diálogo, gramática, leitura e prática, uma parte de cada vez. Cada painel abre, você pratica e ele volta para o mural.</p></div>
-      <div class="card"><i>2</i><span class="em">📝</span><h3>Homework</h3><p>Tarefas curtas feitas a partir da própria aula: repetir, lembrar, usar o molde, escrever e falar. Depois, revisão em 1, 3 e 7 dias.</p></div>
-      <div class="card"><i>3</i><span class="em">🎓</span><h3>Acompanhamento</h3><p>Opcional: envie o homework a um tutor por link. Ele vê as respostas, devolve o retorno e acompanha a evolução.</p></div>
+      <div class="card"><i>2</i><span class="em">🎧</span><h3>Pratique</h3><p>Leia, ouça duas vezes e responda com o texto escondido. Depois fale, escreva e ouça na parte Sua vez.</p></div>
+      <div class="card"><i>3</i><span class="em">🖼️</span><h3>Mural completo</h3><p>Ao terminar, o mural da aula fica completo e você segue para a próxima.</p></div>
     </div>
   </section>
 
@@ -65,9 +65,9 @@
     <div class="more"><button class="btn" id="more" hidden>Mostrar mais aulas</button></div>
   </section>
 
-  <section class="tutorbox">
+  <section class="tutorbox" hidden style="display:none">
     <div><h2>🎓 Você é tutor ou professor?</h2><p>Abra o painel do tutor, importe o link que o aluno enviar e acompanhe o homework aula a aula, com retorno por escrito.</p></div>
-    <a class="btn" href="tutor.html">Abrir painel do tutor</a>
+    <a hidden style="display:none" class="btn" href="tutor.html">Abrir painel do tutor</a>
   </section>
   <p class="fine" style="text-align:center;margin-top:20px">O conteúdo ainda não passou por revisão de falantes nativos. Tudo o que você faz fica só neste aparelho, até você decidir compartilhar um link.</p>
 </main>

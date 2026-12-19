@@ -268,7 +268,25 @@
       .catch(function () { $('#grid').innerHTML = '<p style="font:600 18px Inter,sans-serif;padding:40px">Não consegui carregar a aula. Abra esta página por um servidor (site publicado ou <code>python3 -m http.server</code>).</p>'; });
   }
 
-  function fit() { var s = Math.min(1, window.innerWidth / 1600); wall.style.transform = 'scale(' + s + ')'; $('#stage').style.height = (990 * s) + 'px'; }
+  function fit() {
+    var W = window.innerWidth, H = window.innerHeight, s = Math.min(W / 1600, H / 990);
+    wall.style.transform = 'scale(' + s + ')';
+    wall.style.left = Math.round((W - 1600 * s) / 2) + 'px'; wall.style.top = Math.round((H - 990 * s) / 2) + 'px';
+    var fs = !!(document.fullscreenElement || document.webkitFullscreenElement), b = $('#fs');
+    if (b) { b.setAttribute('aria-pressed', fs); $('#fsT').textContent = fs ? 'Sair da tela cheia' : 'Tela cheia'; }
+    if (step >= 1 && step <= 5) { var c = $('.card.focus'); if (c) { c.classList.remove('focus'); focusCard(c); } }
+  }
+  function toggleFs() {
+    var d = document, el = d.documentElement;
+    try {
+      if (d.fullscreenElement || d.webkitFullscreenElement) { (d.exitFullscreen || d.webkitExitFullscreen).call(d); }
+      else { (el.requestFullscreen || el.webkitRequestFullscreen).call(el); }
+    } catch (e) {}
+    setTimeout(fit, 150);
+  }
+  $('#fs').addEventListener('click', toggleFs);
+  document.addEventListener('fullscreenchange', function () { setTimeout(fit, 100); });
+  document.addEventListener('webkitfullscreenchange', function () { setTimeout(fit, 100); });
   window.addEventListener('resize', fit);
 
   var jr = $('#journey'), seg = $('#seg');
