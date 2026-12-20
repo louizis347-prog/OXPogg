@@ -48,3 +48,11 @@ Como os campos são usados no player (`professor/mural/a1.js`):
 - Nada de histórias repetidas, troca mecânica de nomes, alternativas absurdas ou feedback “Correto/Errado”.
 - Varie personagens, cenários e tipos de desafio entre as 10 aulas do lote; respeite o tema e o objetivo da aula (`title`, `grammar`, `goal` em `A1.json`).
 - Aspas curvas (’ “ ”) são aceitas; mantenha o mesmo padrão das aulas 1–10.
+
+## Lições aprendidas nos lotes 11–100 (leia antes de escrever)
+- Revise cada `gap`: só a opção `right` pode gerar uma frase correta e natural; `wrong` precisa estar claramente errada (não duas opções boas).
+- Evite exemplos forçados (“Please carry upstairs the small box.”). Prefira a ordem natural do inglês americano.
+- “café” com acento é inglês válido; português não precisa de acento artificial: escreva naturalmente e não distorça textos para agradar ao validador.
+- `listen.fact`/`distractor` podem ser em português (como as aulas 21–100) ou em inglês curto (como as aulas 11–20), mas sempre fiéis à fala tocada.
+- Aulas de revisão (títulos com “Revisão”) devem retomar a gramática das aulas anteriores; varie as habilidades em cada missão.
+- Aulas posteriores à 100 introduzem passado simples, futuro, comparações, conectores e pedidos mais longos: respeite o objetivo (`goal`/`grammar`) da aula e mantenha frases curtas e claras.
