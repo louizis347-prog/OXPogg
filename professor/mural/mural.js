@@ -10,7 +10,7 @@
   var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
   var esc = function (t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var cache = {}, L = null, step = 0, rd = null, wall = $('#wall'), veil = $('#veil');
+  var cache = {}, A1d = null, a1p = null, L = null, step = 0, rd = null, wall = $('#wall'), veil = $('#veil');
 
   /* ---------- utilidades ---------- */
   function seed(str) { var h = 1779033703 ^ str.length; for (var i = 0; i < str.length; i++) { h = Math.imul(h ^ str.charCodeAt(i), 3432918353); h = h << 13 | h >>> 19; } return function () { h = Math.imul(h ^ h >>> 16, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); return ((h ^= h >>> 16) >>> 0) / 4294967296; }; }
@@ -29,7 +29,7 @@
       var fs = w.en.length > 18 ? 15 : w.en.length > 12 ? 18 : 21;
       return '<div class="w">' + spk(w.en) + slot('vocab-' + (i + 1)) +
         '<div class="t"><b style="font-size:' + fs + 'px">' + esc(w.en) + '</b>' + (w.ipa ? '<span class="ipa">' + esc(w.ipa) + '</span>' : '') + '<i class="chip" style="font-style:normal">' + esc(w.pt) + '</i></div>' +
-        '<div class="ex">' + (w.ex ? '<em>' + esc(w.ex[0]) + '</em><small>' + esc(w.ex[1]) + '</small>' : '') + '</div></div>';
+        '<div class="ex">' + (w.ex ? '<em>' + esc(w.ex[0]) + '</em><button class="spk2" data-say="' + esc(w.ex[0]) + '" aria-label="Ouvir a frase"><svg width="16" height="16"><use href="#spk"/></svg></button><button class="trb" data-act="trx" aria-label="Ver tradução">PT</button><small hidden>' + esc(w.ex[1]) + '</small>' : '') + '</div></div>';
     };
     var tile = function (w, i) { return '<button class="tile" data-say="' + esc(w.en) + '">' + slot('vocab-' + (i + 5)) + '<b>' + esc(w.en) + '</b><i>' + (w.ipa ? esc(w.ipa) + ' · ' : '') + esc(w.pt) + '</i></button>'; };
     return ttl(1, '#1FA971', 'Palavras do dia') +
@@ -67,7 +67,7 @@
     var para = function (a) { return '<p>' + a.map(function (s) { return esc(s[0]) + '<small class="pt">' + esc(s[1]) + '</small>'; }).join(' ') + '</p>'; };
     var qs = L.exercises.map(function (e, k) {
       var n = k + 1;
-      if (e.t === 'c') return '<div class="qb"><div class="qt">' + n + '. ' + esc(e.q) + ' <small>' + esc(e.pt) + '</small></div>' + opts(shuffle(e.o.map(function (t, i) { return { t: t, ok: i === 0 }; }), 'c' + k), 'c' + k, 'qo') + '<div class="why" data-for="c' + k + '" hidden style="font:500 15px Inter,sans-serif;color:#5C6A8A">' + esc(e.why || '') + '</div></div>';
+      if (e.t === 'c') return '<div class="qb"><div class="qt">' + n + '. ' + (e.skill ? '<span class="sk">' + e.skill + '</span> ' : '') + esc(e.q) + ' <small>' + esc(e.pt) + '</small></div>' + opts(shuffle(e.o.map(function (t, i) { return { t: t, ok: i === 0 }; }), 'c' + k), 'c' + k, 'qo') + '<div class="why" data-for="c' + k + '" hidden style="font:500 15px Inter,sans-serif;color:#5C6A8A">' + esc(e.why || '') + '</div></div>';
       if (e.t === 'l') return '<div class="qb"><div class="qt">' + n + '. Ouça e escolha o que ouviu <button class="playbtn" style="vertical-align:middle;margin-left:6px" data-say="' + esc(e.say) + '" aria-label="Ouvir"><svg width="22" height="22" style="color:#fff"><use href="#play"/></svg></button></div>' + opts(shuffle(e.o.map(function (t, i) { return { t: t, ok: i === 0 }; }), 'c' + k), 'c' + k, 'qo') + '</div>';
       if (e.t === 'b') return '<div class="qb" data-b="' + k + '"><div class="qt">' + n + '. Monte a frase: <small>' + esc(e.pt) + '</small></div><div class="bk" id="bk' + k + '"></div><div>' + shuffle(e.w.map(function (t, i) { return { t: t, i: i }; }), 'b' + k).map(function (o) { return '<button class="bw" data-act="bw" data-k="' + k + '" data-i="' + o.i + '">' + esc(o.t) + '</button>'; }).join(' ') + ' <button class="go" data-act="bcheck" data-k="' + k + '" style="margin-left:8px">Verificar</button></div></div>';
       return '';
@@ -78,7 +78,7 @@
       '<div class="rcols"><div class="rleft"><div id="rdText" class="rtext" style="font-size:' + fs + 'px">' + para(r.slice(0, half)) + para(r.slice(half)) + '</div>' +
       '<div id="rdQs" hidden><div class="ban"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4A2FA8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Texto escondido. Responda de memória!</span></div>' + qs + '<div class="qres" id="rdRes" hidden><span id="rdScore"></span><button data-act="reveal" id="rdReveal">Mostrar o texto</button></div></div></div>' +
       '<div class="rright"><div class="gal">' + [1, 2, 3, 4].map(function (i) { return slot('leitura-' + i); }).join('') + '</div>' +
-      '<div class="abox"><button class="abtn" id="rdBtn" data-act="rdplay"><svg width="24" height="24"><use href="#spk"/></svg><span id="rdBtnT">Ouvir o texto (2×)</span></button><div class="adots"><i id="ad1"></i><i id="ad2"></i></div><div class="astat" id="rdStat"></div><div style="text-align:center;margin-top:8px"><button class="tgl" data-act="pt" id="ptBtn">Mostrar tradução</button></div></div></div></div></div>' +
+      '<div class="abox"><button class="abtn" id="rdBtn" data-act="rdplay"><svg width="24" height="24"><use href="#spk"/></svg><span id="rdBtnT">Ouvir o texto (2×)</span></button><div class="adots"><i id="ad1"></i><i id="ad2"></i></div><div class="astat" id="rdStat"></div>' + (A1d ? '' : '<div style="text-align:center;margin-top:8px"><button class="tgl" data-act="pt" id="ptBtn">Mostrar tradução</button></div>') + '</div>' + (A1d && L.supp ? '<div class="supp"><b>Vocabulário de apoio</b><br>' + esc(L.supp) + '</div>' : '') + '</div></div></div>' +
       '<div class="rd-mini"><div class="rttl"><span class="num" style="background:#7A5AE0">4</span><h2>Leia o texto</h2></div><div class="mh">' + esc(L.title) + '</div><div style="display:flex;gap:24px;justify-content:center;margin-top:24px">' + slot('leitura-1', '', 'width:380px;height:384px;border-radius:24px') + slot('leitura-2', '', 'width:380px;height:384px;border-radius:24px') + '</div><div style="text-align:center"><span class="ms" id="rdMini"></span></div></div></div>';
   }
   function candidates() {
@@ -163,12 +163,12 @@
     var g = $('#grid');
     g.innerHTML =
       '<div class="c5"><div class="card" data-p="1" style="--b:#BFE8D6;--bg2:#E9F8F1" hidden>' + p1() + '</div><div class="ph" data-ph="1">Painel 1 · Palavras do dia</div></div>' +
-      '<div class="c7"><div class="card" data-p="2" style="--b:#C3D8FA;--bg2:#EAF2FF" hidden>' + p2() + '</div><div class="ph" data-ph="2">Painel 2 · Diálogo</div></div>' +
-      '<div class="c4"><div class="card" data-p="3" style="--b:#FBD0B4;--bg2:#FFF1E7" hidden>' + p3() + '</div><div class="ph" data-ph="3">Painel 3 · Gramática</div></div>' +
+      '<div class="c7"><div class="card" data-p="2" style="--b:#C3D8FA;--bg2:#EAF2FF" hidden>' + (A1d ? a1p.p2() : p2()) + '</div><div class="ph" data-ph="2">Painel 2 · Diálogo</div></div>' +
+      '<div class="c4"><div class="card" data-p="3" style="--b:#FBD0B4;--bg2:#FFF1E7" hidden>' + (A1d ? a1p.p3() : p3()) + '</div><div class="ph" data-ph="3">Painel 3 · Gramática</div></div>' +
       '<div class="c4"><div class="card" data-p="4" style="--b:#D5C8F7;--bg2:#F2EEFF" hidden>' + p4() + '</div><div class="ph" data-ph="4">Painel 4 · Leitura</div></div>' +
-      '<div class="c4"><div class="card" data-p="5" style="--b:#F6C3D0;--bg2:#FFEEF2" hidden>' + p5() + '</div><div class="ph" data-ph="5">Painel 5 · Sua vez</div></div>';
-    var wv = $('#wv'); for (var i = 0; i < 40; i++) wv.appendChild(document.createElement('i'));
-    rdReset(); rdUi(); setPrompt();
+      '<div class="c4"><div class="card" data-p="5" style="--b:#F6C3D0;--bg2:#FFEEF2" hidden>' + (A1d ? a1p.p5() : p5()) + '</div><div class="ph" data-ph="5">Painel 5 · Sua vez</div></div>';
+    var wv = $('#wv'); if (wv) for (var i = 0; i < 40; i++) wv.appendChild(document.createElement('i'));
+    rdReset(); rdUi(); setPrompt(); if (A1d) a1p.init();
     $$('.card').forEach(function (c) { c.dataset.pg = '1'; });
     step = 0; paint();
   }
@@ -185,9 +185,13 @@
     $$('.st').forEach(function (d, k) { d.className = 'st' + (step >= k + 1 ? ' on' : '') + (step === k + 1 ? ' cur' : ''); });
     $$('.card').forEach(function (c) {
       var n = +c.dataset.p; c.hidden = step < n; $('.ph[data-ph="' + n + '"]').hidden = step >= n;
+      if (document.body.classList.contains('mob')) { c.classList.toggle('cur-mob', step === n); c.style.transform = ''; c.style.opacity = ''; c.classList.remove('focus', 'top'); return; }
+      c.classList.remove('cur-mob');
       if (step === n) focusCard(c); else unfocusCard(c);
     });
     veil.classList.toggle('on', step >= 1 && step <= 5);
+    document.body.classList.toggle('all', step >= 6);
+    if (document.body.classList.contains('mob')) window.scrollTo(0, 0);
     if (step !== 4 && rd) { if (rd.phase === 'L1' || rd.phase === 'L2') { stopAudio(); rd.phase = 'R'; rdUi(); } else stopAudio(); }
   }
   function focusCard(c) {
@@ -210,8 +214,10 @@
 
   /* ---------- eventos ---------- */
   document.addEventListener('click', function (ev) {
+    if (A1d && a1p.act(ev)) return;
     var sy = ev.target.closest('[data-say]'); if (sy) { say(sy.dataset.say); return; }
     var el = ev.target.closest('[data-act]'); if (!el) return; var a = el.dataset.act;
+    if (a === 'trx') { var sm = el.parentNode.querySelector('small'); sm.hidden = !sm.hidden; return; }
     if (a === 'more') { var c = el.closest('.card'); setPage(c, c.dataset.pg === '2' ? 1 : 2); }
     else if (a === 'pick') {
       var g = el.dataset.g, grp = $$('[data-g="' + g + '"]');
@@ -266,6 +272,16 @@
       s.onload = s.onerror = function () { window['__a1c' + c] = 1; res(); }; document.head.appendChild(s);
     });
   }
+  /* aula A1 reformulada: histórias originais, perguntas de compreensão e frases de exemplo novas entram nos painéis do mural */
+  function prepareA1() {
+    if (!a1p) a1p = window.A1P({ L: function () { return L; }, A: function () { return A1d; }, esc: esc, shuffle: shuffle, slot: slot, ttl: ttl });
+    if (L._a1) return; L._a1 = 1;
+    L.words.forEach(function (w) { if (!w.ex && A1d.examples && A1d.examples[w.en]) w.ex = A1d.examples[w.en]; });
+    var sents = A1d.story.match(/[^.!?]+[.!?]+["”’']*\s*/g) || [A1d.story];
+    L.reading = sents.map(function (x) { return [x.trim(), '']; });
+    L.exercises = A1d.questions.map(function (q, i) { return { t: 'c', q: q[0], o: [q[1], q[2]], pt: '', why: q[3], skill: ['Ideia geral', 'Detalhe', 'Interpretação'][i] }; });
+    L.supp = A1d.words;
+  }
   function open(level, n) {
     n = Math.max(1, Math.min(350, n | 0));
     var done = function (arr) {
@@ -273,10 +289,8 @@
       try { history.replaceState(null, '', '?l=' + level + '&n=' + n); } catch (e) {}
       document.title = 'Aula ' + level + ' · ' + n + ' — Learning with Poggie';
       a1chunk(level, n).then(function () {
-        if (level === 'A1' && window.poggieA1?.[n - 1] && window.startPoggieA1) {
-          window.startPoggieA1(L, window.poggieA1[n - 1], esc, shuffle);
-          return;
-        }
+        A1d = (level === 'A1' && window.poggieA1 && window.poggieA1[n - 1]) || null;
+        if (A1d) prepareA1();
         render();
       });
     };
@@ -286,7 +300,9 @@
   }
 
   function fit() {
-    var W = window.innerWidth, H = window.innerHeight, s = Math.min(W / 1600, H / 990);
+    var W = window.innerWidth, H = window.innerHeight, s = Math.min(W / 1600, H / 990), mob = W < 900;
+    if (document.body.classList.contains('mob') !== mob) { document.body.classList.toggle('mob', mob); if (L) { paint(); } }
+    if (mob) { wall.style.transform = ''; return; }
     wall.style.transform = 'scale(' + s + ')';
     wall.style.left = Math.round((W - 1600 * s) / 2) + 'px'; wall.style.top = Math.round((H - 990 * s) / 2) + 'px';
     var fs = !!(document.fullscreenElement || document.webkitFullscreenElement), b = $('#fs');
