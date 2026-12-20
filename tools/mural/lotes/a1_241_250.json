@@ -1,0 +1,652 @@
+[
+ {
+  "n": 241,
+  "listen": {
+   "index": 1,
+   "fact": "As costas",
+   "distractor": "As pernas",
+   "question": "Onde o Ben sente dor depois da caixa?"
+  },
+  "change": {
+   "source": 1,
+   "old": "heavy",
+   "new": "big",
+   "topic": "Como é a caixa"
+  },
+  "grammar": {
+   "quote": "My back hurts a lot",
+   "variant": "My legs hurt a lot.",
+   "gap": "My legs ___ a lot.",
+   "right": "hurt",
+   "wrong": "hurts",
+   "rule": "Com uma parte do corpo no singular (back), usamos hurts: My back hurts. Com plural (legs, arms, shoulders), usamos hurt: My legs hurt.",
+   "before": "My back hurts a lot.",
+   "after": "My arm hurts a lot.",
+   "task": "Diga onde dói em você, usando My + parte do corpo + hurts ou hurt.",
+   "sample": "My shoulders hurt, but my legs are fine.",
+   "change": "Troque back por outra parte do corpo: My ... hurts a lot."
+  },
+  "story": "Marcos works in a garden store. On Saturday, he moves ten heavy bags of dirt to the truck. He is strong, but the bags are very big. After an hour, he sits on a chair near the door. His back hurts, and his shoulders hurt too. His legs are fine. His boss, Ms. Ortiz, sees him and asks, “What is wrong, Marcos?” He says, “My back hurts a lot.” She smiles and says, “Rest here. A new worker can carry the last bags.” Marcos drinks some water and rests for ten minutes. Then he feels much better.",
+  "words": "dirt = terra · truck = caminhão · boss = chefe",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Marcos carrega sacos pesados e sente dor nas costas.",
+    "wrong": "Marcos está feliz porque não tem trabalho.",
+    "why": "O texto conta que Marcos move sacos de terra pesados e depois suas costas e ombros doem."
+   },
+   {
+    "q": "Que parte do corpo de Marcos está bem?",
+    "right": "As pernas.",
+    "wrong": "Os ombros.",
+    "why": "O texto diz “His legs are fine”. Os ombros e as costas doem."
+   },
+   {
+    "q": "O que a chefe faz para ajudar Marcos?",
+    "right": "Ela pede para ele descansar e chama outro funcionário.",
+    "wrong": "Ela manda Marcos carregar os sacos que sobraram.",
+    "why": "Ms. Ortiz diz “Rest here” e fala que um novo funcionário pode levar os últimos sacos."
+   }
+  ],
+  "mission": {
+   "mission": "Você ajudou a carregar caixas pesadas e agora uma pessoa pergunta o que houve.",
+   "hint": "Use My + parte do corpo + hurts (ou hurt, se for plural) e diga também o que está bem.",
+   "model": "My back hurts, and my arms hurt too. My legs are fine.",
+   "surprise": "Do your shoulders hurt too?",
+   "adapt": "Responda se os ombros doem ou não, trocando a parte do corpo.",
+   "reply": "Yes, a little. My shoulders hurt, but my legs are fine.",
+   "live": "Com o professor, diga onde dói em três partes do corpo, usando hurts e hurt corretamente."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The chair is near the window.",
+   "why": "A pergunta é sobre os ombros doerem. Falar da posição da cadeira não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 242,
+  "listen": {
+   "index": 1,
+   "fact": "Gripe e tosse forte",
+   "distractor": "Só dor de cabeça",
+   "question": "O que o Noah diz que tem?"
+  },
+  "change": {
+   "source": 1,
+   "old": "flu",
+   "new": "cold",
+   "topic": "A doença do Noah"
+  },
+  "grammar": {
+   "quote": "I have the flu and a bad cough",
+   "variant": "She has a fever.",
+   "gap": "She ___ a fever.",
+   "right": "has",
+   "wrong": "have",
+   "rule": "Para dizer o que sentimos, usamos have: I have a cold. Com he, she e it, trocamos para has: She has a fever.",
+   "before": "I have a headache.",
+   "after": "I have a fever.",
+   "task": "Diga dois sintomas que você ou um amigo tem, usando have ou has.",
+   "sample": "I have a headache, and my brother has a cold.",
+   "change": "Troque the flu por outro problema: I have a ... ."
+  },
+  "story": "Mia plays soccer for her school team. Today is the big game, but she wakes up with a headache. Her throat is sore, and she has a cough. Her mom puts a hand on her head and says, “You have a fever, Mia.” Mia is sad. She wants to play, but she needs to stay in bed. Her friend Lucy comes with a card and a cup of hot tea. “We miss you,” Lucy says. Mia smiles. She sleeps all day. The next week, she feels better, and she plays again.",
+  "words": "fever = febre · card = cartão · miss = sentir falta",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Mia está doente e não pode jogar no dia do jogo.",
+    "wrong": "Mia ganha o jogo mesmo com febre.",
+    "why": "O texto diz que Mia acorda doente e precisa ficar na cama no dia do jogo."
+   },
+   {
+    "q": "O que a mãe descobre quando toca a testa de Mia?",
+    "right": "Mia está com febre.",
+    "wrong": "Mia está com dor nas costas.",
+    "why": "A mãe diz “You have a fever, Mia”."
+   },
+   {
+    "q": "O que Lucy faz pela amiga?",
+    "right": "Ela leva um cartão e um chá quente.",
+    "wrong": "Ela joga no lugar de Mia.",
+    "why": "Lucy aparece com um cartão e uma xícara de chá, mostrando que sente falta da amiga."
+   }
+  ],
+  "mission": {
+   "mission": "Você acorda doente e liga para um amigo para contar o que você tem.",
+   "hint": "Use I have + um sintoma (a headache, a cold, a fever) e diga o que você precisa fazer.",
+   "model": "I have a headache and a cough. I need to stay in bed.",
+   "surprise": "Does your throat hurt too?",
+   "adapt": "Responda sobre a garganta e use have de novo, agora para outra pessoa da casa.",
+   "reply": "Yes, it hurts. My sister has a cold too.",
+   "live": "Com o professor, conte três sintomas diferentes usando have e has."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "My brother is at school today.",
+   "why": "A pergunta é se a garganta dói quando ele fala. Falar do irmão na escola não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 243,
+  "listen": {
+   "index": 1,
+   "fact": "Péssima e cansada",
+   "distractor": "Ótima e feliz",
+   "question": "Como a Peg se sente hoje?"
+  },
+  "change": {
+   "source": 1,
+   "old": "tired",
+   "new": "sleepy",
+   "topic": "Como a Peg se sente"
+  },
+  "grammar": {
+   "quote": "I feel awful and tired",
+   "variant": "I am awful and tired.",
+   "gap": "How do you ___ today?",
+   "right": "feel",
+   "wrong": "feels",
+   "rule": "Depois de do/does na pergunta, o verbo fica sem s: How do you feel? Na resposta, usamos I feel + adjetivo: I feel tired.",
+   "before": "I feel tired.",
+   "after": "I feel cold.",
+   "task": "Pergunte a alguém como ele se sente e responda com I feel + adjetivo.",
+   "sample": "How do you feel? I feel better, thank you.",
+   "change": "Troque awful por outro adjetivo: I feel ... and tired."
+  },
+  "story": "Hugo has a math test on Friday, and he is worried. On Thursday night, he cannot sleep. On Friday morning, he feels awful. He is cold, and his head hurts. His dad asks, “How do you feel, Hugo?” Hugo says, “I feel ill.” His dad makes some hot tea and says, “Drink this and sit here for ten minutes.” Hugo drinks the tea and takes a deep breath. Slowly, he feels better. At school, he does the test with a calm face. After class, his friend asks, “How do you feel now?” Hugo smiles and says, “Much better!”",
+  "words": "worried = preocupado · calm = calmo · deep breath = respiração profunda",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Hugo fica preocupado com a prova e se sente mal, mas melhora.",
+    "wrong": "Hugo não vai à escola porque está doente.",
+    "why": "Ele se sente péssimo antes da prova, toma chá e depois faz a prova e fica bem."
+   },
+   {
+    "q": "O que o pai de Hugo faz?",
+    "right": "Ele faz chá quente e pede para Hugo sentar.",
+    "wrong": "Ele leva Hugo ao médico.",
+    "why": "O texto diz que o pai faz chá quente e fala “Drink this and sit here for ten minutes”."
+   },
+   {
+    "q": "Por que Hugo se sente mal na sexta de manhã?",
+    "right": "Ele dormiu mal e está preocupado com a prova.",
+    "wrong": "Ele comeu comida pesada demais.",
+    "why": "Na quinta à noite ele não consegue dormir, e a prova de matemática o deixa preocupado."
+   }
+  ],
+  "mission": {
+   "mission": "Um colega parece doente na sala. Pergunte como ele está e ofereça ajuda.",
+   "hint": "Pergunte com How do you feel? e ofereça algo simples, como chá ou fechar a janela.",
+   "model": "How do you feel? You look ill. Do you want some tea?",
+   "surprise": "I feel cold and tired. Can you help me?",
+   "adapt": "Responda oferecendo uma ajuda diferente e pergunte como ele está depois.",
+   "reply": "Sure. I close the window. How do you feel now?",
+   "live": "Com o professor, pergunte How do you feel? e responda com cinco adjetivos diferentes."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The test is on Friday.",
+   "why": "A pergunta é se ela está com frio na sala. Falar do dia da prova não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 244,
+  "listen": {
+   "index": 5,
+   "fact": "Ficar em casa e descansar",
+   "distractor": "Ir trabalhar cedo",
+   "question": "O que o Lou precisa fazer hoje?"
+  },
+  "change": {
+   "source": 1,
+   "old": "stressful",
+   "new": "boring",
+   "topic": "Como é o emprego do Lou"
+  },
+  "grammar": {
+   "quote": "you need to sleep more",
+   "variant": "You should sleep more.",
+   "gap": "You ___ drink more water.",
+   "right": "need to",
+   "wrong": "need",
+   "rule": "Para dar um conselho simples, use You need to + verbo: You need to rest. O to é obrigatório antes do verbo.",
+   "before": "You need to sleep.",
+   "after": "You need to rest.",
+   "task": "Dê um conselho para um amigo que está cansado, usando You need to + verbo.",
+   "sample": "You need to go to bed early and drink some tea.",
+   "change": "Troque sleep por outro verbo: You need to ... more."
+  },
+  "story": "Daniela is a bus driver in a big city. Every day she wakes up at five, drives all day, and goes to bed late. This week she has a bad cough. Her friend Paulo looks at her and says, “You need to rest, Daniela. You look very tired.” Daniela says, “I cannot. I need to work.” Paulo says, “Then take a warm bath tonight, and drink hot tea.” That night, she does both and sleeps for eight hours. The next day, her cough is better. “You are right,” she tells Paulo. “I need to rest more.”",
+  "words": "bus driver = motorista de ônibus · bath = banho · right = certo",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Daniela está cansada e tosse, e um amigo diz que ela precisa descansar.",
+    "wrong": "Daniela decide parar de dirigir ônibus.",
+    "why": "Paulo vê que ela está cansada e dá o conselho de descansar, o que ajuda."
+   },
+   {
+    "q": "O que Paulo diz para Daniela fazer à noite?",
+    "right": "Tomar um banho quente e beber chá.",
+    "wrong": "Dirigir mais horas.",
+    "why": "Ele diz “take a warm bath tonight, and drink hot tea”."
+   },
+   {
+    "q": "Por que Daniela diz no começo “I cannot”?",
+    "right": "Ela acha que precisa trabalhar.",
+    "wrong": "Ela não gosta de chá.",
+    "why": "Daniela responde “I need to work”, então ela acha que não pode descansar."
+   }
+  ],
+  "mission": {
+   "mission": "Seu amigo está com tosse e dorme pouco. Dê dois conselhos simples.",
+   "hint": "Use You need to + verbo duas vezes, por exemplo com sleep, rest ou drink.",
+   "model": "You need to sleep more. You need to drink hot tea.",
+   "surprise": "But I need to work today. What do I do?",
+   "adapt": "Dê um conselho que combine com o trabalho dele, ainda usando need to.",
+   "reply": "You need to rest for ten minutes after lunch.",
+   "live": "Com o professor, dê cinco conselhos diferentes com You need to."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "My sister has a new job.",
+   "why": "A pergunta é se ele precisa trabalhar hoje. Falar da irmã não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 245,
+  "listen": {
+   "index": 1,
+   "fact": "Um comprimido depois do almoço",
+   "distractor": "Dois comprimidos antes do jantar",
+   "question": "Quando a enfermeira manda tomar o comprimido?"
+  },
+  "change": {
+   "source": 3,
+   "old": "water",
+   "new": "juice",
+   "topic": "O que tomar com o comprimido"
+  },
+  "grammar": {
+   "quote": "Take one pill after lunch",
+   "variant": "You take one pill after lunch.",
+   "gap": "___ one pill at night.",
+   "right": "Take",
+   "wrong": "Takes",
+   "rule": "Em instruções começamos direto com o verbo, sem sujeito: Take one pill. Não usamos takes nem to take.",
+   "before": "Take one pill after lunch.",
+   "after": "Take one pill after dinner.",
+   "task": "Escreva uma instrução curta de remédio com Take + quantidade + quando.",
+   "sample": "Take one pill in the morning and one at night.",
+   "change": "Troque lunch por outra refeição: Take one pill after ... ."
+  },
+  "story": "Lucas is ten years old. His grandmother, Dona Clara, has a new medicine for her cough. The nurse gives her a small bottle and says, “Take one pill after lunch.” Dona Clara forgets things easily. So Lucas has an idea. He draws a chart with a sun and a moon on the kitchen wall. After lunch, he gives Grandma one pill and a glass of water. “Swallow it, please,” he says. She smiles and says, “You are my best nurse, Lucas!” After one week, her cough is gone, and the chart is still on the wall.",
+  "words": "forget = esquecer · chart = tabela · gone = sumido",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Lucas ajuda a avó a lembrar do remédio com uma tabela.",
+    "wrong": "Lucas toma o remédio no lugar da avó.",
+    "why": "A avó esquece fácil, então Lucas faz uma tabela e lhe dá o comprimido na hora certa."
+   },
+   {
+    "q": "Quando Dona Clara toma o comprimido?",
+    "right": "Depois do almoço, com água.",
+    "wrong": "Antes do café da manhã, com leite.",
+    "why": "A enfermeira diz “after lunch”, e Lucas dá o comprimido com um copo de água."
+   },
+   {
+    "q": "O que o final da história mostra?",
+    "right": "O plano de Lucas funcionou e a tosse da avó passou.",
+    "wrong": "A avó ainda está doente e não usa mais a tabela.",
+    "why": "Depois de uma semana a tosse sumiu, e a tabela ainda está na parede."
+   }
+  ],
+  "mission": {
+   "mission": "Você é o ajudante de uma enfermeira. Explique a um paciente como tomar o remédio.",
+   "hint": "Comece com Take e diga a quantidade, a hora e com o que tomar.",
+   "model": "Take one pill after lunch. Swallow it with water.",
+   "surprise": "Do I take it in the morning too?",
+   "adapt": "Responda trocando o horário e peça para ele não tomar com leite.",
+   "reply": "Yes, take one in the morning and one at night. Do not take it with milk.",
+   "live": "Com o professor, dê instruções de remédio para três pacientes diferentes."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The bottle is on the table.",
+   "why": "A pergunta é se toma com água ou com leite. Dizer onde está o frasco não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 246,
+  "listen": {
+   "index": 3,
+   "fact": "Dez da manhã e duas da tarde",
+   "distractor": "Nove da manhã e três da tarde",
+   "question": "Que horários a recepção oferece?"
+  },
+  "change": {
+   "source": 1,
+   "old": "Tuesday",
+   "new": "Friday",
+   "topic": "O outro dia da consulta"
+  },
+  "grammar": {
+   "quote": "I want to make an appointment",
+   "variant": "I want to make a doctor appointment.",
+   "gap": "I want to make ___ appointment.",
+   "right": "an",
+   "wrong": "a",
+   "rule": "Usamos an antes de som de vogal: an appointment. Para dizer a hora, use at: at ten, at noon.",
+   "before": "I come on Monday at ten.",
+   "after": "I come on Monday at nine.",
+   "task": "Marque uma consulta dizendo o dia e a hora.",
+   "sample": "I want to make an appointment on Tuesday at two.",
+   "change": "Troque Monday por outro dia: I come on ... at ten."
+  },
+  "story": "Sofia calls the medical center on a rainy morning. Her son, Davi, has an earache. “I want to make an appointment for my son, please,” she says. The woman on the phone says, “We have an hour on Monday at ten, and one on Tuesday at noon.” Sofia says, “Monday at ten is perfect.” On Monday, Sofia and Davi arrive ten minutes early. The doctor is kind and looks at his ear. “It is a small problem,” she says. “Use these drops for three days.” Davi feels better, and Sofia is happy that she called early.",
+  "words": "earache = dor de ouvido · drops = gotas · early = cedo",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Sofia marca uma consulta para o filho, que está com dor de ouvido.",
+    "wrong": "Sofia vai ao médico porque está com gripe.",
+    "why": "O texto diz que o filho, Davi, tem dor de ouvido e Sofia liga para marcar consulta."
+   },
+   {
+    "q": "Que horário Sofia escolhe?",
+    "right": "Segunda às dez.",
+    "wrong": "Terça ao meio-dia.",
+    "why": "A recepcionista oferece duas opções, e Sofia diz “Monday at ten is perfect”."
+   },
+   {
+    "q": "Por que Sofia fica feliz no final?",
+    "right": "O problema é pequeno e ela ligou cedo.",
+    "wrong": "O médico diz que Davi precisa de cirurgia.",
+    "why": "A médica diz que o problema é pequeno e manda usar gotas por três dias."
+   }
+  ],
+  "mission": {
+   "mission": "Você liga para o centro médico para marcar uma consulta.",
+   "hint": "Diga que quer marcar uma consulta, escolha o dia e a hora com at.",
+   "model": "I want to make an appointment on Tuesday at two, please.",
+   "surprise": "Tuesday at two is full. Is Wednesday at ten OK?",
+   "adapt": "Aceite o novo horário ou peça outro dia, usando at + hora.",
+   "reply": "Yes, Wednesday at ten is fine. Thank you.",
+   "live": "Com o professor, marque três consultas em dias e horas diferentes."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "The bus is late today.",
+   "why": "A pergunta é se a consulta é longa. Falar do ônibus atrasado não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 247,
+  "listen": {
+   "index": 1,
+   "fact": "Três dias",
+   "distractor": "Uma semana",
+   "question": "Quanto tempo a erupção da Tina dura?"
+  },
+  "change": {
+   "source": 1,
+   "old": "arm",
+   "new": "leg",
+   "topic": "Onde está a erupção"
+  },
+  "grammar": {
+   "quote": "It lasts for three days",
+   "variant": "It lasts three days.",
+   "gap": "The cream lasts ___ one week.",
+   "right": "for",
+   "wrong": "in",
+   "rule": "Para dizer quanto tempo algo dura, use for + período: for three days, for one week. A pergunta é How long does it last?",
+   "before": "It lasts for three days.",
+   "after": "It lasts for two days.",
+   "task": "Pergunte How long...? sobre algo e responda com for + tempo.",
+   "sample": "How long does the cough last? It lasts for a week.",
+   "change": "Troque three days por outro período: It lasts for ... ."
+  },
+  "story": "Pedro goes camping with his class. On the first night, mosquitoes bite his arms and legs. The next morning, his skin is red, and it itches a lot. His teacher, Mr. Lima, looks at it and says, “How long does it itch?” Pedro answers, “For one night, but I cannot sleep.” Mr. Lima, who is also a nurse, opens his bag and takes out a cream. “Use this every morning and every night,” he says. “The rash lasts for a few days, not a week.” Pedro uses the cream and sleeps well that night. Two days later, the red spots are gone, and Pedro enjoys the trip.",
+  "words": "mosquito = mosquito · itch = coçar · spot = mancha",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Pedro é picado por mosquitos e usa uma pomada para melhorar.",
+    "wrong": "Pedro volta para casa porque está com febre.",
+    "why": "O texto conta que os mosquitos picam Pedro, a pele coça e uma pomada resolve o problema."
+   },
+   {
+    "q": "Há quanto tempo a pele de Pedro coça?",
+    "right": "Há uma noite.",
+    "wrong": "Há uma semana.",
+    "why": "Pedro responde “For one night”. A semana é só uma ideia comum que não está no texto."
+   },
+   {
+    "q": "O que acontece depois que Pedro usa a pomada?",
+    "right": "Ele dorme bem e as manchas somem em dois dias.",
+    "wrong": "Ele continua sem dormir por muitas noites.",
+    "why": "Depois de usar a pomada, ele dorme bem, e dois dias depois as manchas sumiram."
+   }
+  ],
+  "mission": {
+   "mission": "Você está com uma irritação na pele e pergunta à enfermeira quanto tempo ela dura.",
+   "hint": "Pergunte How long...? e responda quanto tempo você usa a pomada com for.",
+   "model": "How long does it last? I use the cream for one week.",
+   "surprise": "It lasts for about five days. Is that OK?",
+   "adapt": "Diga que é bom e pergunte quanto tempo você usa a pomada por dia.",
+   "reply": "Yes, that is fine. How long do I use the cream each day?",
+   "live": "Com o professor, faça cinco perguntas How long...? e responda com for."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "I walk to school every morning.",
+   "why": "A pergunta é se coça à noite e se ela dorme bem. Falar da caminhada para a escola não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 248,
+  "listen": {
+   "index": 1,
+   "fact": "Abóbora e arroz",
+   "distractor": "Pão e leite",
+   "question": "Que comida a tia Rita recomenda para o almoço?"
+  },
+  "change": {
+   "source": 1,
+   "old": "rice",
+   "new": "fish",
+   "topic": "O que comer no almoço"
+  },
+  "grammar": {
+   "quote": "you should eat bean soup tonight",
+   "variant": "You should not eat rich food.",
+   "gap": "You ___ eat fruit every day.",
+   "right": "should",
+   "wrong": "should to",
+   "rule": "Should vem direto antes do verbo, sem to: You should eat fruit. Para dizer o contrário, use should not.",
+   "before": "You should eat soup.",
+   "after": "You should eat rice.",
+   "task": "Dê um conselho de comida: algo que a pessoa should eat e algo que should not eat.",
+   "sample": "You should eat soup, and you should not eat rich food.",
+   "change": "Troque bean soup por outra comida: You should eat ... tonight."
+  },
+  "story": "Camila is a young swimmer. Before a big race, she feels weak and tired. She eats fast food every day, and she sleeps very little. Her grandmother, Vovó Lena, says, “You should eat better, Camila.” She makes a big pot of bean soup and a plate of squash. “You should eat this today,” Vovó says. “And you should not eat rich food before the race.” Camila listens. She eats the soup, drinks water, and goes to bed early. The next morning, she feels strong. In the race, she swims her best time.",
+  "words": "swimmer = nadadora · race = corrida · fast food = fast food",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Camila ouve a avó, come melhor e se sente forte para a corrida.",
+    "wrong": "Camila perde a corrida porque come demais.",
+    "why": "A avó dá conselhos de comida, Camila segue e fica forte para nadar bem."
+   },
+   {
+    "q": "O que Camila não deve comer antes da corrida?",
+    "right": "Comida pesada.",
+    "wrong": "Sopa de feijão.",
+    "why": "A avó diz “you should not eat rich food before the race”. A sopa é recomendada."
+   },
+   {
+    "q": "O que podemos concluir sobre a rotina de Camila antes do conselho?",
+    "right": "Ela comia mal e dormia pouco.",
+    "wrong": "Ela já comia comida caseira todos os dias.",
+    "why": "O texto diz que ela come fast food todo dia e dorme muito pouco, por isso está fraca."
+   }
+  ],
+  "mission": {
+   "mission": "Um amigo está fraco e cansado. Diga o que ele deve e não deve comer.",
+   "hint": "Use You should + verbo e You should not + verbo com comidas que você conhece.",
+   "model": "You should eat soup and rice. You should not eat rich food.",
+   "surprise": "Should I drink milk or only water?",
+   "adapt": "Responda com should e dê uma segunda opção de bebida.",
+   "reply": "You should drink water and warm tea.",
+   "live": "Com o professor, dê cinco conselhos de comida usando should e should not."
+  },
+  "turn": {
+   "index": 6,
+   "offTopic": "My bed is very small.",
+   "why": "A pergunta é se ele deve beber leite ou só água e chá. Falar da cama não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 249,
+  "listen": {
+   "index": 3,
+   "fact": "Perto do pulso",
+   "distractor": "Perto do ombro",
+   "question": "Onde dói na mão do Ben?"
+  },
+  "change": {
+   "source": 1,
+   "old": "finger",
+   "new": "arm",
+   "topic": "Que parte do corpo dói"
+  },
+  "grammar": {
+   "quote": "Where does it hurt exactly?",
+   "variant": "What is the matter?",
+   "gap": "___ does it hurt?",
+   "right": "Where",
+   "wrong": "What",
+   "rule": "Where does it hurt? pergunta o lugar da dor, e a resposta mostra a parte do corpo: Here, near my wrist. What is the matter? pergunta o problema em geral.",
+   "before": "My wrist hurts.",
+   "after": "My finger hurts.",
+   "task": "Pergunte What is the matter? e Where does it hurt?, e responda mostrando uma parte do corpo.",
+   "sample": "What is the matter? My wrist hurts. It hurts here.",
+   "change": "Troque finger por outra parte do corpo: My ... hurts a lot."
+  },
+  "story": "Kenji is at the skate park with his cousin Ana. He tries a new jump, but he falls on the ground. “Ouch!” he says. Ana runs to him and asks, “What is the matter, Kenji?” He answers, “My wrist hurts.” She asks, “Where does it hurt?” Kenji points near his hand. “Here. It hurts when I move it.” Ana calls the nurse from the sports center. The nurse looks at his wrist and says, “It is not a big problem, but rest it for one week.” Kenji smiles and says, “OK. No jumps for a week.”",
+  "words": "jump = salto · ground = chão · point = apontar",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Kenji cai no parque de skate e machuca o pulso.",
+    "wrong": "Kenji ganha uma competição de skate.",
+    "why": "Ele tenta um salto, cai e o pulso dói, então Ana chama a enfermeira."
+   },
+   {
+    "q": "Quando o pulso de Kenji dói?",
+    "right": "Quando ele mexe a mão.",
+    "wrong": "Quando ele fala com Ana.",
+    "why": "Kenji diz “It hurts when I move it”."
+   },
+   {
+    "q": "O que podemos concluir sobre o machucado de Kenji?",
+    "right": "É pequeno, mas ele precisa descansar por uma semana.",
+    "wrong": "É grave e ele vai ao hospital hoje.",
+    "why": "A enfermeira diz que não é um problema grande, mas manda descansar o pulso por uma semana."
+   }
+  ],
+  "mission": {
+   "mission": "Um amigo cai no parque e segura a mão. Pergunte o que houve e onde dói.",
+   "hint": "Use What is the matter? e depois Where does it hurt? para ele mostrar a parte do corpo.",
+   "model": "What is the matter? Where does it hurt?",
+   "surprise": "Here, near my wrist. It hurts a lot.",
+   "adapt": "Diga que vai chamar a enfermeira e peça para ele sentar.",
+   "reply": "Sit here, please. I call the nurse now.",
+   "live": "Com o professor, faça um diálogo curto: um machuca uma parte do corpo e o outro pergunta onde dói."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The park is closed today.",
+   "why": "A pergunta é onde dói exatamente. Dizer que o parque está fechado não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 250,
+  "listen": {
+   "index": 5,
+   "fact": "Pedir ajuda à irmã",
+   "distractor": "Chamar a enfermeira",
+   "question": "O que o farmacêutico sugere para a mulher com muitas tarefas domésticas?"
+  },
+  "change": {
+   "source": 7,
+   "old": "five",
+   "new": "ten",
+   "topic": "Por quantos dias usar a pomada"
+  },
+  "grammar": {
+   "quote": "You should rest your hand",
+   "variant": "You need to rest your hand.",
+   "gap": "I ___ a headache.",
+   "right": "have",
+   "wrong": "has",
+   "rule": "Nesta revisão: use have com I (I have a headache), Take no começo de instruções, need to e should + verbo e for + tempo.",
+   "before": "My thumb hurts a lot.",
+   "after": "My back hurts a lot.",
+   "task": "Conte uma visita à farmácia: diga o que dói, o que você tem e o que precisa tomar.",
+   "sample": "My thumb hurts, and I have a headache. I need to take this cream for five days.",
+   "change": "Troque You should por You need to: ... rest your hand."
+  },
+  "story": "Nora wakes up with a bad headache and a cold. Her thumb hurts too, after a week of cooking and cleaning. She goes to the drugstore near her house. “What is the matter?” asks the pharmacist. Nora says, “I have a headache, and my thumb hurts.” He gives her a cream and a bandage. “Use the cream for five days,” he says. “And you should rest your hand.” Nora laughs. “I need help at home!” she says. That evening, she asks her brother to cook dinner. The next morning, her head is fine, and her thumb is much better.",
+  "words": "pharmacist = farmacêutico · cooking = cozinhar · cleaning = limpar",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Nora vai à farmácia com dor e recebe conselhos que ajudam.",
+    "wrong": "Nora vai à farmácia para comprar chá para o irmão.",
+    "why": "Ela tem dor de cabeça e no polegar, recebe pomada e conselhos e melhora."
+   },
+   {
+    "q": "Por quantos dias Nora deve usar a pomada?",
+    "right": "Por cinco dias.",
+    "wrong": "Por uma semana.",
+    "why": "O farmacêutico diz “Use the cream for five days”."
+   },
+   {
+    "q": "Por que Nora pede ajuda ao irmão?",
+    "right": "Ela precisa descansar a mão e há tarefas em casa.",
+    "wrong": "Ela não gosta de cozinhar.",
+    "why": "O conselho foi descansar a mão, então ela pede ao irmão que faça o jantar."
+   }
+  ],
+  "mission": {
+   "mission": "Você está na farmácia com dor de cabeça e dor num dedo. Conte o que você tem e peça ajuda.",
+   "hint": "Use I have, My ... hurts, e depois pergunte o que você precisa tomar e por quanto tempo.",
+   "model": "I have a headache, and my finger hurts. What do I need to take?",
+   "surprise": "Take this cream for five days, and you should rest your hand.",
+   "adapt": "Repita a instrução com suas palavras e pergunte quando voltar.",
+   "reply": "OK. I use the cream for five days. When do I come back?",
+   "live": "Com o professor, faça um diálogo completo na farmácia usando have, need to, should, take e for."
+  },
+  "turn": {
+   "index": 6,
+   "offTopic": "The drugstore opens at nine.",
+   "why": "A pergunta é por quanto tempo usar a pomada. Falar do horário da farmácia não responde."
+  },
+  "examples": {}
+ }
+]

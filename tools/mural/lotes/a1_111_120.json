@@ -1,0 +1,370 @@
+[
+ {
+  "n": 111,
+  "listen": {"index": 2, "fact": "Um hambúrguer", "distractor": "Uma salada", "question": "O que a irmã do cliente também quer?"},
+  "change": {"source": 6, "old": "ketchup", "new": "mustard", "topic": "O molho que ele procura"},
+  "grammar": {
+   "quote": "My sister wants a burger too.",
+   "variant": "My sister also wants a burger.",
+   "gap": "I like soda. My sister ___ likes soda.",
+   "right": "also",
+   "wrong": "too",
+   "rule": "Too vai no fim da frase: I like fries too. Also vem antes do verbo principal: She also likes soda. As duas palavras acrescentam uma ideia e têm sentido parecido, mas ocupam lugares diferentes.",
+   "before": "She also likes soda.",
+   "after": "She also likes pizza.",
+   "task": "Você está numa praça de alimentação com um amigo. Diga o que você quer e que seu amigo quer a mesma coisa.",
+   "sample": "I want a taco. My friend wants a taco too.",
+   "change": "Troque too por also e reescreva: My sister wants a burger too."
+  },
+  "story": "Nina is at the food court with her cousin Pablo. She wants a taco and a soda. “Me too,” says Pablo. “I also like tacos.” At the counter, the cook asks, “To eat here or to go?” “To eat here,” says Nina. They take a tray and find a table by the window. Then Pablo looks at the soda. “I don’t have a straw,” he says. Nina laughs. “I don’t have one too!” They go back to the counter, and the cook gives them two straws. Pablo says, “Thank you!” Nina takes a big bite of her taco. “It’s very good,” she says. Pablo says, “I also think it’s the best taco in the mall.”",
+  "words": "cook = cozinheiro · counter = balcão · bite = mordida",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Nina e Pablo fazem o pedido e comem juntos na praça de alimentação.", "wrong": "Nina e Pablo brigam porque querem comidas diferentes.", "why": "Os dois querem a mesma coisa, pedem, sentam e comem juntos. Não há briga no texto."},
+   {"q": "O que falta na bandeja de Nina e Pablo?", "right": "Canudos.", "wrong": "Guardanapos.", "why": "Pablo diz “I don’t have a straw” e o cozinheiro dá dois canudos. Guardanapos não aparecem."},
+   {"q": "O que Pablo acha do taco no final?", "right": "Que é o melhor taco do shopping.", "wrong": "Que o taco está frio demais.", "why": "Pablo diz “I also think it’s the best taco in the mall”. Ele elogia o taco."}
+  ],
+  "mission": {
+   "mission": "Você pede comida na praça de alimentação com um amigo. Diga o que você quer e diga que seu amigo também quer.",
+   "hint": "Peça seu prato com I want... e depois acrescente a ideia do amigo com too no fim ou also antes do verbo.",
+   "model": "I want a burger and a soda. My friend also wants a burger.",
+   "surprise": "Does your friend want fries too?",
+   "adapt": "O atendente pergunta se o amigo quer batatas fritas também. Responda que sim e acrescente outra coisa.",
+   "reply": "Yes, he wants fries too. He also likes ketchup.",
+   "live": "Com o professor, faça um pedido de lanche para duas pessoas usando too e also pelo menos três vezes."
+  },
+  "turn": {"index": 2, "offTopic": "The movie starts at seven.", "why": "O cliente disse que vai comer ali e que a irmã também quer um hambúrguer. Falar do horário do filme não responde ao que o atendente precisa saber."},
+  "examples": {
+   "taco": ["I want a taco with cheese.", "Eu quero um taco com queijo."]
+  }
+ },
+ {
+  "n": 112,
+  "listen": {"index": 2, "fact": "Uma rosa branca", "distractor": "Uma tulipa amarela", "question": "Que flor a cliente procura primeiro?"},
+  "change": {"source": 6, "old": "yellow", "new": "red", "topic": "A cor da flor"},
+  "grammar": {
+   "quote": "Do you have a white one?",
+   "variant": "Do you have a white rose?",
+   "gap": "I like the red roses. I don’t like the white ___.",
+   "right": "ones",
+   "wrong": "one",
+   "rule": "One evita repetir um substantivo no singular: a white one = a white rose. No plural usamos ones: the white ones = the white roses. Roses é plural, então combina com ones.",
+   "before": "I want the yellow one.",
+   "after": "I want the white one.",
+   "task": "Você está numa loja com dois vasos, um grande e um pequeno. Diga qual você quer sem repetir a palavra vaso.",
+   "sample": "I want the big one, please.",
+   "change": "Troque a white rose por one e diga: Do you have a white ___?"
+  },
+  "story": "Carla works in a flower shop on Saturday mornings. A boy comes in with a coin in his hand. “I need a flower for my teacher,” he says. “She likes tulips.” Carla shows him the red ones, the pink ones and the yellow ones. The boy smells them and smiles. “I want the pink one,” he says. “It smells so nice, and the petals are soft!” Carla puts the tulip in a small paper bag. She also shows him a rose, a daisy and a bouquet for a vase. “How much is it?” he asks. “Two dollars,” says Carla. The boy has only one dollar, but he also has a drawing. “Is this okay?” Carla smiles. “It’s perfect,” she says. “Your teacher is going to love both.”",
+  "words": "coin = moeda · drawing = desenho · paper bag = sacola de papel",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um menino quer comprar uma flor para a professora e a florista o ajuda.", "wrong": "Uma florista perde a loja por causa de um menino.", "why": "O menino precisa de uma flor para a professora e Carla o ajuda a escolher. Ninguém perde a loja."},
+   {"q": "Qual tulipa o menino escolhe?", "right": "A rosa.", "wrong": "A amarela.", "why": "Ele diz “I want the pink one”. A amarela é só uma das opções que Carla mostra."},
+   {"q": "Por que Carla diz que o desenho é perfeito?", "right": "Porque ela aceita o desenho junto com o dólar que o menino tem.", "wrong": "Porque o menino não precisa pagar nada.", "why": "O menino tem só um dólar e a flor custa dois. Carla aceita o desenho como parte do pagamento."}
+  ],
+  "mission": {
+   "mission": "Você está numa floricultura e vê flores de cores diferentes. Peça uma delas sem repetir a palavra flor, usando one ou ones.",
+   "hint": "Use I want the... one para uma flor ou the... ones para várias. Diga a cor.",
+   "model": "I want the pink one, please. And I like the white ones too.",
+   "surprise": "Do you want a vase for it?",
+   "adapt": "A florista pergunta se você quer um vaso. Responda dizendo qual vaso quer, usando one.",
+   "reply": "Yes, I want the small one, please.",
+   "live": "Com o professor, escolha itens de uma loja usando one e ones para não repetir os substantivos."
+  },
+  "turn": {"index": 0, "offTopic": "My bus is late today.", "why": "A cliente disse que quer um buquê para a mãe. A resposta da florista deve perguntar de quais flores ela gosta. Falar do ônibus não faz sentido ali."},
+  "examples": {}
+ },
+ {
+  "n": 113,
+  "listen": {"index": 6, "fact": "Ninguém", "distractor": "Duas crianças", "question": "Quem a pessoa vê nas janelas da casa?"},
+  "change": {"source": 7, "old": "ladder", "new": "roof", "topic": "O lugar onde o bombeiro está"},
+  "grammar": {
+   "quote": "Is someone inside the house right now?",
+   "variant": "Nobody is inside the house.",
+   "gap": "I see ___ at the window. The room is empty.",
+   "right": "nobody",
+   "wrong": "someone",
+   "rule": "Someone é uma pessoa que não sabemos quem é: Someone is here. Nobody quer dizer nenhuma pessoa: Nobody is here. Everyone quer dizer todas as pessoas. Todas essas palavras são singulares e usam is.",
+   "before": "Is someone inside the house?",
+   "after": "Is everyone inside the house?",
+   "task": "Você está numa sala vazia e quer avisar que ninguém está lá. Depois pergunte se alguém sabe a resposta.",
+   "sample": "Nobody is here. Does someone know the answer?",
+   "change": "Troque someone por everyone e pergunte: Is ___ inside the house right now?"
+  },
+  "story": "Late at night, Rita hears a loud noise. It is the alarm in her building! She looks at the hall. Nobody is there. “Is everyone out?” she asks herself. Then she sees a small light in the apartment at the end of the hall. “Someone is inside!” she thinks. She calls for help, and soon a siren fills the street. Two firefighters in uniforms run up the stairs. They knock on the door. An old man opens it. “Sorry,” he says. “I burned my toast.” The firefighters laugh. They open the window and turn off the alarm. Rita feels safe again. “Thank you for the quick rescue,” she says. The old man says, “Everyone is safe, but my toast is gone.”",
+  "words": "toast = torrada · burn = queimar · hall = corredor",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um alarme toca no prédio, mas o problema é pequeno e todos estão seguros.", "wrong": "Um incêndio grande destrói o prédio de Rita.", "why": "Os bombeiros chegam, mas o homem só queimou uma torrada. Todos estão seguros e o prédio não é destruído."},
+   {"q": "O que Rita vê no corredor primeiro?", "right": "Ninguém.", "wrong": "Dois bombeiros.", "why": "O texto diz “Nobody is there”. Os bombeiros só chegam depois, quando Rita pede ajuda."},
+   {"q": "Por que o homem pede desculpas?", "right": "Porque o alarme tocou por causa da torrada queimada dele.", "wrong": "Porque ele perdeu a chave do apartamento.", "why": "Ele diz “I burned my toast”. A fumaça da torrada fez o alarme tocar."}
+  ],
+  "mission": {
+   "mission": "Você ouve um barulho numa casa e quer saber se tem gente lá. Pergunte e diga o que você vê, usando someone, everyone ou nobody.",
+   "hint": "Pergunte com Is someone...? e diga o que vê com I see nobody... ou Everyone is...",
+   "model": "Is someone in the house? I see nobody at the windows.",
+   "surprise": "Is everyone safe now?",
+   "adapt": "O bombeiro pergunta se todos estão seguros. Responda que sim e diga que ninguém ficou lá dentro.",
+   "reply": "Yes, everyone is safe. Nobody is inside now.",
+   "live": "Com o professor, descreva uma sala de aula e diga quem está lá usando someone, everyone e nobody."
+  },
+  "turn": {"index": 1, "offTopic": "I like blue shoes.", "why": "Uma pessoa perguntou se tem alguém dentro da casa pegando fogo. A resposta deve falar de pedir ajuda, não de sapatos."},
+  "examples": {
+   "badge": ["The firefighter has a badge on his jacket.", "O bombeiro tem um distintivo na jaqueta."],
+   "uniform": ["She wears a blue uniform to work.", "Ela usa um uniforme azul para trabalhar."],
+   "rescue": ["The rescue team arrives in five minutes.", "A equipe de resgate chega em cinco minutos."]
+  }
+ },
+ {
+  "n": 114,
+  "listen": {"index": 3, "fact": "O carrossel", "distractor": "A montanha-russa", "question": "Qual brinquedo não é assustador?"},
+  "change": {"source": 1, "old": "taller", "new": "faster", "topic": "Como a montanha-russa é comparada ao barco pirata"},
+  "grammar": {
+   "quote": "it is taller than the pirate ship",
+   "variant": "The pirate ship is shorter than the roller coaster.",
+   "gap": "The game is ___ than it looks.",
+   "right": "harder",
+   "wrong": "hard",
+   "rule": "Para comparar duas coisas, usamos adjetivo com -er + than: taller than, slower than, harder than. Se o adjetivo é curto, não usamos more. Para falar do número um de todos, usamos the + -est: the tallest.",
+   "before": "It is taller than the pirate ship.",
+   "after": "It is slower than the pirate ship.",
+   "task": "Você está num parque de diversões. Compare o carrossel e a montanha-russa e diga qual é o mais alto.",
+   "sample": "The roller coaster is taller than the carousel. It is the tallest ride.",
+   "change": "Troque taller por faster e diga: it is ___ than the pirate ship."
+  },
+  "story": "Tom is eight years old, and today is his first day at the fair. His big sister Kate takes him to the roller coaster. It is the tallest ride, and Tom feels nervous. “Is it scary?” he asks. “A bit,” says Kate. “The carousel is slower, but you are tall enough for this one.” Tom takes a deep breath. The ride starts, and he laughs and screams at the same time. After the ride, he wins a toy sheep at a game. “The game is harder than the roller coaster,” says Tom. “But now I have the best prize.” Kate buys fries, and they sit on a bench. “Can we go again?” asks Tom.",
+  "words": "fair = feira de diversões · nervous = nervoso · scream = gritar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Tom supera o medo da montanha-russa no parque de diversões.", "wrong": "Tom odeia o parque e quer ir embora.", "why": "Tom fica nervoso, mas ri, ganha um prêmio e pede para ir de novo. Ele não quer ir embora."},
+   {"q": "Qual brinquedo é o mais alto do parque?", "right": "A montanha-russa.", "wrong": "O carrossel.", "why": "O texto diz “It is the tallest ride” sobre a montanha-russa. Kate diz que o carrossel é mais lento."},
+   {"q": "O que podemos concluir sobre Tom no final?", "right": "Ele gostou do dia e quer repetir o passeio.", "wrong": "Ele ficou com medo e não quer voltar.", "why": "Ele pergunta “Can we go again?”, o que mostra que se divertiu."}
+  ],
+  "mission": {
+   "mission": "Você está num parque de diversões com um amigo. Compare dois brinquedos e diga qual você prefere.",
+   "hint": "Use adjetivo com -er + than para comparar e the + -est para o melhor. Fale de altura ou velocidade.",
+   "model": "The roller coaster is taller than the carousel. I think it is the best ride.",
+   "surprise": "Is the roller coaster scary?",
+   "adapt": "O amigo pergunta se a montanha-russa é assustadora. Responda comparando com o carrossel.",
+   "reply": "A bit. It is scarier than the carousel, but I can go on it.",
+   "live": "Com o professor, compare três brinquedos de um parque e diga qual é o mais alto, o mais lento e o melhor."
+  },
+  "turn": {"index": 4, "offTopic": "My phone is in my bag.", "why": "A criança perguntou se pode ir no balanço também. A resposta deve permitir ou não, sem falar do celular."},
+  "examples": {}
+ },
+ {
+  "n": 115,
+  "listen": {"index": 2, "fact": "Itália", "distractor": "França", "question": "Para onde a família vai nas férias?"},
+  "change": {"source": 4, "old": "sunglasses", "new": "shoes", "topic": "O que ela vai comprar no shopping"},
+  "grammar": {
+   "quote": "I am going to buy sunglasses at the mall.",
+   "variant": "I want to buy sunglasses at the mall.",
+   "gap": "We are ___ to visit Rome next month.",
+   "right": "going",
+   "wrong": "go",
+   "rule": "Para falar de planos, usamos am/is/are + going to + verbo: I am going to travel. We are going to visit Italy. O verbo depois de to fica no infinitivo, sem -s e sem -ing.",
+   "before": "I am going to take my camera.",
+   "after": "I am going to take my hat.",
+   "task": "Você tem um plano para as férias. Diga para onde vai e uma coisa que vai levar.",
+   "sample": "I am going to visit the beach. I am going to take my sunglasses.",
+   "change": "Troque want to buy por going to buy e reescreva: I ___ sunglasses at the mall."
+  },
+  "story": "Marcos has a big plan for his vacation. He is going to visit his grandfather in Chile. He looks forward to it because he loves the mountains there. First, he needs to pack. He is going to take a warm jacket, his camera and a small gift. “What gift are you going to buy?” asks his mother. “I am going to buy a book of old photos,” says Marcos. At the station, his friend Lia gives him a souvenir. “It is a tiny bell,” she says. “Put it in your bag!” Marcos smiles. “I am going to hang it near my bed,” he says. “Then I can hear it every night.”",
+  "words": "gift = presente · bell = sininho · hang = pendurar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Marcos se prepara para viajar nas férias para visitar o avô.", "wrong": "Marcos desiste da viagem e fica em casa.", "why": "O texto mostra Marcos arrumando a mala e comprando presentes para a viagem ao Chile."},
+   {"q": "O que Marcos vai comprar?", "right": "Um livro de fotos antigas.", "wrong": "Um casaco quente.", "why": "Ele diz “I am going to buy a book of old photos”. O casaco ele já vai levar."},
+   {"q": "O que Marcos vai fazer com o sininho?", "right": "Pendurar perto da cama.", "wrong": "Dar de presente para o avô.", "why": "Ele diz “I am going to hang it near my bed”. O sininho é uma lembrancinha de Lia para ele."}
+  ],
+  "mission": {
+   "mission": "Você vai viajar nas férias. Conte para um amigo para onde vai e o que vai fazer lá.",
+   "hint": "Use I am going to + verbo. Diga um lugar, uma coisa que vai levar e uma coisa que vai fazer.",
+   "model": "I am going to visit Chile. I am going to take my camera and see the mountains.",
+   "surprise": "That sounds nice! What are you going to buy there?",
+   "adapt": "O amigo pergunta o que você vai comprar. Responda com uma lembrancinha e para quem ela é.",
+   "reply": "I am going to buy a souvenir for my mother.",
+   "live": "Com o professor, conte três planos para as próximas férias usando going to."
+  },
+  "turn": {"index": 3, "offTopic": "The soup is too hot.", "why": "Ele disse que mal pode esperar e que precisa de óculos de sol. A resposta é sobre comprar óculos, não sobre a sopa."},
+  "examples": {}
+ },
+ {
+  "n": 116,
+  "listen": {"index": 4, "fact": "Leves", "distractor": "Pesados", "question": "Como os tênis da corredora parecem?"},
+  "change": {"source": 7, "old": "clown", "new": "bench", "topic": "O lugar onde ela vai esperar"},
+  "grammar": {
+   "quote": "I am not going to run.",
+   "variant": "I am going to cheer for you.",
+   "gap": "___ you going to run today?",
+   "right": "Are",
+   "wrong": "Do",
+   "rule": "Na pergunta com going to, invertemos: Are you going to run? Na negativa, colocamos not: I am not going to run. Não usamos do/does junto com am/is/are going to.",
+   "before": "Are you going to run in the race today?",
+   "after": "Are you going to walk in the race today?",
+   "task": "Pergunte a um amigo se ele vai ao jogo amanhã e diga que você não vai.",
+   "sample": "Are you going to the game tomorrow? I am not going to go.",
+   "change": "Transforme em negativa: I am going to run. Use not."
+  },
+  "story": "Dani is a runner, and today is the big city race. Her brother Paulo is not going to run. He is going to cheer for her. “Are you going to wear your old shoes?” he asks. “No, I am not,” she says. “I am going to wear the new ones.” Dani drinks some water, and the whistle blows. “Ready, set, go!” The runners start. Paulo shouts and waves a big flag. At the finish, Dani is tired but happy. “I am not going to stop!” she says. She gets a small medal. Paulo hugs her. “Next year, are you going to run again?” he asks. Dani laughs. “Yes! And you are going to run with me.”",
+  "words": "flag = bandeira · wave = acenar · tired = cansada",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dani corre na corrida da cidade enquanto o irmão a incentiva.", "wrong": "Paulo e Dani correm juntos a corrida inteira.", "why": "Dani corre, e Paulo só torce por ela. Ele não vai correr nesta corrida."},
+   {"q": "Que tênis Dani vai usar?", "right": "Os novos.", "wrong": "Os velhos.", "why": "Ela responde “No, I am not” para os velhos e diz que vai usar os novos."},
+   {"q": "O que Dani sugere para o ano que vem?", "right": "Que Paulo corra com ela.", "wrong": "Que ela não corra mais.", "why": "Ela diz “And you are going to run with me”. Isso mostra que ela quer a companhia dele."}
+  ],
+  "mission": {
+   "mission": "Seu amigo vai participar de uma corrida. Pergunte se ele vai correr e diga o que você vai fazer.",
+   "hint": "Pergunte com Are you going to...? e responda com I am not going to... ou I am going to... Use cheer ou watch.",
+   "model": "Are you going to run today? I am not going to run. I am going to cheer for you.",
+   "surprise": "Are you going to wear your old shoes?",
+   "adapt": "O amigo pergunta se você vai usar os tênis velhos. Responda que não e diga o que vai usar.",
+   "reply": "No, I am not. I am going to wear my new shoes.",
+   "live": "Com o professor, pergunte e responda sobre planos do fim de semana, com frases negativas e perguntas."
+  },
+  "turn": {"index": 3, "offTopic": "My cat is sleeping.", "why": "A corredora pediu para segurar a garrafa de água. A resposta deve aceitar ou recusar o pedido, não falar do gato."},
+  "examples": {
+   "whistle": ["The coach blows the whistle to start the race.", "O treinador apita para começar a corrida."]
+  }
+ },
+ {
+  "n": 117,
+  "listen": {"index": 3, "fact": "Orgulhosos", "distractor": "Cansados", "question": "Como os pais de Ben estavam na cerimônia?"},
+  "change": {"source": 5, "old": "hall", "new": "garden", "topic": "O lugar onde a avó estava"},
+  "grammar": {
+   "quote": "She was in the hall, too.",
+   "variant": "She is in the hall now.",
+   "gap": "My parents ___ at the ceremony.",
+   "right": "were",
+   "wrong": "was",
+   "rule": "Was e were são o passado de am/is/are. I, he, she e it usam was: She was in the hall. You, we e they usam were: My parents were proud. Pais são mais de uma pessoa, então usamos were.",
+   "before": "My parents were very proud of me.",
+   "after": "My parents were very proud of you.",
+   "task": "Diga onde você e seus amigos estavam ontem à noite.",
+   "sample": "I was at home. My friends were at the movies.",
+   "change": "Passe para o passado: She is in the hall now. Use was."
+  },
+  "story": "Last June, Sara had her high school graduation. Her family was in the big hall, and everyone was in their best clothes. Her father was very proud, and her mother was crying. Sara’s little brother was bored, so he played with his shoes. When the teacher called her name, Sara walked to the stage in her cap and gown. She took her diploma and smiled. After the ceremony, the whole family was in the garden. “You were great!” said her grandfather. They took many photos, and Sara hugged everyone. That night, her friends were at her house for a party. Sara looked at the photos and thought, “It was the best day of my life.”",
+  "words": "stage = palco · bored = entediado · cry = chorar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Sara lembra com alegria o dia da formatura e a família presente.", "wrong": "Sara perde o diploma no dia da formatura.", "why": "O texto conta a cerimônia, as fotos e a festa. Sara recebe o diploma e sorri."},
+   {"q": "Onde a família estava depois da cerimônia?", "right": "No jardim.", "wrong": "Em casa.", "why": "O texto diz “the whole family was in the garden”. Em casa, só os amigos estavam à noite, para a festa."},
+   {"q": "Como o irmãozinho de Sara estava durante a cerimônia?", "right": "Entediado.", "wrong": "Orgulhoso.", "why": "O texto diz que o irmão estava bored e brincava com os sapatos. Orgulhoso era o pai."}
+  ],
+  "mission": {
+   "mission": "Você mostra fotos de um evento passado a um amigo. Diga onde você estava e como as pessoas estavam.",
+   "hint": "Use was para I, he, she e it, e were para we, you e they. Fale de lugar e de emoção.",
+   "model": "I was at the ceremony. My parents were very proud.",
+   "surprise": "Was your grandma there too?",
+   "adapt": "O amigo pergunta se sua avó estava lá. Responda dizendo que sim e como ela estava.",
+   "reply": "Yes, she was. She was very happy.",
+   "live": "Com o professor, conte onde você e sua família estavam no último feriado, usando was e were."
+  },
+  "turn": {"index": 6, "offTopic": "I have two brothers.", "why": "A amiga perguntou que papel era aquele na mão dele. A resposta é o diploma, e falar dos irmãos não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 118,
+  "listen": {"index": 1, "fact": "Lotado", "distractor": "Vazio", "question": "Como estava o espetáculo na sexta passada?"},
+  "change": {"source": 3, "old": "costumes", "new": "songs", "topic": "O que ela gosta no espetáculo"},
+  "grammar": {
+   "quote": "were you at the theater last Friday?",
+   "variant": "The show was good.",
+   "gap": "Were you at the theater? No, I ___.",
+   "right": "wasn’t",
+   "wrong": "weren’t",
+   "rule": "Para perguntar no passado, trocamos a ordem: Were you at the theater? Was the show good? Na negativa usamos wasn’t com I, he, she e it, e weren’t com we, you e they. Para I, a resposta correta é wasn’t.",
+   "before": "Were you at the theater last Friday?",
+   "after": "Were you at the park last Friday?",
+   "task": "Pergunte a um amigo se o filme de ontem foi bom e responda que você não estava lá.",
+   "sample": "Was the movie good? I wasn’t there.",
+   "change": "Transforme em pergunta: The show was good."
+  },
+  "story": "Leo was at the theater last Saturday with his aunt. The show was a sold-out show, and the whole audience was excited. At first, the stage was dark. Then the curtain opened, and a man in a red costume came out. The man was very funny. The scene with the dog was the best part, and everyone laughed. Leo’s aunt wasn’t happy about one thing: the seats were hard. “Were you cold?” she asked. “No, I wasn’t,” said Leo. “But my feet were tired.” After the show, there was a long applause. Leo said, “Aunt Lucy, thank you! It wasn’t boring at all.”",
+  "words": "seat = assento · stage = palco · feet = pés",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Leo gosta de uma noite divertida no teatro com a tia.", "wrong": "Leo acha o espetáculo chato e sai no meio.", "why": "Leo diz no final “It wasn’t boring at all”. Ele ri com a plateia e agradece à tia."},
+   {"q": "Qual foi a melhor parte do espetáculo?", "right": "A cena com o cachorro.", "wrong": "A cena do palhaço.", "why": "O texto diz “The scene with the dog was the best part”. Quem usa fantasia vermelha é um homem engraçado, não um palhaço."},
+   {"q": "Por que a tia não estava feliz com uma coisa?", "right": "Porque os assentos eram duros.", "wrong": "Porque o espetáculo estava vazio.", "why": "O texto diz “the seats were hard”. Ao contrário, o espetáculo estava lotado."}
+  ],
+  "mission": {
+   "mission": "Você fala com um amigo sobre um evento de ontem. Pergunte se ele estava lá e se o evento foi bom.",
+   "hint": "Use Were you...? e Was it...? Responda com Yes, I was ou No, I wasn’t.",
+   "model": "Were you at the theater? Was the show good?",
+   "surprise": "No, I wasn’t there. Was it fun?",
+   "adapt": "O amigo diz que não estava lá e pergunta se foi divertido. Responda dizendo como foi.",
+   "reply": "Yes, it was fun. The actors were funny.",
+   "live": "Com o professor, faça perguntas sobre o fim de semana usando was e were e responda com wasn’t ou weren’t."
+  },
+  "turn": {"index": 2, "offTopic": "My lunch is on the table.", "why": "O amigo perguntou se o espetáculo foi bom. Falar do almoço não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 119,
+  "listen": {"index": 1, "fact": "Ao celeiro", "distractor": "Ao trator", "question": "Para onde eles andaram cedo?"},
+  "change": {"source": 3, "old": "green", "new": "red", "topic": "A cor do trator"},
+  "grammar": {
+   "quote": "We walked to the barn early.",
+   "variant": "We walk to the barn every day.",
+   "gap": "Yesterday we ___ to the barn.",
+   "right": "walked",
+   "wrong": "walk",
+   "rule": "Para falar do passado com verbos regulares, acrescentamos -ed: walk vira walked, stop vira stopped. Depois de p, k e outros sons surdos, o -ed soa /t/: walked soa “uóc-t”. Yesterday indica passado.",
+   "before": "We walked to the barn.",
+   "after": "We walked to the farm.",
+   "task": "Conte o que você fez ontem usando verbos com -ed, como walked, helped ou cooked.",
+   "sample": "Yesterday I walked to school and helped my mother.",
+   "change": "Passe para o passado: We walk to the barn every day."
+  },
+  "story": "Last weekend, Mia visited her uncle’s farm. She walked to the barn early and helped feed the animals. First, she fed the chickens. Then she brushed a brown horse. A big pig followed her and pushed her boots. “He wants some food,” her uncle said, and Mia laughed. Later, a man drove a red tractor into the field. Mia watched and asked, “Can I ride it?” Her uncle said, “Not today. You are too small.” Mia looked sad, but then she found some hay and jumped in it. She was so happy. “I want to come back next week,” she said. “I loved the farm!”",
+  "words": "brush = escovar · push = empurrar · follow = seguir",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Mia passa um dia divertido ajudando os animais na fazenda do tio.", "wrong": "Mia fica com medo dos animais e vai embora.", "why": "Ela alimenta as galinhas, escova o cavalo, brinca no feno e quer voltar. Não tem medo."},
+   {"q": "O que Mia fez primeiro na fazenda?", "right": "Alimentou as galinhas.", "wrong": "Escovou o cavalo.", "why": "O texto diz “First, she fed the chickens”. Escovar o cavalo vem depois."},
+   {"q": "Por que Mia não anda de trator?", "right": "Porque o tio acha que ela é pequena demais.", "wrong": "Porque o trator está quebrado.", "why": "O tio diz “You are too small”. O texto não diz que o trator está quebrado."}
+  ],
+  "mission": {
+   "mission": "Você visitou um lugar no fim de semana. Conte para um amigo o que você fez, usando verbos no passado com -ed.",
+   "hint": "Use verbos como walked, helped, watched e played. Diga lugar, ação e como se sentiu.",
+   "model": "I visited a farm. I walked to the barn and helped the farmer.",
+   "surprise": "Did you see the animals?",
+   "adapt": "O amigo pergunta se você viu os animais. Responda e diga o que fez com eles.",
+   "reply": "Yes, I did. I fed the chickens and watched the cows.",
+   "live": "Com o professor, conte o que você fez ontem, usando cinco verbos regulares no passado."
+  },
+  "turn": {"index": 6, "offTopic": "The bus is blue.", "why": "Tom perguntou qual era a tarefa de Ana na fazenda. Falar da cor do ônibus não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 120,
+  "listen": {"index": 1, "fact": "Bruxa", "distractor": "Morcego", "question": "O que a irmã de Ben queria ser no Halloween?"},
+  "change": {"source": 5, "old": "pumpkin", "new": "candle", "topic": "O que a mulher tinha na mão"},
+  "grammar": {
+   "quote": "We knocked, and a woman opened it",
+   "variant": "We knock, and a woman opens it.",
+   "gap": "Last night I ___ to be a ghost.",
+   "right": "wanted",
+   "wrong": "want",
+   "rule": "O passado dos verbos regulares leva -ed: want vira wanted, open vira opened. Depois de t ou d, o -ed soa /ɪd/ (wanted, needed). Depois de sons sonoros, como em opened e played, soa /d/. Last night indica passado.",
+   "before": "My sister wanted to be a witch.",
+   "after": "My sister wanted to be a ghost.",
+   "task": "Conte o que você e sua família fizeram numa festa ou noite especial usando dois verbos no passado.",
+   "sample": "We played games and cooked pizza.",
+   "change": "Passe para o passado: We knock, and a woman opens it."
+  },
+  "story": "On Halloween night, Noah wanted to be a bat, and his friend Eli wanted to be a spider. They walked down a dark street with big bags. At the first house, they knocked and a girl opened the door. She had a pumpkin full of candy. “Trick or treat!” said the boys. The girl smiled and gave them some candy. At the next house, a man played loud music, and they danced on the sidewalk. Then Eli looked at his bag. “Oh no! My candy is gone!” They looked around and found a small hole in the bag. Noah laughed and shared his candy. “We are a team,” he said.",
+  "words": "sidewalk = calçada · hole = buraco · share = dividir",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dois amigos passam um Halloween divertido e dividem os doces.", "wrong": "Dois amigos brigam por causa dos doces.", "why": "Eli perde os doces, mas Noah ri e divide os dele. Não há briga."},
+   {"q": "Como Eli estava fantasiado?", "right": "De aranha.", "wrong": "De morcego.", "why": "O texto diz “Eli wanted to be a spider”. O morcego era a fantasia de Noah."},
+   {"q": "Por que os doces de Eli sumiram?", "right": "Porque a sacola tinha um buraco.", "wrong": "Porque ele comeu todos no caminho.", "why": "Os meninos acharam “a small hole in the bag”. O texto não diz que Eli comeu os doces."}
+  ],
+  "mission": {
+   "mission": "Conte a um amigo como foi o seu Halloween ou outra festa. Use verbos regulares no passado.",
+   "hint": "Use verbos como wanted, knocked, opened, played e loved. Diga o que você queria ser e o que fez.",
+   "model": "I wanted to be a witch. We knocked on many doors and played games.",
+   "surprise": "Did you like the candy?",
+   "adapt": "O amigo pergunta se você gostou dos doces. Responda dizendo qual doce você amou.",
+   "reply": "Yes, I loved the chocolate. I wanted more!",
+   "live": "Com o professor, conte uma festa que você viveu usando pelo menos cinco verbos no passado."
+  },
+  "turn": {"index": 4, "offTopic": "My shoes are new.", "why": "O amigo perguntou o que aconteceu na primeira porta. Falar dos sapatos não responde à pergunta."},
+  "examples": {}
+ }
+]

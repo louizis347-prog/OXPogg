@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Junta os lotes validados (tools/mural/lotes/a1_*.json) ao professor/mural/a1-data.js (as aulas 1–10 originais são preservadas)."""
-import json, glob, re
+import json, glob, re, sys
+UPTO = int(sys.argv[1]) if len(sys.argv) > 1 else 10**9
 src = open('professor/mural/a1-data.js', encoding='utf-8').read()
 cur = json.loads(src[src.index('['):src.rindex(']') + 1])[:10]
 new = {}
 for f in sorted(glob.glob('tools/mural/lotes/a1_*.json')):
-    for x in json.load(open(f, encoding='utf-8')): new[x['n']] = x
+    for x in json.load(open(f, encoding='utf-8')):
+        if x['n'] <= UPTO: new[x['n']] = x
 for n in sorted(new):
     x = new[n]
     assert n == len(cur) + 1, 'lote fora de ordem em %d' % n
@@ -19,5 +21,15 @@ for n in sorted(new):
         'mission': [m[k] for k in ['mission','hint','model','surprise','adapt','reply','live']],
         'turn': [t['index'], t['offTopic'], t['why']],
         'examples': x['examples']})
-open('professor/mural/a1-data.js', 'w', encoding='utf-8').write('window.poggieA1 = ' + json.dumps(cur, ensure_ascii=False, indent=2) + ';\n')
-print(len(cur), 'aulas em a1-data.js')
+# arquivos de 100 em 100 aulas (carregados sob demanda pelo mural.js)
+for c in range(1, (len(cur) - 1) // 100 + 2):
+    part = cur[(c - 1) * 100:c * 100]
+    if not part: break
+    name = 'a1-data.js' if c == 1 else 'a1-data-%d.js' % c
+    body = json.dumps(part, ensure_ascii=False, indent=2)
+    if c == 1:
+        out = 'window.poggieA1 = ' + body + ';\n'
+    else:
+        out = '(function () { var a = window.poggieA1 = window.poggieA1 || [], s = %d; %s.forEach(function (x, i) { a[s + i] = x; }); })();\n' % ((c - 1) * 100, body)
+    open('professor/mural/' + name, 'w', encoding='utf-8').write(out)
+print(len(cur), 'aulas em a1-data*.js')

@@ -1,0 +1,362 @@
+[
+{
+ "n": 211,
+ "listen": {"index": 1, "fact": "Neblina e frio", "distractor": "Sol e calor", "question": "Como está o tempo em Boston?"},
+ "change": {"source": 2, "old": "tea", "new": "milk", "topic": "O que Ravi bebe"},
+ "grammar": {
+  "quote": "It is foggy and cold here.",
+  "variant": "It’s foggy and cold here.",
+  "gap": "It ___ rainy today.",
+  "right": "is",
+  "wrong": "are",
+  "rule": "Para falar do tempo, use It is + adjetivo: It is rainy, It is cold. O it é só um sujeito do clima e não tem tradução em português.",
+  "before": "It is rainy in Boston.",
+  "after": "It is snowy in Boston.",
+  "task": "Descreva o tempo da sua cidade hoje usando It is e dois adjetivos.",
+  "sample": "It is sunny and hot today.",
+  "change": "Troque foggy and cold por outro clima: It is ... here."
+ },
+ "story": "Lena lives in Miami. It is hot and sunny there today. On Friday, she goes to Chicago to see her aunt. Lena looks at her phone. In Chicago, it is snowy and very cold. She has only shorts and T-shirts! She calls her aunt. “Is it cold there?” Lena asks. “Yes, it is snowy and windy,” her aunt says. “Do not worry. I have an old coat for you.” On Friday night, Lena arrives at the airport. Her aunt is at the door with a warm coat and a cup of hot tea. Lena smiles and says, “Chicago is cold, but my aunt is very kind.”",
+ "words": "snowy = com neve · windy = com vento · kind = gentil",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Lena viaja para um lugar frio e precisa de roupas quentes.", "wrong": "Lena quer ficar em Miami porque está chovendo.", "why": "Em Miami está quente, mas Chicago tem neve e frio, e Lena só tem roupas leves."},
+  {"q": "Como está o tempo em Chicago?", "right": "Com neve e frio.", "wrong": "Quente e ensolarado.", "why": "O texto diz “In Chicago, it is snowy and very cold”. Quente e ensolarado é o tempo de Miami."},
+  {"q": "Por que Lena diz que a tia é gentil?", "right": "A tia espera com um casaco quente e chá quente.", "wrong": "A tia compra uma passagem de avião para ela.", "why": "A tia a recebe na porta com um casaco e uma xícara de chá, porque Lena só tem roupas de verão."}
+ ],
+ "mission": {
+  "mission": "Seu amigo vai visitar sua cidade amanhã e quer saber como está o tempo.",
+  "hint": "Responda com It is + dois adjetivos de clima, como sunny, cold, rainy ou hot.",
+  "model": "It is sunny and a little cold here.",
+  "surprise": "Is it rainy there? I need an umbrella.",
+  "adapt": "Diga que não está chovendo e que ele não precisa de guarda-chuva.",
+  "reply": "No, it is not rainy. You do not need an umbrella.",
+  "live": "Com o professor, descreva o tempo de três cidades que você conhece usando It is."
+ },
+ "turn": {"index": 4, "offTopic": "My bus is late today.", "why": "A pessoa perguntou se está nevando lá. Falar do ônibus atrasado não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 212,
+ "listen": {"index": 3, "fact": "Eles vão ao lago", "distractor": "Eles vão à praia", "question": "Aonde Noah vai no verão?"},
+ "change": {"source": 5, "old": "garden", "new": "park", "topic": "O que é bonito na primavera"},
+ "grammar": {
+  "quote": "What is the weather like in spring?",
+  "variant": "How is the weather in spring?",
+  "gap": "What ___ the weather like in fall?",
+  "right": "is",
+  "wrong": "are",
+  "rule": "What is the weather like? pergunta como está o clima. Weather é singular e não tem plural, então use is, nunca are.",
+  "before": "Summer is hot and sunny.",
+  "after": "Winter is hot and sunny.",
+  "task": "Pergunte como é o clima em uma estação e responda sobre a sua cidade.",
+  "sample": "What is the weather like in winter? It is cold and snowy.",
+  "change": "Troque spring por outra estação: What is the weather like in ...?"
+ },
+ "story": "Tom lives in a small town in Vermont. His cousin Rita lives in Brazil, and she writes to him. “What is the weather like in your town?” she asks. Tom writes back. “In winter, it is very cold and snowy. In spring, it is rainy, but the flowers are beautiful. Summer is hot and sunny, and we swim in the lake. Fall is my favorite. It is cool, and the leaves are red and yellow.” Rita reads the letter and smiles. She looks at the calendar. “I want to visit in fall,” she says. “And I need to buy a warm coat!”",
+ "words": "leaves = folhas · favorite = favorito · swim = nadar",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Tom descreve o clima de cada estação para a prima.", "wrong": "Tom pede a Rita para comprar um casaco.", "why": "Rita pergunta como é o clima, e Tom responde falando das quatro estações."},
+  {"q": "Qual estação é a favorita de Tom?", "right": "O outono.", "wrong": "O verão.", "why": "Tom escreve “Fall is my favorite”. Ele fala do verão quente, mas não diz que é o preferido."},
+  {"q": "Por que Rita quer comprar um casaco?", "right": "Ela quer visitar no outono, quando é fresco.", "wrong": "Ela quer visitar no verão, quando é quente.", "why": "Rita diz que quer visitar no outono, uma estação fresca, então precisa de roupa mais quente que a do Brasil."}
+ ],
+ "mission": {
+  "mission": "Uma colega estrangeira pergunta como é o clima da sua cidade em duas estações.",
+  "hint": "Use It is + adjetivos. Diga a estação primeiro: In summer, ...",
+  "model": "In summer, it is hot and sunny. In winter, it is cold.",
+  "surprise": "What is the weather like in fall?",
+  "adapt": "Responda sobre o outono na sua cidade e diga qual é a sua estação favorita.",
+  "reply": "Fall is cool and a little rainy. My favorite is spring.",
+  "live": "Com o professor, pergunte e responda sobre o clima das quatro estações."
+ },
+ "turn": {"index": 6, "offTopic": "I have two brothers and a dog.", "why": "A pessoa perguntou sobre o outono. Falar de irmãos e cachorro não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 213,
+ "listen": {"index": 2, "fact": "Blusa amarela e jeans branco", "distractor": "Blusa azul e jeans preto", "question": "O que a Ava está usando na foto?"},
+ "change": {"source": 3, "old": "black", "new": "green", "topic": "A cor do chapéu"},
+ "grammar": {
+  "quote": "She is wearing a yellow blouse",
+  "variant": "She’s wearing a yellow blouse.",
+  "gap": "Noah ___ wearing a black hat.",
+  "right": "is",
+  "wrong": "are",
+  "rule": "Para dizer o que alguém veste agora, use am/is/are + wearing. Com he, she e nomes no singular, use is: He is wearing a hat.",
+  "before": "He is wearing a black hat.",
+  "after": "He is wearing a black shirt.",
+  "task": "Diga o que uma pessoa da sua família está vestindo agora.",
+  "sample": "My brother is wearing old jeans and a white shirt.",
+  "change": "Troque yellow blouse por outra roupa: She is wearing a ... ."
+ },
+ "story": "It is picture day at Maple School. Everyone looks different. Sam is wearing a blue shirt and a red tie. Mia is wearing a colorful dress with big flowers. Mr. Brown, the teacher, is wearing a black jacket, but he is also wearing funny socks with ducks! The children laugh. “Mr. Brown, your socks are great!” says Mia. “Thank you,” he says. “I am wearing them for good luck.” The photographer takes the picture. Later, Sam looks at the photo and sees the ducks. “Next year, I want funny socks too,” he says.",
+ "words": "tie = gravata · duck = pato · luck = sorte",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "No dia da foto, cada pessoa usa roupas diferentes, e o professor usa meias engraçadas.", "wrong": "Todos os alunos usam a mesma roupa na escola.", "why": "O texto mostra Sam, Mia e Mr. Brown com roupas bem diferentes."},
+  {"q": "O que Mr. Brown está usando nos pés?", "right": "Meias com patos.", "wrong": "Sapatos vermelhos.", "why": "O texto diz que ele usa “funny socks with ducks”. Os sapatos não são mencionados."},
+  {"q": "Por que Sam quer meias engraçadas no ano que vem?", "right": "Ele gostou das meias do professor na foto.", "wrong": "O professor pediu para ele usar meias engraçadas.", "why": "Sam vê os patos na foto e diz que também quer meias engraçadas. Ninguém o obriga."}
+ ],
+ "mission": {
+  "mission": "Você mostra uma foto de uma festa e um amigo pergunta o que a sua irmã está vestindo.",
+  "hint": "Use She is wearing + roupa e uma cor antes da roupa.",
+  "model": "She is wearing a pink dress and white shoes.",
+  "surprise": "And what are you wearing in the photo?",
+  "adapt": "Diga o que você está vestindo na foto, usando I am wearing.",
+  "reply": "I am wearing a blue shirt and black jeans.",
+  "live": "Com o professor, descreva o que três colegas estão vestindo agora."
+ },
+ "turn": {"index": 1, "offTopic": "I am at the bus stop now.", "why": "A pessoa perguntou o que a Ava está usando. Dizer onde você está não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 214,
+ "listen": {"index": 1, "fact": "As mãos dela estão frias", "distractor": "Os pés dela estão frios", "question": "O que está frio, segundo Peg?"},
+ "change": {"source": 2, "old": "gloves", "new": "socks", "topic": "O que Lou empresta"},
+ "grammar": {
+  "quote": "Are you wearing a scarf?",
+  "variant": "Is she wearing a scarf?",
+  "gap": "___ you wearing a coat?",
+  "right": "Are",
+  "wrong": "Is",
+  "rule": "Na pergunta, inverta: Are you wearing…? Resposta curta: Yes, I am. / No, I am not. Com you, use are, nunca is.",
+  "before": "Are you wearing a scarf?",
+  "after": "Are you wearing a hat?",
+  "task": "Pergunte a um colega se ele está usando uma roupa e escreva a resposta curta.",
+  "sample": "Are you wearing a coat? Yes, I am.",
+  "change": "Troque scarf por outra roupa: Are you wearing a ... ?"
+ },
+ "story": "Marcus waits at the bus stop. It is seven in the morning, and the wind is strong. A girl next to him is shaking. “Are you cold?” he asks. “Yes, I am,” she says. “I am wearing only a thin jacket.” Marcus looks at his bag. He has a cotton scarf and extra gloves. “Take these,” he says. The girl smiles. “Thank you! Are you wearing a coat?” “Yes, I am,” he says. “And a hat too.” The bus arrives, and they sit together. Now the girl is warm. “My name is Ellie,” she says. “I bring your gloves back tomorrow.”",
+ "words": "shaking = tremendo · thin = fino · strong = forte",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Marcus ajuda uma garota que está com frio no ponto de ônibus.", "wrong": "Marcus perde o ônibus por causa do vento.", "why": "Marcus vê a garota tremendo e empresta cachecol e luvas. O ônibus chega normalmente."},
+  {"q": "O que a garota está usando?", "right": "Só uma jaqueta fina.", "wrong": "Um casaco e um chapéu.", "why": "Ela diz “I am wearing only a thin jacket”. O casaco e o chapéu são de Marcus."},
+  {"q": "O que Ellie vai fazer amanhã?", "right": "Devolver as luvas ao Marcus.", "wrong": "Comprar um casaco novo.", "why": "Ela diz “I bring your gloves back tomorrow”. Por isso os dois provavelmente vão se encontrar de novo."}
+ ],
+ "mission": {
+  "mission": "Está frio na porta da escola e você quer saber se um amigo está bem agasalhado.",
+  "hint": "Pergunte Are you wearing…? e responda com uma resposta curta.",
+  "model": "Are you wearing a coat? Yes, I am.",
+  "surprise": "Are you wearing gloves too?",
+  "adapt": "Responda que não e ofereça emprestar as suas luvas.",
+  "reply": "No, I am not. Take my gloves, please.",
+  "live": "Com o professor, faça cinco perguntas Are you wearing…? e responda com Yes, I am ou No, I am not."
+ },
+ "turn": {"index": 3, "offTopic": "I like tea with honey.", "why": "A pessoa perguntou se o Tom está usando casaco. Falar de chá com mel não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 215,
+ "listen": {"index": 1, "fact": "Amarela", "distractor": "Preta", "question": "De que cor é a bolsa nova da Tina?"},
+ "change": {"source": 3, "old": "blue", "new": "green", "topic": "A cor do casaco"},
+ "grammar": {
+  "quote": "it is a yellow bag",
+  "variant": "The bag is yellow.",
+  "gap": "What ___ is your bag?",
+  "right": "color",
+  "wrong": "colors",
+  "rule": "What color is…? pergunta a cor de uma coisa só, então color fica no singular. Em inglês, a cor vem antes do substantivo: a yellow bag, não a bag yellow.",
+  "before": "It is a yellow bag.",
+  "after": "It is a green bag.",
+  "task": "Diga a cor de duas coisas que você tem, com a cor antes do substantivo.",
+  "sample": "I have a red bag and a white hat.",
+  "change": "Troque yellow bag por outra cor e coisa: It is a ... ."
+ },
+ "story": "Diego needs a new backpack for school. His old one is torn. At the store, he sees three backpacks: a purple one, a pink one, and a black one. “What color do you like?” asks his mother. “I like the purple backpack,” says Diego. But the purple one is too small for his books. The black backpack is big, and it is cheap. Diego looks at it again. “Black is boring,” he says. His mother laughs. “Add a yellow key ring.” Diego smiles. He buys the black backpack and a yellow key ring. Now it is a black backpack with a bright yellow key ring, and it is his.",
+ "words": "torn = rasgado · cheap = barato · key ring = chaveiro",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Diego escolhe uma mochila nova e a deixa mais divertida.", "wrong": "Diego devolve a mochila porque não gosta de preto.", "why": "Ele compra a mochila preta e acrescenta um chaveiro amarelo para ela ficar mais alegre."},
+  {"q": "Por que Diego não compra a mochila roxa?", "right": "Ela é pequena demais para os livros dele.", "wrong": "Ela é cara demais.", "why": "O texto diz que a roxa é “too small for his books”. O preço barato é da mochila preta."},
+  {"q": "O que a frase “Black is boring” mostra?", "right": "Diego não ama a cor preta, mas aceita a mochila.", "wrong": "Diego odeia todas as mochilas da loja.", "why": "Ele reclama da cor, mas a mãe sugere um chaveiro amarelo e ele compra a mochila preta."}
+ ],
+ "mission": {
+  "mission": "Uma amiga está olhando bolsas numa loja e você quer saber de que cor ela gosta.",
+  "hint": "Use What color…? e responda com a cor antes do substantivo: a blue bag.",
+  "model": "What color is your new bag? It is a blue bag.",
+  "surprise": "Do you like pink bags?",
+  "adapt": "Diga que prefere a cor preta e peça para ver uma bolsa preta.",
+  "reply": "No, I like black bags. Can I see a black bag, please?",
+  "live": "Com o professor, descreva cinco objetos da sala dizendo a cor antes do substantivo."
+ },
+ "turn": {"index": 2, "offTopic": "My bag is in the kitchen.", "why": "A pessoa disse que precisa de um casaco novo e não consegue escolher a cor. Falar da bolsa na cozinha não ajuda."},
+ "examples": {}
+},
+{
+ "n": 216,
+ "listen": {"index": 1, "fact": "Estão apertadas", "distractor": "Estão largas", "question": "Como a calça serve na Ava?"},
+ "change": {"source": 3, "old": "silk", "new": "red", "topic": "O tipo de vestido"},
+ "grammar": {
+  "quote": "it is too long",
+  "variant": "It is very long.",
+  "gap": "These shoes are ___ small for me.",
+  "right": "too",
+  "wrong": "to",
+  "rule": "Too + adjetivo significa “demais”, geralmente de forma negativa: too big, too small, too long. Não confunda too com to (para/a).",
+  "before": "The dress is too long.",
+  "after": "The dress is too short.",
+  "task": "Diga que uma roupa não serve e explique com too + adjetivo.",
+  "sample": "The jacket is too big for me.",
+  "change": "Troque long por outro adjetivo: It is too ... ."
+ },
+ "story": "Carlos has a job interview on Monday, and he needs a jacket. At the store, he tries a gray jacket. It is too big. The sleeves cover his hands. He asks for a smaller size. The seller brings a size forty. Now the jacket is too small, and Carlos cannot close the buttons. “Hmm,” says the seller. “Try a large size, forty-two.” Carlos puts it on and looks in the mirror. It fits perfectly! It is not too big, and it is not too small. Carlos pays for the jacket. “Thank you for your help,” he says. “Now I feel ready for Monday.”",
+ "words": "sleeves = mangas · mirror = espelho · ready = pronto",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Carlos prova jaquetas até achar o tamanho certo.", "wrong": "Carlos compra a primeira jaqueta que vê.", "why": "A primeira é grande demais, a segunda pequena demais, e só a terceira serve."},
+  {"q": "Qual é o problema da jaqueta tamanho quarenta?", "right": "Ela é pequena demais e os botões não fecham.", "wrong": "Ela é comprida demais.", "why": "O texto diz que a jaqueta fica “too small” e Carlos não consegue fechar os botões."},
+  {"q": "Por que Carlos diz que agora está pronto para segunda-feira?", "right": "Ele achou uma jaqueta que serve para a entrevista.", "wrong": "Ele perdeu a entrevista de emprego.", "why": "A jaqueta era para a entrevista de segunda. Com ela servindo bem, ele se sente preparado."}
+ ],
+ "mission": {
+  "mission": "No provador, uma roupa não serve e você precisa avisar o vendedor.",
+  "hint": "Use too + adjetivo para explicar o problema e peça outro tamanho.",
+  "model": "This shirt is too small. Do you have a large size?",
+  "surprise": "Here is a large one. Is it too big?",
+  "adapt": "Diga que o tamanho grande está bom e que você vai levar a camisa.",
+  "reply": "No, it is not too big. It fits well. I take it!",
+  "live": "Com o professor, diga se cinco objetos ou roupas são too big, too small, too long ou too short."
+ },
+ "turn": {"index": 5, "offTopic": "I like pizza with cheese.", "why": "A pessoa disse que o vestido é comprido demais. Falar de pizza não responde ao problema."},
+ "examples": {}
+},
+{
+ "n": 217,
+ "listen": {"index": 1, "fact": "Moletom quente e jeans novo", "distractor": "Chapéu quente e sapatos novos", "question": "De que roupas o Noah precisa?"},
+ "change": {"source": 5, "old": "red", "new": "green", "topic": "A cor do cachecol"},
+ "grammar": {
+  "quote": "she wants a red scarf",
+  "variant": "I want a red scarf.",
+  "gap": "My sister ___ a new coat.",
+  "right": "needs",
+  "wrong": "need",
+  "rule": "No presente, com he, she ou um nome, o verbo ganha -s: she needs, he wants, Mia likes. Com I, you, we e they, o verbo fica igual: I need, we want.",
+  "before": "Noah needs a coat.",
+  "after": "Noah wants a coat.",
+  "task": "Diga o que você precisa e o que outra pessoa quer, usando need e wants.",
+  "sample": "I need new shoes, and my brother wants a warm hat.",
+  "change": "Troque wants por needs ou likes: She ... a red scarf."
+ },
+ "story": "Jin is moving from Florida to Minnesota. In Florida, he wears shorts all year. In Minnesota, winter is very cold. His new friend Gus helps him. “What do you need?” asks Gus. “I need everything,” says Jin. They go to a store. Jin needs a heavy coat, boots, and gloves. He likes a green coat, but Gus says, “The gray one is warmer.” Jin wants the green one anyway. Then he feels the gray coat. It is soft and very warm. “You are right,” he says. He buys the gray coat, and Gus helps him choose boots. Jin laughs. “Now I need only one thing: snow!”",
+ "words": "heavy = pesado · boots = botas · warmer = mais quente",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Jin compra roupas de inverno para o clima frio de Minnesota.", "wrong": "Jin quer voltar para a Flórida porque está frio.", "why": "Ele se muda para um lugar frio e precisa de casaco, botas e luvas."},
+  {"q": "Qual casaco Jin compra?", "right": "O cinza.", "wrong": "O verde.", "why": "Jin gostava do verde, mas sente que o cinza é macio e mais quente, então compra o cinza."},
+  {"q": "Por que Jin diz “You are right”?", "right": "Ele percebe que o casaco cinza é mais quente.", "wrong": "Ele percebe que o casaco verde é mais barato.", "why": "Depois de tocar o casaco cinza, Jin entende que Gus tem razão: ele é macio e muito quente."}
+ ],
+ "mission": {
+  "mission": "Você vai fazer compras de inverno com um amigo e conta o que cada pessoa precisa.",
+  "hint": "Use I need para você e he/she needs ou wants para outra pessoa. Lembre do -s.",
+  "model": "I need a warm coat. My brother wants new gloves.",
+  "surprise": "Does your mother need a scarf too?",
+  "adapt": "Diga que sim, que ela precisa de um cachecol azul, e que você gosta dele.",
+  "reply": "Yes, she needs a scarf. She likes the blue one.",
+  "live": "Com o professor, diga o que três pessoas precisam, querem e gostam de vestir no inverno."
+ },
+ "turn": {"index": 4, "offTopic": "I am in the kitchen now.", "why": "A pessoa perguntou se a mãe vai à loja com eles. Dizer que está na cozinha não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 218,
+ "listen": {"index": 1, "fact": "O azul, de tecido macio", "distractor": "O vermelho, de tecido macio", "question": "De qual vestido a Lou gosta?"},
+ "change": {"source": 7, "old": "small", "new": "big", "topic": "O tamanho da bolsa"},
+ "grammar": {
+  "quote": "which gown do you like?",
+  "variant": "Which one do you like?",
+  "gap": "___ one do you like?",
+  "right": "Which",
+  "wrong": "Who",
+  "rule": "Which one…? pergunta qual escolher entre opções. Responda com this one (perto de você) ou that one (longe de você).",
+  "before": "I like this one.",
+  "after": "I like that one.",
+  "task": "Pergunte qual item o colega prefere e responda com this one ou that one.",
+  "sample": "Which one do you like? I like that one.",
+  "change": "Troque this one por that one: I like ... ."
+ },
+ "story": "Rosa is at an outdoor market. She wants to buy a blanket for her grandmother. A seller shows her two blankets. One is on the table near Rosa. The other is on a chair far away. “Which one do you like?” asks the seller. “I like this one,” says Rosa. It is soft and warm, and the color is pink. Then she looks at the blanket on the chair. “Hmm, that one is blue,” she says. “My grandmother loves blue.” The blue blanket is soft too. “That one, please,” says Rosa. She pays ten dollars. At home, her grandmother hugs her. “Which color is this? Oh, my favorite blue!”",
+ "words": "blanket = cobertor · hug = abraçar · outdoor = ao ar livre",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Rosa escolhe um cobertor de presente para a avó.", "wrong": "Rosa compra dois cobertores para si mesma.", "why": "Ela compra só um cobertor, o azul, para dar à avó."},
+  {"q": "De que cor é o cobertor que está perto da Rosa?", "right": "Cor-de-rosa.", "wrong": "Azul.", "why": "O cobertor perto dela, a mesa, é pink. O azul está na cadeira, longe."},
+  {"q": "Por que Rosa muda de ideia e escolhe o azul?", "right": "A avó dela adora azul.", "wrong": "O cobertor azul é mais barato.", "why": "Rosa diz “My grandmother loves blue”. O preço não é comparado no texto."}
+ ],
+ "mission": {
+  "mission": "Numa loja, o vendedor mostra duas camisas, uma perto e outra longe, e você escolhe.",
+  "hint": "Use this one para o que está perto e that one para o que está longe.",
+  "model": "I like this one, but that one is too big.",
+  "surprise": "Which one do you want?",
+  "adapt": "Escolha a camisa que está longe e diga a cor dela.",
+  "reply": "I want that one. It is the blue shirt.",
+  "live": "Com o professor, aponte para objetos perto e longe e pergunte Which one…? usando this one e that one."
+ },
+ "turn": {"index": 3, "offTopic": "I have a test on Monday.", "why": "A pessoa perguntou se o vestido vermelho é do tamanho dela. Falar da prova de segunda não responde."},
+ "examples": {}
+},
+{
+ "n": 219,
+ "listen": {"index": 5, "fact": "No porão", "distractor": "No carro", "question": "Onde estão os patins?"},
+ "change": {"source": 1, "old": "coat", "new": "jacket", "topic": "A roupa que Ben pede para usar"},
+ "grammar": {
+  "quote": "Wear a warm coat, please.",
+  "variant": "Please wear a warm coat.",
+  "gap": "___ a scarf, please.",
+  "right": "Wear",
+  "wrong": "Wearing",
+  "rule": "Para dar conselhos e ordens, comece com o verbo base, sem sujeito: Wear a coat. Take an umbrella. Para proibir, use Do not: Do not forget your hat.",
+  "before": "Wear a warm coat.",
+  "after": "Wear a warm hat.",
+  "task": "Dê dois conselhos para alguém que vai sair num dia de frio.",
+  "sample": "Wear a hat, and do not forget your gloves.",
+  "change": "Troque coat por outra peça: Wear a warm ... ."
+ },
+ "story": "Grandpa Joe wakes up early. Outside, the lake is white with frost. He calls his grandchildren, Ana and Leo. “Today is perfect for ice skating,” he says. “But it is very cold. Wear a warm coat and a hat. Take your gloves. Do not forget your scarf!” Ana runs upstairs. Leo cannot find his skates. “Look in the basement,” says Grandpa. Leo finds them behind a box. They walk to the lake, and Grandpa carries a thermos of hot chocolate. The ice is thick and safe. Ana and Leo skate in circles. Grandpa smiles. “My advice is always right,” he says.",
+ "words": "frost = geada · advice = conselho · thick = grosso",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "O avô dá conselhos para as crianças patinarem no gelo com segurança.", "wrong": "As crianças ficam em casa porque o lago é perigoso.", "why": "O avô diz que o dia é perfeito para patinar e que o gelo é grosso e seguro."},
+  {"q": "Onde Leo encontra os patins?", "right": "No porão, atrás de uma caixa.", "wrong": "No quarto, em cima da cama.", "why": "O avô manda procurar no porão, e Leo os acha atrás de uma caixa."},
+  {"q": "O que o avô quer dizer com “My advice is always right”?", "right": "Os conselhos dele ajudaram, e o dia foi bom.", "wrong": "Ele acha que as crianças nunca ouvem conselhos.", "why": "As crianças seguiram os conselhos, ficaram agasalhadas e patinaram em segurança, então ele brinca que sempre tem razão."}
+ ],
+ "mission": {
+  "mission": "Seu amigo vai sair para caminhar num dia frio e você dá conselhos.",
+  "hint": "Comece com um verbo: Wear, Take ou Do not forget.",
+  "model": "Wear a warm coat. Take your gloves. Do not forget your hat.",
+  "surprise": "Do I need a scarf too?",
+  "adapt": "Diga que sim e que ele pode pegar o cachecol que está na porta.",
+  "reply": "Yes, take a scarf. It is near the door.",
+  "live": "Com o professor, dê conselhos de roupa e de cuidado para cinco tipos de tempo."
+ },
+ "turn": {"index": 4, "offTopic": "The movie starts at eight.", "why": "A pessoa perguntou onde estão os patins. Falar do horário do filme não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 220,
+ "listen": {"index": 3, "fact": "Às quatro", "distractor": "Às cinco", "question": "A que horas vai ter tempestade?"},
+ "change": {"source": 1, "old": "warm", "new": "red", "topic": "O casaco que ela leva"},
+ "grammar": {
+  "quote": "I am wearing my coat and a hat.",
+  "variant": "She is wearing her coat and a hat.",
+  "gap": "It ___ windy and cold today.",
+  "right": "is",
+  "wrong": "are",
+  "rule": "Na revisão, junte as estruturas: clima com It is, roupa com am/is/are wearing, e conselho com o verbo base: Take your coat.",
+  "before": "I am wearing my coat.",
+  "after": "I am wearing my hat.",
+  "task": "Diga o clima de hoje, o que você está vestindo e um conselho.",
+  "sample": "It is cold today. I am wearing a coat. Take an umbrella.",
+  "change": "Troque coat por outra roupa: I am wearing my ... and a hat."
+ },
+ "story": "Dana loves hiking. On Saturday morning, she looks at the sky. “It is windy and humid,” she says. “Maybe a storm is coming.” She puts on a warm sweatshirt, a hat, and her blue rain coat. She also takes an umbrella. Her brother Eli is not ready. He is wearing shorts and sandals. “It is too cold for shorts,” says Dana. “Wear long pants and boots.” Eli laughs, but he changes. At noon, the first drops fall. Dana and Eli are dry and warm. A group of hikers runs past them. They are wearing T-shirts, and they are very wet. Eli looks at his sister. “You are always right!”",
+ "words": "hiking = fazer trilha · drops = gotas · dry = seco",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Dana se veste bem para o tempo e fica seca na tempestade.", "wrong": "Dana cancela a trilha por causa do vento.", "why": "Ela se prepara com casaco, chapéu e guarda-chuva e continua a trilha, ficando seca."},
+  {"q": "O que Eli está vestindo no início?", "right": "Short e sandálias.", "wrong": "Calça comprida e botas.", "why": "O texto diz que Eli usa shorts and sandals. A calça e as botas são o conselho da Dana."},
+  {"q": "Por que Eli diz “You are always right”?", "right": "Os outros caminhantes ficam molhados e eles, não.", "wrong": "Ele não gosta de caminhar na chuva.", "why": "Os outros usam camiseta e se molham, enquanto Dana e Eli, bem vestidos, ficam secos."}
+ ],
+ "mission": {
+  "mission": "Seu amigo vai a um passeio ao ar livre e quer saber como se vestir.",
+  "hint": "Diga o clima com It is, conselhos com um verbo e o que você usaria com I am wearing.",
+  "model": "It is windy and cold. Wear a warm coat and take an umbrella.",
+  "surprise": "Is it too cold for shorts?",
+  "adapt": "Diga que sim e peça que ele use calça comprida.",
+  "reply": "Yes, it is too cold for shorts. Wear long pants.",
+  "live": "Com o professor, descreva o clima e diga o que vestir para uma trilha, uma festa e um dia de neve."
+ },
+ "turn": {"index": 4, "offTopic": "I like my new phone.", "why": "A pessoa disse que precisa do guarda-chuva e não o acha. Falar do celular novo não ajuda."},
+ "examples": {}
+}
+]

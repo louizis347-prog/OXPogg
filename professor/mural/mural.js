@@ -256,17 +256,29 @@
   $('#go').addEventListener('click', function () { open($('#lv').value, +$('#nn').value || 1); });
   $('#nn').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('#go').click(); });
 
+  /* dados reformulados do A1 vêm em arquivos de 100 aulas (a-1: 1–100 já na página); carrega o trecho da aula pedida */
+  var A1_CHUNKS = 3;
+  function a1chunk(level, n) {
+    var c = Math.ceil(n / 100);
+    if (level !== 'A1' || c < 2 || c > A1_CHUNKS || window['__a1c' + c]) return Promise.resolve();
+    return new Promise(function (res) {
+      var s = document.createElement('script'); s.src = 'a1-data-' + c + '.js?v=2';
+      s.onload = s.onerror = function () { window['__a1c' + c] = 1; res(); }; document.head.appendChild(s);
+    });
+  }
   function open(level, n) {
     n = Math.max(1, Math.min(350, n | 0));
     var done = function (arr) {
       L = arr[n - 1]; L.id = level + '-' + String(n).padStart(3, '0'); $('#lv').value = level; $('#nn').value = n;
       try { history.replaceState(null, '', '?l=' + level + '&n=' + n); } catch (e) {}
       document.title = 'Aula ' + level + ' · ' + n + ' — Learning with Poggie';
-      if (level === 'A1' && window.poggieA1?.[n - 1] && window.startPoggieA1) {
-        window.startPoggieA1(L, window.poggieA1[n - 1], esc, shuffle);
-        return;
-      }
-      render();
+      a1chunk(level, n).then(function () {
+        if (level === 'A1' && window.poggieA1?.[n - 1] && window.startPoggieA1) {
+          window.startPoggieA1(L, window.poggieA1[n - 1], esc, shuffle);
+          return;
+        }
+        render();
+      });
     };
     if (cache[level]) return done(cache[level]);
     fetch('data/' + level + '.json').then(function (r) { return r.json(); }).then(function (j) { cache[level] = j; done(j); })
