@@ -263,7 +263,7 @@
   $('#nn').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('#go').click(); });
 
   /* dados reformulados do A1 vêm em arquivos de 100 aulas (a-1: 1–100 já na página); carrega o trecho da aula pedida */
-  var CHUNKS = { A1: 4, A2: 3 };
+  var CHUNKS = { A1: 4, A2: 4 };
   function a1chunk(level, n) {
     var c = Math.ceil(n / 100), key = '__c' + level + c;
     if (!CHUNKS[level] || c > CHUNKS[level] || (level === 'A1' && c === 1) || window[key]) return Promise.resolve();
