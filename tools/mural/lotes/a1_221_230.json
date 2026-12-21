@@ -1,0 +1,652 @@
+[
+ {
+  "n": 221,
+  "listen": {
+   "index": 3,
+   "fact": "Vendedor, numa loja grande",
+   "distractor": "Advogado, num escritório",
+   "question": "Qual é a profissão de Ravi e onde ele trabalha?"
+  },
+  "change": {
+   "source": 3,
+   "old": "coats",
+   "new": "shoes",
+   "topic": "O que Ravi vende"
+  },
+  "grammar": {
+   "quote": "I am a salesman",
+   "variant": "I’m a salesman.",
+   "gap": "My brother is ___ lawyer.",
+   "right": "a",
+   "wrong": "an",
+   "rule": "Para dizer a profissão, use I am a ou I am an + profissão. Use a antes de som de consoante (a lawyer, a salesman) e an antes de som de vogal (an assistant).",
+   "before": "I am a student.",
+   "after": "I am a teacher.",
+   "task": "Diga qual é a sua profissão (ou a de alguém da sua família) com I am a / an.",
+   "sample": "I am a student. My sister is an assistant.",
+   "change": "Troque a salesman por outra profissão: I am a/an ..."
+  },
+  "story": "Tomás is a new neighbor in Mia’s building. One morning, Mia meets him by the elevator. She asks, “What do you do?” Tomás says, “I am an assistant at the port. I help my boss with boxes and papers.” Mia smiles. “Nice job! I am a student, and my sister is a lawyer.” Tomás says, “A lawyer? I need help with a paper for my new apartment.” Mia says, “Ask her. She is home on Saturday.” On Saturday, Tomás visits Mia’s sister. She reads the paper and says it is fine. Now Tomás is happy, and he has two new friends in the building.",
+  "words": "port = porto · assistant = assistente · lawyer = advogada",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Tomás conhece uma vizinha e consegue ajuda com um papel.",
+    "wrong": "Tomás perde o emprego no porto.",
+    "why": "Ele conhece Mia, descobre que a irmã dela é advogada e recebe ajuda com o papel do apartamento."
+   },
+   {
+    "q": "Qual é o trabalho de Tomás?",
+    "right": "Ele é assistente no porto.",
+    "wrong": "Ele é vendedor numa loja.",
+    "why": "O texto diz “I am an assistant at the port”."
+   },
+   {
+    "q": "Por que Tomás pergunta sobre a irmã de Mia?",
+    "right": "Porque, sendo advogada, ela pode ajudar com o papel.",
+    "wrong": "Porque ele quer comprar um casaco com ela.",
+    "why": "Mia diz que a irmã é advogada, e Tomás precisa de ajuda com um papel do apartamento."
+   }
+  ],
+  "mission": {
+   "mission": "Você conhece um novo vizinho no elevador. Pergunte qual é a profissão dele e diga a sua.",
+   "hint": "Use What do you do? para perguntar e I am a ou I am an para responder.",
+   "model": "What do you do? I am a student.",
+   "surprise": "Is your brother a lawyer too?",
+   "adapt": "Responda dizendo a profissão de alguém da sua família.",
+   "reply": "No, he is a salesman.",
+   "live": "Com o professor, pergunte What do you do? a três pessoas e responda com a ou an corretamente."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "It is my brother’s birthday.",
+   "why": "A fala pergunta sobre o trabalho de Ravi. Falar do aniversário do irmão não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 222,
+  "listen": {
+   "index": 5,
+   "fact": "Num laboratório",
+   "distractor": "Numa livraria",
+   "question": "Onde a Peg trabalha?"
+  },
+  "change": {
+   "source": 1,
+   "old": "bookshop",
+   "new": "bakery",
+   "topic": "Onde Noah trabalha"
+  },
+  "grammar": {
+   "quote": "She works at a big department store",
+   "variant": "Her job is at a big department store.",
+   "gap": "Noah ___ in a bookshop.",
+   "right": "works",
+   "wrong": "work",
+   "rule": "Com he, she e it, o verbo ganha s: he works, she works. Use in para dentro de um lugar (in a bakery) e at para um local de trabalho (at a store, at a laboratory).",
+   "before": "He works in an office.",
+   "after": "She works in an office.",
+   "task": "Diga onde uma pessoa que você conhece trabalha, usando works + in ou at.",
+   "sample": "My aunt works at a hospital.",
+   "change": "Troque a bookshop por outro lugar: He works in/at ..."
+  },
+  "story": "Sofia’s family works in different places. Her father works at a laboratory, and her mother works in a bakery. Her brother Leo works in a bar on weekends. Sofia has no job, but she wants money for a new bike. One day, she asks her mother, “Can I work in the bakery?” Her mother says, “Yes, you can. Come at six on Saturday.” On Saturday, Sofia gets up early. She puts bread in bags, and the customers are nice. At the end of the day, she has some money in her hand. Sofia smiles and says, “Now I work too!”",
+  "words": "laboratory = laboratório · bakery = padaria · money = dinheiro",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Sofia começa a trabalhar na padaria da mãe para ganhar dinheiro.",
+    "wrong": "Sofia visita o laboratório onde o pai trabalha.",
+    "why": "Ela pede para trabalhar na padaria e, no fim do dia, já tem dinheiro."
+   },
+   {
+    "q": "Onde o irmão Leo trabalha?",
+    "right": "Num bar, nos fins de semana.",
+    "wrong": "Num laboratório, todo dia.",
+    "why": "O texto diz “Her brother Leo works in a bar on weekends”."
+   },
+   {
+    "q": "Por que Sofia quer trabalhar?",
+    "right": "Ela quer dinheiro para comprar uma bicicleta nova.",
+    "wrong": "Ela quer aprender a trabalhar com o pai.",
+    "why": "O texto diz que ela não tem emprego, mas quer dinheiro para uma bike nova."
+   }
+  ],
+  "mission": {
+   "mission": "Um amigo pergunta onde sua mãe trabalha. Responda dizendo o lugar com works.",
+   "hint": "Use she works e escolha in (dentro de um lugar) ou at (local de trabalho).",
+   "model": "She works in a store.",
+   "surprise": "Does your father work there too?",
+   "adapt": "Diga onde o seu pai (ou outra pessoa) trabalha.",
+   "reply": "No, he works at a school.",
+   "live": "Com o professor, diga onde cinco pessoas que você conhece trabalham, usando works + in ou at."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The bread is on the table.",
+   "why": "A fala pergunta se o emprego de Tina é em uma loja. Falar do pão na mesa não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 223,
+  "listen": {
+   "index": 3,
+   "fact": "Às dez, na casa da Ava",
+   "distractor": "Às duas, na casa da Ava",
+   "question": "Quando e onde eles vão se encontrar?"
+  },
+  "change": {
+   "source": 0,
+   "old": "bake",
+   "new": "drive",
+   "topic": "O que a pessoa não sabe fazer"
+  },
+  "grammar": {
+   "quote": "I cannot bake",
+   "variant": "I can’t bake.",
+   "gap": "Ava can ___ a cake.",
+   "right": "bake",
+   "wrong": "bakes",
+   "rule": "Depois de can ou cannot, use o verbo simples, sem s e sem to: I can drive, she can bake, I cannot swim.",
+   "before": "I can drive.",
+   "after": "I can swim.",
+   "task": "Diga uma coisa que você sabe fazer e uma que você não sabe, com can e cannot.",
+   "sample": "I can cook, but I cannot sing.",
+   "change": "Troque bake por outro verbo: I cannot ..."
+  },
+  "story": "Grandma Rosa is eighty years old. She cannot drive a car, but she can bake, sew, and knit. Every Sunday her grandson Theo comes to her kitchen. Theo can drive, but he cannot bake. Today is Dad’s birthday, and Theo wants a cake. Rosa says, “I can help you.” She shows him the eggs, the milk, and the flour. Theo mixes them, and Rosa puts the cake in the oven. Then Theo drives Rosa to the party in his small car. Dad sees the cake and smiles. Rosa says, “Theo and I are a good team.”",
+  "words": "oven = forno · flour = farinha · team = equipe, time",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Rosa e Theo se ajudam: ela ensina a assar e ele dirige.",
+    "wrong": "Theo aprende a costurar e tricotar com a avó.",
+    "why": "Rosa ajuda com o bolo e Theo leva a avó de carro até a festa."
+   },
+   {
+    "q": "O que Theo NÃO sabe fazer?",
+    "right": "Assar um bolo.",
+    "wrong": "Dirigir um carro.",
+    "why": "O texto diz “Theo can drive, but he cannot bake”."
+   },
+   {
+    "q": "Por que Rosa diz que ela e Theo são um bom time?",
+    "right": "Cada um sabe fazer algo que o outro não sabe.",
+    "wrong": "Os dois sabem fazer exatamente as mesmas coisas.",
+    "why": "Rosa assa, mas não dirige. Theo dirige, mas não assa. Um completa o outro."
+   }
+  ],
+  "mission": {
+   "mission": "Um amigo quer saber o que você sabe fazer. Diga uma coisa que você sabe e uma que não sabe.",
+   "hint": "Use I can + verbo para o que sabe e I cannot + verbo para o que não sabe.",
+   "model": "I can drive, but I cannot bake.",
+   "surprise": "Can you help me with my car?",
+   "adapt": "Responda se você sabe ajudar ou não, com can ou cannot.",
+   "reply": "Sorry, I cannot. But I can call a friend.",
+   "live": "Com o professor, diga cinco coisas que você sabe ou não sabe fazer usando can e cannot."
+  },
+  "turn": {
+   "index": 5,
+   "offTopic": "I cannot find my hat.",
+   "why": "A fala pede para a pessoa dirigir até a loja. Falar do chapéu perdido não responde ao pedido."
+  },
+  "examples": {}
+ },
+ {
+  "n": 224,
+  "listen": {
+   "index": 1,
+   "fact": "Toma café às oito e depois banho",
+   "distractor": "Toma banho às oito e depois café",
+   "question": "O que Ravi faz no sábado de manhã?"
+  },
+  "change": {
+   "source": 1,
+   "old": "eight",
+   "new": "nine",
+   "topic": "Hora do café da manhã"
+  },
+  "grammar": {
+   "quote": "I have breakfast at eight",
+   "variant": "I eat breakfast at eight.",
+   "gap": "I ___ a shower after breakfast.",
+   "right": "take",
+   "wrong": "do",
+   "rule": "Em inglês americano, o banho é take a shower. Para refeições, use have: have breakfast, have lunch.",
+   "before": "I have breakfast.",
+   "after": "I have lunch.",
+   "task": "Diga o que você faz de manhã usando have para a refeição e take para o banho.",
+   "sample": "I have breakfast, then I take a shower.",
+   "change": "Troque breakfast por outra refeição: I have ... at ..."
+  },
+  "story": "Mateo loves cycling, but on Saturday he has a busy plan. At seven, he has breakfast and a quick shower. At nine, he goes to the lake for a sailing class. He enjoys the water, but the wind is strong. At noon, he takes a break and eats a sandwich. In the evening, there is a party at his friend Ana’s house. Mateo is tired, but he wants to go. He has another shower, puts on a clean shirt, and takes his bike. The party is fun, and he dances all night. On Sunday, Mateo sleeps until ten.",
+  "words": "quick = rápido · strong = forte · dances = dança",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Mateo tem um sábado cheio, com aula, pausa e festa.",
+    "wrong": "Mateo passa o sábado dormindo em casa.",
+    "why": "Ele toma café, tem aula de vela, faz uma pausa e vai a uma festa à noite."
+   },
+   {
+    "q": "O que Mateo faz ao meio-dia?",
+    "right": "Faz uma pausa e come um sanduíche.",
+    "wrong": "Toma banho e vai à festa.",
+    "why": "O texto diz “At noon, he takes a break and eats a sandwich”."
+   },
+   {
+    "q": "Por que Mateo toma outro banho antes da festa?",
+    "right": "Porque está cansado e quer se arrumar para sair.",
+    "wrong": "Porque a festa é na casa dele.",
+    "why": "Ele volta cansado do dia, toma outro banho e põe uma camisa limpa antes de ir à festa de Ana."
+   }
+  ],
+  "mission": {
+   "mission": "Um amigo pergunta como é o seu sábado de manhã. Conte duas coisas que você faz, em ordem.",
+   "hint": "Use I have breakfast e I have a shower, com First e then.",
+   "model": "First I have breakfast, then I have a shower.",
+   "surprise": "Do you take a break at noon?",
+   "adapt": "Diga se você faz uma pausa ao meio-dia e o que faz nela.",
+   "reply": "Yes, I have lunch at noon.",
+   "live": "Com o professor, descreva sua manhã de sábado usando have, first e then."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "I have breakfast at eight.",
+   "why": "A fala pergunta se a pessoa gosta de velejar. Falar da hora do café não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 225,
+  "listen": {
+   "index": 4,
+   "fact": "Artes, na sexta às duas",
+   "distractor": "Artes, na quarta às duas",
+   "question": "Quando é a aula de artes?"
+  },
+  "change": {
+   "source": 5,
+   "old": "Tuesday",
+   "new": "Thursday",
+   "topic": "Dia da aula de ciências"
+  },
+  "grammar": {
+   "quote": "It is on Monday at nine",
+   "variant": "Math is on Monday at nine.",
+   "gap": "Science is ___ Tuesday.",
+   "right": "on",
+   "wrong": "at",
+   "rule": "Use on com dias da semana (on Monday) e at com horas (at nine). Para dar os dois, diga on + dia + at + hora.",
+   "before": "Math is on Monday.",
+   "after": "Math is on Friday.",
+   "task": "Diga quando é uma aula ou atividade sua, usando on e at.",
+   "sample": "English is on Wednesday at seven.",
+   "change": "Troque Monday e nine por outro dia e outra hora."
+  },
+  "story": "Kenji has a new schedule. Math is on Monday at nine. Science is on Tuesday at ten. Art is on Friday at two. On Thursday, he has history at eleven. One Monday, Kenji arrives at school at ten. The math class is over. The teacher says, “Kenji, math is at nine, not ten.” Kenji is sad. After class, he writes the schedule on a big paper and puts it on his wall. At noon, his friend Ana asks, “Do you want lunch?” They eat together and talk about the day. Now Kenji looks at his paper every night.",
+  "words": "schedule = horário · teacher = professor(a) · wall = parede",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Kenji perde a aula de matemática e passa a anotar seu horário.",
+    "wrong": "Kenji muda a aula de artes para a segunda.",
+    "why": "Ele chega às dez, perde a aula das nove e depois escreve o horário num papel grande."
+   },
+   {
+    "q": "Quando é a aula de ciências de Kenji?",
+    "right": "Na terça, às dez.",
+    "wrong": "Na quinta, às onze.",
+    "why": "O texto diz “Science is on Tuesday at ten”. A quinta às onze é a aula de história."
+   },
+   {
+    "q": "Por que Kenji coloca o papel na parede?",
+    "right": "Para não esquecer a hora das aulas de novo.",
+    "wrong": "Para decorar o quarto com um desenho.",
+    "why": "Depois de se atrasar, ele escreve o horário e olha o papel toda noite."
+   }
+  ],
+  "mission": {
+   "mission": "Um colega quer estudar com você. Diga quando é sua aula favorita.",
+   "hint": "Use on + dia da semana e at + hora.",
+   "model": "Art is on Friday at two.",
+   "surprise": "Is your math class on Monday too?",
+   "adapt": "Responda dizendo o dia e a hora de outra aula sua.",
+   "reply": "No, math is on Tuesday at nine.",
+   "live": "Com o professor, diga o dia e a hora de cinco aulas ou atividades usando on e at."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The soup is cold today.",
+   "why": "A fala explica por que a pessoa quer estudar junto. Falar da sopa fria não tem relação."
+  },
+  "examples": {}
+ },
+ {
+  "n": 226,
+  "listen": {
+   "index": 1,
+   "fact": "A louça está suja",
+   "distractor": "A louça está limpa",
+   "question": "Como está a louça na pia?"
+  },
+  "change": {
+   "source": 4,
+   "old": "tall",
+   "new": "short",
+   "topic": "Como está a grama"
+  },
+  "grammar": {
+   "quote": "it is very tall",
+   "variant": "The grass is very tall.",
+   "gap": "The plates are clean. ___ are on the shelf.",
+   "right": "They",
+   "wrong": "It",
+   "rule": "Use it para uma coisa só (the grass = it) e they para várias coisas (the plates = they). It is dirty. They are clean.",
+   "before": "It is dirty.",
+   "after": "It is clean.",
+   "task": "Fale de duas coisas da sua casa: uma com it e outra com they.",
+   "sample": "The sink is clean. The plates are old, but they are good.",
+   "change": "Troque tall por outra palavra: It is very ..."
+  },
+  "story": "On Saturday, Pablo has to help his dad before he plays soccer. First, he looks at the sink. The dishes are in the sink. They are dirty. Pablo washes the plates, and now they are clean. Then his dad says, “Please mow the grass. It is very tall.” Pablo mows for twenty minutes. Last, he sees a big pile of clothes. It is for the ironing, but Pablo cannot do that. “Mom can do it,” he says. Dad laughs. Pablo has a cold drink and runs to the park. His friends are happy to see him.",
+  "words": "wash = lavar · clothes = roupas · laughs = ri",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Pablo faz tarefas em casa antes de ir jogar futebol.",
+    "wrong": "Pablo joga futebol e não ajuda em casa.",
+    "why": "Ele lava a louça e corta a grama antes de correr para o parque."
+   },
+   {
+    "q": "Como está a grama?",
+    "right": "Está muito alta.",
+    "wrong": "Está limpa.",
+    "why": "O pai diz “It is very tall”. Limpa é a palavra usada para os pratos."
+   },
+   {
+    "q": "Por que Pablo não passa a roupa?",
+    "right": "Porque não sabe fazer isso e deixa para a mãe.",
+    "wrong": "Porque a pilha de roupa está pequena.",
+    "why": "Ele diz que não pode fazer a tarefa e que a mãe pode, e o pai ri."
+   }
+  ],
+  "mission": {
+   "mission": "Sua mãe pergunta sobre a casa. Diga como estão a pia e os pratos.",
+   "hint": "Use it para uma coisa e they para várias coisas.",
+   "model": "The sink is dirty. The plates are clean, and they are on the shelf.",
+   "surprise": "Is the grass tall?",
+   "adapt": "Responda com it e uma palavra como tall ou short.",
+   "reply": "Yes, it is very tall.",
+   "live": "Com o professor, descreva cinco coisas da sua casa usando it is e they are."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I like blue shoes.",
+   "why": "A fala pergunta se a pessoa tem muito a fazer depois da escola. Falar de sapatos azuis não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 227,
+  "listen": {
+   "index": 3,
+   "fact": "Das oito à uma e meia",
+   "distractor": "Das oito às duas e meia",
+   "question": "Em que horário Ravi trabalha?"
+  },
+  "change": {
+   "source": 1,
+   "old": "seven",
+   "new": "six",
+   "topic": "Hora em que o mercado abre"
+  },
+  "grammar": {
+   "quote": "It starts at seven in the morning",
+   "variant": "It opens at seven in the morning.",
+   "gap": "I work ___ eight to two.",
+   "right": "from",
+   "wrong": "on",
+   "rule": "Use start at e finish at para a hora de começar e terminar. Use from … to … para o período inteiro: from eight to two.",
+   "before": "It starts at seven.",
+   "after": "It starts at eight.",
+   "task": "Diga a que horas algo seu começa e termina, usando from … to ….",
+   "sample": "School is from eight to two.",
+   "change": "Troque seven por outra hora: It starts at ..."
+  },
+  "story": "Pedro sells fruit at a market. He works daily, from six to half past one. The market starts at seven, but Pedro comes early to put the apples on the table. One day, at a quarter past six, his truck is late. He calls his friend Rosa. She brings the apples in her car. The market starts, and many people come. At noon, Pedro eats a sandwich near his table and talks with the customers. At half past one, he finishes, tired but happy. “Thanks, Rosa,” he says. “Tomorrow I buy you a coffee.”",
+  "words": "truck = caminhão · apples = maçãs · early = cedo",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma amiga ajuda Pedro quando o caminhão dele se atrasa.",
+    "wrong": "Pedro perde o dia de trabalho no mercado.",
+    "why": "O caminhão atrasa, Rosa traz as maçãs de carro e o mercado abre normalmente."
+   },
+   {
+    "q": "A que horas o mercado abre?",
+    "right": "Às sete.",
+    "wrong": "Às seis.",
+    "why": "O texto diz “The market starts at seven”. Pedro começa a trabalhar às seis."
+   },
+   {
+    "q": "Por que Pedro quer pagar um café para Rosa?",
+    "right": "Para agradecer a ajuda dela.",
+    "wrong": "Porque ela trabalha no mercado.",
+    "why": "Ele diz “Thanks, Rosa” e promete o café no dia seguinte por causa das maçãs que ela trouxe."
+   }
+  ],
+  "mission": {
+   "mission": "Um cliente pergunta o horário do seu mercado. Diga quando abre e quando fecha.",
+   "hint": "Use starts at e finishes at, ou from … to ….",
+   "model": "It starts at seven and finishes at four.",
+   "surprise": "Do you work there every day?",
+   "adapt": "Responda dizendo seu horário com from … to ….",
+   "reply": "Yes, I work daily, from eight to two.",
+   "live": "Com o professor, diga o horário de cinco lugares ou atividades usando start at, finish at e from … to …."
+  },
+  "turn": {
+   "index": 6,
+   "offTopic": "I like apples.",
+   "why": "A fala pergunta quem trabalha no mercado depois dele. Falar de maçãs não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 228,
+  "listen": {
+   "index": 3,
+   "fact": "Não tomou café da manhã",
+   "distractor": "Comeu demais",
+   "question": "Por que Ben está com dor de barriga?"
+  },
+  "change": {
+   "source": 1,
+   "old": "accident",
+   "new": "storm",
+   "topic": "Por que Ben está atrasado"
+  },
+  "grammar": {
+   "quote": "Let me get you water",
+   "variant": "I can get you water.",
+   "gap": "Let me ___ you.",
+   "right": "help",
+   "wrong": "helps",
+   "rule": "Para oferecer ajuda, use Let me + verbo simples: Let me help, Let me see, Let me carry it. Depois de let me, o verbo não leva s.",
+   "before": "Let me help.",
+   "after": "Let me see.",
+   "task": "Ofereça ajuda a um amigo cansado usando Let me.",
+   "sample": "Let me carry your bag.",
+   "change": "Troque get you water por outra ajuda: Let me ..."
+  },
+  "story": "Sara is late for class. Her teacher asks, “Why are you late?” Sara says, “Because there is an accident near my house. The bus is stuck.” She is tired, and she has a stomachache because she runs a long way. Her friend Luis sees her face. “Let me help you,” he says. He gets her some water and a chair. The teacher says, “It is OK, Sara. Sit down.” Sara feels better. After class, Luis says, “Let me carry your bag.” Sara smiles. “Thank you. You are a good friend.”",
+  "words": "stuck = parado, preso · chair = cadeira · carry = carregar",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Luis ajuda Sara, que chega atrasada e cansada.",
+    "wrong": "Sara fica brava com o professor.",
+    "why": "Sara chega atrasada e Luis a ajuda com água, cadeira e oferecendo carregar a bolsa."
+   },
+   {
+    "q": "Por que Sara está atrasada?",
+    "right": "Porque há um acidente perto da casa dela.",
+    "wrong": "Porque ela perde o ônibus.",
+    "why": "Sara diz “there is an accident near my house. The bus is stuck”. O ônibus está parado, não perdido."
+   },
+   {
+    "q": "O que podemos concluir sobre Luis?",
+    "right": "Ele é um amigo atencioso.",
+    "wrong": "Ele não gosta de ajudar.",
+    "why": "Ele vê o rosto de Sara, oferece água e cadeira e depois oferece carregar a bolsa."
+   }
+  ],
+  "mission": {
+   "mission": "Seu colega está cansado e com dor de barriga. Ofereça ajuda e pergunte por que ele está assim.",
+   "hint": "Use Let me + verbo para oferecer ajuda e Why para perguntar o motivo.",
+   "model": "Why are you tired? Let me get you water.",
+   "surprise": "Thank you! Can you help me with the boxes too?",
+   "adapt": "Diga que sim usando Let me.",
+   "reply": "Sure! Let me carry the big box.",
+   "live": "Com o professor, ofereça ajuda de cinco jeitos diferentes usando Let me e explique um motivo com because."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "The shop closes at six.",
+   "why": "A fala oferece fazer um chá quente. A resposta natural é agradecer. Falar da hora de fechar a loja não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 229,
+  "listen": {
+   "index": 3,
+   "fact": "Rosa, que trabalha lá todo dia",
+   "distractor": "Rosa, que começou ontem",
+   "question": "Quem é a garçonete?"
+  },
+  "change": {
+   "source": 5,
+   "old": "blue",
+   "new": "red",
+   "topic": "Cor do casaco da diretora"
+  },
+  "grammar": {
+   "quote": "Does Nico work here",
+   "variant": "Nico works here.",
+   "gap": "___ she work in the kitchen?",
+   "right": "Does",
+   "wrong": "Do",
+   "rule": "Para perguntar, use Does com he, she e it, e Do com I, you, we e they. O verbo fica simples: Does she work here? Resposta curta: Yes, she does. / No, she does not.",
+   "before": "Does he work here?",
+   "after": "Does she work here?",
+   "task": "Pergunte se um amigo trabalha em algum lugar e responda com uma resposta curta.",
+   "sample": "Does Rosa work here? Yes, she does.",
+   "change": "Troque Nico por outra pessoa: Does ... work here?"
+  },
+  "story": "Clara is at the restaurant where her cousin works. It is busy. She asks a young waitress, “Does Marco work here?” The waitress smiles. “Yes, he does. He works in the kitchen.” Clara goes to the kitchen door, but a guard stops her. “Sorry, only workers can enter,” he says. “Does the director know you?” Clara says, “No, she does not.” The guard calls the director. She comes and laughs. “Marco is your cousin? Come in!” Marco shows Clara the big pots and gives her a taste of the soup. “It is great!” she says.",
+  "words": "pot = panela · taste = prova · enter = entrar",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Clara procura o primo no restaurante e consegue entrar na cozinha.",
+    "wrong": "Clara trabalha como garçonete no restaurante.",
+    "why": "Ela pergunta por Marco, o segurança a para, mas a diretora deixa Clara entrar."
+   },
+   {
+    "q": "Onde Marco trabalha?",
+    "right": "Na cozinha.",
+    "wrong": "Na porta da frente.",
+    "why": "A garçonete diz “He works in the kitchen”. Quem fica na porta é o segurança."
+   },
+   {
+    "q": "Por que a diretora deixa Clara entrar?",
+    "right": "Porque Clara é prima de Marco.",
+    "wrong": "Porque Clara conhece a diretora.",
+    "why": "Clara diz que a diretora não a conhece, mas a diretora ri ao saber que ela é prima de Marco."
+   }
+  ],
+  "mission": {
+   "mission": "Você está num restaurante movimentado e procura um amigo. Pergunte a uma garçonete se ele trabalha lá.",
+   "hint": "Use Does + nome + work here? e uma resposta curta.",
+   "model": "Does Marco work here?",
+   "surprise": "Yes, he does. Do you want to see him?",
+   "adapt": "Responda que sim e peça para chamá-lo.",
+   "reply": "Yes, please. Thank you!",
+   "live": "Com o professor, faça cinco perguntas com Do e Does sobre o trabalho de pessoas e responda com respostas curtas."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "Yes, it is busy today.",
+   "why": "A fala pergunta quem é a diretora. Falar de o lugar estar movimentado não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 230,
+  "listen": {
+   "index": 3,
+   "fact": "Reunião às nove",
+   "distractor": "Reunião às onze",
+   "question": "Quando é a reunião de Tina?"
+  },
+  "change": {
+   "source": 1,
+   "old": "night",
+   "new": "morning",
+   "topic": "Quando Tina estuda"
+  },
+  "grammar": {
+   "quote": "I work in an office downtown",
+   "variant": "My workplace is an office downtown.",
+   "gap": "I study at night ___ I want a better job.",
+   "right": "because",
+   "wrong": "why",
+   "rule": "Para dar o motivo, use because: I study at night because I want a better job. Revise também What do you do?, works at e have to.",
+   "before": "I have a meeting.",
+   "after": "I have a class.",
+   "task": "Diga o que você faz e por quê, usando because.",
+   "sample": "I study English because I want a new job.",
+   "change": "Troque office por outro lugar: I work in/at ..."
+  },
+  "story": "Ana is diligent. She works in an office, and she studies at night. Her workplace is near a big park. Today she has to go to a meeting at nine. Then she has a task: she has to write a report by noon. She skips lunch because her boss needs the report. At one, she finishes and is very tired. A coworker asks, “What do you do after work?” Ana says, “I have to study, because I have a test tomorrow.” The coworker says, “Let me bring you a sandwich.” Ana laughs. “Thanks, I am very hungry.”",
+  "words": "report = relatório · coworker = colega de trabalho · test = prova",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Ana trabalha, estuda e tem um dia muito cheio.",
+    "wrong": "Ana tem um dia livre e descansa no parque.",
+    "why": "Ela tem reunião, escreve um relatório e ainda precisa estudar para uma prova."
+   },
+   {
+    "q": "Por que Ana não almoça?",
+    "right": "Porque o chefe precisa do relatório.",
+    "wrong": "Porque a reunião é ao meio-dia.",
+    "why": "O texto diz “She skips lunch because her boss needs the report”."
+   },
+   {
+    "q": "O que podemos concluir sobre Ana?",
+    "right": "Ela se esforça muito no trabalho e nos estudos.",
+    "wrong": "Ela não gosta do trabalho e quer parar de estudar.",
+    "why": "Mesmo cansada, ela termina o relatório e ainda vai estudar para a prova, por isso é “diligent”."
+   }
+  ],
+  "mission": {
+   "mission": "Um colega pergunta o que você faz e por que está tão ocupado. Responda com seu trabalho, seu lugar e um motivo.",
+   "hint": "Use I work at/in, I have to e because.",
+   "model": "I work in an office. I am busy because I have to finish a task.",
+   "surprise": "Do you study at night too?",
+   "adapt": "Responda se você estuda à noite e por quê.",
+   "reply": "Yes, I do, because I want a better job.",
+   "live": "Com o professor, faça um minidiálogo: pergunte What do you do?, diga onde trabalha e dê um motivo com because."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "Yes, I have a red coat.",
+   "why": "A fala pergunta por que ela estuda à noite. Falar do casaco vermelho não responde."
+  },
+  "examples": {}
+ }
+]

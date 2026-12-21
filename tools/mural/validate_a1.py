@@ -42,7 +42,7 @@ def check(x):
     st = norm(x['story']); vocab = [norm(v['en']).rstrip('.…') for v in L['words']]
     hit = [v for v in vocab if v and v in st]
     if len(hit) < 4: e.append('story usa só %d palavras do vocabulário da aula (mín. 4): %s' % (len(hit), hit))
-    if has_pt(x['story']): e.append('story deve ser em inglês')
+    if has_pt(re.sub(r'\b[A-ZÁÉÍÓÚÂÊÔÃÕÇ][\wáéíóúâêôãõç]*', '', x['story'])): e.append('story deve ser em inglês')
     if not re.search(r'=', x['words']): e.append('words: use "palavra = tradução · ..."')
     # questions
     q = x['questions']

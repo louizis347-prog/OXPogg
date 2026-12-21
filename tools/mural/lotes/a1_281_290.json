@@ -1,0 +1,689 @@
+[
+ {
+  "n": 281,
+  "listen": {
+   "index": 5,
+   "fact": "chá verde",
+   "distractor": "chá preto",
+   "question": "Que tipo de chá o amigo quer?"
+  },
+  "change": {
+   "source": 0,
+   "old": "stew",
+   "new": "soup",
+   "topic": "O que é oferecido"
+  },
+  "grammar": {
+   "quote": "Would you like some tea then, my friend?",
+   "variant": "Do you want some tea?",
+   "gap": "Would you like ___ potatoes?",
+   "right": "some",
+   "wrong": "a",
+   "rule": "Para oferecer comida ou bebida com educação, use Would you like some + comida. Potatoes está no plural, então não combina com a.",
+   "before": "Would you like some tea?",
+   "after": "Would you like some rice?",
+   "task": "Ofereça a um amigo uma comida e uma bebida, usando Would you like some.",
+   "sample": "Would you like some soup? Would you like some water?",
+   "change": "Troque tea por outra bebida: Would you like some ...?"
+  },
+  "story": "Mrs. Lopez has a big party on Sunday. Her cousin Tom comes late, and he is very hungry. She puts a plate on the table and says, “Would you like some stew?” Tom says, “Yes, please. I have no appetite for cold food, but this is hot.” The stew is delicious. Then Mrs. Lopez asks, “Would you like some fried potatoes too?” Tom laughs and says, “No, thank you. But I would like some tea.” She smiles and pours a cup. Tom says, “You are a great host!” Everyone at the party is happy and full.",
+  "words": "host = anfitriã · pour = servir · full = satisfeito",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "A Mrs. Lopez oferece comida e bebida a um primo que chega com fome.",
+    "wrong": "Tom prepara o ensopado para a festa.",
+    "why": "É a Mrs. Lopez quem oferece: “Would you like some stew?”. Tom chega com fome e aceita."
+   },
+   {
+    "q": "O que Tom NÃO quer?",
+    "right": "Batatas fritas.",
+    "wrong": "Chá.",
+    "why": "Tom diz “No, thank you” às batatas fritas, mas pede chá."
+   },
+   {
+    "q": "Por que Tom gosta do ensopado?",
+    "right": "Porque está quente e delicioso.",
+    "wrong": "Porque ele não está com fome.",
+    "why": "Tom diz que não gosta de comida fria, mas o ensopado está quente. Ele chega com fome."
+   }
+  ],
+  "mission": {
+   "mission": "Você recebe um amigo em casa e quer oferecer algo para comer e beber.",
+   "hint": "Comece com Would you like some e diga uma comida; depois faça o mesmo com uma bebida.",
+   "model": "Would you like some stew? Would you like some tea?",
+   "surprise": "Yes, please. Do you have green tea?",
+   "adapt": "Diga que sim ou que não tem, e ofereça outra bebida.",
+   "reply": "Sorry, I do not have green tea. Would you like some water?",
+   "live": "Com o professor, ofereça três comidas ou bebidas com Would you like some."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The party is on Friday.",
+   "why": "A pessoa ofereceu batatas fritas. Falar do dia da festa não aceita nem recusa a oferta."
+  },
+  "examples": {
+   "appetite": [
+    "I have a big appetite today.",
+    "Estou com muito apetite hoje."
+   ]
+  }
+ },
+ {
+  "n": 282,
+  "listen": {
+   "index": 1,
+   "fact": "ao lado do parque",
+   "distractor": "ao lado da escola",
+   "question": "Onde fica o banco?"
+  },
+  "change": {
+   "source": 6,
+   "old": "water",
+   "new": "juice",
+   "topic": "O que a pessoa agradece"
+  },
+  "grammar": {
+   "quote": "Thank you for your help.",
+   "variant": "Thanks for your help.",
+   "gap": "Thank you ___ your help.",
+   "right": "for",
+   "wrong": "to",
+   "rule": "Depois de Thank you, use for + o que você agradece: Thank you for the water. A resposta educada é You are welcome.",
+   "before": "Thank you for the water.",
+   "after": "Thank you for the juice.",
+   "task": "Agradeça a alguém por duas coisas diferentes, usando Thank you for.",
+   "sample": "Thank you for the water. Thank you for your help.",
+   "change": "Troque help por outra coisa: Thank you for your ..."
+  },
+  "story": "Mr. Chen is new in the city. He needs the bank, but he cannot find it. He sees a man by the door of a shop and says, “Excuse me, sir. Where is the bank?” The man points to a green building. “It is next to the library.” Mr. Chen says, “Thank you for your help.” The man smiles and says, “You are welcome.” Then Mr. Chen is thirsty. A woman at a café gives him a glass of water. “Thank you for the water,” he says. She answers, “You are welcome. Have a nice day.” Mr. Chen loves this friendly city.",
+  "words": "building = prédio · thirsty = com sede · friendly = simpático",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um homem novo na cidade pede ajuda e agradece com educação.",
+    "wrong": "Um homem vende água perto do banco.",
+    "why": "Mr. Chen está novo na cidade, pergunta onde fica o banco e agradece a ajuda."
+   },
+   {
+    "q": "Onde fica o banco?",
+    "right": "Ao lado da biblioteca.",
+    "wrong": "Ao lado do café.",
+    "why": "O homem diz “It is next to the library”. O café é onde Mr. Chen ganha água."
+   },
+   {
+    "q": "Por que Mr. Chen gosta da cidade no final?",
+    "right": "As pessoas são simpáticas e ajudam.",
+    "wrong": "O banco está aberto até tarde.",
+    "why": "Duas pessoas o ajudam e dizem You are welcome. Por isso ele acha a cidade simpática."
+   }
+  ],
+  "mission": {
+   "mission": "Você precisa achar um lugar e quer pedir ajuda a um estranho com educação.",
+   "hint": "Comece com Excuse me, pergunte onde fica o lugar e depois agradeça com Thank you for.",
+   "model": "Excuse me, where is the bank? Thank you for your help.",
+   "surprise": "You are welcome. Is it far for you?",
+   "adapt": "Diga se o lugar é perto ou longe e agradeça de novo.",
+   "reply": "No, it is near. Thank you, sir.",
+   "live": "Com o professor, pratique Excuse me, Thank you for e You are welcome em três situações."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I like blue shoes.",
+   "why": "A pessoa perguntou onde fica o banco. Falar de sapatos não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 283,
+  "listen": {
+   "index": 3,
+   "fact": "Vai ligar para eles",
+   "distractor": "Vai esperar por eles",
+   "question": "O que a pessoa vai fazer porque Ben e June estão atrasados?"
+  },
+  "change": {
+   "source": 7,
+   "old": "hello",
+   "new": "thanks",
+   "topic": "O que dizer ao Lou"
+  },
+  "grammar": {
+   "quote": "I will call them.",
+   "variant": "I will call Ben and June.",
+   "gap": "I see Lou. I see ___.",
+   "right": "him",
+   "wrong": "he",
+   "rule": "Depois do verbo, use me, him, her, us, them: I see him, I call them. He, she e they ficam antes do verbo.",
+   "before": "I see him.",
+   "after": "I see her.",
+   "task": "Fale de duas pessoas que você vê, usando him e her.",
+   "sample": "I see him at school. I see her at the park.",
+   "change": "Troque Lou por outra pessoa e use him ou her: I see ..."
+  },
+  "story": "Grandfather Joe waits at the entrance of the school. Today is the school show, and his grandchildren Ana and Leo are late. He looks at his watch. He says, “I will call them.” The phone rings, but nobody answers. A lady next to him smiles and says, “I see them! They are in the car.” Joe is very happy. Ana runs to him and gives him a kiss on the cheek. “Sorry, Grandpa,” she says. “Thank you for waiting for us.” Joe laughs. “I always wait for you,” he says.",
+  "words": "show = apresentação · watch = relógio · run = correr",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um avô espera os netos atrasados na entrada da escola.",
+    "wrong": "Uma senhora liga para o avô.",
+    "why": "Joe espera Ana e Leo, que estão atrasados. Quem tenta ligar é o avô."
+   },
+   {
+    "q": "Quem avisa que os netos estão no carro?",
+    "right": "Uma senhora ao lado dele.",
+    "wrong": "A professora da escola.",
+    "why": "O texto diz que “a lady next to him” vê as crianças no carro."
+   },
+   {
+    "q": "O que podemos entender sobre o avô Joe?",
+    "right": "Ele tem paciência com os netos.",
+    "wrong": "Ele fica bravo com os netos.",
+    "why": "Ele ri e diz “I always wait for you”. Isso mostra paciência."
+   }
+  ],
+  "mission": {
+   "mission": "Seus amigos estão atrasados para um passeio e você fala deles sem repetir os nomes.",
+   "hint": "Troque os nomes por him, her ou them depois do verbo.",
+   "model": "My friends are late. I will call them.",
+   "surprise": "Do you want to wait for them?",
+   "adapt": "Diga que espera por eles e use us ou them.",
+   "reply": "Yes, I want to wait for them. Please wait with us.",
+   "live": "Com o professor, fale de cinco pessoas usando me, him, her, us e them."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "My hat is red.",
+   "why": "A pessoa perguntou se quer esperar por eles. Falar de um chapéu não responde."
+  },
+  "examples": {
+   "lady": [
+    "The lady is at the door.",
+    "A senhora está na porta."
+   ],
+   "grandfather": [
+    "My grandfather is at home.",
+    "Meu avô está em casa."
+   ]
+  }
+ },
+ {
+  "n": 284,
+  "listen": {
+   "index": 5,
+   "fact": "laço dourado",
+   "distractor": "laço vermelho",
+   "question": "Que laço a pessoa quer?"
+  },
+  "change": {
+   "source": 1,
+   "old": "scarf",
+   "new": "hat",
+   "topic": "O presente para a mamãe"
+  },
+  "grammar": {
+   "quote": "I buy a scarf for her.",
+   "variant": "I give a scarf to her.",
+   "gap": "I send a card ___ Mom.",
+   "right": "to",
+   "wrong": "for",
+   "rule": "Give e send usam to: send a card to Mom. Buy usa for: buy a scarf for her.",
+   "before": "I buy a gift for Ben.",
+   "after": "I buy a gift for Ann.",
+   "task": "Diga o que você compra para uma pessoa e o que você manda para outra.",
+   "sample": "I buy a gift for my sister. I send a card to my uncle.",
+   "change": "Troque scarf por outro presente: I buy a ... for her."
+  },
+  "story": "Diana wants a gift for her aunt Rosa. She goes to a jewelry shop on Pine Street. The golden necklace is pretty, but it is very expensive. Then she sees a small silver ring for twelve dollars. “I buy it for Rosa,” she says. The woman at the shop asks, “Do you want me to wrap it?” Diana says, “Yes, please. Can I have a blue ribbon?” At home, she puts the box in a bag. Tomorrow she will give it to her aunt. Diana smiles because she knows Rosa will love it.",
+  "words": "necklace = colar · ring = anel · expensive = caro",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Diana compra e embrulha um presente para a tia.",
+    "wrong": "Diana vende joias na loja da Pine Street.",
+    "why": "Diana vai à loja, compra um anel para Rosa e pede para embrulhar."
+   },
+   {
+    "q": "Por que Diana não compra o colar dourado?",
+    "right": "Porque é muito caro.",
+    "wrong": "Porque a tia não gosta de dourado.",
+    "why": "O texto diz que o colar é bonito, mas “very expensive”. Por isso ela escolhe o anel."
+   },
+   {
+    "q": "O que Diana vai fazer amanhã?",
+    "right": "Dar o presente para a tia.",
+    "wrong": "Mandar o presente pelo correio.",
+    "why": "O texto diz “Tomorrow she will give it to her aunt”, ou seja, entregar pessoalmente."
+   }
+  ],
+  "mission": {
+   "mission": "Você quer comprar um presente para alguém e pedir para embrulhar.",
+   "hint": "Use buy ... for ... e depois peça com Can you wrap it?",
+   "model": "I buy a scarf for my mom. Can you wrap it, please?",
+   "surprise": "Sure. Do you want a ribbon too?",
+   "adapt": "Escolha a cor do laço e diga para quem vai dar o presente.",
+   "reply": "Yes, a red ribbon, please. I give it to my mom tonight.",
+   "live": "Com o professor, diga três frases com give, buy e send, usando to e for."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The bus is late today.",
+   "why": "A pessoa pediu para embrulhar o presente. Falar do ônibus não responde ao pedido."
+  },
+  "examples": {
+   "diamond": [
+    "The ring has a small diamond.",
+    "O anel tem um pequeno diamante."
+   ],
+   "pretty": [
+    "This ribbon is pretty.",
+    "Este laço é bonito."
+   ]
+  }
+ },
+ {
+  "n": 285,
+  "listen": {
+   "index": 3,
+   "fact": "5 de março",
+   "distractor": "15 de março",
+   "question": "Quando é a festa na escola?"
+  },
+  "change": {
+   "source": 5,
+   "old": "twentieth",
+   "new": "tenth",
+   "topic": "O dia da viagem"
+  },
+  "grammar": {
+   "quote": "It is on March fifth, after the class.",
+   "variant": "It is on the fifth of March.",
+   "gap": "My trip is on the ___ of March.",
+   "right": "twentieth",
+   "wrong": "twenty",
+   "rule": "Para datas, use números ordinais: first, fifth, twentieth. Dizemos March fifth ou the fifth of March, não March five.",
+   "before": "The party is on March fifth.",
+   "after": "The party is on March sixth.",
+   "task": "Diga a data de um evento seu, usando o mês e um número ordinal.",
+   "sample": "My trip is on July twentieth.",
+   "change": "Troque March fifth por outra data: It is on ..."
+  },
+  "story": "Marcos is a busy student. He has a big calendar on the wall of his room. Today is the first day of October. He marks three dates with a red pen. The first is October fifth, the day of his math test. The second is October twelfth, a trip to the mountains with his class. The third is October twentieth, his sister’s party. Marcos looks at the calendar and sighs. “Three important dates in one month!” he says. Then he writes a small note on each date, so he never forgets.",
+  "words": "test = prova · sigh = suspirar · note = lembrete",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Marcos marca três datas importantes de outubro no calendário.",
+    "wrong": "Marcos faz uma festa para a escola toda.",
+    "why": "O texto mostra Marcos marcando três datas em um calendário."
+   },
+   {
+    "q": "Quando é a prova de matemática?",
+    "right": "No dia 5 de outubro.",
+    "wrong": "No dia 12 de outubro.",
+    "why": "O texto diz “October fifth, the day of his math test”. O dia 12 é a viagem."
+   },
+   {
+    "q": "Por que Marcos escreve um lembrete em cada data?",
+    "right": "Para não esquecer.",
+    "wrong": "Porque ele não gosta de outubro.",
+    "why": "O texto diz “so he never forgets”, ou seja, para nunca esquecer."
+   }
+  ],
+  "mission": {
+   "mission": "Um amigo pergunta quando é um evento seu e você responde com a data.",
+   "hint": "Use o mês e um ordinal: March fifth, May twentieth.",
+   "model": "The party is on March fifth.",
+   "surprise": "Is that this month or next month?",
+   "adapt": "Diga se a data é neste mês ou no mês que vem.",
+   "reply": "It is next month. I mark it today.",
+   "live": "Com o professor, diga cinco datas importantes da sua vida usando ordinais."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "I have a small blue bag.",
+   "why": "A pessoa perguntou quando é a viagem. Falar de uma bolsa não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 286,
+  "listen": {
+   "index": 3,
+   "fact": "9 de junho",
+   "distractor": "19 de junho",
+   "question": "Quando é o aniversário da Lia?"
+  },
+  "change": {
+   "source": 0,
+   "old": "gift",
+   "new": "card",
+   "topic": "O que a Lia dá ao Ben"
+  },
+  "grammar": {
+   "quote": "When is your birthday, Lia?",
+   "variant": "When is her birthday?",
+   "gap": "___ is your birthday?",
+   "right": "When",
+   "wrong": "Where",
+   "rule": "Para perguntar a data, use When: When is your birthday? Responda com My birthday is on + data. Para parabenizar, diga Happy birthday!",
+   "before": "My birthday is in June.",
+   "after": "My birthday is in May.",
+   "task": "Pergunte a um amigo quando é o aniversário dele e responda com o seu.",
+   "sample": "When is your birthday? My birthday is on August third.",
+   "change": "Troque Lia por outro nome: When is ...’s birthday?"
+  },
+  "story": "Today is Sam’s birthday. He is nine years old. His mom makes a big chocolate cake with nine candles. All his friends come to the party at four o’clock. Sam’s dad turns off the light, and everybody sings “Happy birthday” in the dark. Sam smiles and makes a wish. Then he blows out the candles. His dad takes a photo of the cake. His friend Mia gives him a small gift with a ribbon. Sam opens it, and inside he finds a new blue cap. “Thank you, Mia!” he says. “Hooray!” says Mia. Later, she asks, “When is your sister’s birthday?” Sam says, “It is next week.” Mia says, “Then we celebrate again!”",
+  "words": "wish = desejo · blow out = soprar · hooray = oba",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Sam comemora o aniversário com bolo, amigos e canções.",
+    "wrong": "Sam compra um presente para a irmã.",
+    "why": "O texto descreve a festa de Sam: bolo, velas, amigos e a música de parabéns."
+   },
+   {
+    "q": "Quantas velas tem o bolo?",
+    "right": "Nove.",
+    "wrong": "Dez.",
+    "why": "Sam tem nove anos e o bolo tem “nine candles”."
+   },
+   {
+    "q": "O que Mia quer fazer no final?",
+    "right": "Comemorar de novo no aniversário da irmã de Sam.",
+    "wrong": "Dar um bolo para Sam.",
+    "why": "Quando Sam diz que o aniversário da irmã é na próxima semana, Mia responde “Then we celebrate again!”."
+   }
+  ],
+  "mission": {
+   "mission": "Você quer parabenizar um amigo e perguntar a data do aniversário dele.",
+   "hint": "Diga Happy birthday! e depois pergunte When is your birthday?",
+   "model": "Happy birthday! When is your birthday?",
+   "surprise": "My birthday is on June ninth. How old are you?",
+   "adapt": "Responda a sua idade e diga que o aniversário dele é em breve.",
+   "reply": "I am twelve. Your birthday is soon!",
+   "live": "Com o professor, pergunte os aniversários de três pessoas e diga as datas."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The bus is late.",
+   "why": "A pessoa perguntou quando é o aniversário. Falar do ônibus não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 287,
+  "listen": {
+   "index": 2,
+   "fact": "às sete",
+   "distractor": "às oito",
+   "question": "A que horas o jantar começa?"
+  },
+  "change": {
+   "source": 5,
+   "old": "kebab",
+   "new": "pizza",
+   "topic": "A comida que o Ravi adora"
+  },
+  "grammar": {
+   "quote": "Can Ravi come with you?",
+   "variant": "Can you come to dinner?",
+   "gap": "Ava is busy. She ___ come.",
+   "right": "cannot",
+   "wrong": "can",
+   "rule": "Use Can you come? para convidar. Responda Yes, I can ou Sorry, I cannot. Depois de can e cannot, o verbo fica sem -s.",
+   "before": "He can come on Saturday.",
+   "after": "He can come on Sunday.",
+   "task": "Convide um amigo para um evento e responda a um convite.",
+   "sample": "Can you come to my party? Sorry, I cannot. I am busy.",
+   "change": "Troque dinner por outro evento: Can you come to ...?"
+  },
+  "story": "Rita wants to see her old friend Omar. She calls him on the phone and says, “Can you come to my house tonight?” Omar says, “Sorry, I cannot. I am busy with my homework.” Rita is sad, but then Omar says, “Can I come tomorrow?” Rita says, “Yes, you can! I am free all day.” The next day, Omar comes with a big box of kebab for lunch. They sit in the garden, eat, and talk for hours. Rita says, “This is a great invitation, even if it is one day late!”",
+  "words": "garden = jardim · homework = lição de casa · hours = horas",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Rita convida Omar, ele não pode no primeiro dia, mas vem no dia seguinte.",
+    "wrong": "Omar convida Rita para o jantar.",
+    "why": "Quem convida é Rita. Omar recusa por causa da lição, mas vem no dia seguinte."
+   },
+   {
+    "q": "Por que Omar não pode vir hoje à noite?",
+    "right": "Porque está ocupado com a lição de casa.",
+    "wrong": "Porque está doente.",
+    "why": "O texto diz “I am busy with my homework”."
+   },
+   {
+    "q": "O que Omar leva para o almoço?",
+    "right": "Uma caixa de espetinhos.",
+    "wrong": "Um bolo grande.",
+    "why": "O texto diz que ele chega com “a big box of kebab”."
+   }
+  ],
+  "mission": {
+   "mission": "Você quer convidar um amigo para jantar no sábado.",
+   "hint": "Pergunte Can you come to ...? e diga o horário.",
+   "model": "Can you come to dinner on Saturday? Come at seven.",
+   "surprise": "Sorry, I cannot. I am busy. Can I come on Sunday?",
+   "adapt": "Diga que o domingo pode e diga o horário.",
+   "reply": "Yes, you can. Come at six on Sunday.",
+   "live": "Com o professor, convide uma pessoa para três eventos e responda com Yes, I can ou Sorry, I cannot."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "My phone is new.",
+   "why": "A pessoa convidou para jantar. Falar do celular não aceita nem recusa o convite."
+  },
+  "examples": {}
+ },
+ {
+  "n": 288,
+  "listen": {
+   "index": 3,
+   "fact": "dez dólares",
+   "distractor": "doze dólares",
+   "question": "Quanto custa o cachecol?"
+  },
+  "change": {
+   "source": 4,
+   "old": "hat",
+   "new": "coat",
+   "topic": "O presente para o cachorro"
+  },
+  "grammar": {
+   "quote": "What about a scarf?",
+   "variant": "Why not buy a scarf?",
+   "gap": "What about ___ scarf?",
+   "right": "a",
+   "wrong": "an",
+   "rule": "Para sugerir, use What about + coisa ou Why not + verbo. Use a antes de som de consoante, como scarf, e an antes de vogal, como idea.",
+   "before": "What about a scarf?",
+   "after": "What about a hat?",
+   "task": "Sugira dois presentes para um amigo, um com What about e outro com Why not.",
+   "sample": "What about a book? Why not buy a game?",
+   "change": "Troque scarf por outro presente: What about a ...?"
+  },
+  "story": "Lena needs a present for her brother Pablo. His birthday is on Friday, and she has no idea. At the mall, she meets her friend Kim. Kim says, “What about a backpack?” Lena looks at one. It is nice, but it is too expensive. Then Kim says, “Why not buy a soccer ball?” Lena smiles. “Great idea! Pablo loves soccer.” The ball is only fifteen dollars. They also find a cute card with a dog on it. A woman at the next shop shows them a pretty hat for the dog on the card. Lena laughs and buys it too, as a funny extra gift. Lena buys all three. “Thank you, Kim,” she says. “You are a good friend.”",
+  "words": "mall = shopping · backpack = mochila · soccer ball = bola de futebol",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Lena não sabe o que dar ao irmão e a Kim sugere ideias.",
+    "wrong": "Lena e Kim jogam futebol no shopping.",
+    "why": "Lena precisa de um presente e a Kim ajuda com sugestões."
+   },
+   {
+    "q": "Por que Lena não compra a mochila?",
+    "right": "Porque é cara demais.",
+    "wrong": "Porque Pablo já tem uma.",
+    "why": "O texto diz que a mochila é bonita, mas “too expensive”."
+   },
+   {
+    "q": "Por que a bola é uma boa ideia?",
+    "right": "Porque Pablo adora futebol.",
+    "wrong": "Porque a bola é gratuita.",
+    "why": "Lena diz “Pablo loves soccer” e a bola custa só quinze dólares."
+   }
+  ],
+  "mission": {
+   "mission": "Um amigo precisa de um presente e você dá sugestões.",
+   "hint": "Use What about a ...? e Why not ...?",
+   "model": "What about a scarf? Why not buy a hat?",
+   "surprise": "Good idea. Is it cheap?",
+   "adapt": "Diga o preço e se acha que é barato.",
+   "reply": "Yes, it is cheap. It is only ten dollars.",
+   "live": "Com o professor, sugira presentes para cinco pessoas diferentes."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I walk to school.",
+   "why": "A pessoa disse que precisa de um presente. Falar de ir à escola não ajuda nisso."
+  },
+  "examples": {
+   "pale": [
+    "The wall is pale blue.",
+    "A parede é azul claro."
+   ]
+  }
+ },
+ {
+  "n": 289,
+  "listen": {
+   "index": 1,
+   "fact": "peixe grelhado",
+   "distractor": "frango grelhado",
+   "question": "O que a June tem para a gêmea?"
+  },
+  "change": {
+   "source": 4,
+   "old": "coat",
+   "new": "scarf",
+   "topic": "A peça de roupa da June"
+  },
+  "grammar": {
+   "quote": "I am hot, but my twin is cold",
+   "variant": "I am hot.",
+   "gap": "My twin ___ cold.",
+   "right": "is",
+   "wrong": "are",
+   "rule": "Para dizer como o corpo se sente, use be + adjetivo: I am hungry, she is cold, we are hot. My twin é singular, então usa is.",
+   "before": "I am hot.",
+   "after": "I am cold.",
+   "task": "Diga como você se sente agora e como um amigo se sente, usando hungry, hot ou cold.",
+   "sample": "I am hungry. My friend is cold.",
+   "change": "Troque hot por outro estado do corpo: I am ..."
+  },
+  "story": "It is a snowy night in Boston. Eli and his little sister Nora come home after a long walk. Eli is very cold, and his hands are red. Nora is hungry because she has no lunch. Their mom is in the apartment. She says, “You are both cold! Come inside.” She gives them warm blankets and grilled cheese sandwiches. Nora eats two. Soon the apartment is hot, and Eli takes off his coat. “Now I am hot,” he laughs. Mom smiles. “This is the best surprise after a cold walk,” she says.",
+  "words": "snowy = com neve · blanket = cobertor · sandwich = sanduíche",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Dois irmãos chegam com frio e fome, e a mãe cuida deles.",
+    "wrong": "Eli e Nora fazem um piquenique na neve.",
+    "why": "Eli e Nora voltam da rua com frio e fome, e a mãe dá cobertores e sanduíches."
+   },
+   {
+    "q": "Por que a Nora está com fome?",
+    "right": "Porque ela não tem almoço.",
+    "wrong": "Porque anda muito.",
+    "why": "O texto diz “Nora is hungry because she has no lunch”."
+   },
+   {
+    "q": "Por que Eli tira o casaco no final?",
+    "right": "Porque o apartamento ficou quente.",
+    "wrong": "Porque a mãe pede.",
+    "why": "O texto diz “Soon the apartment is hot, and Eli takes off his coat”."
+   }
+  ],
+  "mission": {
+   "mission": "Alguém pergunta como você está e você diz como seu corpo se sente.",
+   "hint": "Use I am + hungry, cold ou hot.",
+   "model": "I am cold, and my friend is hungry.",
+   "surprise": "Do you want a blanket?",
+   "adapt": "Diga que sim e agradeça; depois diga que sente calor.",
+   "reply": "Yes, please. Thank you. Now I am hot!",
+   "live": "Com o professor, diga como você, sua família e seus amigos se sentem em cinco situações."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "The bank is near the park.",
+   "why": "A pessoa perguntou se June está com calor. Falar do banco não responde."
+  },
+  "examples": {}
+ },
+ {
+  "n": 290,
+  "listen": {
+   "index": 2,
+   "fact": "20 de abril",
+   "distractor": "12 de abril",
+   "question": "Quando é a festa?"
+  },
+  "change": {
+   "source": 4,
+   "old": "candy",
+   "new": "flowers",
+   "topic": "O que dar à Peg"
+  },
+  "grammar": {
+   "quote": "Would you like some cake?",
+   "variant": "Do you want cake?",
+   "gap": "Please give ___ some candy.",
+   "right": "her",
+   "wrong": "she",
+   "rule": "Depois do verbo, use her, him, them, não she, he, they: give her, call him. Would you like some oferece algo com educação.",
+   "before": "Please give her the cake.",
+   "after": "Please give him the cake.",
+   "task": "Convide alguém para uma festa e ofereça algo para comer.",
+   "sample": "Can you come to my party? Would you like some cake?",
+   "change": "Troque cake por outra comida: Would you like some ...?"
+  },
+  "story": "Tomás plans a surprise party for his grandmother, Dona Celia. Her birthday is on April twentieth. He calls all the relatives and says, “Can you come? Please do not tell her.” On the day, Celia thinks she goes to dinner at a small café. When she opens the door, thirty people shout, “Surprise!” Celia is so happy that she cries. Tomás gives her a big hug and a gift. Then he offers her some cake. “Would you like some, Grandma?” he asks. “Yes, thank you,” she says. “This is my best birthday!”",
+  "words": "shout = gritar · cry = chorar · hug = abraço",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Tomás organiza uma festa surpresa para a avó.",
+    "wrong": "Dona Celia organiza um jantar para os parentes.",
+    "why": "Quem planeja é Tomás, e a avó não sabe da festa até abrir a porta."
+   },
+   {
+    "q": "Por que Tomás pede aos parentes para não contar?",
+    "right": "Porque a festa é uma surpresa para a avó.",
+    "wrong": "Porque a festa é pequena.",
+    "why": "Ele diz “Please do not tell her” e a avó pensa que vai a um jantar."
+   },
+   {
+    "q": "O que Celia sente quando abre a porta?",
+    "right": "Fica muito feliz e chora.",
+    "wrong": "Fica brava com todos.",
+    "why": "O texto diz que ela está tão feliz que chora e depois diz “This is my best birthday!”."
+   }
+  ],
+  "mission": {
+   "mission": "Você organiza uma festa para um amigo: convide alguém e ofereça algo para comer.",
+   "hint": "Use Can you come to ...? e depois Would you like some ...?",
+   "model": "Can you come to the party on April twentieth? Would you like some cake?",
+   "surprise": "Yes, I can. Is it a surprise?",
+   "adapt": "Diga que é uma surpresa e peça para não contar a ele ou ela.",
+   "reply": "Yes, it is a surprise, so please do not tell him.",
+   "live": "Com o professor, faça um convite completo com data, oferta de comida e agradecimento."
+  },
+  "turn": {
+   "index": 3,
+   "offTopic": "I live near the bank.",
+   "why": "A pessoa perguntou para quem é a festa. Falar de onde mora não responde."
+  },
+  "examples": {
+   "couple": [
+    "A couple of friends come to dinner.",
+    "Alguns amigos vêm jantar."
+   ],
+   "mess": [
+    "The kitchen is a mess.",
+    "A cozinha está uma bagunça."
+   ]
+  }
+ }
+]
