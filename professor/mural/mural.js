@@ -75,7 +75,7 @@
     return '<div class="rd"><div class="rd-full">' +
       '<div class="rttl"><span class="num" style="background:#7A5AE0">4</span><h2>Leia o texto</h2></div>' +
       '<div class="rh">' + esc(L.title) + '</div><div class="rm">Leia com calma. Depois ouça duas vezes: o texto some e você responde de memória.</div>' +
-      '<div class="rcols"><div class="rleft"><div id="rdText" class="rtext" style="font-size:' + fs + 'px">' + para(r.slice(0, half)) + para(r.slice(half)) + '</div>' +
+      '<div class="rcols"><div class="rleft"><div id="rdText" class="rtext" style="font-size:' + fs + 'px">' + (L.paras && L.paras.length > 1 ? L.paras.map(para).join('') : para(r.slice(0, half)) + para(r.slice(half))) + '</div>' +
       '<div id="rdQs" hidden><div class="ban"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4A2FA8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Texto escondido. Responda de memória!</span></div>' + qs + '<div class="qres" id="rdRes" hidden><span id="rdScore"></span><button data-act="reveal" id="rdReveal">Mostrar o texto</button></div></div></div>' +
       '<div class="rright"><div class="gal">' + [1, 2, 3, 4].map(function (i) { return slot('leitura-' + i); }).join('') + '</div>' +
       '<div class="abox"><button class="abtn" id="rdBtn" data-act="rdplay"><svg width="24" height="24"><use href="#spk"/></svg><span id="rdBtnT">Ouvir o texto (2×)</span></button><div class="adots"><i id="ad1"></i><i id="ad2"></i></div><div class="astat" id="rdStat"></div>' + (A1d ? '' : '<div style="text-align:center;margin-top:8px"><button class="tgl" data-act="pt" id="ptBtn">Mostrar tradução</button></div>') + '</div>' + (A1d && L.supp ? '<div class="supp"><b>Vocabulário de apoio</b><br>' + esc(L.supp) + '</div>' : '') + '</div></div></div>' +
@@ -263,22 +263,23 @@
   $('#nn').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('#go').click(); });
 
   /* dados reformulados do A1 vêm em arquivos de 100 aulas (a-1: 1–100 já na página); carrega o trecho da aula pedida */
-  var A1_CHUNKS = 3;
+  var CHUNKS = { A1: 4, A2: 3 };
   function a1chunk(level, n) {
-    var c = Math.ceil(n / 100);
-    if (level !== 'A1' || c < 2 || c > A1_CHUNKS || window['__a1c' + c]) return Promise.resolve();
+    var c = Math.ceil(n / 100), key = '__c' + level + c;
+    if (!CHUNKS[level] || c > CHUNKS[level] || (level === 'A1' && c === 1) || window[key]) return Promise.resolve();
     return new Promise(function (res) {
-      var s = document.createElement('script'); s.src = 'a1-data-' + c + '.js?v=2';
-      s.onload = s.onerror = function () { window['__a1c' + c] = 1; res(); }; document.head.appendChild(s);
+      var s = document.createElement('script'); s.src = level.toLowerCase() + '-data' + (c > 1 ? '-' + c : '') + '.js?v=1';
+      s.onload = s.onerror = function () { window[key] = 1; res(); }; document.head.appendChild(s);
     });
   }
-  /* aula A1 reformulada: histórias originais, perguntas de compreensão e frases de exemplo novas entram nos painéis do mural */
+  /* aula reformulada: histórias originais (com parágrafos), perguntas de compreensão e frases de exemplo novas entram nos painéis do mural */
   function prepareA1() {
     if (!a1p) a1p = window.A1P({ L: function () { return L; }, A: function () { return A1d; }, esc: esc, shuffle: shuffle, slot: slot, ttl: ttl });
     if (L._a1) return; L._a1 = 1;
     L.words.forEach(function (w) { if (!w.ex && A1d.examples && A1d.examples[w.en]) w.ex = A1d.examples[w.en]; });
-    var sents = A1d.story.match(/[^.!?]+[.!?]+["”’']*\s*/g) || [A1d.story];
-    L.reading = sents.map(function (x) { return [x.trim(), '']; });
+    var split = function (t) { return (t.match(/[^.!?]+[.!?]+["”’']*\s*/g) || [t]).map(function (x) { return [x.trim(), '']; }); };
+    L.paras = A1d.story.split(/\n\s*\n/).map(split);
+    L.reading = [].concat.apply([], L.paras);
     L.exercises = A1d.questions.map(function (q, i) { return { t: 'c', q: q[0], o: [q[1], q[2]], pt: '', why: q[3], skill: ['Ideia geral', 'Detalhe', 'Interpretação'][i] }; });
     L.supp = A1d.words;
   }
@@ -289,7 +290,7 @@
       try { history.replaceState(null, '', '?l=' + level + '&n=' + n); } catch (e) {}
       document.title = 'Aula ' + level + ' · ' + n + ' — Learning with Poggie';
       a1chunk(level, n).then(function () {
-        A1d = (level === 'A1' && window.poggieA1 && window.poggieA1[n - 1]) || null;
+        A1d = (window['poggie' + level] && window['poggie' + level][n - 1]) || null;
         if (A1d) prepareA1();
         render();
       });

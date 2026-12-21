@@ -56,3 +56,11 @@ Como os campos são usados no player (`professor/mural/a1.js`):
 - `listen.fact`/`distractor` podem ser em português (como as aulas 21–100) ou em inglês curto (como as aulas 11–20), mas sempre fiéis à fala tocada.
 - Aulas de revisão (títulos com “Revisão”) devem retomar a gramática das aulas anteriores; varie as habilidades em cada missão.
 - Aulas posteriores à 100 introduzem passado simples, futuro, comparações, conectores e pedidos mais longos: respeite o objetivo (`goal`/`grammar`) da aula e mantenha frases curtas e claras.
+
+## Lotes do A2 (arquivo `tools/mural/lotes/a2_N_M.json`, onde N–M é o intervalo de aulas do A2)
+- Mesmo formato e mesmos campos do A1; o conteúdo-base de cada aula está em `professor/mural/data/A2.json` (campo `n` = número da aula no A2).
+- Leitura (`story`): 120 a 180 palavras, 3 parágrafos curtos, com personagem, problema e consequência; verbos no passado, futuro (going to/will), comparações e modais conforme o objetivo da aula.
+- Inglês americano natural de nível A2: frases de até ~15 palavras, conectores simples (because, so, but, then, after that), sem estruturas de B1+.
+- Missões com um pouco mais de autonomia (2 a 3 frases, pedir/explicar/negociar); `surprise` deve exigir adaptar a resposta com uma informação nova.
+- `change.old` deve ser uma palavra de conteúdo da fala (substantivo, adjetivo, número, lugar), nunca parte de outra palavra (cuidado com “Brazil”/“Brazilian”).
+- Para A1 301–350 valem as mesmas regras das aulas 1–300 (leitura de 90 a 130 palavras).

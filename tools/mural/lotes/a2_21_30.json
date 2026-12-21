@@ -1,0 +1,362 @@
+[
+ {
+  "n": 21,
+  "listen": {"index": 5, "fact": "Entrega no sábado", "distractor": "Entrega no domingo", "question": "Quando o cliente precisa da entrega?"},
+  "change": {"source": 0, "old": "blue", "new": "green", "topic": "A cor do sofá"},
+  "grammar": {
+   "quote": "do you want to see another one?",
+   "variant": "Do you want to see the other one?",
+   "gap": "I do not like this lamp. Can I see ___ one?",
+   "right": "another",
+   "wrong": "others",
+   "rule": "Another significa mais um, qualquer outro: another one. Others é plural e não vem antes de one. The other aponta para um específico, quando só sobram dois.",
+   "before": "Show me another chair.",
+   "after": "Show me another sofa.",
+   "task": "Você está numa loja e não gostou de um item. Peça para ver mais um, usando another.",
+   "sample": "I do not like this table. Can I see another one, please?",
+   "change": "Troque another one por the other one: o que muda no sentido da pergunta?"
+  },
+  "story": "Marcos and his wife Lia need a new couch for their small living room. At a store in Denver, they see a green couch, but the color is too dark. “Can we see another one?” Lia asks. The clerk shows them a light brown sofa. “This one is nice,” Marcos says, “but the shape is too big.” Lia looks at the other sofa near the door. It is smaller, and it has a good price. “What about the others?” she asks. The clerk smiles. “Those are more expensive, but delivery is free this week.” Marcos checks the price again. Then he measures the wall with his phone. The small sofa fits, and the color matches their rug. They buy it, and the store brings it on Friday.",
+  "words": "couch = sofá · shape = formato · delivery = entrega",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Marcos e Lia procuram um sofá que caiba na sala e tenha bom preço.", "wrong": "Marcos e Lia compram o primeiro sofá que veem na loja.", "why": "Eles pedem “another one”, olham “the other sofa” e “the others” antes de decidir."},
+   {"q": "Por que eles não ficam com o sofá marrom?", "right": "O formato é grande demais.", "wrong": "A entrega é cara demais.", "why": "Marcos diz “the shape is too big”. A entrega só é mencionada como grátis."},
+   {"q": "Por que Marcos mede a parede?", "right": "Para saber se o sofá pequeno cabe na sala.", "wrong": "Para pintar a parede da cor do sofá.", "why": "Depois de medir, o texto diz “The small sofa fits”, então a medida serve para ver se ele cabe."}
+  ],
+  "mission": {
+   "mission": "Você está numa loja de móveis e o sofá que o vendedor mostrou é grande demais. Peça para ver outro e pergunte pelos demais.",
+   "hint": "Use another one para pedir mais um e the others para falar dos demais.",
+   "model": "This sofa is too big. Can I see another one? And what about the others?",
+   "surprise": "The other sofa is smaller, but it costs more. Which one do you want?",
+   "adapt": "Escolha um dos dois e explique em uma frase, usando the other.",
+   "reply": "I want the smaller one. The other one is too big for my living room.",
+   "live": "Com o professor, simule uma compra de móveis: peça outro item, pergunte pelos demais e escolha um."
+  },
+  "turn": {"index": 4, "offTopic": "My sister lives on Pine Street.", "why": "A vendedora perguntou se ele quer ver as outras cores. Falar de onde a irmã mora não responde."},
+  "examples": {}
+ },
+ {
+  "n": 22,
+  "listen": {"index": 5, "fact": "Sentando na cadeira velha", "distractor": "Quebrando a cadeira velha", "question": "O que o irmão da Tina está sempre fazendo?"},
+  "change": {"source": 1, "old": "black", "new": "white", "topic": "A cor da outra poltrona"},
+  "grammar": {
+   "quote": "my brother is always sitting on it",
+   "variant": "My brother sits on it.",
+   "gap": "My brother ___ always taking my chair!",
+   "right": "is",
+   "wrong": "are",
+   "rule": "Para reclamar de um hábito irritante, use am/is/are + always + verbo com -ing: He is always taking my chair. Sem always, a frase com sits só informa.",
+   "before": "He is always eating here.",
+   "after": "He is always sleeping here.",
+   "task": "Reclame de uma pessoa ou de um aparelho que sempre irrita você, usando always + -ing.",
+   "sample": "My neighbor is always playing loud music at night.",
+   "change": "Reescreva He sits on my chair como reclamação, usando is always."
+  },
+  "story": "Nora shares a small apartment with her cousin Jake. Jake is always borrowing her armchair, and he is always leaving his cups on the cushion. “I am tired of this,” Nora says. On Saturday, she goes to a furniture store. The modern chairs are beautiful, but they are expensive. Then she finds a comfortable gray armchair for ninety dollars. It is not as new as the others, but it is perfect for her bedroom. She also buys two washable covers. At home, Jake sits on the old chair in the living room and asks, “Where is the new armchair?” Nora smiles. “It is in my bedroom, and the door is closed!” Jake laughs. Now they both have a place to sit, and nobody is complaining.",
+  "words": "cushion = almofada · covers = capas · bedroom = quarto",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Nora compra uma poltrona para o quarto porque Jake sempre usa a dela.", "wrong": "Nora vende a poltrona velha para o primo Jake.", "why": "O texto começa com “Jake is always borrowing her armchair” e termina com a poltrona nova no quarto dela."},
+   {"q": "Quanto custa a poltrona que Nora compra?", "right": "Noventa dólares.", "wrong": "Duzentos dólares.", "why": "O texto diz “a comfortable gray armchair for ninety dollars”. As poltronas modernas é que são caras."},
+   {"q": "Por que Nora fecha a porta do quarto?", "right": "Para Jake não usar a poltrona nova.", "wrong": "Para Jake não ouvir a televisão.", "why": "Quando Jake pergunta pela poltrona, ela responde que está no quarto e que a porta está fechada, em tom de brincadeira."}
+  ],
+  "mission": {
+   "mission": "Seu colega de apartamento está sempre usando seu carregador sem pedir. Reclame com ele de forma educada.",
+   "hint": "Use are + always + verbo com -ing: You are always taking... Depois peça o que você quer.",
+   "model": "You are always taking my charger. Please ask me first.",
+   "surprise": "Sorry! I am always forgetting. Can I use it today?",
+   "adapt": "Responda que hoje pode, mas só se ele devolver à noite.",
+   "reply": "Okay, you can use it today, but please give it back tonight.",
+   "live": "Com o professor, reclame de dois hábitos de um colega usando always + -ing e peça uma mudança."
+  },
+  "turn": {"index": 2, "offTopic": "My room is on the second floor.", "why": "Ele falou de preço e de modelo moderno. Dizer onde fica o quarto não responde ao argumento."},
+  "examples": {}
+ },
+ {
+  "n": 23,
+  "listen": {"index": 5, "fact": "A montanha pequena perto da cidade", "distractor": "A montanha mais alta do Himalaia", "question": "Qual montanha eles podem escalar no fim de semana?"},
+  "change": {"source": 0, "old": "tallest", "new": "oldest", "topic": "O adjetivo da pergunta"},
+  "grammar": {
+   "quote": "What is the tallest mountain you know",
+   "variant": "Everest is taller than this mountain.",
+   "gap": "Everest is the ___ mountain in the world.",
+   "right": "tallest",
+   "wrong": "taller",
+   "rule": "Para comparar duas coisas, use -er + than (taller than). Para o extremo de um grupo, use the + -est: the tallest. Em adjetivos curtos terminados em consoante, dobre a letra: big, the biggest.",
+   "before": "This river is the longest.",
+   "after": "This river is the shortest.",
+   "task": "Escreva uma frase dizendo qual é o rio, a rua ou o prédio mais conhecido da sua região, usando the + -est.",
+   "sample": "The Amazon is the longest river in Brazil.",
+   "change": "Reescreva Ava is taller than Ben and Cora dizendo que ela é a mais alta do grupo."
+  },
+  "story": "Pablo has a school project about world records. He reads that Everest is the tallest mountain on Earth, and the Nile is one of the longest rivers. His teacher asks, “What is the oldest mountain range?” Pablo does not know, so he searches online. He learns that some mountains are older than Everest, but they are smaller. After school, he talks to his friend Sue about climbing. “I want to climb Everest one day,” he says. Sue laughs. “First, climb the smallest hill in our park!” On Sunday, they walk up the hill with a picnic. It is easy, and from the top they can see a river near the town. Pablo takes a photo for his project. The next day, he shows it to the class and says, “This is my favorite place.”",
+  "words": "record = recorde · hill = colina · picnic = piquenique",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Pablo faz um trabalho sobre recordes e sobe uma colina com a amiga.", "wrong": "Pablo escala o Everest com a professora.", "why": "Pablo só sonha com o Everest; a subida real que ele faz é a de uma colina do parque."},
+   {"q": "O que Pablo vê do alto da colina?", "right": "Um rio perto da cidade.", "wrong": "O Everest.", "why": "O texto diz “they can see a river near the town”."},
+   {"q": "Por que Sue manda Pablo subir a menor colina primeiro?", "right": "Porque ele ainda precisa começar com algo fácil antes de uma montanha grande.", "wrong": "Porque a colina é a mais alta do parque.", "why": "Sue ri e diz “the smallest hill”, uma brincadeira para dizer que o primeiro passo é pequeno."}
+  ],
+  "mission": {
+   "mission": "Um amigo estrangeiro vai visitar sua cidade. Diga a ele qual é o maior parque ou o lugar mais antigo para visitar.",
+   "hint": "Use the + adjetivo com -est: the biggest, the oldest. Inclua o nome do lugar.",
+   "model": "The biggest park in my city is Green Park. It is also the oldest.",
+   "surprise": "Is it the cheapest place to visit?",
+   "adapt": "Responda se é o mais barato ou não e dê um motivo.",
+   "reply": "Yes, it is the cheapest place, because the entrance is free.",
+   "live": "Com o professor, fale de três recordes (o maior, o mais alto, o mais antigo) da sua cidade ou do seu país."
+  },
+  "turn": {"index": 4, "offTopic": "Everest is the tallest in the world.", "why": "Ele perguntou qual montanha eles podem subir neste fim de semana. Repetir o recorde do Everest não responde."},
+  "examples": {}
+ },
+ {
+  "n": 24,
+  "listen": {"index": 7, "fact": "Doze dólares cada", "distractor": "Quinze dólares cada", "question": "Quanto custa cada ingresso?"},
+  "change": {"source": 3, "old": "exciting", "new": "scary", "topic": "Como são as cenas"},
+  "grammar": {
+   "quote": "Is it the most interesting?",
+   "variant": "Is it more interesting than the war drama?",
+   "gap": "That is the ___ boring movie of the year.",
+   "right": "most",
+   "wrong": "more",
+   "rule": "Com adjetivos longos, use the most antes do adjetivo para dizer o extremo do grupo: the most interesting. Para comparar só dois, use more ... than.",
+   "before": "This film is the most popular.",
+   "after": "This film is the most boring.",
+   "task": "Diga qual é a comida, o filme ou o lugar mais interessante que você conhece, usando the most.",
+   "sample": "The most delicious food in my city is pizza.",
+   "change": "Reescreva This film is more interesting than that one dizendo que é o mais interessante de todos."
+  },
+  "story": "Leo takes his grandmother Rita to the movie theater for her birthday. The line is long because a new space film is the most popular movie of the week. Rita prefers an old war drama, but Leo says, “It is the most boring film in town!” She laughs and buys the tickets for the space film, because it is her birthday and she wants Leo to be happy. Inside, Leo buys a big popcorn, and Rita carries a small bottle of water. At first, she looks bored. Then the scenes in space become more exciting, and she forgets her popcorn. After the film, she says, “This is the most beautiful film I know!” Leo is surprised. “Really?” “Yes,” Rita says. “Next month, I choose the film, and you buy the tickets.”",
+  "words": "tickets = ingressos · popcorn = pipoca · scenes = cenas",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Leo leva a avó ao cinema e ela gosta do filme popular.", "wrong": "Leo e a avó assistem ao drama de guerra.", "why": "Rita prefere o drama, mas compra ingressos para o filme espacial e acaba adorando."},
+   {"q": "Quem compra a pipoca?", "right": "Leo.", "wrong": "Rita.", "why": "O texto diz “Leo buys a big popcorn”; Rita só leva uma garrafa pequena de água."},
+   {"q": "O que mostra que Rita mudou de ideia sobre o filme?", "right": "Ela esquece a pipoca e depois elogia o filme.", "wrong": "Ela sai do cinema no meio do filme.", "why": "As cenas ficam mais emocionantes, ela esquece a pipoca e diz que é “the most beautiful film I know”."}
+  ],
+  "mission": {
+   "mission": "Um amigo pergunta qual filme ver neste fim de semana. Recomende o filme mais interessante que você já viu e diga por quê.",
+   "hint": "Use the most + adjetivo longo: the most interesting, the most popular. Depois dê um motivo.",
+   "model": "The most interesting film I know is a space movie. The scenes are very exciting.",
+   "surprise": "Is it the most popular film, too?",
+   "adapt": "Responda se é popular ou não e sugira quando assistir.",
+   "reply": "I think it is the most popular this week. Let us buy tickets for Saturday.",
+   "live": "Com o professor, escolha entre dois filmes: compare os dois e diga qual é o mais interessante."
+  },
+  "turn": {"index": 6, "offTopic": "I love the popcorn at home.", "why": "Ele perguntou se há dois lugares. Falar de pipoca em casa não responde."},
+  "examples": {}
+ },
+ {
+  "n": 25,
+  "listen": {"index": 7, "fact": "Oitenta dólares, com carregador", "distractor": "Cento e oitenta dólares, sem carregador", "question": "Quanto custa o celular e o que vem na caixa?"},
+  "change": {"source": 8, "old": "big", "new": "small", "topic": "O tamanho da tela"},
+  "grammar": {
+   "quote": "Is the old phone as fast as the new one?",
+   "variant": "The old phone is not as fast as the new one.",
+   "gap": "The old phone is not ___ heavy as the new one.",
+   "right": "as",
+   "wrong": "than",
+   "rule": "Use as + adjetivo + as para dizer que dois itens são iguais: as good as. Use not as + adjetivo + as para dizer que um tem menos: not as fast as.",
+   "before": "This phone is as good as that one.",
+   "after": "This phone is as cheap as that one.",
+   "task": "Compare dois objetos que você tem (celular, mochila, tênis) usando as ... as ou not as ... as.",
+   "sample": "My old laptop is not as fast as my new laptop.",
+   "change": "Reescreva The old phone is slower than the new one usando not as ... as."
+  },
+  "story": "Hana loves technology, but she does not have much money. Her old phone is slow, and the screen has a crack. At a small shop, the clerk shows her two phones. The new phone is more expensive, but the older model has a good price. “Is it as good as the new one?” Hana asks. “Not exactly,” the clerk says. “The screen is not as big, but the audio is as clear.” Hana tests a digital music app. The sound is great. She also holds both phones. The new one is heavy, and the older one is light. “My bag is always full, so I want the light phone,” she says. She pays seventy dollars and gets a free case. On the bus, she plays her favorite song and smiles.",
+  "words": "screen = tela · audio = áudio · heavy = pesado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Hana compara dois celulares e escolhe o mais leve e barato.", "wrong": "Hana conserta o celular velho na loja.", "why": "Ela testa os dois aparelhos e acaba pagando setenta dólares pelo modelo mais velho e leve."},
+   {"q": "O que os dois celulares têm igual?", "right": "O áudio é igualmente claro.", "wrong": "Os dois são leves.", "why": "O vendedor diz que a tela não é tão grande, “but the audio is as clear”. O novo é pesado."},
+   {"q": "Por que Hana escolhe o celular leve?", "right": "Porque a bolsa dela está sempre cheia.", "wrong": "Porque a tela é maior.", "why": "Ela diz “My bag is always full, so I want the light phone”. A tela do modelo velho não é tão grande."}
+  ],
+  "mission": {
+   "mission": "Você quer trocar de mochila e vê duas opções na loja. Compare as duas para o vendedor usando as ... as e not as ... as.",
+   "hint": "Use as + adjetivo + as para igual e not as + adjetivo + as para menos.",
+   "model": "The black bag is as big as the gray bag, but it is not as cheap.",
+   "surprise": "Which one do you want? The gray one is on sale today.",
+   "adapt": "Escolha uma e explique com not as ... as.",
+   "reply": "I want the gray one. The black bag is not as cheap as the gray one.",
+   "live": "Com o professor, compare dois celulares ou dois aplicativos e diga qual você prefere."
+  },
+  "turn": {"index": 2, "offTopic": "My bag is blue and heavy.", "why": "Ele perguntou sobre o áudio. Falar da cor e do peso da bolsa não responde."},
+  "examples": {}
+ },
+ {
+  "n": 26,
+  "listen": {"index": 5, "fact": "Dez minutos a pé", "distractor": "Vinte minutos de ônibus", "question": "Quanto tempo leva para chegar à praia?"},
+  "change": {"source": 7, "old": "ninety", "new": "eighty", "topic": "O preço por noite"},
+  "grammar": {
+   "quote": "the rooms are much better",
+   "variant": "The other hotel’s rooms are worse.",
+   "gap": "My room is ___ than yours; it is too small.",
+   "right": "worse",
+   "wrong": "badder",
+   "rule": "Better, worse e further são formas especiais: good vira better, bad vira worse e far vira further. Não use more nem -er com elas.",
+   "before": "This hotel is better.",
+   "after": "This hotel is worse.",
+   "task": "Compare dois lugares que você conhece (hotéis, cafés, escolas) usando better, worse ou closer.",
+   "sample": "My school is closer than the library, but the library is better.",
+   "change": "Reescreva The beach is far from the hotel dizendo que a praia é mais longe que a estação."
+  },
+  "story": "Dina and her brother Tom want to spend the weekend at the beach. They look at two hotels online. The first hotel is closer to the station, but the rooms look worse in the photos. The second hotel is further from the train, but the breakfast is better, and every room has a window. “Which one should we reserve?” Tom asks. Dina checks the reviews. “People say the first room is noisy at night,” she says. “That is worse for me.” They decide to reserve the second hotel and walk from the station. On Friday, the walk is longer than they expect, and Tom is tired. But the room is clean, and the beach is only five minutes away. In the morning, they eat a big breakfast on the terrace. “This was a better choice,” Dina says.",
+  "words": "reserve = reservar · breakfast = café da manhã · station = estação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dina e Tom comparam dois hotéis e escolhem o que tem melhor café e quartos.", "wrong": "Dina e Tom ficam no hotel mais perto da estação.", "why": "Eles reservam o segundo hotel, que é mais longe da estação, mas tem café melhor."},
+   {"q": "Por que Dina não quer o primeiro hotel?", "right": "Dizem que o quarto é barulhento à noite.", "wrong": "O café da manhã é caro.", "why": "Dina lê as avaliações e diz “the first room is noisy at night. That is worse for me.”"},
+   {"q": "Por que Dina diz que foi uma escolha melhor?", "right": "Porque o quarto, o café e a praia compensaram a caminhada mais longa.", "wrong": "Porque a caminhada da estação foi mais curta que o esperado.", "why": "O texto diz que a caminhada foi “longer than they expect”, mas o quarto, a praia e o café da manhã foram bons."}
+  ],
+  "mission": {
+   "mission": "Você e um amigo vão reservar um hotel para o fim de semana. Compare dois hotéis e escolha um.",
+   "hint": "Use closer, further, better e worse sem more. Depois escolha e diga o motivo.",
+   "model": "Hotel A is closer to the beach, but Hotel B has better rooms. Let us reserve Hotel B.",
+   "surprise": "Hotel B is further from the station. Is that a problem for you?",
+   "adapt": "Diga se é um problema ou não e proponha uma solução.",
+   "reply": "It is not a problem. We can take a taxi from the station.",
+   "live": "Com o professor, compare duas cidades para viajar e diga qual é melhor, pior, mais perto e mais longe."
+  },
+  "turn": {"index": 2, "offTopic": "My room is on the second floor.", "why": "Ela perguntou sobre o café da manhã. Dizer em que andar fica o quarto não responde."},
+  "examples": {}
+ },
+ {
+  "n": 27,
+  "listen": {"index": 5, "fact": "Trinta dólares", "distractor": "Quarenta dólares", "question": "Quanto custa a mochila com desconto?"},
+  "change": {"source": 1, "old": "blue", "new": "red", "topic": "A cor da mochila"},
+  "grammar": {
+   "quote": "Which backpack is better for a school trip to the beach?",
+   "variant": "Is the blue backpack better than the green one?",
+   "gap": "The blue backpack is stronger ___ the green one.",
+   "right": "than",
+   "wrong": "that",
+   "rule": "Para escolher entre duas coisas, pergunte Which is better? e compare com -er + than: stronger than, lighter than, cheaper than.",
+   "before": "Which is better?",
+   "after": "Which is cheaper?",
+   "task": "Pergunte a um vendedor qual de dois produtos é melhor para o que você precisa.",
+   "sample": "Which laptop is better for school, this one or that one?",
+   "change": "Reescreva The blue backpack is strong. The green backpack is not as strong usando stronger than."
+  },
+  "story": "Eli has a camping trip with his scout group, and he needs a new backpack. At the store, he sees two options. The green backpack is lighter, but the blue one is stronger. “Which is better for me?” he asks his uncle. “It depends,” says his uncle. “How much stuff do you carry?” Eli lists his sleeping bag, water, and food. “Then the weight is important,” his uncle says, “but strong straps are more useful.” Eli checks the price. The blue backpack has a discount of ten dollars today, so it is cheaper than the green one. He cannot choose quickly, so he puts a heavy bag inside both backpacks and walks around the store. The blue one feels more comfortable. Eli buys it and thanks his uncle for the help.",
+  "words": "stuff = coisas · weight = peso · discount = desconto",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Eli compara duas mochilas para uma viagem e escolhe a azul.", "wrong": "Eli compra as duas mochilas para o tio.", "why": "Ele analisa peso, força e preço e acaba comprando só a mochila azul."},
+   {"q": "Por que a mochila azul é mais barata hoje?", "right": "Ela tem um desconto de dez dólares.", "wrong": "Ela é menor que a verde.", "why": "O texto diz “The blue backpack has a discount of ten dollars today”."},
+   {"q": "Por que Eli coloca uma bolsa pesada dentro das mochilas?", "right": "Para testar qual é mais confortável com peso.", "wrong": "Para o tio carregar as mochilas para ele.", "why": "Ele anda pela loja com cada mochila e percebe que “the blue one feels more comfortable”."}
+  ],
+  "mission": {
+   "mission": "Seu amigo quer comprar uma mochila para uma viagem. Pergunte ao vendedor qual é melhor e se há desconto.",
+   "hint": "Use Which ... is better? e compare com stronger than, lighter than ou cheaper than.",
+   "model": "Which backpack is better for a weekend trip? And is there a discount on the blue one?",
+   "surprise": "The green one is lighter, but the blue one is stronger. Which do you choose?",
+   "adapt": "Escolha uma e explique com lighter ou stronger.",
+   "reply": "I choose the blue one because it is stronger than the green one.",
+   "live": "Com o professor, simule uma compra: compare dois produtos, pergunte o preço e escolha um."
+  },
+  "turn": {"index": 4, "offTopic": "The beach is far from here.", "why": "Ele perguntou o preço depois do desconto. Falar da distância da praia não responde."},
+  "examples": {}
+ },
+ {
+  "n": 28,
+  "listen": {"index": 8, "fact": "O trem das oito", "distractor": "O trem das nove", "question": "Que trem ele deve pegar?"},
+  "change": {"source": 6, "old": "weekend", "new": "month", "topic": "Quando visitar"},
+  "grammar": {
+   "quote": "Is your city more crowded than my village?",
+   "variant": "My village is less crowded than your city.",
+   "gap": "The city is ___ than the village.",
+   "right": "more crowded",
+   "wrong": "most crowded",
+   "rule": "Adjetivos longos usam more antes do adjetivo: more crowded than. Adjetivos curtos terminados em -y trocam o y por -ier: noisy vira noisier. Most é para o extremo do grupo.",
+   "before": "My city is noisier than yours.",
+   "after": "My city is quieter than yours.",
+   "task": "Compare a sua cidade ou o seu bairro com outro lugar que você conhece.",
+   "sample": "My city is bigger than my village, but my village is quieter.",
+   "change": "Transforme The city is noisy. The village is quiet. em uma frase com noisier than."
+  },
+  "story": "Carla lives in a big city, but her aunt Rosa lives in a small village. Carla visits her for the weekend. She takes a train, and the village is quieter than her district. There is no parking problem, and there are only two shops on the main street. “It is less crowded than my city,” Carla says. “But I like it!” In the morning, she watches runners in the park and drinks coffee with Rosa. By Sunday, however, she feels a little bored. “Is there a movie theater?” she asks. “No,” Rosa laughs, “but we have a great bakery.” On the train home, Carla thinks about both places. “The city is noisier and more exciting,” she says, “but the village is better for resting.”",
+  "words": "district = bairro · runners = corredores · crowded = lotado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Carla compara a cidade grande com o vilarejo da tia.", "wrong": "Carla se muda para o vilarejo da tia.", "why": "Ela passa o fim de semana lá e, na volta, compara os dois lugares, sem se mudar."},
+   {"q": "O que Carla vê de manhã no parque?", "right": "Corredores.", "wrong": "Crianças indo para a escola.", "why": "O texto diz “she watches runners in the park”."},
+   {"q": "Por que Carla fica um pouco entediada no domingo?", "right": "Porque há poucas coisas para fazer no vilarejo.", "wrong": "Porque o trem demora muito.", "why": "Ela pergunta se há cinema e a tia só oferece a padaria, o que mostra que há pouco para fazer."}
+  ],
+  "mission": {
+   "mission": "Um amigo quer morar no seu bairro. Compare o seu bairro com o centro da cidade para ajudá-lo a decidir.",
+   "hint": "Use quieter, noisier, more crowded e less crowded com than.",
+   "model": "My district is quieter than the city center, and it is less crowded.",
+   "surprise": "Is there parking near your building?",
+   "adapt": "Responda sobre o estacionamento e diga se o bairro é bom para ele.",
+   "reply": "Yes, there is free parking, and it is easier than in the city.",
+   "live": "Com o professor, compare duas cidades ou dois bairros e diga em qual você prefere morar."
+  },
+  "turn": {"index": 6, "offTopic": "My shop is closed on Sundays.", "why": "Ela convidou o amigo para visitar. Falar de uma loja fechada não responde ao convite."},
+  "examples": {}
+ },
+ {
+  "n": 29,
+  "listen": {"index": 3, "fact": "Respirar mais fundo", "distractor": "Correr mais rápido", "question": "Qual dica a corredora dá?"},
+  "change": {"source": 5, "old": "wet", "new": "dry", "topic": "Como está a grama"},
+  "grammar": {
+   "quote": "Why do you always run faster than me?",
+   "variant": "Why are you a faster runner than me?",
+   "gap": "Ana speaks ___ than Ben, so I understand her.",
+   "right": "more slowly",
+   "wrong": "more slow",
+   "rule": "Para comparar como alguém faz uma ação, use um advérbio: faster, harder, earlier ou more + advérbio com -ly (more slowly, more carefully). Adjetivos como slow descrevem pessoas ou coisas, não ações.",
+   "before": "I run harder than you.",
+   "after": "I run earlier than you.",
+   "task": "Compare como você e um amigo fazem algo (estudar, dormir, falar, correr).",
+   "sample": "My sister sleeps earlier than I do.",
+   "change": "Reescreva Tom is a fast runner. Ben is a slow runner usando runs faster than."
+  },
+  "story": "Ben wants to improve his fitness, so he joins a running group in his town. The first morning, he starts faster than everyone, but after ten minutes his cheeks are red, and he cannot breathe. A woman named Kim runs next to him. “Start more slowly,” she says. “And breathe more deeply.” Ben tries it carefully. He feels better. The next week, he arrives earlier than the others and warms up on the grass. He still runs slower than Kim, but he finishes the whole route. After the run, Kim says, “You train harder than before.” Ben smiles. “I want to train with you every Sunday,” he says. “Good,” Kim answers, “but do not run faster than your body can go.”",
+  "words": "cheeks = bochechas · fitness = condicionamento físico · grass = grama",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Ben aprende a correr com mais calma e melhora com a ajuda da Kim.", "wrong": "Ben vence uma corrida contra a Kim.", "why": "Kim ensina a começar devagar e respirar fundo; Ben ainda corre mais devagar que ela."},
+   {"q": "O que acontece com Ben depois de dez minutos na primeira corrida?", "right": "As bochechas ficam vermelhas e ele não consegue respirar.", "wrong": "Ele chega antes de todos.", "why": "O texto diz “his cheeks are red, and he cannot breathe”, porque ele começou rápido demais."},
+   {"q": "O que mostra que Ben melhorou?", "right": "Ele termina todo o percurso.", "wrong": "Ele corre mais rápido que a Kim.", "why": "O texto diz “He still runs slower than Kim, but he finishes the whole route”."}
+  ],
+  "mission": {
+   "mission": "Um amigo corre mais rápido que você. Peça uma dica e compare como vocês correm.",
+   "hint": "Use faster, harder, more slowly e more deeply com than.",
+   "model": "You run faster than me. Can you show me how to start more slowly?",
+   "surprise": "I start slowly, but I breathe more deeply. What do you do?",
+   "adapt": "Diga o que você faz de forma diferente, comparando com ele.",
+   "reply": "I start faster than you, but I get tired earlier.",
+   "live": "Com o professor, compare como você e um colega fazem três coisas: acordar, estudar e caminhar."
+  },
+  "turn": {"index": 0, "offTopic": "I want to buy a new pair of shoes.", "why": "Ele perguntou por que ela corre mais rápido. Falar de tênis novos não responde."},
+  "examples": {}
+ },
+ {
+  "n": 30,
+  "listen": {"index": 5, "fact": "Quarenta dólares", "distractor": "Quatrocentos dólares", "question": "Quanto custa o plano mensal?"},
+  "change": {"source": 3, "old": "new", "new": "old", "topic": "O estado das máquinas"},
+  "grammar": {
+   "quote": "It is cheaper than the others",
+   "variant": "It is the cheapest gym in town.",
+   "gap": "The second gym is not as big ___ the first one.",
+   "right": "as",
+   "wrong": "than",
+   "rule": "Revise as três formas: cheaper than para comparar dois, the cheapest para o extremo do grupo e (not) as ... as para igual ou menos. Not as big as não leva than.",
+   "before": "This gym is cheaper than that gym.",
+   "after": "This gym is bigger than that gym.",
+   "task": "Compare três opções (planos, lojas, escolas) usando cheaper than, the best e as ... as.",
+   "sample": "Plan A is cheaper than Plan B, but Plan C is the best.",
+   "change": "Reescreva The first gym is cheap. The second gym is not cheap usando cheaper than."
+  },
+  "story": "Sam is thinking about joining a gym. He visits two places on the same day. The first gym is cheaper, but it is smaller and very crowded. The second gym is bigger, and it has newer machines. A trainer shows him the monthly plan and the yearly plan. “The yearly plan is the best deal,” she says, “but only if you come every week.” Sam checks his schedule. He works until six, and the second gym is open until eleven. He also sees the scales near the lockers and thinks about his goal: ten pounds in three months. “The first gym is not as expensive,” Sam tells her, “but I prefer the bigger one.” He chooses the monthly plan first. Two months later, he is a happy member, and he buys the yearly plan.",
+  "words": "member = sócio · trainer = treinador · scales = balança",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Sam compara duas academias e escolhe a maior, com plano mensal primeiro.", "wrong": "Sam compra o plano anual da academia mais barata.", "why": "Ele prefere “the bigger one” e só depois de dois meses compra o plano anual."},
+   {"q": "Qual é a vantagem da segunda academia para Sam?", "right": "Ela fica aberta até mais tarde.", "wrong": "Ela tem o plano mais barato.", "why": "Ele trabalha até as seis e a academia abre até as onze; a mais barata é a primeira."},
+   {"q": "Por que Sam escolhe primeiro o plano mensal?", "right": "Para testar a academia antes de pagar o ano todo.", "wrong": "Porque o plano anual não existe.", "why": "Dois meses depois ele está feliz e compra o plano anual, o que mostra que o mensal serviu de teste."}
+  ],
+  "mission": {
+   "mission": "Você precisa escolher entre dois planos de academia ou de curso. Pergunte o preço e compare as opções.",
+   "hint": "Use cheaper than, the cheapest e as ... as. Depois diga qual plano você escolhe.",
+   "model": "Which plan is cheaper, the monthly or the yearly? And is the second gym as big as the first one?",
+   "surprise": "The yearly plan is cheaper per month, but you pay all at once. What do you choose?",
+   "adapt": "Escolha um plano e justifique a escolha.",
+   "reply": "I choose the monthly plan because I do not have much money now.",
+   "live": "Com o professor, compare três planos ou três lugares e explique qual é o melhor para você."
+  },
+  "turn": {"index": 4, "offTopic": "I go to the gym on Mondays.", "why": "Ele perguntou o preço do plano mensal. Dizer em que dia vai à academia não responde."},
+  "examples": {}
+ }
+]

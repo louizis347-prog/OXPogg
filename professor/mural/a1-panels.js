@@ -1,5 +1,5 @@
 /* Painéis reformulados do A1 (escuta em 3 rodadas, gramática com 4 desafios, missão em duas tentativas),
-   desenhados no mesmo mural das demais aulas. Usado por mural.js quando a aula tem dados em window.poggieA1. */
+   desenhados no mesmo mural das demais aulas. Usado por mural.js quando a aula tem dados em window.poggie + nível */
 window.A1P = function (C) {
   var esc = C.esc, S = {}, rec = null, pending = false;
   var TURN = [
@@ -109,7 +109,7 @@ window.A1P = function (C) {
         if (player.src) URL.revokeObjectURL(player.src);
         player.src = URL.createObjectURL(new Blob(chunks, { type: chunks[0] && chunks[0].type }));
         player.hidden = false; var dl = area.querySelector('.dl'); dl.href = player.src; dl.hidden = false;
-        dl.download = 'A1-' + C.L().n + '-fala-' + area.dataset.prac + ((chunks[0] && /mp4/.test(chunks[0].type)) ? '.m4a' : '.webm');
+        dl.download = C.L().level + '-' + C.L().n + '-fala-' + area.dataset.prac + ((chunks[0] && /mp4/.test(chunks[0].type)) ? '.m4a' : '.webm');
         btn.textContent = '● Gravar novamente'; out.textContent = 'Ouça sua resposta antes de continuar.'; out.className = 'fbk on';
       };
       rec.start(); btn.textContent = '■ Parar gravação'; out.textContent = 'Gravando neste aparelho…'; out.className = 'fbk on';
@@ -159,7 +159,7 @@ window.A1P = function (C) {
     if (a === 'save') {
       var ans = [].slice.call(document.querySelectorAll('#a1m textarea')).map(function (x) { return x.value.trim() || '(gravação salva separadamente)'; });
       var text = [L.title, m[0], ans[0], ans[1], m[3], ans[2], m[6]].join('\n\n'), lk = document.createElement('a');
-      lk.download = 'A1-' + L.n + '.txt'; lk.href = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' })); lk.click();
+      lk.download = L.level + '-' + L.n + '.txt'; lk.href = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' })); lk.click();
       setTimeout(function () { URL.revokeObjectURL(lk.href); }, 10000); return true;
     }
     if (a === 'nextlesson') { document.getElementById('next').click(); return true; }
