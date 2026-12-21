@@ -1,0 +1,162 @@
+[
+ {
+  "n": 321,
+  "listen": {"index": 7, "fact": "Cinquenta dólares", "distractor": "Mil dólares", "question": "Quanto dinheiro o cliente vai depositar hoje?"},
+  "change": {"source": 4, "old": "thousand", "new": "hundred", "topic": "O valor do limite"},
+  "grammar": {"quote": "Yes, there is one on the desk.", "variant": "Yes, there’s one on the desk.", "gap": "___ a bank near here?", "right": "Is there", "wrong": "Are there", "rule": "Use there is com uma coisa só: there is a form. Nas perguntas, o verbo vem antes: Is there a form? Em fala rápida, there is vira there’s.", "before": "There is a form on the desk.", "after": "There is a pen on the desk.", "task": "Pergunte a um funcionário do banco se existe um cartão de crédito sem taxa.", "sample": "Is there a credit card with no fee?", "change": "Escreva Yes, there is one on the desk. na forma curta, com there’s."},
+  "story": "Mina is from Peru, and today she opens an account at a bank in Denver. She is nervous. Her English is not perfect, but she has her passport and a little money. “Is there a form to fill?” she asks. The clerk smiles. “Yes, there is one on the desk.” Mina fills the form with her address and phone number. Then she asks about a credit card. “Is there a limit?” she says. “Yes, fifty dollars at first,” the clerk says. Mina wants to make a deposit, too. She puts one hundred dollars on the desk. The clerk gives her a small card. Now Mina has an account in the United States, and she is very happy.",
+  "words": "passport = passaporte · nervous = nervosa · clerk = atendente",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Mina abre uma conta em um banco nos Estados Unidos.", "wrong": "Mina muda de país e procura um emprego em um banco.", "why": "O texto começa com “today she opens an account at a bank in Denver” e mostra cada passo, do formulário ao depósito."},
+   {"q": "Qual é o limite do cartão de crédito no começo?", "right": "Cinquenta dólares.", "wrong": "Cem dólares.", "why": "O atendente diz “fifty dollars at first”. Os cem dólares são o depósito que Mina deixa na mesa."},
+   {"q": "Por que Mina fica feliz no fim?", "right": "Porque agora ela tem uma conta nos Estados Unidos.", "wrong": "Porque o atendente fala português com ela.", "why": "A última frase diz “Now Mina has an account in the United States”. O texto diz que o inglês dela não é perfeito, mas dá certo."}
+  ],
+  "mission": {"mission": "Você está em um banco nos Estados Unidos e quer abrir uma conta. Diga o que você quer e pergunte se existe um formulário.", "hint": "Comece com I want to e pergunte com Is there… e a palavra form.", "model": "I want to open an account. Is there a form to fill?", "surprise": "Yes, there is one on the desk. Do you want a credit card, too?", "adapt": "Responda que sim e pergunte se existe um limite para o cartão.", "reply": "Yes, please. Is there a limit?", "live": "Com o professor, simule a abertura de uma conta: peça o formulário, o cartão e diga quanto quer depositar."},
+  "turn": {"index": 1, "offTopic": "I have a red car.", "why": "O atendente perguntou se existe um formulário. Falar de um carro não responde a essa pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 322,
+  "listen": {"index": 3, "fact": "Treze dólares", "distractor": "Onze dólares", "question": "Quanto custam os dois selos para o Brasil?"},
+  "change": {"source": 5, "old": "eleven", "new": "seven", "topic": "Quantos dias a carta leva"},
+  "grammar": {"quote": "How long will it take to arrive?", "variant": "How much are the stamps?", "gap": "How ___ does the letter take to arrive?", "right": "long", "wrong": "much", "rule": "Use How much para preço e How long para tempo. How long is it? pergunta quanto tempo leva; How much is it? pergunta quanto custa.", "before": "How much are the stamps?", "after": "How much is the letter?", "task": "Pergunte a um funcionário do correio quanto tempo leva uma carta para chegar ao Brasil.", "sample": "How long does a letter take to Brazil?", "change": "Troque How long por How much na pergunta How long will it take to arrive? e diga o que ela pergunta agora."},
+  "story": "Teo lives in Chicago, and his grandmother lives in Recife. Her birthday is in eleven days, so he writes her a letter. He goes to the post office with a small gift. “How much are the stamps to Brazil?” he asks. “Two stamps are thirteen dollars,” the woman says. Teo pays and writes the address on the envelope. Then he asks, “How long will it take to arrive?” She checks the screen. “It takes about ten days.” Teo looks worried. “That is too slow!” The woman says, “Send it today, and it will be there on time.” Teo smiles, gives her the letter, and says thank you.",
+  "words": "gift = presente · worried = preocupado · on time = a tempo",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Teo manda uma carta ao Brasil para o aniversário da avó.", "wrong": "Teo compra um selo para uma carta que vai para Chicago.", "why": "O texto diz que a avó mora em Recife e que o aniversário dela é em onze dias. Por isso Teo escreve a carta."},
+   {"q": "Quanto tempo a carta leva para chegar?", "right": "Cerca de dez dias.", "wrong": "Cerca de onze dias.", "why": "A mulher diz “about ten days”. O número onze aparece só para o aniversário, que é em onze dias."},
+   {"q": "Por que a mulher diz para Teo enviar a carta hoje?", "right": "Porque assim a carta chega antes do aniversário.", "wrong": "Porque o correio fecha para sempre amanhã.", "why": "Ela diz “Send it today, and it will be there on time”. A carta leva dez dias e o aniversário é em onze."}
+  ],
+  "mission": {"mission": "Você está no correio e quer mandar uma carta para outro país. Pergunte o preço e quanto tempo ela leva.", "hint": "Use How much para o preço e How long para o tempo.", "model": "How much is a stamp to Brazil? How long will it take to arrive?", "surprise": "A stamp is six dollars. It takes about ten days. Is that okay?", "adapt": "Diga que está bom e pergunte se pode mandar a carta hoje.", "reply": "Yes, that is okay. Can I send it today?", "live": "Com o professor, simule uma ida ao correio: escreva o endereço, pergunte o preço dos selos e o tempo de entrega."},
+  "turn": {"index": 4, "offTopic": "I like the blue envelope.", "why": "A pergunta foi sobre o tempo de entrega. Gostar de um envelope não responde a ela."},
+  "examples": {}
+ },
+ {
+  "n": 323,
+  "listen": {"index": 3, "fact": "Vence às segundas-feiras", "distractor": "Vence aos sábados", "question": "Quando o romance deve ser devolvido?"},
+  "change": {"source": 0, "old": "novel", "new": "magazine", "topic": "O que a pessoa quer pegar emprestado"},
+  "grammar": {"quote": "Can I return it at the desk?", "variant": "Can I borrow this novel?", "gap": "Can I ___ this book for two weeks?", "right": "borrow", "wrong": "returns", "rule": "Depois de Can I, use o verbo simples, sem -s: Can I borrow…? Can I return…? Use borrow para pegar emprestado e return para devolver.", "before": "Can I borrow this novel?", "after": "Can I borrow this book?", "task": "Peça ao bibliotecário para pegar emprestado um livro de receitas.", "sample": "Can I borrow this cookbook, please?", "change": "Troque borrow por return em Can I borrow this novel? e diga o que a pergunta significa."},
+  "story": "Lena loves novels. Every Saturday she goes to the library near her house. Today she finds a new book about a girl in Paris. “Can I borrow this novel?” she asks the librarian. “Yes. Please show me your card,” he says. Lena looks in her bag, but she cannot find it. She is worried. Then she finds the card under her keys. The librarian says, “The book is due on Mondays, so return it in two weeks.” Lena says thank you and puts the novel in her bag. She wants to read the first chapter tonight, and she does not want to return the book late.",
+  "words": "librarian = bibliotecário · chapter = capítulo · late = atrasado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Lena pega um romance emprestado na biblioteca.", "wrong": "Lena compra um romance em uma livraria de Paris.", "why": "O texto diz que ela vai à biblioteca e pergunta “Can I borrow this novel?”. O livro é sobre uma menina em Paris, mas Lena não está lá."},
+   {"q": "Onde Lena encontra o cartão da biblioteca?", "right": "Embaixo das chaves.", "wrong": "No balcão.", "why": "O texto diz “she finds the card under her keys”. No começo, ela procura na bolsa e não encontra."},
+   {"q": "Por que Lena não quer devolver o livro atrasada?", "right": "Porque o livro vence na data certa e ela quer respeitá-la.", "wrong": "Porque ela já leu o livro inteiro.", "why": "O bibliotecário disse que o livro vence em duas semanas. Lena ainda vai ler o primeiro capítulo à noite."}
+  ],
+  "mission": {"mission": "Você está na biblioteca e quer pegar um livro emprestado. Peça o livro e pergunte quando precisa devolvê-lo.", "hint": "Use Can I borrow… para pedir e When is it due? para a data.", "model": "Can I borrow this book, please? When is it due?", "surprise": "Yes, show me your card. It is due on Monday.", "adapt": "Diga que não tem o cartão agora e pergunte se pode trazê-lo amanhã.", "reply": "I do not have my card now. Can I bring it tomorrow?", "live": "Com o professor, simule uma ida à biblioteca: peça um livro, mostre o cartão e pergunte onde devolver."},
+  "turn": {"index": 0, "offTopic": "I live near the park.", "why": "A pessoa pediu um livro emprestado. Falar de onde mora não responde ao pedido."},
+  "examples": {}
+ },
+ {
+  "n": 324,
+  "listen": {"index": 5, "fact": "Em agosto, com o filho", "distractor": "Em maio, com o marido", "question": "Quando e com quem Tina quer viajar para o Brasil?"},
+  "change": {"source": 6, "old": "Friday", "new": "Sunday", "topic": "O dia da semana"},
+  "grammar": {"quote": "He is at school until three in the afternoon.", "variant": "He is at the school until three.", "gap": "My husband is ___ work now.", "right": "at", "wrong": "in the", "rule": "Para home, work e school, use at sem artigo: at home, at work, at school. Com the, a frase fica diferente e fala de um prédio específico.", "before": "He is at school.", "after": "He is at home.", "task": "Diga onde sua irmã está agora, usando at home, at work ou at school.", "sample": "My sister is at work now.", "change": "Troque He is at school por She is e at work: como fica a frase?"},
+  "story": "Hana works at a flower shop in Seattle. Her mornings are busy. At seven, she takes her son Leo to school. At eight, she is at work, and the shop stays open until six. On Saturdays, she is at home with Leo. This Saturday, she wants to call her mother in Brazil, but the time there is different. “What time is it in São Paulo?” she asks her husband. “It is four hours later,” he says. So Hana waits until nine at night. Her mother is at home, and she smiles on the phone. “Come in August!” she says. Hana looks at Leo. “We want to travel in August,” she says. “All of us!”",
+  "words": "busy = ocupada · later = mais tarde · phone = telefone",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Hana organiza o dia a dia e liga para a mãe, no Brasil.", "wrong": "Hana viaja para o Brasil neste fim de semana.", "why": "O texto mostra a rotina dela e termina com uma ligação. A viagem é só um plano para agosto."},
+   {"q": "Onde Hana está às oito da manhã?", "right": "No trabalho, na floricultura.", "wrong": "Na escola, com Leo.", "why": "O texto diz “At eight, she is at work”. Ela leva Leo à escola às sete."},
+   {"q": "Por que Hana espera até as nove da noite para ligar?", "right": "Porque no Brasil é mais tarde e a mãe está em casa.", "wrong": "Porque a mãe dela trabalha até as nove.", "why": "O marido diz que lá é quatro horas mais tarde. Depois o texto diz que a mãe está em casa."}
+  ],
+  "mission": {"mission": "Um colega americano pergunta sobre a sua semana. Diga onde você está de manhã e em que dia vai ao banco.", "hint": "Use at work ou at home, sem artigo, e on com o dia da semana.", "model": "I am at work in the morning. I go to the bank on Saturdays.", "surprise": "And when do you want to travel? In July?", "adapt": "Diga que prefere viajar em agosto e quem vai com você.", "reply": "No, I want to travel in August with my son.", "live": "Com o professor, converse sobre a sua rotina: onde você está de manhã, de tarde e aos domingos."},
+  "turn": {"index": 2, "offTopic": "I like red shoes.", "why": "Perguntaram em que dia a pessoa vai ao banco. Falar de sapatos não responde a essa pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 325,
+  "listen": {"index": 3, "fact": "Fechada às segundas-feiras", "distractor": "Fechada aos domingos", "question": "Em que dia a biblioteca fica fechada?"},
+  "change": {"source": 1, "old": "six", "new": "five", "topic": "A hora de fechar"},
+  "grammar": {"quote": "It is open from nine to six.", "variant": "It is open until six.", "gap": "The library is ___ on Mondays.", "right": "closed", "wrong": "open from", "rule": "Use open from… to… para o horário e closed on… para o dia em que não abre. Until diz até que horas: open until six.", "before": "It is open from nine to six.", "after": "It is open from eight to six.", "task": "Diga a um turista que o seu café abre das oito às cinco e fecha aos domingos.", "sample": "The café is open from eight to five. It is closed on Sundays.", "change": "Reescreva It is open from nine to six. usando until em vez de from… to…."},
+  "story": "Omar wants to study for his English test. He walks to the library at eight, but the door is locked. A sign on the door says, “Open from nine to six. Closed on Mondays.” Today is Monday, so the library is closed! Omar is angry at first. Then a woman near the door says, “There is another library near the park. It is open until eight.” Omar thanks her and walks there. The park library is small, but it is open on weekdays, and it is quiet. He finds a table, opens his book, and studies for three hours. Next Monday, he will read the sign before he leaves home.",
+  "words": "locked = trancada · sign = placa · quiet = silenciosa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Omar encontra a biblioteca fechada e acha outro lugar para estudar.", "wrong": "Omar chega cedo e estuda na biblioteca da cidade.", "why": "A placa diz que a biblioteca fecha às segundas-feiras, e Omar vai a outra biblioteca perto do parque."},
+   {"q": "Até que horas a biblioteca do parque fica aberta?", "right": "Até as oito.", "wrong": "Até as seis.", "why": "A mulher diz “It is open until eight”. O horário das nove às seis é o da primeira biblioteca."},
+   {"q": "O que Omar vai fazer na próxima segunda-feira?", "right": "Ler a placa antes de sair de casa.", "wrong": "Ficar em casa e não estudar.", "why": "O texto termina com “he will read the sign before he leaves home”, para não encontrar a porta fechada outra vez."}
+  ],
+  "mission": {"mission": "Um turista pergunta sobre o seu café. Diga o horário de funcionamento e o dia em que ele fecha.", "hint": "Use open from… to… para o horário e closed on… para o dia.", "model": "The café is open from eight to five. It is closed on Sundays.", "surprise": "Is it open until six on Fridays?", "adapt": "Diga que não, que o café fecha às cinco, e diga o dia em que fica aberto até mais tarde.", "reply": "No, it closes at five. It is open until seven on Saturdays.", "live": "Com o professor, diga o horário de um lugar que você conhece: abre, fecha e em que dia fica fechado."},
+  "turn": {"index": 2, "offTopic": "The sign is big and yellow.", "why": "Perguntaram se abre às segundas-feiras. Dizer como é a placa não responde a essa pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 326,
+  "listen": {"index": 5, "fact": "Até as cinco e quarenta", "distractor": "Até as sete da noite", "question": "Até que horas o livro deve ser devolvido?"},
+  "change": {"source": 3, "old": "seven", "new": "six", "topic": "A hora de fechar"},
+  "grammar": {"quote": "What time does the library open?", "variant": "When does it close today?", "gap": "What time ___ the library close?", "right": "does", "wrong": "do", "rule": "Com a biblioteca, ela ou ele, use does: What time does it open? Com I, you e they, use do: What time do you open?", "before": "It opens at eight.", "after": "It opens at nine.", "task": "Pergunte a que horas a biblioteca fecha hoje.", "sample": "What time does the library close today?", "change": "Troque What time por When em What time does the library open? e escreva a nova pergunta."},
+  "story": "Ruth is a nurse, and she works at night. This morning she wants to return a book at the library, but she is tired. She reads the sign: “Opens at eight. Closes at seven.” “What time is it now?” she thinks. It is seven forty, and the library is still closed! She sits on a bench near the door. A man with a newspaper says, “The library opens at eight. You have twenty minutes.” Ruth smiles. She reads the news on her phone and drinks some coffee. At eight, the door opens. Ruth returns the book and goes home to sleep. “Next time,” she says, “I will check the hours first.”",
+  "words": "nurse = enfermeira · tired = cansada · hours = horário de funcionamento",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Ruth chega antes de a biblioteca abrir e espera para devolver o livro.", "wrong": "Ruth chega à biblioteca depois que ela fecha.", "why": "O texto diz que são sete e quarenta e que a biblioteca ainda está fechada. Ruth espera até as oito."},
+   {"q": "O que Ruth faz enquanto espera?", "right": "Lê as notícias no celular e toma café.", "wrong": "Dorme em um banco perto da porta.", "why": "O texto diz “She reads the news on her phone and drinks some coffee”. Ela só dorme depois, em casa."},
+   {"q": "Por que Ruth diz que vai ver o horário antes da próxima vez?", "right": "Porque ela perdeu tempo esperando a biblioteca abrir.", "wrong": "Porque a biblioteca mudou de endereço.", "why": "Ela chegou vinte minutos antes e teve que esperar. Por isso quer ver o horário antes de sair."}
+  ],
+  "mission": {"mission": "Você quer devolver um livro, mas não sabe o horário da biblioteca. Pergunte a que horas ela abre e quando fecha.", "hint": "Use What time does it… e When does it… com a biblioteca.", "model": "What time does the library open? When does it close today?", "surprise": "It opens at nine and closes at six. Do you want to return a book?", "adapt": "Diga que sim, que o livro é pequeno, e pergunte a que horas deve devolvê-lo.", "reply": "Yes, I have a small book. What time do I return it?", "live": "Com o professor, pergunte o horário de três lugares da cidade: abre, fecha e em que dia está fechado."},
+  "turn": {"index": 2, "offTopic": "I have a blue pen.", "why": "Perguntaram quando a biblioteca fecha. Falar de uma caneta não responde a essa pergunta."},
+  "examples": {"news": ["I read the news on my phone every morning.", "Eu leio as notícias no meu celular toda manhã."]}
+ },
+ {
+  "n": 327,
+  "listen": {"index": 5, "fact": "Vire à direita no semáforo", "distractor": "Siga em frente por dois quarteirões", "question": "O que a pessoa deve fazer para chegar à Main Street?"},
+  "change": {"source": 7, "old": "bakery", "new": "post office", "topic": "O lugar ao lado do banco"},
+  "grammar": {"quote": "Is there a bank on that street?", "variant": "Where is the bank?", "gap": "Excuse me, ___ the bakery?", "right": "where is", "wrong": "where are", "rule": "Use Where is… para perguntar onde fica um lugar que você conhece: Where is the bank? Use Is there… para perguntar se existe um lugar: Is there a bank near here?", "before": "Where is the bank?", "after": "Where is the bakery?", "task": "Pergunte a um desconhecido se existe uma farmácia perto daqui.", "sample": "Excuse me, is there a pharmacy near here?", "change": "Troque Is there a bank on that street? por Where is the bank? e diga o que muda no sentido."},
+  "story": "Gil is new in Boston, and today he is lost. He wants to go to the bank, but he does not know the way. He sees a woman near a bakery. “Excuse me, where is the bank?” he asks. “Go straight for two blocks,” she says. “Turn right at the lights. The bank is next to the post office.” Gil walks and counts the blocks. At the lights, he turns right, but he sees a different street. Gil asks a man, “Is there a bank on this street?” The man laughs. “Yes! It is behind you.” Gil turns around and sees the sign. He says thank you and goes in. Now he knows the way.",
+  "words": "lost = perdido · block = quarteirão · behind = atrás",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Gil está perdido e pede informação para achar o banco.", "wrong": "Gil trabalha em um banco e ajuda uma mulher a achar a padaria.", "why": "O texto começa com “today he is lost” e mostra Gil pedindo ajuda a duas pessoas para chegar ao banco."},
+   {"q": "Onde fica o banco, segundo a mulher?", "right": "Ao lado do correio.", "wrong": "Ao lado da padaria.", "why": "Ela diz “The bank is next to the post office”. A padaria é só o lugar onde Gil a encontra."},
+   {"q": "Por que o homem ri quando Gil pergunta se tem um banco naquela rua?", "right": "Porque o banco está atrás de Gil, bem perto.", "wrong": "Porque não há banco nenhum na cidade.", "why": "O homem responde “Yes! It is behind you”. Gil estava de costas para o banco e não o via."}
+  ],
+  "mission": {"mission": "Você está perdido e precisa de um banheiro e de um ponto de ônibus. Peça informação a um desconhecido.", "hint": "Comece com Excuse me e use where is… para um lugar e Is there… para o outro.", "model": "Excuse me, where is the restroom? Is there a bus stop near here?", "surprise": "The restroom is up the steps. The bus stop is on Main Street. Do you see the lights?", "adapt": "Diga que vê o semáforo e pergunte se precisa virar à direita ali.", "reply": "Yes, I see the lights. Do I turn right there?", "live": "Com o professor, peça e dê informação sobre três lugares perto da sua casa usando Where is… e Is there…."},
+  "turn": {"index": 2, "offTopic": "I want a big pizza.", "why": "Perguntaram se tem um ponto de ônibus por perto. Falar de pizza não responde a essa pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 328,
+  "listen": {"index": 3, "fact": "Pine Street, 14", "distractor": "Park Street, 40", "question": "Qual é o endereço da cliente?"},
+  "change": {"source": 7, "old": "May", "new": "June", "topic": "O mês de nascimento"},
+  "grammar": {"quote": "And what is your address?", "variant": "What is your surname?", "gap": "What ___ your phone number?", "right": "is", "wrong": "are", "rule": "Para pedir um dado pessoal, use What is your…? com o nome do dado: name, surname, address, phone number. Depois responda com It is….", "before": "What is your surname?", "after": "What is your address?", "task": "Pergunte a um novo aluno qual é o número de telefone dele.", "sample": "What is your phone number?", "change": "Responda à pergunta What is your surname? com o sobrenome Reed, usando It is…."},
+  "story": "Dara wants to join a gym near her house. On Monday, she goes to the desk and meets a young man named Jo. “Hello, welcome. What is your surname?” he asks. “It is Silva. That is S, I, L, V, A.” Jo writes it on the form. “And what is your address?” “It is 22 Lake Street, near the school.” Then Jo asks, “Can you spell Lake for me, please?” Dara says, “L, A, K, E.” Jo smiles. “And what is your date of birth?” “It is March nineteen.” Jo gives her a card. “Welcome, Dara! Your first class is on Tuesday.” Dara is happy, and she walks home.",
+  "words": "gym = academia · join = entrar (para) · class = aula",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dara preenche um formulário para entrar em uma academia.", "wrong": "Dara dá aula de inglês em uma academia.", "why": "Ela vai ao balcão, responde às perguntas do formulário e recebe um cartão de boas-vindas."},
+   {"q": "Qual é o endereço de Dara?", "right": "22 Lake Street.", "wrong": "22 Pine Street.", "why": "Ela diz “It is 22 Lake Street, near the school” e soletra Lake: L, A, K, E."},
+   {"q": "Por que Jo pede para Dara soletrar Lake?", "right": "Para escrever a palavra certa no formulário.", "wrong": "Porque ele não sabe falar inglês.", "why": "Jo está preenchendo o formulário e precisa saber como se escreve a palavra. Por isso pede a ela que soletre."}
+  ],
+  "mission": {"mission": "Você vai se matricular em um curso e a recepcionista precisa dos seus dados. Dê seu sobrenome e seu endereço.", "hint": "Responda com It is… e soletre o sobrenome letra por letra.", "model": "It is Costa. That is C, O, S, T, A. My address is 10 Oak Street.", "surprise": "Thank you. Can you spell Oak for me, please?", "adapt": "Soletre Oak e diga o número de telefone.", "reply": "Sure. It is O, A, K. My phone number is 555-0142.", "live": "Com o professor, preencha um formulário falado: nome, sobrenome, endereço, telefone e data de nascimento."},
+  "turn": {"index": 0, "offTopic": "I go to work at nine.", "why": "Perguntaram qual é o sobrenome. Dizer a que horas vai ao trabalho não responde a essa pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 329,
+  "listen": {"index": 5, "fact": "Noventa dólares", "distractor": "Treze dólares", "question": "Quanto custa o relógio grande?"},
+  "change": {"source": 7, "old": "June", "new": "July", "topic": "O mês em que a liquidação acaba"},
+  "grammar": {"quote": "It ends on June third.", "variant": "The small one is fifteen dollars.", "gap": "The clock is ___ dollars.", "right": "fifteen", "wrong": "fifth", "rule": "Para preços, use números normais: fifteen dollars. Para datas, use ordinais: June third, May fifth. Os dois são ditos em voz alta de forma diferente.", "before": "It is fifteen dollars.", "after": "It is eighteen dollars.", "task": "Diga o preço de uma camiseta que custa dezoito dólares.", "sample": "The T-shirt is eighteen dollars.", "change": "Diga em voz alta a data 3 de junho em inglês, como em It ends on June third."},
+  "story": "Vera is at a small shop near her house. She wants a clock for her kitchen. “How much is this clock?” she asks. “The small one is fifteen dollars,” the owner says. “It is nice,” Vera says. She has eighteen dollars in her bag. She gives the owner a twenty-dollar bill, and he gives her five dollars in change. Then she sees a big clock on the wall. “Is that one fifteen dollars, too?” “No, that one is ninety dollars,” he says. Vera laughs. “It is very big!” The owner says, “The sale ends on June third. Come back soon!” Vera buys the small clock and goes home happy.",
+  "words": "owner = dono · bill = nota · wall = parede",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Vera compra um relógio pequeno em uma loja.", "wrong": "Vera vende um relógio grande para o dono da loja.", "why": "O texto mostra Vera perguntando o preço, pagando e voltando para casa com o relógio pequeno."},
+   {"q": "Quanto custa o relógio grande?", "right": "Noventa dólares.", "wrong": "Quinze dólares.", "why": "O dono diz “that one is ninety dollars”. Quinze dólares é o preço do relógio pequeno."},
+   {"q": "Por que Vera ri quando ouve o preço do relógio grande?", "right": "Porque ele é muito caro e muito grande para a cozinha dela.", "wrong": "Porque o dono da loja conta uma piada.", "why": "Ela diz “It is very big!”, e o preço de noventa dólares é muito maior do que o que ela tem na bolsa."}
+  ],
+  "mission": {"mission": "Você está em uma loja e quer comprar um relógio. Pergunte o preço do pequeno e diga quanto tem na bolsa.", "hint": "Use How much is… e diga o número com dollars.", "model": "How much is this clock? I have eighteen dollars in my bag.", "surprise": "The small one is fifteen dollars. Here is your change. When do you want to come back?", "adapt": "Diga o dia em que você volta e use uma data, como June third.", "reply": "Thank you. I want to come back on June third.", "live": "Com o professor, simule uma compra: pergunte três preços, diga quanto você tem e leia em voz alta a data de hoje."},
+  "turn": {"index": 0, "offTopic": "I live in a big house.", "why": "Perguntaram o preço do relógio. Falar da casa onde mora não responde a essa pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 330,
+  "listen": {"index": 5, "fact": "Setenta centavos", "distractor": "Dezessete dólares", "question": "Quanto custa um selo?"},
+  "change": {"source": 7, "old": "four", "new": "five", "topic": "A hora em que a correspondência sai"},
+  "grammar": {"quote": "How much is one stamp, please?", "variant": "What time does the post office open?", "gap": "___ time does the mail go out today?", "right": "What", "wrong": "How", "rule": "Revisão: What time pergunta a hora, How much pergunta o preço, Is there… pergunta se existe algo e When pergunta quando. Escolha o início certo para cada informação.", "before": "It opens at nine.", "after": "It opens at ten.", "task": "Pergunte quanto custa um envelope e a que horas o correio fecha.", "sample": "How much is an envelope? What time does the post office close?", "change": "Reescreva How much is one stamp? para perguntar a hora em vez do preço."},
+  "story": "Saturday is Nico’s day for errands in town. His list says: stamps, envelope, bank form. He goes to the post office at nine. “Is there a line?” he asks. “Yes, there is,” a man says. “You are number sixteen.” Nico waits and looks at the clock. Then he asks, “How much is one stamp?” “Seventy cents,” the woman says. He buys two stamps and an envelope. “When does the mail go out today?” “It goes out at four o’clock,” she says. “Put your letter in the box before four.” Nico writes the address and puts the letter in the box at three thirty. Then he walks to the bank and finishes the last item on his list.",
+  "words": "errands = tarefas · list = lista · box = caixa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Nico faz as tarefas da manhã na cidade, começando pelo correio.", "wrong": "Nico trabalha no correio e vende selos aos sábados.", "why": "O texto diz que sábado é o dia de tarefas dele e mostra a lista: selos, envelope e formulário do banco."},
+   {"q": "Que número Nico recebe na fila?", "right": "Dezesseis.", "wrong": "Setenta.", "why": "O homem diz “You are number sixteen”. O número setenta aparece no preço do selo, setenta centavos."},
+   {"q": "Por que Nico põe a carta na caixa às três e meia?", "right": "Porque a correspondência sai às quatro horas.", "wrong": "Porque o correio fecha às três e meia.", "why": "A mulher disse “It goes out at four o’clock” e “Put your letter in the box before four”, então Nico a coloca antes disso."}
+  ],
+  "mission": {"mission": "Você precisa mandar uma carta e está no correio. Pergunte se tem fila, o preço do selo e a que horas a correspondência sai.", "hint": "Use Is there…? para a fila, How much para o preço e When para a hora.", "model": "Is there a line? How much is one stamp? When does the mail go out today?", "surprise": "There is a short line. A stamp is seventy cents. Do you need an envelope?", "adapt": "Diga que sim, que precisa de um envelope, e peça dois selos.", "reply": "Yes, I need an envelope and two stamps, please.", "live": "Com o professor, conte uma manhã de tarefas na cidade: onde você vai, a que horas e quanto você paga."},
+  "turn": {"index": 2, "offTopic": "My brother works at a bank.", "why": "Perguntaram se tem fila no balcão. Falar do irmão não responde a essa pergunta."},
+  "examples": {}
+ }
+]

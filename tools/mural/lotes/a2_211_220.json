@@ -1,0 +1,362 @@
+[
+{
+"n": 211,
+"listen": {"index": 3, "fact": "O cachorro parou de comer ontem", "distractor": "O cachorro machucou a pata hoje", "question": "Qual é o problema do cachorro Max?"},
+"change": {"source": 3, "old": "dog", "new": "cat", "topic": "O animal de estimação"},
+"grammar": {
+ "quote": "Hello, could I speak to Dr. Lopez, please?",
+ "variant": "Hello, may I speak to Dr. Lopez, please?",
+ "gap": "Hello, ___ I speak to Dr. Lopez, please?",
+ "right": "could",
+ "wrong": "do",
+ "rule": "Para pedir para falar com alguém, use Could I speak to…? ou May I speak to…?. Os dois são educados. Do I speak to…? soa estranho e não é um pedido.",
+ "before": "Could I speak to Dr. Lopez?",
+ "after": "Could I speak to Dr. Silva?",
+ "task": "Você liga para a escola do seu filho. Peça para falar com a professora Anna, com educação.",
+ "sample": "Hello, could I speak to Ms. Anna, please?",
+ "change": "Reescreva com May I: Hello, could I speak to Dr. Lopez, please?"
+},
+"story": "Carla has a small rabbit named Coco. One Saturday morning, Coco did not eat his carrots, and he looked very tired. Carla was worried, so she called the clinic. “Happy Paws, reception,” a man said. “Could I speak to Dr. Lopez, please?” Carla asked. “I’m sorry, she isn’t available right now,” he answered. “Just a moment, I’ll check.” Carla stayed on hold for three minutes, and she heard soft piano music. Then the man came back. “She’s free now. I’ll put you through.” Dr. Lopez listened to the story and said, “Bring Coco today at four. He probably has a sore tooth.” Carla felt much better. She thanked the man, put Coco in his small bed, and made a note: the clinic number is easy to remember now.",
+"words": "rabbit = coelho · tired = cansado · sore tooth = dente dolorido",
+"questions": [
+ {"q": "Qual é a ideia principal do texto?", "right": "Carla liga para a clínica e consegue falar com a veterinária sobre o coelho.", "wrong": "Carla leva o coelho a uma loja de animais.", "why": "O texto mostra a ligação para a recepção, a espera e a conversa com a Dra. Lopez sobre o Coco."},
+ {"q": "O que o recepcionista faz quando a doutora não está disponível?", "right": "Ele diz “Just a moment” e vai verificar.", "wrong": "Ele desliga e pede que Carla ligue amanhã.", "why": "O texto diz “Just a moment, I’ll check” e, depois, ele volta e transfere a ligação."},
+ {"q": "O que podemos entender sobre o Coco?", "right": "Ele talvez esteja com dor no dente e por isso não come.", "wrong": "Ele está bem e só quer brincar.", "why": "A doutora diz que ele provavelmente tem um dente dolorido. Isso explica por que ele não comeu as cenouras."}
+],
+"mission": {
+ "mission": "Você liga para o consultório de uma dentista. Peça para falar com ela, diga seu nome e explique em uma frase que seu dente dói desde ontem.",
+ "hint": "Comece com Could I speak to…? e diga It’s… para se apresentar. Para explicar o problema, use o passado ou have/has.",
+ "model": "Hello, could I speak to Dr. Costa, please? It’s Mia Rocha. My tooth has hurt since yesterday.",
+ "surprise": "I’m sorry, she’s with a patient. Can you come at five today?",
+ "adapt": "Responda que cinco horas é tarde demais porque você trabalha, e pergunte se há um horário de manhã.",
+ "reply": "Five is too late because I work then. Do you have a time tomorrow morning?",
+ "live": "Na aula ao vivo, simule uma ligação: peça para falar com alguém usando Could I speak to…? e reaja quando mandarem você esperar."
+},
+"turn": {"index": 1, "offTopic": "The clinic is next to a big bakery.", "why": "A pessoa pediu para falar com a Dra. Lopez. Falar da padaria ao lado da clínica não responde ao pedido."},
+"examples": {}
+},
+{
+"n": 212,
+"listen": {"index": 2, "fact": "O Sr. Brown volta às três", "distractor": "O Sr. Brown volta às cinco", "question": "Até que horas o Sr. Brown está fora?"},
+"change": {"source": 2, "old": "three", "new": "five", "topic": "A hora em que ele volta"},
+"grammar": {
+ "quote": "Yes, please. Tell him that my tax papers are ready.",
+ "variant": "Yes, please. Tell him my tax papers are ready.",
+ "gap": "Please ___ him that I called twice.",
+ "right": "tell",
+ "wrong": "say",
+ "rule": "Tell leva a pessoa logo depois: tell him, tell her. Say não pode vir direto com him: dizemos say hello to him ou say that…, mas não say him that.",
+ "before": "Tell him that I called.",
+ "after": "Tell her that I called.",
+ "task": "Deixe um recado para sua chefe: você está doente e vai chegar mais tarde. Use Tell her that…",
+ "sample": "Please tell her that I’m sick, and I will be late today.",
+ "change": "Reescreva sem that: Tell him that my tax papers are ready."
+},
+"story": "Hugo works in a small office, and he forgot his phone at home. At nine, his sister Lena called his desk number, but he was in a meeting. A new worker answered. “Can I take a message?” he asked. “Yes, please,” Lena said. “Tell him that Dad’s car broke down, and I’m waiting at the garage.” The worker took down the message, but he wrote the wrong number on the paper. Hugo rang back an hour later, but he could not get through. He got a busy signal twice, and then the call cut off. Finally, Lena sent him a text. Hugo left work early and went to the garage. After that day, the office put a big sign near the phone: “Write the name and the number twice.” Now everybody checks every message before the caller hangs up.",
+"words": "break down = quebrar (carro) · garage = oficina · sign = aviso",
+"questions": [
+ {"q": "Qual é a ideia principal do texto?", "right": "Um recado anotado errado atrapalha Hugo e a irmã dele.", "wrong": "Hugo muda de trabalho porque não gosta do escritório.", "why": "O texto mostra o recado com o número errado e a confusão que isso causa depois."},
+ {"q": "Qual é o recado que Lena deixa?", "right": "O carro do pai quebrou e ela espera na oficina.", "wrong": "Ela quer almoçar com Hugo ao meio-dia.", "why": "O recado é “Dad’s car broke down, and I’m waiting at the garage”."},
+ {"q": "Por que o escritório cria um aviso perto do telefone?", "right": "Para evitar erros ao anotar nomes e números.", "wrong": "Para proibir ligações pessoais no trabalho.", "why": "O aviso pede para escrever nome e número duas vezes, o que mostra que o erro foi na anotação."}
+],
+"mission": {
+ "mission": "Seu colega Pedro não está. Uma cliente liga. Ofereça anotar um recado e anote que ela volta a ligar depois das duas.",
+ "hint": "Use Can I take a message? e depois repita o recado com Tell him that… ou She says that…",
+ "model": "Pedro is out right now. Can I take a message? Okay, I’ll tell him that you will call again after two.",
+ "surprise": "Wait, please tell him it’s about the blue folder, and my number is 555-0188.",
+ "adapt": "Repita o número para confirmar e diga que vai avisar Pedro sobre a pasta azul.",
+ "reply": "So it’s 555-0188, and it’s about the blue folder. I’ll tell him that.",
+ "live": "Na aula ao vivo, faça uma dupla: um deixa um recado com Tell him that… e o outro anota e repete o recado."
+},
+"turn": {"index": 2, "offTopic": "Brown Accounting is on Main Street.", "why": "A atendente perguntou se podia anotar um recado. O endereço do escritório não responde a essa pergunta."},
+"examples": {}
+},
+{
+"n": 213,
+"listen": {"index": 5, "fact": "O e-mail é k-nowak arroba gmail ponto com", "distractor": "O e-mail é nowak arroba yahoo ponto com", "question": "Qual é o e-mail que ela diz?"},
+"change": {"source": 3, "old": "initial", "new": "name", "topic": "A inicial do primeiro nome"},
+"grammar": {
+ "quote": "Sure. Could you spell your last name for me?",
+ "variant": "Sure. Can you spell your last name for me?",
+ "gap": "Could you ___ your last name, please?",
+ "right": "spell",
+ "wrong": "spelling",
+ "rule": "Depois de Could you, use o verbo no infinitivo sem to: Could you spell…? A forma com -ing (spelling) não funciona aí.",
+ "before": "Could you spell your last name?",
+ "after": "Could you spell your first name?",
+ "task": "Você marca uma mesa em um restaurante. O atendente não entendeu seu sobrenome. Soletre o sobrenome e use Do you mean…? para confirmar o que ele entendeu.",
+ "sample": "Do you mean Silva with an S, or Zilva with a Z?",
+ "change": "Reescreva com Can: Could you spell your last name for me?"
+},
+"story": "Nina wanted two tickets for a music festival. She called the box office on Monday morning. The woman asked, “Could you spell your last name?” Nina spelled it slowly: “Z-A-B-R-A.” Then she gave her area code, 415, and her initial, N. But the woman wrote “S-A-B-R-A,” and nobody noticed. On Saturday, Nina arrived at the gate with her brother. The guard looked for the name Zabra, but he found nothing. “Do you mean Sabra with an S?” he asked. Nina laughed, because the guard was right, and the tickets were under the wrong letter. She showed him the email and the confirmation number, so he let them in. That night, Nina told her brother, “Next time, I will say the letters and also read the digits of my zip code again.” The concert was great, and the mistake became a funny story.",
+"words": "box office = bilheteria · guard = segurança · gate = portão de entrada",
+"questions": [
+ {"q": "Qual é a ideia principal do texto?", "right": "Uma letra errada no nome causa um problema na entrada do festival.", "wrong": "Nina perde o show porque chega muito tarde.", "why": "O erro S/Z no sobrenome gera confusão na entrada, mas Nina consegue entrar e vê o show."},
+ {"q": "Como Nina resolve o problema na entrada?", "right": "Ela mostra o e-mail e o número de confirmação.", "wrong": "Ela compra dois ingressos novos na hora.", "why": "O texto diz que ela mostra o e-mail e o número de confirmação e então o segurança deixa os dois entrarem."},
+ {"q": "O que Nina aprende com a situação?", "right": "Ela vai repetir as letras e os números com mais cuidado.", "wrong": "Ela decide nunca mais usar o telefone.", "why": "Nina diz que da próxima vez vai dizer as letras e reler os dígitos do CEP."}
+],
+"mission": {
+ "mission": "Você reserva uma mesa por telefone. Diga seu nome, soletre o sobrenome e confirme o número de telefone.",
+ "hint": "Use o alfabeto: My last name is Moreira, M-O-R-E-I-R-A. Para confirmar, use Do you mean…? ou Let me read that back.",
+ "model": "It’s Ana Moreira, M-O-R-E-I-R-A. My phone number is 555-0172. Do you mean the table for four people?",
+ "surprise": "Sorry, was that M as in Mike or N as in Nancy?",
+ "adapt": "Responda que é M de Mike e repita o sobrenome letra por letra mais devagar.",
+ "reply": "M as in Mike. It’s M-O-R-E-I-R-A.",
+ "live": "Na aula ao vivo, soletre seu nome e seu e-mail para o professor, que vai repetir com Do you mean…?"
+},
+"turn": {"index": 1, "offTopic": "The concert starts at eight o’clock.", "why": "O cliente pede dois ingressos. A resposta natural é pedir o sobrenome, e o horário do show não faz isso."},
+"examples": {}
+},
+{
+"n": 214,
+"listen": {"index": 3, "fact": "Ele esqueceu uma mochila azul no trem", "distractor": "Ele esqueceu uma mala preta no ônibus", "question": "O que a pessoa perdeu?"},
+"change": {"source": 3, "old": "blue", "new": "red", "topic": "A cor da mochila"},
+"grammar": {
+ "quote": "Do you know what time the office opens?",
+ "variant": "What time does the office open?",
+ "gap": "Do you know what time ___?",
+ "right": "the office opens",
+ "wrong": "does the office open",
+ "rule": "Em perguntas indiretas (Do you know…? / Could you tell me…?), a ordem volta ao normal: sujeito e depois verbo. Não usamos does/do de novo: what time the office opens.",
+ "before": "Do you know where the office is?",
+ "after": "Do you know where the station is?",
+ "task": "Você está perdida no centro. Pergunte a um policial onde fica o banheiro público, usando Could you tell me where…?",
+ "sample": "Could you tell me where the public restroom is?",
+ "change": "Transforme em pergunta direta: Do you know what time the office opens?"
+},
+"story": "Tom took the subway to a job interview. He was nervous, so he checked his notes again and again. At the station, he got off quickly, and he forgot his gray jacket on the seat. His phone was in the jacket, and the interview was in ten minutes. Tom ran to a small office and asked, “Could you tell me where I can use a phone?” The clerk gave him a phone, but he had a bad connection, and Tom heard only static. “Come again?” the lost-and-found worker said. Tom tried to speak up, and finally she understood. “Your jacket is at the last stop,” she said. “Do you know what time the interview finishes?” “At noon,” Tom said. She promised to keep the jacket until one. Tom went to the interview, and it went well. Afterward, he picked up his jacket and smiled.",
+"words": "jacket = jaqueta · clerk = atendente · interview = entrevista",
+"questions": [
+ {"q": "Qual é a ideia principal do texto?", "right": "Tom perde a jaqueta no metrô, mas consegue recuperá-la depois da entrevista.", "wrong": "Tom perde a entrevista de emprego por causa do metrô.", "why": "O texto mostra que ele vai à entrevista, que corre bem, e depois pega a jaqueta."},
+ {"q": "Por que a ligação é difícil de entender?", "right": "A conexão está ruim e há muito chiado.", "wrong": "A atendente fala outro idioma.", "why": "O texto diz que a conexão era ruim e Tom ouvia só estática."},
+ {"q": "O que podemos entender sobre a atendente?", "right": "Ela é gentil e guarda a jaqueta até uma hora.", "wrong": "Ela se recusa a ajudar sem pagamento.", "why": "Ela promete guardar a jaqueta até uma da tarde, o que mostra que quer ajudar."}
+],
+"mission": {
+ "mission": "Você ligou para o achados e perdidos de um shopping, mas a ligação está ruim. Peça para a pessoa falar mais alto e pergunte a que horas o balcão fecha.",
+ "hint": "Use Could you speak up, please? e uma pergunta indireta: Do you know what time…?",
+ "model": "Sorry, I have a bad connection. Could you speak up, please? Do you know what time the desk closes?",
+ "surprise": "It closes at six, but you need to bring your ID.",
+ "adapt": "Diga que vai levar o documento e peça para repetir o horário devagar.",
+ "reply": "Okay, I will bring my ID. Could you say the time again, please?",
+ "live": "Na aula ao vivo, pergunte ao professor três coisas com Do you know…? e Could you tell me where…?."
+},
+"turn": {"index": 4, "offTopic": "I took the bus to work yesterday.", "why": "O atendente não ouviu bem e pede para repetir. Contar como foi ao trabalho ontem não repete a informação."},
+"examples": {}
+},
+{
+"n": 215,
+"listen": {"index": 6, "fact": "Dana oferece às duas, depois do almoço", "distractor": "Dana oferece às nove da manhã", "question": "Que horário Dana oferece agora?"},
+"change": {"source": 4, "old": "Friday", "new": "Monday", "topic": "O dia lotado"},
+"grammar": {
+ "quote": "No problem. How about Thursday at ten?",
+ "variant": "No problem. What about Thursday at ten?",
+ "gap": "I’m afraid I ___ come on Thursday.",
+ "right": "can’t",
+ "wrong": "don’t",
+ "rule": "I’m afraid I can’t… é uma forma educada de recusar. Can’t é a forma correta com o verbo (come). Don’t come não exprime impossibilidade.",
+ "before": "How about Thursday at ten?",
+ "after": "How about Friday at ten?",
+ "task": "O dentista oferece sábado de manhã, mas você trabalha. Recuse com educação e proponha outro horário.",
+ "sample": "I’m afraid I can’t on Saturday. How about Monday at four?",
+ "change": "Reescreva com What about: How about Thursday at ten?"
+},
+"story": "Marta had an appointment with the dentist on Tuesday at ten, but her boss called a meeting for the same time. She called the dental office. “I’m sorry, I need to reschedule,” she said. The receptionist answered, “No problem. How about Wednesday at nine?” Marta checked her calendar. “I’m afraid I can’t. I have class.” “We’re fully booked on Thursday,” the receptionist said, “but I have a slot on Friday at noon.” Marta liked that time because her office closes early on Fridays. “Could you pencil me in?” she asked. “Sure, and please confirm tomorrow.” The next day, Marta confirmed, and she wrote the new time in red on her phone. On Friday, she arrived ten minutes early, and the dentist was ready. Marta felt proud, because she solved the problem calmly and politely.",
+"words": "appointment = consulta marcada · calendar = agenda · proud = orgulhosa",
+"questions": [
+ {"q": "Qual é a ideia principal do texto?", "right": "Marta remarca a consulta com o dentista para um horário que funciona para ela.", "wrong": "Marta cancela o tratamento porque tem medo do dentista.", "why": "O texto mostra a procura por um novo horário e o final, em que ela vai à consulta na sexta."},
+ {"q": "Por que Marta recusa quarta às nove?", "right": "Ela tem aula nesse horário.", "wrong": "O dentista está de férias.", "why": "Marta diz “I’m afraid I can’t. I have class.”."},
+ {"q": "Por que a sexta ao meio-dia é boa para Marta?", "right": "O escritório dela fecha cedo às sextas.", "wrong": "Ela está de folga o dia inteiro.", "why": "O texto diz que o escritório fecha cedo nas sextas, então o horário funciona."}
+],
+"mission": {
+ "mission": "Você precisa remarcar uma consulta no médico. O recepcionista oferece quarta às oito, mas você não pode. Recuse e sugira outro dia.",
+ "hint": "Use I’m afraid I can’t… e How about…? para sugerir outro horário.",
+ "model": "I’m afraid I can’t on Wednesday at eight. I work early. How about Thursday at four?",
+ "surprise": "Thursday is full, but I have a slot on Friday at eleven.",
+ "adapt": "Aceite sexta às onze e peça para reservar provisoriamente até você confirmar.",
+ "reply": "Friday at eleven works. Could you pencil me in? I’ll confirm tomorrow.",
+ "live": "Na aula ao vivo, negocie um horário com o professor: um propõe com How about…? e o outro recusa com I’m afraid I can’t…"
+},
+"turn": {"index": 3, "offTopic": "I want a short haircut with layers.", "why": "Dana disse que a cliente não pode na quinta. A resposta natural é oferecer outro horário, e não falar do corte."},
+"examples": {}
+},
+{
+"n": 216,
+"listen": {"index": 3, "fact": "Ela pagou $40 duas vezes pelo mesmo plano", "distractor": "Ela pagou $14 uma vez por dois planos", "question": "Qual é o problema na conta?"},
+"change": {"source": 3, "old": "plan", "new": "phone", "topic": "O que ela pagou duas vezes"},
+"grammar": {
+ "quote": "Hi, I’m calling about my March bill. There’s a problem with the total.",
+ "variant": "Hi, I’m calling about my bill for March. There’s a problem with the total.",
+ "gap": "There’s a problem ___ the total.",
+ "right": "with",
+ "wrong": "for",
+ "rule": "Depois de problem, usamos with para dizer o que está errado: a problem with the bill, a problem with my phone. Para a data, use about my bill ou bill for March.",
+ "before": "There’s a problem with the total.",
+ "after": "There’s a problem with the plan.",
+ "task": "Seu pedido de pizza chegou frio. Ligue para a pizzaria e reclame usando I’m calling about… e There’s a problem with…",
+ "sample": "I’m calling about my order. There’s a problem with the pizza. It’s cold.",
+ "change": "Reescreva com bill for: I’m calling about my March bill."
+},
+"story": "Jorge opened his internet bill on the first of the month, and he saw a strange number. It said $75, but his plan costs $50. He took a deep breath and called customer service. “I’m calling about my bill,” he said. “There’s a problem with the total.” The agent looked into the account and found two charges for the same service. “We overcharged you by $25,” she said. “I’m very sorry.” “Will the money go back on my account?” Jorge asked. “Yes, within five days, and your reference number is 3390. I will sort out the problem today.” Jorge wrote the number on a sticky note and put it on his laptop. A week later, the extra $25 appeared on his account. Jorge was happy, but he also decided to check his bills every month. “Calling was easy,” he told his wife. “I stayed polite, and they fixed it.”",
+"words": "charge = cobrança · customer service = atendimento ao cliente · sticky note = bilhete adesivo",
+"questions": [
+ {"q": "Qual é a ideia principal do texto?", "right": "Jorge liga, reclama de uma cobrança extra e recebe o dinheiro de volta.", "wrong": "Jorge cancela a internet porque o preço é alto demais.", "why": "O texto mostra a reclamação, a explicação do erro e a devolução dos $25."},
+ {"q": "Quanto Jorge foi cobrado a mais?", "right": "$25.", "wrong": "$75.", "why": "A conta estava em $75 e o plano custa $50. A diferença é $25."},
+ {"q": "O que podemos entender sobre a atitude de Jorge?", "right": "Ele fica calmo e educado, e por isso resolve rápido.", "wrong": "Ele grita com a atendente para conseguir o dinheiro.", "why": "Jorge diz que foi educado e que a empresa resolveu o problema."}
+],
+"mission": {
+ "mission": "Você pediu um livro na internet, mas a loja cobrou duas vezes. Ligue, explique o problema e peça o número de referência.",
+ "hint": "Comece com I’m calling about… e continue com There’s a problem with… Use paid twice.",
+ "model": "I’m calling about my order. There’s a problem with the bill. I paid twice for one book. Could I have a reference number?",
+ "surprise": "I see the double charge. We’ll return the money in seven days. Is that okay?",
+ "adapt": "Diga que sete dias é muito tempo e pergunte se pode ser em três dias.",
+ "reply": "Seven days is a long time. Could you do it in three days, please?",
+ "live": "Na aula ao vivo, reclame ao professor de uma cobrança errada usando There’s a problem with… e peça uma solução."
+},
+"turn": {"index": 1, "offTopic": "My phone is blue and it’s new.", "why": "A atendente pergunta sobre o problema na conta. Descrever a cor do celular não responde ao assunto."},
+"examples": {}
+},
+{
+"n": 217,
+"listen": {"index": 3, "fact": "O prédio tem portão, então o motorista precisa do código", "distractor": "O prédio não tem portão, e o motorista usa a campainha", "question": "Por que o motorista precisa do código?"},
+"change": {"source": 1, "old": "sofa", "new": "table", "topic": "O móvel que será entregue"},
+"grammar": {
+ "quote": "Let me check. Sorry to keep you waiting.",
+ "variant": "Let me look. Sorry for the wait.",
+ "gap": "Let me ___ if the truck is on the way.",
+ "right": "check",
+ "wrong": "checking",
+ "rule": "Depois de Let me, usamos o verbo sem to e sem -ing: Let me check, Let me see. Let me read back e So that’s… servem para confirmar dados.",
+ "before": "Let me check the address.",
+ "after": "Let me check the number.",
+ "task": "Você anotou o telefone do cliente. Confirme repetindo o número em voz alta, com So that’s…",
+ "sample": "So that’s 555-0147, right?",
+ "change": "Reescreva com see: Let me check."
+},
+"story": "Lucas bought a new refrigerator, and the store promised delivery on Thursday. On Wednesday evening, a man from the store called. “So that’s Thursday, between two and five, right?” he asked. “Yes,” Lucas said, “but please double-check the address. It’s 15 Maple Street.” The man answered, “Let me read back what I wrote. So that’s 50 Maple Street.” “No, 15, not 50,” Lucas said, laughing. The man fixed the number and thanked him. On Thursday, the truck arrived at four, and two workers carried the refrigerator upstairs. Lucas had the gate code ready, so there was no delay. The workers checked the box, and everything looked fine. “You’re all set,” one of them said. Lucas smiled, because the small mistake did not become a big problem. Now he always repeats the numbers twice, even with friends.",
+"words": "delivery = entrega · refrigerator = geladeira · delay = atraso",
+"questions": [
+ {"q": "Qual é a ideia principal do texto?", "right": "A confirmação por telefone ajuda a corrigir um erro no endereço de entrega.", "wrong": "A geladeira chega quebrada e Lucas pede o dinheiro de volta.", "why": "O texto mostra o erro do número, a correção e a entrega sem problemas."},
+ {"q": "Qual era o erro no endereço?", "right": "O homem anotou 50 em vez de 15.", "wrong": "O homem anotou a rua errada.", "why": "O homem leu “50 Maple Street”, e Lucas corrigiu para 15."},
+ {"q": "O que Lucas aprende no final?", "right": "Ele repete os números duas vezes para evitar erros.", "wrong": "Ele nunca mais compra nada pelo telefone.", "why": "O texto diz que agora ele sempre repete os números duas vezes, até com amigos."}
+],
+"mission": {
+ "mission": "Você marca a instalação da internet em casa. Confirme o dia, a hora e o seu endereço, e releia o número de telefone.",
+ "hint": "Use So that’s… para confirmar e Let me read back… para repetir os dados.",
+ "model": "So that’s Monday between nine and noon. Let me read back my address: 30 Oak Street, apartment 2.",
+ "surprise": "Sorry, is it 30 or 13 Oak Street?",
+ "adapt": "Responda que é 30, não 13, e diga os números separados: three, zero.",
+ "reply": "It’s 30, not 13. That’s three, zero.",
+ "live": "Na aula ao vivo, passe ao professor um endereço e um telefone, e confirme com So that’s… e Let me read back…"
+},
+"turn": {"index": 3, "offTopic": "The sofa is gray and very soft.", "why": "O motorista vai precisar de algo para entrar no prédio. Falar da cor do sofá não continua a conversa sobre o portão."},
+"examples": {}
+},
+{
+"n": 218,
+"listen": {"index": 5, "fact": "Na esquina da Main com a Oak", "distractor": "Na esquina da Pine com a Elm", "question": "Onde fica o prédio?"},
+"change": {"source": 3, "old": "sweating", "new": "shaking", "topic": "O que o vizinho está fazendo"},
+"grammar": {
+ "quote": "It’s 48 Main Street, on the corner of Main and Oak. Apartment 3.",
+ "variant": "I’m on the corner of Main and Oak.",
+ "gap": "My neighbor ___ chest pain.",
+ "right": "has",
+ "wrong": "have",
+ "rule": "Com he, she e it, o verbo have vira has: He has chest pain. Para dizer o lugar, use on the corner of… e o nome das duas ruas.",
+ "before": "He has chest pain.",
+ "after": "He has a headache.",
+ "task": "Sua mãe está tonta na rua. Ligue para a emergência e diga o que ela tem e onde vocês estão.",
+ "sample": "My mother has a bad headache. We’re on the corner of Pine and Elm.",
+ "change": "Reescreva com she: He has chest pain."
+},
+"story": "Elena was walking home when she saw an old man on the sidewalk. He was pale, and he had a hand on his chest. “Sir, are you okay?” she asked. “I have chest pain,” he said slowly. Elena stayed calm, and she called 911 from her phone. “My name is Elena. A man has chest pain, and he’s awake,” she told the dispatcher. “We’re on the corner of Oak and Fifth.” The dispatcher said, “Stay on the line. Help is on the way.” Elena sat next to the man and held his hand. She told him, “Don’t worry, the ambulance is coming.” In six minutes, the paramedics arrived and took him to the hospital. The next week, the man sent Elena a card: “Thank you for staying with me.” She kept it on her desk.",
+"words": "sidewalk = calçada · awake = acordado · hospital = hospital",
+"questions": [
+ {"q": "Qual é a ideia principal do texto?", "right": "Elena liga para a emergência e ajuda um homem com dor no peito.", "wrong": "Elena leva o homem ao hospital no carro dela.", "why": "Ela chama o 911, fica com o homem e os paramédicos o levam ao hospital."},
+ {"q": "O que Elena diz sobre o lugar?", "right": "Eles estão na esquina da Oak com a Fifth.", "wrong": "Eles estão na frente do hospital.", "why": "O texto diz “We’re on the corner of Oak and Fifth”."},
+ {"q": "O que podemos entender sobre o homem depois da ajuda?", "right": "Ele se sente grato e agradece a Elena por escrito.", "wrong": "Ele fica bravo porque Elena chamou a emergência.", "why": "Ele envia um cartão agradecendo, o que mostra gratidão."}
+],
+"mission": {
+ "mission": "Seu colega passou mal no escritório. Ligue para a emergência: diga o problema, o endereço e responda a uma pergunta do atendente.",
+ "hint": "Use He has… e I’m on the corner of… Fale devagar e com calma.",
+ "model": "My coworker has a strong pain in his stomach. We’re at 20 Oak Street, on the corner of Oak and Third.",
+ "surprise": "Is he awake? Is he breathing normally?",
+ "adapt": "Responda que ele está acordado e respira bem, mas está muito pálido.",
+ "reply": "Yes, he’s awake, and he’s breathing normally. But he looks very pale.",
+ "live": "Na aula ao vivo, treine com o professor uma ligação de emergência, com He has… e on the corner of…"
+},
+"turn": {"index": 2, "offTopic": "I live in a quiet building with a garden.", "why": "O atendente pergunta se o vizinho está consciente e respirando. Falar do prédio não responde à pergunta."},
+"examples": {}
+},
+{
+"n": 219,
+"listen": {"index": 6, "fact": "Um técnico liga amanhã de manhã", "distractor": "Um técnico vem hoje à noite", "question": "Quando o técnico vai entrar em contato?"},
+"change": {"source": 2, "old": "router", "new": "modem", "topic": "O aparelho de internet"},
+"grammar": {
+ "quote": "My pleasure. Is there anything else I can help you with?",
+ "variant": "My pleasure. Can I help you with anything else?",
+ "gap": "Thanks ___ calling Net Plus.",
+ "right": "for",
+ "wrong": "to",
+ "rule": "Thanks for + -ing agradece uma ação: Thanks for calling, thanks for waiting. Thanks to quer dizer “graças a”, e não funciona aqui.",
+ "before": "Thanks for calling Net Plus.",
+ "after": "Thanks for calling Blue Mobile.",
+ "task": "Você é atendente e já resolveu o problema da cliente. Pergunte se ela precisa de mais algo e se despeça.",
+ "sample": "Is there anything else I can help you with? Thanks for calling, and have a nice day!",
+ "change": "Reescreva com waiting: Thanks for calling Net Plus."
+},
+"story": "Ravi works at a call center, and today was a long day. In the morning, a man called because his Wi-Fi was slow. Ravi reset the modem, and it worked. “Is there anything else?” Ravi asked. “No, that’s all,” the man said. “Thanks for calling,” Ravi answered, and he ended the call politely. At noon, a woman called very angry about her bill. Ravi listened without interrupting. Then he explained the charge, and she calmed down. “Thank you for your patience,” he said. Before the call ended, he asked again, “Is there anything else I can help you with?” She laughed. “No, you were great.” In the evening, Ravi’s boss gave him a small prize for the best customer service of the week. Ravi smiled and said, “It’s my pleasure.” Then he went home and made dinner.",
+"words": "call center = central de atendimento · prize = prêmio · patience = paciência",
+"questions": [
+ {"q": "Qual é a ideia principal do texto?", "right": "Ravi atende clientes com educação e é reconhecido pelo bom trabalho.", "wrong": "Ravi pede demissão porque o dia foi muito longo.", "why": "O texto mostra ligações bem atendidas e o prêmio no final do dia."},
+ {"q": "O que Ravi faz para ajudar o primeiro cliente?", "right": "Ele reinicia o modem.", "wrong": "Ele manda um técnico para a casa do cliente.", "why": "O texto diz “Ravi reset the modem, and it worked”."},
+ {"q": "Por que a cliente brava muda de atitude?", "right": "Ravi ouve com calma e explica a cobrança.", "wrong": "Ravi devolve todo o dinheiro dela na hora.", "why": "O texto diz que Ravi ouviu sem interromper e explicou a cobrança, e então ela se acalmou."}
+],
+"mission": {
+ "mission": "Você é atendente de uma loja online. Termine a ligação com uma cliente: pergunte se ela precisa de mais algo, agradeça e se despeça.",
+ "hint": "Use Is there anything else…? e Thanks for calling. Depois, diga Have a nice day.",
+ "model": "Is there anything else I can help you with? Thanks for calling Book World, and have a nice day!",
+ "surprise": "Actually, one more thing. Can you send the receipt by email?",
+ "adapt": "Diga que sim, que vai enviar o recibo por e-mail ainda hoje, e pergunte o e-mail dela.",
+ "reply": "Of course. I’ll send the receipt today. What’s your email address?",
+ "live": "Na aula ao vivo, simule o fim de uma ligação com o professor: ofereça mais ajuda, agradeça e se despeça."
+},
+"turn": {"index": 4, "offTopic": "I usually watch movies in the evening.", "why": "O atendente ofereceu mais ajuda depois de resolver o problema. Falar de filmes não responde à oferta."},
+"examples": {}
+},
+{
+"n": 220,
+"listen": {"index": 5, "fact": "O código de área é 415", "distractor": "O código de área é 514", "question": "Qual é o código de área do cliente?"},
+"change": {"source": 3, "old": "Monday", "new": "Tuesday", "topic": "O dia da consulta"},
+"grammar": {
+ "quote": "Sorry, I have a bad connection. Could you speak up a little?",
+ "variant": "Sorry, I have a bad connection. Can you speak a little louder?",
+ "gap": "I’m ___ we are booked up this week.",
+ "right": "afraid",
+ "wrong": "scared",
+ "rule": "I’m afraid… é uma forma educada de dar uma notícia ruim: I’m afraid we’re booked up. Scared quer dizer “com medo” e não serve aqui. Revise também Could you speak up?",
+ "before": "Could you speak up a little?",
+ "after": "Could you speak up a bit?",
+ "task": "Você liga para uma oficina e a linha está ruim. Peça para a pessoa falar mais alto e pergunte o horário de abertura.",
+ "sample": "Could you speak up, please? Do you know what time you open?",
+ "change": "Reescreva com louder: Could you speak up a little?"
+},
+"story": "On Saturday, Sam called a bike shop because his rear tire was flat. “Noah’s Bikes, thanks for calling,” a man said. “Could I speak to the repair person?” Sam asked. “That’s me. I’m afraid we’re booked up today, but how about Monday at ten?” The line was bad, so Sam said, “Could you speak up?” The man repeated everything slowly, and Sam wrote it down. “Could you spell your last name?” the man asked. Sam spelled it twice. Then he said, “One more thing. I think I was double-charged last time.” “I’ll look into it,” the man promised. On Monday, Sam arrived early, and the bike was ready by noon. The repair person showed him the corrected receipt. “Just a heads up: I’ll touch base next week, and we can end the call there,” he joked. “Speak soon!” Sam smiled, because one short phone call solved three small problems.",
+"words": "flat tire = pneu furado · receipt = recibo · repair = conserto",
+"questions": [
+ {"q": "Qual é a ideia principal do texto?", "right": "Numa única ligação, Sam marca o conserto, esclarece dados e resolve uma cobrança.", "wrong": "Sam compra uma bicicleta nova pelo telefone.", "why": "O texto mostra o pedido, o horário, o nome soletrado e a cobrança em dobro resolvidos."},
+ {"q": "Por que Sam diz “Could you speak up?”", "right": "A ligação está ruim e ele não ouve bem.", "wrong": "O mecânico está falando um idioma diferente.", "why": "O texto diz que a linha estava ruim, então Sam pede para falar mais alto."},
+ {"q": "O que podemos entender sobre o final da história?", "right": "A empresa corrige o erro de cobrança e entrega a bicicleta no prazo.", "wrong": "Sam fica sem a bicicleta por uma semana.", "why": "A bicicleta fica pronta ao meio-dia, e o recibo corrigido mostra que a cobrança foi ajustada."}
+],
+"mission": {
+ "mission": "Você liga para um salão para remarcar um corte. A linha está ruim. Peça para repetir, recuse um horário com educação e confirme o novo dia.",
+ "hint": "Misture Could you speak up? / I’m afraid I can’t… / So that’s… e termine com Thanks for calling.",
+ "model": "Could you speak up, please? I’m afraid I can’t on Friday. So that’s Saturday at two, right?",
+ "surprise": "Saturday at two is booked, but I have a slot at three.",
+ "adapt": "Aceite as três e peça para reservar provisoriamente, dizendo que vai confirmar amanhã.",
+ "reply": "Three works. Could you pencil me in? I’ll confirm tomorrow.",
+ "live": "Na aula ao vivo, faça uma ligação completa com o professor: peça para falar com alguém, deixe um recado, confirme números e se despeça."
+},
+"turn": {"index": 2, "offTopic": "I ride my bike to school every day.", "why": "O mecânico acabou de dizer que está lotado e sugere outro dia. Falar da bicicleta na escola não responde à sugestão."},
+"examples": {}
+}
+]

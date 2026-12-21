@@ -1,0 +1,362 @@
+[
+ {
+  "n": 61,
+  "listen": {"index": 1, "fact": "Ele é cirurgião.", "distractor": "Ele é caçador.", "question": "Qual é a profissão do vizinho?"},
+  "change": {"source": 1, "old": "surgeon", "new": "hunter", "topic": "A profissão do vizinho"},
+  "grammar": {
+   "quote": "Do you know the man who works at the hospital?",
+   "variant": "Do you know the man that works at the hospital?",
+   "gap": "She is the woman ___ cuts hair for half of the street.",
+   "right": "who",
+   "wrong": "which",
+   "rule": "Depois de man, woman, people e girl, usamos who para dizer de qual pessoa falamos: the man who works here. Which é para coisas.",
+   "before": "I know the man who works here.",
+   "after": "I know the woman who works here.",
+   "task": "Você quer falar de um vizinho. Diga que conhece o homem que trabalha no banco.",
+   "sample": "I know the man who works at the bank.",
+   "change": "Una as duas frases com who: I know a woman. She cuts hair near the station."
+  },
+  "story": "Lena starts a new job in a small town, but she does not know anyone. On the first morning, she meets her neighbor, a woman who is a hairdresser. “Do you know the man who works at the bank?” Lena asks. “I need to open an account.” “Yes, he is the man who wears a green tie,” says the neighbor. “He is very kind.” Lena walks to the bank near the station. She sees a policeman who talks to a guard, and she sees the man with the green tie. He helps her fill out the form. Later, Lena brings a small cake to her neighbor. “You are the person who helped me first,” she says. The neighbor smiles and cuts Lena’s hair for free. Now Lena feels at home on her new street, and she has a friend.",
+  "words": "account = conta bancária · guard = segurança · fill out = preencher",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Lena faz um amigo e resolve um problema na cidade nova.", "wrong": "Lena perde o emprego e volta para a cidade antiga.", "why": "Lena não conhece ninguém, a vizinha indica o homem do banco e, no final, Lena se sente em casa."},
+   {"q": "Como Lena reconhece o homem do banco?", "right": "Ele usa gravata verde.", "wrong": "Ele conversa com um guarda.", "why": "A vizinha diz “the man who wears a green tie”. Quem fala com o guarda é o policial."},
+   {"q": "Por que Lena leva um bolo para a vizinha?", "right": "Para agradecer, porque a vizinha foi a primeira pessoa a ajudá-la.", "wrong": "Porque a vizinha trabalha numa padaria.", "why": "Lena diz “You are the person who helped me first”: o bolo é um agradecimento. A vizinha é cabeleireira."}
+  ],
+  "mission": {
+   "mission": "Você acabou de mudar de bairro e precisa abrir uma conta. Pergunte a um vizinho quem é o homem que trabalha no banco e onde ele fica.",
+   "hint": "Use who depois de the man para dizer qual pessoa você procura. Não esqueça o Excuse me.",
+   "model": "Excuse me, do you know the man who works at the bank? Is the bank near the station?",
+   "surprise": "He is the man who wears a green tie, but he is on vacation this week. Do you want to talk to another person?",
+   "adapt": "O vizinho avisa que o homem está de férias. Responda dizendo se espera ou se fala com outra pessoa.",
+   "reply": "Yes, please. Who is the woman who works at the front desk?",
+   "live": "Com o professor, descreva três pessoas do seu bairro usando who: o que cada uma faz e onde trabalha."
+  },
+  "turn": {"index": 6, "offTopic": "I usually take the train at eight.", "why": "A pergunta é sobre os pais conhecerem o policial. Falar do horário do trem não responde nem continua a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 62,
+  "listen": {"index": 7, "fact": "Ele enche o caminhão com carrinhos.", "distractor": "Ele enche o caminhão com bolas.", "question": "O que o primo coloca dentro do caminhão?"},
+  "change": {"source": 1, "old": "station", "new": "market", "topic": "O lugar onde fica a loja"},
+  "grammar": {
+   "quote": "Is that the spaceship which you bought online?",
+   "variant": "Is that the spaceship that you bought online?",
+   "gap": "This is the toy ___ my grandmother bought.",
+   "right": "which",
+   "wrong": "who",
+   "rule": "Para coisas (toy, bag, book, phone), usamos which: the toy which I bought. Para pessoas usamos who.",
+   "before": "This is the truck which I bought.",
+   "after": "This is the bag which I bought.",
+   "task": "Mostre um brinquedo a um amigo e diga que foi você quem comprou.",
+   "sample": "This is the robot which I bought last week.",
+   "change": "Una com which: This is the truck. I bought it yesterday."
+  },
+  "story": "Omar wants a birthday gift for his nephew Leo. He goes to a toy shop which is near the station. There are many things on the shelves. Omar sees a submarine which is bright yellow, but it is too expensive. Then he sees a truck which has big wheels. “Is this the toy which children like best?” he asks the seller. “Yes, it is,” she says. “Boys and girls play with it every day.” Omar buys the truck and a small box of cars. On Saturday, Leo opens the gift and laughs. He fills the truck with cars and drives it across the living room. “This is the toy which I wanted!” Leo says. Omar feels very happy. Next year, he wants to visit the same shop again, because the seller gave him good advice.",
+  "words": "shelves = prateleiras · nephew = sobrinho · seller = vendedora",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Omar escolhe um presente que o sobrinho realmente quer.", "wrong": "Omar compra um submarino para si mesmo.", "why": "Omar procura um presente, ouve a vendedora e leva o caminhão, que Leo adora no fim."},
+   {"q": "Por que Omar não compra o submarino?", "right": "Porque ele é caro demais.", "wrong": "Porque a loja não tem submarinos.", "why": "O texto diz que o submarino é amarelo vivo, mas “too expensive”. Ele existe na loja."},
+   {"q": "O que podemos concluir sobre a vendedora?", "right": "Ela conhece bem os brinquedos e dá bons conselhos.", "wrong": "Ela não gosta de crianças.", "why": "Ela indica o brinquedo que as crianças mais gostam, e Omar quer voltar à loja por causa do conselho dela."}
+  ],
+  "mission": {
+   "mission": "Você está numa loja de brinquedos e precisa de um presente para seu primo. Pergunte à vendedora qual brinquedo as crianças mais gostam.",
+   "hint": "Use which depois de toy para falar da coisa. Comece com Excuse me e termine com please.",
+   "model": "Excuse me, which toy do children like best? I want the one which is not too big, please.",
+   "surprise": "This truck which has big wheels is very popular, but it only comes in red. Is that OK?",
+   "adapt": "A vendedora diz que o caminhão só vem em vermelho. Diga se aceita ou peça outra cor ou outro brinquedo.",
+   "reply": "Red is fine. How much is the truck which has the big wheels?",
+   "live": "Com o professor, descreva três coisas que você comprou usando which: o que são e onde você as comprou."
+  },
+  "turn": {"index": 4, "offTopic": "I think the station is far from here.", "why": "A pergunta é sobre o submarino e o navio-tanque que estão na mesa. Comentar a estação não mantém a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 63,
+  "listen": {"index": 7, "fact": "O chapéu tinha uma portinha dentro.", "distractor": "O chapéu tinha um coelho dentro.", "question": "O que havia dentro do chapéu do xerife?"},
+  "change": {"source": 1, "old": "Saturday", "new": "Sunday", "topic": "O dia da festa"},
+  "grammar": {
+   "quote": "Is that the sheriff that you hired for the party?",
+   "variant": "Is that the sheriff you hired for the party?",
+   "gap": "The song ___ she sang was my favorite.",
+   "right": "that",
+   "wrong": "where",
+   "rule": "That serve para pessoas e coisas: the sheriff that I hired, the song that she sang. Quando that é objeto da frase, muitas vezes podemos omiti-lo no inglês falado.",
+   "before": "The hat that he held was big.",
+   "after": "The hat that he held was old.",
+   "task": "Fale de uma pessoa ou coisa que você conheceu na festa de ontem, usando that.",
+   "sample": "The song that the band played was my favorite.",
+   "change": "Una com that: He played a tune. The children loved it."
+  },
+  "story": "Dana works at a small theater. On Friday there is a party for the actors, and everyone is happy. Then Dana sees a problem. The hat that the sheriff wears in the play is gone! Without the hat, the trick that ends the show cannot work. “Who took it?” she asks. Nobody knows. Dana walks around the room and finds a clue that nobody saw: a song that someone plays softly on a phone. The sound comes from the hat, which is under a chair. A little boy is inside the hat with the phone. He wanted to hear the tune that his father plays in the band. Dana laughs and gives the hat back to the sheriff. The party goes on, and the boy gets a seat in the first row for the play.",
+  "words": "play = peça de teatro · row = fileira · softly = baixinho",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dana resolve o sumiço do chapéu durante a festa do teatro.", "wrong": "Dana perde o emprego depois da festa.", "why": "O chapéu do xerife some, Dana procura uma pista e acaba achando o chapéu e devolvendo ao ator."},
+   {"q": "Onde estava o chapéu?", "right": "Embaixo de uma cadeira, com um menino dentro.", "wrong": "No palco, em cima de uma mesa.", "why": "O texto diz que o som vem do chapéu “under a chair”, e que o menino está dentro dele."},
+   {"q": "Por que o menino estava dentro do chapéu?", "right": "Ele queria ouvir a melodia que o pai toca na banda.", "wrong": "Ele queria roubar o chapéu do xerife.", "why": "O garoto estava com o celular ouvindo “the tune that his father plays in the band”. Não houve intenção de roubar."}
+  ],
+  "mission": {
+   "mission": "Você viu um chapéu estranho numa festa e quer saber de quem é. Pergunte a uma pessoa de quem é o chapéu que está na cadeira.",
+   "hint": "Use that depois de hat para dizer qual chapéu você vê. Pergunte Whose... ou Is this...?",
+   "model": "Excuse me, whose hat is this? Is it the hat that the sheriff wears?",
+   "surprise": "No, the hat that the sheriff wears is black. This one is brown. Maybe it is the boy’s hat?",
+   "adapt": "A pessoa diz que o chapéu não é do xerife e sugere que seja do menino. Responda confirmando ou procurando o menino.",
+   "reply": "Maybe. Is he the boy that sits near the door?",
+   "live": "Com o professor, conte sobre uma festa: fale de uma pessoa, uma música e uma coisa usando that."
+  },
+  "turn": {"index": 2, "offTopic": "My grandmother lives near the lake.", "why": "A pergunta é sobre quem ensinou o truque. Falar da avó e do lago não responde nem continua a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 64,
+  "listen": {"index": 5, "fact": "Ali ficava a escola antiga.", "distractor": "Ali ficava a loja da tia.", "question": "O que ficava no lugar onde eles estão?"},
+  "change": {"source": 7, "old": "summer", "new": "winter", "topic": "A estação do ano"},
+  "grammar": {
+   "quote": "This is the place where the old school was.",
+   "variant": "This is the place. The old school was there.",
+   "gap": "Is there a shop ___ we can buy water?",
+   "right": "where",
+   "wrong": "who",
+   "rule": "Depois de place, house, shop e village, usamos where para dizer de qual lugar falamos: the shop where I work. Who é só para pessoas.",
+   "before": "This is the village where I live.",
+   "after": "This is the town where I live.",
+   "task": "Mostre ao seu amigo a rua onde você cresceu.",
+   "sample": "This is the street where I grew up.",
+   "change": "Una com where: This is the house. I was born there."
+  },
+  "story": "Hugo takes his daughter Inês to the village where his grandparents lived. The road is quiet, and the grass is tall. “This is the house where I spent my summers,” he says. They walk to the greenhouse where his grandmother grew tomatoes. The glass is old, but the door still opens. Inês finds a small stone with a name on it. “Who is Anita?” she asks. “She is the girl who found a lost dog here,” Hugo says. Then they walk to the oak, and Hugo shows her the branch where he used to read. Inês climbs up a little, and she waves from the tree. At the end of the day, they eat lunch near the lake. “I want to come back to the place where you were a child,” Inês says.",
+  "words": "grass = grama · tomatoes = tomates · lost = perdido",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Hugo mostra à filha os lugares onde viveu quando era criança.", "wrong": "Hugo e Inês se perdem numa trilha na floresta.", "why": "O pai leva a filha à casa, à estufa e ao carvalho, e ela diz que quer voltar ao lugar onde ele foi criança."},
+   {"q": "O que a avó de Hugo cultivava na estufa?", "right": "Tomates.", "wrong": "Flores.", "why": "O texto diz “the greenhouse where his grandmother grew tomatoes”. As flores aparecem em outra aula, não aqui."},
+   {"q": "O que podemos concluir sobre Inês?", "right": "Ela gosta de conhecer a história da família.", "wrong": "Ela não quer sair do carro.", "why": "Ela pergunta sobre a pedra, sobe na árvore e diz que quer voltar ao lugar onde o pai cresceu."}
+  ],
+  "mission": {
+   "mission": "Você visita uma cidade com um amigo e quer saber onde comer. Pergunte a um morador se existe um lugar onde vocês podem almoçar perto do lago.",
+   "hint": "Use where depois de place ou restaurant para dizer o que você procura. Comece com Excuse me.",
+   "model": "Excuse me, is there a place where we can have lunch near the lake? We want something simple.",
+   "surprise": "Yes, there is a small café where many families go. But it closes at two, so you need to hurry.",
+   "adapt": "O morador diz que o café fecha às duas. Responda perguntando como chegar ou onde mais comer.",
+   "reply": "Thank you. How do we get to the café where families go?",
+   "live": "Com o professor, descreva três lugares da sua cidade usando where: o que as pessoas fazem em cada um."
+  },
+  "turn": {"index": 2, "offTopic": "My brother plays soccer on Sundays.", "why": "A pergunta é sobre uma loja onde comprar água. Falar do futebol do irmão não responde nem continua a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 65,
+  "listen": {"index": 7, "fact": "Ele tem muitas caixas para sentar.", "distractor": "Ele tem muitas cadeiras para sentar.", "question": "O que ele tem de sobra para a festa?"},
+  "change": {"source": 5, "old": "station", "new": "market", "topic": "O lugar perto do prédio"},
+  "grammar": {
+   "quote": "I have plenty of boxes",
+   "variant": "I have a lot of boxes.",
+   "gap": "How ___ chairs do you have?",
+   "right": "many",
+   "wrong": "much",
+   "rule": "Chairs é contável, então perguntamos How many chairs? Para coisas que não contamos (time, noise, water), usamos How much.",
+   "before": "I have a few chairs.",
+   "after": "I have a few boxes.",
+   "task": "Diga que você tem poucas cadeiras e bastante comida para a festa.",
+   "sample": "I have only a few chairs, but I have plenty of food.",
+   "change": "Reescreva com plenty of: I have a lot of boxes."
+  },
+  "story": "Rosa has a small bakery in a quiet area of the city. On Saturday there is a street fair, and a big crowd walks by her window. Rosa does not have much time, so she works fast. She has plenty of bread, but only a few tables. “How many people do you want to sit?” her helper asks. “Not many,” Rosa says. “Most people only want a little coffee and a roll to take away.” By noon, there is a lot of traffic, and the street is full of noise. Rosa has only a little bread left. She puts the last rolls in a box and writes on the door: “Back tomorrow!” Then she sits for a minute. She is tired, but she is happy, because the fair was good for her shop.",
+  "words": "fair = feira · roll = pãozinho · helper = ajudante",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Rosa tem um dia movimentado e lucrativo na padaria durante a feira.", "wrong": "Rosa fecha a padaria porque não tem clientes.", "why": "Há uma grande multidão, o pão quase acaba e Rosa fica feliz, porque a feira foi boa para o negócio."},
+   {"q": "O que Rosa tem bastante, mas poucas unidades?", "right": "Tem bastante pão e poucas mesas.", "wrong": "Tem poucos clientes e muito café.", "why": "O texto diz “plenty of bread, but only a few tables”. A multidão é grande, não pequena."},
+   {"q": "Por que Rosa escreve “Back tomorrow!” na porta?", "right": "Porque o pão acabou e ela precisa descansar.", "wrong": "Porque ela vai viajar por uma semana.", "why": "Ela tem “only a little bread left”, coloca os últimos pães numa caixa e depois senta cansada, mas feliz."}
+  ],
+  "mission": {
+   "mission": "Você vai fazer uma festa em casa no sábado. Ligue para um amigo e pergunte quantas cadeiras ele pode levar e se tem comida bastante.",
+   "hint": "Use How many para cadeiras e plenty of ou a few para quantidades. Termine com um pedido educado.",
+   "model": "Hi, Sam. How many chairs can you bring? I have only a few, but I have plenty of food.",
+   "surprise": "I have only two chairs, and I have a little free time on Saturday. Can I come at seven?",
+   "adapt": "O amigo só pode levar duas cadeiras e chega às sete. Responda aceitando ou sugerindo outro horário.",
+   "reply": "Seven is fine. Two chairs are enough, and please bring a few snacks.",
+   "live": "Com o professor, descreva sua casa ou seu bairro usando much, many, a few, a little e plenty of."
+  },
+  "turn": {"index": 6, "offTopic": "I take the bus to work every day.", "why": "A pergunta é sobre cadeiras para a festa de sábado. Falar do ônibus não responde nem continua a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 66,
+  "listen": {"index": 3, "fact": "Há uma multidão na frente do vidro.", "distractor": "O macaco está dormindo no fundo.", "question": "Por que eles precisam esperar para tirar a foto?"},
+  "change": {"source": 8, "old": "strong", "new": "happy", "topic": "Como o Ben está"},
+  "grammar": {
+   "quote": "It is too far.",
+   "variant": "It is not close enough.",
+   "gap": "This bag is ___ heavy for me.",
+   "right": "too",
+   "wrong": "enough",
+   "rule": "Too vem antes do adjetivo e mostra excesso: too heavy. Enough vem depois do adjetivo e mostra o suficiente: big enough.",
+   "before": "It is too far.",
+   "after": "It is too big.",
+   "task": "Diga que a mala é pesada demais e que o quarto não é grande o bastante.",
+   "sample": "This bag is too heavy for me, and the room is not big enough.",
+   "change": "Reescreva com enough: It is too far to walk."
+  },
+  "story": "Theo takes his grandfather for a walk on a path near the river. Grandpa is old, but he is strong and he loves nature. “The path is long,” Theo says. “Is it too long for you?” “No, I am strong enough,” Grandpa answers. At the top, they see a young bird on a branch. The sun is too bright, so Theo cannot see the bird well. He moves under a tree and takes a photo of the bird. Then he shows it to Grandpa. “The bird is small, but the photo is big enough to see the wings,” Grandpa says. They sit and rest. Grandpa tells Theo about the walks he took when he was young. When they go home, Theo is tired, but he wants to walk again next Sunday.",
+  "words": "path = trilha · wings = asas · rest = descansar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Theo e o avô fazem um passeio agradável e descobrem um pássaro.", "wrong": "Theo e o avô desistem do passeio porque está muito quente.", "why": "Eles completam a trilha, veem um pássaro, tiram uma foto e Theo quer repetir o passeio no domingo."},
+   {"q": "Por que Theo não consegue ver bem o pássaro?", "right": "Porque o sol está forte demais.", "wrong": "Porque o pássaro está longe demais.", "why": "O texto diz “The sun is too bright”. Theo se move para debaixo da árvore para ver melhor."},
+   {"q": "O que podemos concluir sobre o avô?", "right": "Ele é idoso, mas tem energia para caminhar.", "wrong": "Ele não gosta de passeios.", "why": "Ele diz “I am strong enough” e conta histórias de caminhadas da juventude: gosta de andar."}
+  ],
+  "mission": {
+   "mission": "Você está no zoológico com um amigo e quer tirar uma foto de um animal, mas está longe. Diga se está perto o bastante e sugira um lugar melhor.",
+   "hint": "Use too far para excesso e close enough para suficiente. Sugira com Let us move...",
+   "model": "It is too far from here. Let us move closer to the window. Is that spot close enough for a photo?",
+   "surprise": "Closer is good, but the glass is too dirty and the sun is too bright. What do we do?",
+   "adapt": "O amigo diz que o vidro está sujo e o sol está forte. Proponha outra solução usando too ou enough.",
+   "reply": "Let us wait ten minutes. The sun is too bright now, but later it will be soft enough.",
+   "live": "Com o professor, compare três lugares da sua cidade usando too e enough: o que é grande, caro ou longe demais."
+  },
+  "turn": {"index": 0, "offTopic": "I love to eat lunch near the lake.", "why": "A pergunta é se dá para ver o macaco daqui. Falar do almoço no lago não responde nem continua a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 67,
+  "listen": {"index": 1, "fact": "Ele já procurou a carteira na casa inteira.", "distractor": "Ele só procurou a carteira no carro.", "question": "Onde o Noah já procurou a carteira?"},
+  "change": {"source": 5, "old": "keys", "new": "glasses", "topic": "O que não sumiu"},
+  "grammar": {
+   "quote": "I looked everywhere in the house.",
+   "variant": "I did not look anywhere else.",
+   "gap": "I cannot find my keys ___.",
+   "right": "anywhere",
+   "wrong": "everywhere",
+   "rule": "Em frases negativas, usamos anywhere, anything e anyone: I cannot find it anywhere. Em frases afirmativas, usamos everywhere, everything e everyone: I looked everywhere.",
+   "before": "Someone took my wallet.",
+   "after": "Nobody took my wallet.",
+   "task": "Diga que alguém deixou uma mochila na sala e que você não a vê em lugar nenhum.",
+   "sample": "Someone left a bag here, but I cannot see it anywhere.",
+   "change": "Reescreva com nobody: I do not know anyone here."
+  },
+  "story": "Priya is late for work, and she cannot find her bus card. She looks everywhere in the apartment. It is not on the table, and it is not in her bag. “Someone moved it,” she says, but nobody else is home. Then she hears someone at the door. It is her neighbor, who holds up a small blue card. “Did you drop this at the bus stop?” he asks. Priya is surprised. “Yes! I looked everywhere, but I did not think of the street.” She thanks him and runs to the bus. At lunch, she sends him a message: “You saved my day.” That night, she puts her bus card in a small box near the door, so she will not lose it anywhere again.",
+  "words": "bus card = cartão do ônibus · drop = deixar cair · saved = salvou",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Priya perde o cartão do ônibus e um vizinho o devolve.", "wrong": "Priya perde o ônibus porque o motorista não a viu.", "why": "Ela procura o cartão em casa, o vizinho o encontra no ponto e o devolve, e ela agradece por isso."},
+   {"q": "Onde Priya deixou o cartão cair?", "right": "No ponto de ônibus.", "wrong": "Na mesa da cozinha.", "why": "O vizinho pergunta “Did you drop this at the bus stop?”. Em casa, a mesa e a bolsa não tinham nada."},
+   {"q": "Por que Priya guarda o cartão numa caixa perto da porta?", "right": "Para não perdê-lo de novo e sempre saber onde está.", "wrong": "Porque a caixa é um presente do vizinho.", "why": "O texto diz que ela quer evitar perder o cartão “anywhere again”: a caixa é um lugar fixo para ele."}
+  ],
+  "mission": {
+   "mission": "Você perdeu seu celular e pergunta a um colega se alguém o viu. Diga onde você procurou e peça ajuda.",
+   "hint": "Use everywhere para dizer onde você procurou e anywhere para dizer que não achou. Use Did anyone...?",
+   "model": "I cannot find my phone anywhere. I looked everywhere in the office. Did anyone see it?",
+   "surprise": "Someone left a phone in the kitchen, but it has a green case. Is yours green?",
+   "adapt": "O colega diz que há um celular com capa verde na cozinha. Diga se é o seu e descreva o seu celular.",
+   "reply": "No, mine has a black case. Maybe someone else lost the green one.",
+   "live": "Com o professor, conte uma vez em que você perdeu algo: use someone, nobody, anywhere e everywhere."
+  },
+  "turn": {"index": 4, "offTopic": "The movie starts at eight tonight.", "why": "O colega sugere que alguém levou a carteira por engano. Falar do horário do filme não responde nem continua a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 68,
+  "listen": {"index": 7, "fact": "Ben corta o cabelo no banheiro.", "distractor": "Ben corta o cabelo na cozinha.", "question": "Onde o Ben corta o próprio cabelo?"},
+  "change": {"source": 5, "old": "eggs", "new": "pancakes", "topic": "O que as crianças fazem"},
+  "grammar": {
+   "quote": "Did you hurt yourself on the stairs?",
+   "variant": "Did you hurt your hand on the stairs?",
+   "gap": "The children cook by ___.",
+   "right": "themselves",
+   "wrong": "himself",
+   "rule": "Usamos myself, yourself, himself, herself e themselves quando o sujeito e o objeto são a mesma pessoa. Para muitas crianças, usamos themselves.",
+   "before": "He cut himself in the kitchen.",
+   "after": "He cut himself in the garage.",
+   "task": "Diga que se machucou na escada e que agora tem mais cuidado.",
+   "sample": "I hurt myself on the stairs, so now I am more careful.",
+   "change": "Reescreva com themselves: The kids cook alone."
+  },
+  "story": "Sam and his sister Bia want to learn to skate. They do not have a teacher, so they teach themselves in the park. The first day is hard. Sam falls and hurts himself, and Bia has a bruise on her knee. “Are you OK?” Sam asks. “Yes,” says Bia, “but I need to be more careful.” At home, they look at themselves in the mirror and laugh. Their mother puts a bandage on Bia’s knee and says, “Next time, wear a helmet.” The next weekend, they come back with helmets and move slowly. By the end of the day, Sam skates across the park by himself, and Bia does it too. “We did it by ourselves,” she says proudly. Now they plan to teach a friend.",
+  "words": "bandage = curativo · helmet = capacete · proudly = com orgulho",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Sam e Bia aprendem a andar de skate sozinhos, com cuidado.", "wrong": "Sam e Bia desistem do skate depois de uma queda.", "why": "Eles se machucam no primeiro dia, voltam com capacetes e acabam conseguindo andar por conta própria."},
+   {"q": "O que acontece com Bia no primeiro dia?", "right": "Ela fica com um hematoma no joelho.", "wrong": "Ela quebra o braço.", "why": "O texto diz que Bia tem “a bruise on her knee”. A mãe coloca um curativo, e nada é quebrado."},
+   {"q": "Por que a mãe diz “wear a helmet”?", "right": "Para os irmãos se protegerem das próximas quedas.", "wrong": "Para que eles andem mais rápido.", "why": "Depois da queda e do hematoma, o capacete é uma proteção. No fim de semana eles voltam com capacetes e se movem devagar."}
+  ],
+  "mission": {
+   "mission": "Seu amigo se machucou jogando futebol. Pergunte se ele se machucou e diga que ele precisa ter mais cuidado.",
+   "hint": "Use yourself para perguntar e careful para o conselho. Comece com Did you...?",
+   "model": "Did you hurt yourself? Please be careful, and look at your knee in the mirror.",
+   "surprise": "I hurt myself yesterday too, but I did not tell my mother. Should I tell her?",
+   "adapt": "O amigo diz que também se machucou ontem e não contou à mãe. Dê um conselho usando yourself ou should.",
+   "reply": "Yes, you should tell her. You can ask her to help you with a bandage.",
+   "live": "Com o professor, fale de três coisas que você faz sozinho(a) usando myself e by myself."
+  },
+  "turn": {"index": 0, "offTopic": "The train leaves at six tomorrow.", "why": "A pergunta é se a pessoa se machucou na escada. Falar do trem não responde nem continua a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 69,
+  "listen": {"index": 3, "fact": "Ela ajuda a irmã às segundas.", "distractor": "Ela estuda com a irmã às terças.", "question": "Por que ela não quer o grupo de segunda?"},
+  "change": {"source": 8, "old": "tonight", "new": "tomorrow", "topic": "Quando eles vão estudar"},
+  "grammar": {
+   "quote": "Neither of us has class tomorrow",
+   "variant": "Both of us are free tomorrow.",
+   "gap": "I like chemistry and biology. I like ___ classes.",
+   "right": "both",
+   "wrong": "neither",
+   "rule": "Both fala dos dois: both classes. Either fala de um ou outro: either class. Neither fala de nenhum dos dois: neither class.",
+   "before": "Either class is fine.",
+   "after": "Neither class is fine.",
+   "task": "Diga que qualquer um de dois horários serve para você.",
+   "sample": "Either time is fine for me, Monday or Tuesday.",
+   "change": "Reescreva com both: I like chemistry. I like biology too."
+  },
+  "story": "Ana and her brother Ivo can choose one Saturday course. The school has a chemistry class and a language class. “Both look good,” says Ana. “I am fine with either one,” says Ivo. They read the list of teachers. Neither of them knows the chemistry teacher, but both like the idea of the lab. The language class is also in a small group, which is nice. In the end, they choose chemistry, because it is only twice a month. The first day, the teacher gives them white coats and glasses. Ana mixes two colors and makes a bright blue. Ivo is busy with a small box of soap. Neither of them wants to leave when the class ends. At home, they tell their parents: “Both of us want to go again.”",
+  "words": "coat = jaleco · soap = sabão · mix = misturar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Ana e Ivo escolhem um curso de sábado e adoram a primeira aula.", "wrong": "Ana e Ivo discutem sobre qual curso fazer.", "why": "Os dois concordam que ambos os cursos são bons, escolhem química e querem voltar, segundo o final."},
+   {"q": "Por que escolhem química?", "right": "Porque o curso acontece só duas vezes por mês.", "wrong": "Porque o professor de química é um amigo da família.", "why": "O texto diz “it is only twice a month”. Também diz que nenhum deles conhece o professor."},
+   {"q": "O que podemos concluir sobre os irmãos?", "right": "Eles se divertem aprendendo juntos.", "wrong": "Eles não gostam de laboratório.", "why": "Os dois gostam da ideia do laboratório, fazem experimentos e não querem sair quando a aula acaba."}
+  ],
+  "mission": {
+   "mission": "Você e um amigo vão escolher uma aula na escola. Diga se qualquer uma serve para você e pergunte qual grupo ele prefere.",
+   "hint": "Use either para um ou outro e both para os dois. Faça uma pergunta com Which...?",
+   "model": "Either class is fine for me. I like both. Which group do you want for the lab?",
+   "surprise": "Neither group fits my schedule on Monday, but I am free on Tuesday. Is Tuesday OK?",
+   "adapt": "O amigo diz que nenhum grupo serve na segunda e pergunta sobre terça. Responda dizendo se terça funciona para você.",
+   "reply": "Tuesday works for me. Neither of us has class that day, so let us choose it.",
+   "live": "Com o professor, conte duas escolhas que você precisa fazer esta semana usando both, either e neither."
+  },
+  "turn": {"index": 2, "offTopic": "My cousin has a new black jacket.", "why": "A pergunta é sobre qual grupo do laboratório escolher. Falar da jaqueta do primo não responde nem continua a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 70,
+  "listen": {"index": 3, "fact": "O produtor usa gravata vermelha.", "distractor": "O produtor usa gravata azul.", "question": "Que gravata o produtor usa todo dia?"},
+  "change": {"source": 4, "old": "green", "new": "yellow", "topic": "A cor da jaqueta"},
+  "grammar": {
+   "quote": "Is she a woman who has a small shop?",
+   "variant": "Is she a woman that has a small shop?",
+   "gap": "This is the studio ___ I work.",
+   "right": "where",
+   "wrong": "who",
+   "rule": "Na revisão: who para pessoas, which para coisas, that para pessoas ou coisas e where para lugares. Cada palavra liga a descrição ao que vem antes.",
+   "before": "He is the man who reads the news.",
+   "after": "He is the actor who reads the news.",
+   "task": "Descreva uma sala onde você estuda, usando where.",
+   "sample": "This is the room where I study English every night.",
+   "change": "Una com which: This is the channel. It airs the news."
+  },
+  "story": "Noor is an intern at a TV channel, and tonight is her first live show. She is nervous. At the studio, she meets the producer, a tall man who wears a red tie. “This is the desk where you will sit,” he says. “And this is the camera which we use for the news.” Noor looks around and sees the announcer, a woman that everyone knows from the evening show. Just before the show, a problem appears. The microphone which Noor must hold does not work. She runs to the room where the technicians wait, and a young man gives her a new one. The show starts on time. After it ends, the producer smiles. “You are the intern who saved the night,” he says. Noor is tired, but she feels proud.",
+  "words": "intern = estagiária · microphone = microfone · technicians = técnicos",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Noor resolve um problema na primeira noite do estágio na TV.", "wrong": "Noor perde o emprego porque chega atrasada.", "why": "O microfone não funciona, Noor consegue outro e o programa começa na hora. O produtor a elogia no final."},
+   {"q": "Como é o produtor?", "right": "Ele é alto e usa gravata vermelha.", "wrong": "Ele é baixo e usa jaqueta cinza.", "why": "O texto descreve “a tall man who wears a red tie”. A jaqueta cinza aparece em outra aula."},
+   {"q": "Por que o produtor diz que Noor “saved the night”?", "right": "Porque ela achou um microfone novo e o programa não atrasou.", "wrong": "Porque ela apresentou o jornal no lugar da apresentadora.", "why": "Noor corre à sala dos técnicos e volta com um microfone que funciona. Quem apresenta é a apresentadora famosa."}
+  ],
+  "mission": {
+   "mission": "Você visita um estúdio de TV e quer saber quem é a pessoa que dirige o programa. Pergunte a um funcionário e peça um lugar bom para assistir.",
+   "hint": "Use who para a pessoa e where para o lugar. Lembre-se de ser educado com Excuse me e please.",
+   "model": "Excuse me, who is the man who leads the show? And is there a seat where I can see everything?",
+   "surprise": "He is the producer who wears the red tie, but he is busy now. The seat near the desk is free, though. Do you want it?",
+   "adapt": "O funcionário diz que o produtor está ocupado e oferece um assento. Aceite e peça mais informações.",
+   "reply": "Yes, please. What time does the show start, and where do I wait?",
+   "live": "Com o professor, descreva uma pessoa, uma coisa e um lugar do seu dia usando who, which e where."
+  },
+  "turn": {"index": 8, "offTopic": "I watch the news with my father.", "why": "A pergunta é sobre assentos de onde se vê o programa. Falar do jornal com o pai não responde nem continua a conversa."},
+  "examples": {}
+ }
+]

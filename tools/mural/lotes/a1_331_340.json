@@ -1,0 +1,162 @@
+[
+ {
+  "n": 331,
+  "listen": {"index": 4, "fact": "Ela tem uma garrafa", "distractor": "Ela tem uma caixa", "question": "O que a pessoa tem para levar?"},
+  "change": {"source": 3, "old": "wine", "new": "juice", "topic": "O que levar para o jantar"},
+  "grammar": {"quote": "Would you like to bring wine?", "variant": "Do you want to bring wine?", "gap": "Would you like ___ bring wine?", "right": "to", "wrong": "bring", "rule": "Depois de Would you like, use to + verbo: Would you like to eat? Para responder, diga Yes, I would ou No, thank you.", "before": "Would you like to eat dinner?", "after": "Would you like to cook dinner?", "task": "Convide um amigo para jantar na sua casa no domingo.", "sample": "Would you like to have dinner with me on Sunday?", "change": "Troque wine por rice: como fica a pergunta Would you like to bring wine?"},
+  "story": "Nora is new in the building. On Saturday, she meets her neighbor, Mr. Kim, near the stairs. “Would you like to have dinner with me on Sunday?” she asks. “Yes, I would,” he says. “What do you cook?” Nora smiles. “I cook meat with rice. Would you like to bring a bottle of juice? I do not have beer or champagne.” Mr. Kim laughs. “Yes, I would. I love juice.” On Sunday, he comes at seven. The rice is hot, and the meat is good. Now Nora has a new friend in the building.",
+  "words": "neighbor = vizinho · stairs = escada · juice = suco",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Nora convida o vizinho para jantar.", "wrong": "Nora pede ajuda para cozinhar.", "why": "Ela pergunta “Would you like to have dinner with me on Sunday?” e ele aceita."},
+   {"q": "O que o Sr. Kim vai levar?", "right": "Uma garrafa de suco.", "wrong": "Uma garrafa de vinho.", "why": "Nora diz que não tem cerveja nem champanhe e pede “a bottle of juice”."},
+   {"q": "Por que a leitura termina com “a new friend”?", "right": "Porque o jantar foi bom e os vizinhos se conheceram.", "wrong": "Porque o Sr. Kim vai se mudar do prédio.", "why": "O jantar acontece e Nora, que é nova no prédio, ganha um amigo."}
+  ],
+  "mission": {"mission": "Você quer convidar um colega para jantar na sua casa no domingo e pedir que ele leve uma bebida.", "hint": "Comece com Would you like to… e use have dinner e bring.", "model": "Would you like to have dinner with me on Sunday? Would you like to bring juice?", "surprise": "Yes, I would. Can I bring my brother, too?", "adapt": "Diga que sim, que ele pode vir, e fale a hora do jantar.", "reply": "Yes, you can. We eat at seven.", "live": "Com o professor, convide-o para um jantar e responda a um convite com Yes, I would ou No, thank you."},
+  "turn": {"index": 0, "offTopic": "I am from Brazil.", "why": "Foi feito um convite para jantar. O país de origem não responde a ele."},
+  "examples": {"beer": ["I do not drink beer.", "Eu não bebo cerveja."], "champagne": ["They have champagne at the party.", "Eles têm champanhe na festa."]}
+ },
+ {
+  "n": 332,
+  "listen": {"index": 3, "fact": "No parquinho", "distractor": "Na praia", "question": "Onde as pessoas vão se reunir?"},
+  "change": {"source": 3, "old": "playground", "new": "beach", "topic": "O lugar do encontro"},
+  "grammar": {"quote": "I am going to run in the park.", "variant": "I’m going to run in the park.", "gap": "Tina ___ going to surf at ten.", "right": "is", "wrong": "are", "rule": "Para planos, use am/is/are going to + verbo: I am going to run. Tina is going to surf. They are going to play.", "before": "I am going to run.", "after": "I am going to swim.", "task": "Diga o que você vai fazer no sábado.", "sample": "I am going to visit my aunt on Saturday.", "change": "Troque I por We: como fica I am going to run in the park?"},
+  "story": "Leo has big plans for Saturday. He is going to meet his cousin Ana at the beach at nine. Ana is going to surf, and Leo is going to take photos. But the morning is gray. “Is it going to rain?” Ana asks. Leo checks his phone. “No, it is going to be sunny after ten.” They wait in a small café near the beach. At ten, the clouds go away. Ana runs to the water with her board, and Leo shouts, “Great! We have daylight for the whole day!” They are very happy.",
+  "words": "board = prancha · cloud = nuvem · whole = inteiro",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Leo e Ana fazem planos para o sábado na praia.", "wrong": "Leo e Ana cancelam o sábado por causa da chuva.", "why": "O texto mostra o que eles vão fazer e eles acabam indo à praia."},
+   {"q": "O que Leo vai fazer na praia?", "right": "Tirar fotos.", "wrong": "Surfar.", "why": "O texto diz “Ana is going to surf, and Leo is going to take photos”."},
+   {"q": "Por que eles esperam no café?", "right": "Porque a manhã está nublada e vai ficar ensolarada depois das dez.", "wrong": "Porque eles têm fome e querem comer antes.", "why": "Leo diz que vai fazer sol depois das dez, então esperam o tempo melhorar."}
+  ],
+  "mission": {"mission": "Um amigo pergunta o que você vai fazer no sábado. Conte dois planos seus.", "hint": "Use I am going to + verbo e diga o lugar: park, beach.", "model": "I am going to run in the park. Then I am going to visit my aunt.", "surprise": "Is it going to rain on Saturday?", "adapt": "Responda que não vai chover e que vai fazer sol.", "reply": "No, it is going to be sunny.", "live": "Com o professor, fale dos seus planos de sábado e pergunte os dele com What are you going to do?"},
+  "turn": {"index": 4, "offTopic": "Tina is my sister.", "why": "A pergunta é se a Tina vai surfar. Dizer quem ela é não responde a isso."},
+  "examples": {"daylight": ["We have daylight until six.", "Nós temos luz do dia até as seis."]}
+ },
+ {
+  "n": 333,
+  "listen": {"index": 3, "fact": "Às sete e dez", "distractor": "Às sete e meia", "question": "A que horas a ópera começa?"},
+  "change": {"source": 0, "old": "seven", "new": "nine", "topic": "A hora da ópera"},
+  "grammar": {"quote": "There are two seats in row F.", "variant": "There is one seat in row F.", "gap": "___ two seats in row F.", "right": "There are", "wrong": "There is", "rule": "Use There is para um e There are para dois ou mais. Para horário, diga It starts at seven ten.", "before": "There is a seat near the door.", "after": "There is a seat near the stage.", "task": "Peça um ingresso e pergunte a que horas a apresentação começa.", "sample": "One ticket, please. What time does the show start?", "change": "Troque two seats por one seat: como fica There are two seats in row F?"},
+  "story": "Marta loves opera, but today is special. She is going to see her favorite actress at the theater. At the door, she buys two tickets. “There are two seats in row C,” says the man. Marta takes them for herself and her grandmother. “What time does the performance start?” she asks. “It starts at eight.” They go inside early. The theater is big, and the classic red seats are very old. When the lights go down, Marta’s grandmother takes her hand. “Thank you for this beautiful night, Marta,” she says quietly.",
+  "words": "special = especial · lights = luzes · quietly = baixinho",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Marta leva a avó para ver uma ópera.", "wrong": "Marta trabalha como atriz na ópera.", "why": "Ela compra dois ingressos para si e para a avó e elas vão ao teatro."},
+   {"q": "Em que fileira são os lugares?", "right": "Na fileira C.", "wrong": "Na fileira F.", "why": "O homem diz “There are two seats in row C”."},
+   {"q": "Por que a avó agradece?", "right": "Porque ela gostou de ir à ópera com a neta.", "wrong": "Porque Marta pagou o jantar dela.", "why": "A avó pega a mão de Marta e agradece pela noite de ópera."}
+  ],
+  "mission": {"mission": "Você está na bilheteria de um teatro. Peça dois ingressos e pergunte a que horas começa a apresentação.", "hint": "Use Two tickets, please e What time does… start?", "model": "Two tickets for the opera, please. What time does it start?", "surprise": "There are two seats in row A or two in row F. Which one?", "adapt": "Escolha uma fileira e diga que quer um lugar perto da porta.", "reply": "Row A, please. Is there a seat near the door?", "live": "Com o professor, simule a compra de ingressos e pergunte se há lugares disponíveis."},
+  "turn": {"index": 2, "offTopic": "The seats are red.", "why": "A pergunta é sobre a hora. Falar da cor dos lugares não responde a isso."},
+  "examples": {"classic": ["This is a classic song.", "Esta é uma música clássica."]}
+ },
+ {
+  "n": 334,
+  "listen": {"index": 6, "fact": "São vinte dólares", "distractor": "São quinze dólares", "question": "Quanto é a conta?"},
+  "change": {"source": 6, "old": "twenty", "new": "thirty", "topic": "O valor da conta"},
+  "grammar": {"quote": "Thank you. Is service included, please?", "variant": "Is the service included?", "gap": "Is service ___?", "right": "included", "wrong": "include", "rule": "Para pedir a conta, diga The check, please. Para perguntar sobre a gorjeta, diga Is service included?", "before": "The check, please.", "after": "The menu, please.", "task": "Peça a conta ao garçom e pergunte se o serviço está incluído.", "sample": "The check, please. Is service included?", "change": "Troque Is service included? por The check, please: o que muda no pedido?"},
+  "story": "Nico and his friends play cricket after class. Then they go to a café near the park. Nico is tired and hungry. He eats a sandwich, but his friend Pam hates sandwiches, so she has soup. Soon the waiter comes. “The check, please,” says Nico. The waiter brings it. “It is thirty dollars.” Pam looks at the paper. “Is service included?” she asks. “Yes, it is,” the waiter says. “Then we pay thirty and go,” Nico says. They leave a small smile and thank the waiter before they go home.",
+  "words": "sandwich = sanduíche · paper = papel · pay = pagar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Depois do esporte, os amigos comem num café e pagam a conta.", "wrong": "Nico joga críquete com o garçom no café.", "why": "O texto mostra o jantar, o pedido da conta e a pergunta sobre o serviço."},
+   {"q": "Quanto os amigos pagam?", "right": "Trinta dólares.", "wrong": "Vinte dólares.", "why": "O garçom diz “It is thirty dollars” e Nico confirma “we pay thirty”."},
+   {"q": "Por que Pam pede sopa?", "right": "Porque ela odeia sanduíches.", "wrong": "Porque ela está doente.", "why": "O texto diz que Pam hates sandwiches, então ela escolhe sopa."}
+  ],
+  "mission": {"mission": "Você terminou de comer num restaurante e quer pagar. Peça a conta e pergunte sobre o serviço.", "hint": "Use The check, please e Is service included?", "model": "The check, please. Is service included?", "surprise": "No, service is not included. It is ten percent.", "adapt": "Agradeça e diga que vai pagar com cartão.", "reply": "Thank you. I am going to pay by card.", "live": "Com o professor, simule um restaurante: peça a conta e pergunte se o serviço está incluído."},
+  "turn": {"index": 4, "offTopic": "I like playing tennis.", "why": "A fala propõe comer e depois ir para casa. Falar de tênis não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 335,
+  "listen": {"index": 3, "fact": "No corredor", "distractor": "Na recepção", "question": "Onde a pessoa pode usar a internet?"},
+  "change": {"source": 2, "old": "internet", "new": "printer", "topic": "O que usar no hospital"},
+  "grammar": {"quote": "Can I use my cell phone here?", "variant": "May I use my cell phone here?", "gap": "___ I use my cell phone here?", "right": "Can", "wrong": "Cannot", "rule": "Use Can I…? para pedir permissão. Para dizer que é proibido, use cannot: You cannot use it here.", "before": "Can I use my phone?", "after": "Can I use my tablet?", "task": "Pergunte se você pode usar a internet num lugar público.", "sample": "Can I use the internet here? Where is the desk?", "change": "Troque Can I por You cannot: como fica a frase sobre o celular?"},
+  "story": "Jana visits her aunt at the hospital. At the desk, a nurse says, “You can go in, but be quiet.” Jana sees a sign: “Silence, please.” She takes out her cell phone to call her mother. “Can I use my phone here?” she asks. “No, you cannot,” the nurse says. “But you can use it in the hall.” Jana goes to the hall and calls her mother. Then she comes back to the room. Her aunt smiles from the bed. “Thank you for coming,” she says. Jana sits next to her and stays for an hour.",
+  "words": "nurse = enfermeira · sign = placa · bed = cama",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Jana visita a tia no hospital e aprende onde pode usar o celular.", "wrong": "Jana trabalha como enfermeira no hospital.", "why": "Ela visita a tia e pergunta se pode usar o celular, e a enfermeira explica a regra."},
+   {"q": "Onde Jana pode usar o celular?", "right": "No corredor.", "wrong": "No quarto da tia.", "why": "A enfermeira diz “you cannot” no local e depois diz que ela pode usar “in the hall”."},
+   {"q": "Por que Jana volta ao quarto?", "right": "Porque quer ficar com a tia depois da ligação.", "wrong": "Porque a enfermeira mandou ela sair do corredor.", "why": "Ela liga para a mãe no corredor e depois volta para ficar uma hora com a tia."}
+  ],
+  "mission": {"mission": "Você está numa sala de espera de hospital e quer usar o celular e falar com sua tia. Pergunte se pode.", "hint": "Use Can I…? e termine com here ou now.", "model": "Can I use my cell phone here? Can I talk to my aunt now?", "surprise": "No, you cannot use it here, but you can talk to her.", "adapt": "Agradeça e pergunte onde pode usar o celular.", "reply": "Thank you. Where can I use my cell phone?", "live": "Com o professor, pergunte três coisas que você pode ou não pode fazer num lugar público."},
+  "turn": {"index": 0, "offTopic": "My phone is blue.", "why": "A pessoa pediu permissão. Dizer a cor do celular não responde ao pedido."},
+  "examples": {}
+ },
+ {
+  "n": 336,
+  "listen": {"index": 5, "fact": "Duas irmãs e um primo", "distractor": "Dois irmãos e uma prima", "question": "Quem toca na banda?"},
+  "change": {"source": 4, "old": "singer", "new": "drummer", "topic": "Quem está na banda"},
+  "grammar": {"quote": "Which song is your favorite from the show?", "variant": "What is your favorite song from the show?", "gap": "___ song is your favorite?", "right": "Which", "wrong": "Who", "rule": "Use Who para pessoas: Who is the singer? Use Which para escolher entre opções: Which song do you like? Favorite é o que você mais gosta.", "before": "Who is the singer?", "after": "Who is the guitarist?", "task": "Pergunte a um amigo qual é a música favorita dele.", "sample": "Which song is your favorite from the show?", "change": "Troque Which song por Who: como fica a pergunta sobre o guitarrista?"},
+  "story": "Ben goes to a jazz club with his sister Eva. On the stage, a woman sings a slow song. “Who is that singer?” Eva asks. “She is Carla,” Ben says. “She is my favorite singer.” Then the band plays a loud pop song, and Eva puts her hands on her ears. “Which song do you like?” Ben asks. “I like the slow one,” she says. At the end, Carla comes to their table. “Thank you for the night,” she says. Eva smiles and asks for one more slow song, please.",
+  "words": "club = clube · ears = ouvidos · table = mesa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Ben e Eva vão a um show de jazz e falam de música.", "wrong": "Ben e Eva tocam na banda de Carla.", "why": "Eles estão na plateia e conversam sobre a cantora e as músicas."},
+   {"q": "Quem é Carla?", "right": "A cantora favorita de Ben.", "wrong": "A irmã de Ben.", "why": "Ben diz “She is my favorite singer”; Eva é quem é sua irmã."},
+   {"q": "Por que Eva põe as mãos nos ouvidos?", "right": "Porque a música pop é muito alta.", "wrong": "Porque a música lenta é chata.", "why": "Isso acontece quando a banda toca a música pop alta; ela diz depois que prefere a lenta."}
+  ],
+  "mission": {"mission": "Você está num show com um amigo. Pergunte quem é o cantor e qual música ele prefere.", "hint": "Use Who is…? para a pessoa e Which song…? para a música.", "model": "Who is the singer? Which song is your favorite?", "surprise": "My favorite is the slow song. Which song do you like?", "adapt": "Diga que você prefere a música alta e explique com very.", "reply": "I like the loud song. It is very good.", "live": "Com o professor, fale da sua banda ou cantor favorito usando Who e Which."},
+  "turn": {"index": 2, "offTopic": "I am tired today.", "why": "A pergunta é sobre qual música a pessoa gosta. Dizer que está cansado não responde."},
+  "examples": {}
+ },
+ {
+  "n": 337,
+  "listen": {"index": 7, "fact": "Quatro a três", "distractor": "Três a dois", "question": "Qual é o placar agora?"},
+  "change": {"source": 3, "old": "work", "new": "church", "topic": "Onde os amigos se conhecem"},
+  "grammar": {"quote": "Who do you play with on the team?", "variant": "I play with my friends.", "gap": "Who do you play ___?", "right": "with", "wrong": "to", "rule": "Para dizer com quem você joga, use with: I play with my friends. Para perguntar, diga Who do you play with?", "before": "I play with my team.", "after": "I play with my friends.", "task": "Diga em qual esporte você joga e com quem.", "sample": "I play soccer with my friends on Sundays.", "change": "Troque I play por We play: como fica I play with my friends from work and school?"},
+  "story": "Dana is a young athlete. On Saturday, her team plays in the championship. The game is hard, and the score is two to two at the end. Her coach shouts, “Play with your friends, Dana, not alone!” Dana passes the ball to her friend Lia. Lia kicks it, and the team scores. The score is three to two. At the end of the game, the coach gives the team an award, a small gold cup. Dana is tired, but she is very happy. “We win with the team,” she says. Her coach smiles and nods.",
+  "words": "kick = chutar · gold = dourado · cup = taça",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "O time de Dana ganha o campeonato jogando junto.", "wrong": "Dana joga sozinha e perde o jogo.", "why": "O treinador pede para ela jogar com os amigos, e o time vence."},
+   {"q": "Qual é o placar no final?", "right": "Três a dois.", "wrong": "Dois a dois.", "why": "O jogo estava dois a dois, mas Lia marca e o placar fica três a dois."},
+   {"q": "O que Dana quer dizer com “We win with the team”?", "right": "Que a vitória vem do trabalho em equipe.", "wrong": "Que ela vai trocar de time.", "why": "Ela passou a bola para Lia e o gol veio da ajuda do time."}
+  ],
+  "mission": {"mission": "Um colega novo pergunta sobre o seu esporte. Diga o que você joga, com quem e quando.", "hint": "Use play, with e o dia: I play … with … on Sundays.", "model": "I play soccer with my friends on Sundays. We have a team.", "surprise": "Does your team win a lot of games?", "adapt": "Responda que vocês ganham alguns jogos e dê o placar do último.", "reply": "Not really. We win two games. The last score is four to three.", "live": "Com o professor, fale do seu time e pergunte Who do you play with?"},
+  "turn": {"index": 2, "offTopic": "I have a red bike.", "why": "A pergunta é com quem a pessoa joga. Falar de bicicleta não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 338,
+  "listen": {"index": 5, "fact": "Milho e um biscoito grande", "distractor": "Pizza e um sorvete grande", "question": "O que Tina comeu na celebração?"},
+  "change": {"source": 5, "old": "corn", "new": "pizza", "topic": "O que Tina comeu"},
+  "grammar": {"quote": "I went to the town celebration with Lou.", "variant": "I go to the town celebration with Lou.", "gap": "I ___ to the celebration with Lou.", "right": "went", "wrong": "go", "rule": "Para contar o que já aconteceu, use o passado simples: went, saw, ate, danced. Em perguntas com did, o verbo fica normal: Did you go?", "before": "I went to the party.", "after": "I went to the beach.", "task": "Conte o que você fez no último evento da sua cidade.", "sample": "I went to the party. I danced and I ate cake.", "change": "Troque I went por We went: como fica a frase sobre a celebração?"},
+  "story": "Last Friday, Marco went to a street party in the square with his sister Bia. A band played near the fountain, and people danced in a circle. Bia ate corn, and Marco ate a big cookie. “This is crazy!” Bia said. They saw a magician with a small white rabbit. Then Marco lost his hat in the crowd. He looked for it for ten minutes. At last, a little girl gave it to him. “Thank you!” Marco said. They went home late and tired, but they were both very happy.",
+  "words": "fountain = fonte · magician = mágico · rabbit = coelho",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Marco conta o que ele e a irmã fizeram numa festa de rua.", "wrong": "Marco está planejando uma festa na praça.", "why": "Os verbos no passado mostram que a festa já aconteceu."},
+   {"q": "O que aconteceu com o chapéu de Marco?", "right": "Ele o perdeu e uma menina o devolveu.", "wrong": "Ele o deu para um mágico.", "why": "O texto diz que Marco lost his hat e uma menina gave it to him."},
+   {"q": "Como eles voltaram para casa?", "right": "Tarde, cansados e felizes.", "wrong": "Cedo e chateados com a festa.", "why": "O final diz “late and tired, but they were very happy”."}
+  ],
+  "mission": {"mission": "Um colega pergunta onde você foi no sábado à noite. Conte onde foi e o que você fez.", "hint": "Use went, saw, ate ou danced no passado.", "model": "I went to the town celebration. I saw a band and I ate corn.", "surprise": "Did you go to the disco after that?", "adapt": "Diga se você foi ou não e até que horas ficou.", "reply": "Yes, I did. I stayed until ten.", "live": "Com o professor, conte o que você fez no último fim de semana usando três verbos no passado."},
+  "turn": {"index": 2, "offTopic": "I like chocolate cake.", "why": "A pergunta é se a pessoa viu as pessoas na praça. Falar de bolo não responde."},
+  "examples": {}
+ },
+ {
+  "n": 339,
+  "listen": {"index": 1, "fact": "Por causa da nevasca", "distractor": "Por causa do trabalho", "question": "Por que a pessoa não está em casa?"},
+  "change": {"source": 1, "old": "snowstorm", "new": "rain", "topic": "O motivo de estar fora de casa"},
+  "grammar": {"quote": "I am not at home because of the snowstorm.", "variant": "I’m not at home because of the snowstorm.", "gap": "I ___ at home.", "right": "am not", "wrong": "not am", "rule": "Para negar com be, coloque not depois do verbo: I am not, he is not, they are not. Formas curtas: I’m not, he isn’t, they aren’t.", "before": "I am at home.", "after": "I am at work.", "task": "Diga onde você não está agora e por quê.", "sample": "I am not at home because I am at work.", "change": "Troque I am not por She is not: como fica a frase sobre a nevasca?"},
+  "story": "A snowstorm covers the city. Tess is not at home, and she is not at school. She is at a small café near the bus stop because the buses are not running. The café is warm, and the heat is on. Tess is cold and hungry. She orders hot soup and sweet tea. Her buddy Joel is not here yet, so she waits. Outside, the snow is thick, and the street is empty. At last, Joel opens the door, covered with snow. “I am not late,” he says. “The snow is late.” They laugh and share the soup.",
+  "words": "bus stop = ponto de ônibus · empty = vazio · thick = grosso",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Tess espera o amigo no café durante uma nevasca.", "wrong": "Tess trabalha no café durante a nevasca.", "why": "Ela está no café porque os ônibus não estão rodando e espera Joel."},
+   {"q": "Por que Tess pede sopa quente?", "right": "Porque ela está com frio e com fome.", "wrong": "Porque o café não tem chá.", "why": "O texto diz “Tess is cold and hungry” e ela também pede chá doce."},
+   {"q": "O que Joel quer dizer com “The snow is late”?", "right": "Que a neve atrasou a viagem dele.", "wrong": "Que ele ainda está dormindo.", "why": "Ele diz que não está atrasado: o atraso é culpa da neve."}
+  ],
+  "mission": {"mission": "Um amigo liga e pergunta onde você está. Diga onde você não está e por que está no café.", "hint": "Use I am not at… e because para explicar.", "model": "I am not at home. I am at a café because of the snowstorm.", "surprise": "Are you hungry? Do you want soup?", "adapt": "Diga que você está com fome e pede uma bebida quente.", "reply": "Yes, I am hungry. I want soup and hot tea.", "live": "Com o professor, diga três coisas que você não é ou não está agora, usando am not, is not e are not."},
+  "turn": {"index": 2, "offTopic": "I like winter.", "why": "A pergunta é por que a pessoa quer sopa. Falar do inverno não explica o motivo."},
+  "examples": {}
+ },
+ {
+  "n": 340,
+  "listen": {"index": 2, "fact": "Às cinco no sábado", "distractor": "Às seis no domingo", "question": "Quando a exposição começa?"},
+  "change": {"source": 2, "old": "five", "new": "six", "topic": "A hora da exposição"},
+  "grammar": {"quote": "Yes, I am, because I am tired.", "variant": "I am tired, so I am going to rest.", "gap": "I am going to rest ___ I am tired.", "right": "because", "wrong": "so", "rule": "Because dá o motivo: I rest because I am tired. So dá a consequência: I am tired, so I rest. Revise Would you like, can, going to e o passado.", "before": "I am tired.", "after": "I am busy.", "task": "Diga o que você vai fazer no fim de semana e por quê.", "sample": "I am going to rest on Sunday because I am tired.", "change": "Troque because por so: como fica a frase sobre o descanso?"},
+  "story": "Lia is busy all week. On Friday, her friend Sam asks, “Would you like to see the exhibition on nature with me?” “Yes, I would,” she says. “When does it start?” “It starts at five on Saturday.” At the exhibition, Lia asks, “Can I take photos with my camera?” “Yes, you can,” says a guard. She takes many photos of birds and flowers. “What luck! The event is free,” Sam says. On Sunday, Lia is not going to go out because she is tired. She is going to rest and look at her photos at home.",
+  "words": "guard = guarda · birds = pássaros · flowers = flores",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Lia vai a uma exposição com Sam e depois descansa.", "wrong": "Lia trabalha o fim de semana inteiro na exposição.", "why": "O texto mostra o convite, a visita no sábado e o descanso no domingo."},
+   {"q": "O que Lia fotografa na exposição?", "right": "Pássaros e flores.", "wrong": "Pessoas e carros.", "why": "O texto diz que ela tira fotos de “birds and flowers”."},
+   {"q": "Por que Lia vai descansar no domingo?", "right": "Porque ela está cansada.", "wrong": "Porque a exposição fecha no domingo.", "why": "O texto diz “she is tired”, então ela vai ficar em casa."}
+  ],
+  "mission": {"mission": "Convide um amigo para um evento no sábado e conte o que você vai fazer no domingo.", "hint": "Use Would you like to… para convidar e going to com because para o domingo.", "model": "Would you like to see the exhibition on Saturday? On Sunday, I am going to rest because I am tired.", "surprise": "Yes, I would. Can I take photos there?", "adapt": "Diga que sim, que ele pode tirar fotos, e a hora de começo.", "reply": "Yes, you can. It starts at five.", "live": "Com o professor, conte um fim de semana usando um convite, um plano, o passado e because."},
+  "turn": {"index": 6, "offTopic": "I have a small camera.", "why": "A pergunta é se a pessoa vai descansar no domingo. A câmera não responde a isso."},
+  "examples": {}
+ }
+]
