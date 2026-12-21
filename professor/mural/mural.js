@@ -263,24 +263,14 @@
   $('#nn').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('#go').click(); });
 
   /* dados reformulados do A1 vêm em arquivos de 100 aulas (a-1: 1–100 já na página); carrega o trecho da aula pedida */
-  var A1_CHUNKS = 3;
+  var CHUNKS = { A1: 4, A2: 3 };
   function a1chunk(level, n) {
-    var c = Math.ceil(n / 100);
-    if (level !== 'A1' || c < 2 || c > A1_CHUNKS || window['__a1c' + c]) return Promise.resolve();
+    var c = Math.ceil(n / 100), key = '__c' + level + c;
+    if (!CHUNKS[level] || c > CHUNKS[level] || (level === 'A1' && c === 1) || window[key]) return Promise.resolve();
     return new Promise(function (res) {
-      var s = document.createElement('script'); s.src = 'a1-data-' + c + '.js?v=2';
-      s.onload = s.onerror = function () { window['__a1c' + c] = 1; res(); }; document.head.appendChild(s);
+      var s = document.createElement('script'); s.src = level.toLowerCase() + '-data' + (c > 1 ? '-' + c : '') + '.js?v=1';
+      s.onload = s.onerror = function () { window[key] = 1; res(); }; document.head.appendChild(s);
     });
-  }
-  /* aula A1 reformulada: histórias originais, perguntas de compreensão e frases de exemplo novas entram nos painéis do mural */
-  function prepareA1() {
-    if (!a1p) a1p = window.A1P({ L: function () { return L; }, A: function () { return A1d; }, esc: esc, shuffle: shuffle, slot: slot, ttl: ttl });
-    if (L._a1) return; L._a1 = 1;
-    L.words.forEach(function (w) { if (!w.ex && A1d.examples && A1d.examples[w.en]) w.ex = A1d.examples[w.en]; });
-    var sents = A1d.story.match(/[^.!?]+[.!?]+["”’']*\s*/g) || [A1d.story];
-    L.reading = sents.map(function (x) { return [x.trim(), '']; });
-    L.exercises = A1d.questions.map(function (q, i) { return { t: 'c', q: q[0], o: [q[1], q[2]], pt: '', why: q[3], skill: ['Ideia geral', 'Detalhe', 'Interpretação'][i] }; });
-    L.supp = A1d.words;
   }
   function open(level, n) {
     n = Math.max(1, Math.min(350, n | 0));
@@ -289,7 +279,7 @@
       try { history.replaceState(null, '', '?l=' + level + '&n=' + n); } catch (e) {}
       document.title = 'Aula ' + level + ' · ' + n + ' — Learning with Poggie';
       a1chunk(level, n).then(function () {
-        A1d = (level === 'A1' && window.poggieA1 && window.poggieA1[n - 1]) || null;
+        A1d = (window['poggie' + level] && window['poggie' + level][n - 1]) || null;
         if (A1d) prepareA1();
         render();
       });

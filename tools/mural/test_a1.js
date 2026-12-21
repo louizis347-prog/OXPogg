@@ -1,6 +1,6 @@
 // Teste de ponta a ponta das aulas A1 reformuladas (agora dentro do mural). Uso: node tools/mural/test_a1.js http://localhost:8765 11 20 [largura]
 const {chromium}=require('playwright');
-const base=process.argv[2]||'http://localhost:8765',from=+process.argv[3]||1,to=+process.argv[4]||from,width=+process.argv[5]||1600;
+const base=process.argv[2]||'http://localhost:8765',from=+process.argv[3]||1,to=+process.argv[4]||from,width=+process.argv[5]||1600,LV=process.argv[6]||'A1';
 (async()=>{
   const b=await chromium.launch();let bad=0;
   for(let n=from;n<=to;n++){
@@ -10,11 +10,11 @@ const base=process.argv[2]||'http://localhost:8765',from=+process.argv[3]||1,to=
     const vis=async s=>p.evaluate(s=>{const e=document.querySelector(s);return !!(e&&e.offsetParent)},s);
     const next=async()=>{await p.click('#next');await p.waitForTimeout(width<900?150:650)};
     try{
-      await p.goto(base+'/professor/mural/index.html?l=A1&n='+n);await p.waitForSelector('.grid .card',{state:'attached',timeout:6000});await p.waitForTimeout(400);
+      await p.goto(base+'/professor/mural/index.html?l='+LV+'&n='+n);await p.waitForSelector('.grid .card',{state:'attached',timeout:6000});await p.waitForTimeout(400);
       // 1 palavras
       await next();
       const cards=await p.$$('.card[data-p="1"] .pg1 .w');if(cards.length<4)issues.push('palavras: '+cards.length);
-      const noEx=await p.evaluate(()=>[...document.querySelectorAll('.card[data-p="1"] .pg1 .w')].filter(w=>!w.querySelector('.ex em')).length);if(noEx&&n>10)issues.push(noEx+' palavra(s) sem exemplo');
+      const noEx=await p.evaluate(()=>[...document.querySelectorAll('.card[data-p="1"] .pg1 .w')].filter(w=>!w.querySelector('.ex em')).length);if(noEx&&(LV!=='A1'||n>10))issues.push(noEx+' palavra(s) sem exemplo');
       await p.click('.card[data-p="1"] .w .spk');if(!(await p.evaluate(()=>window.__spoken.length)))issues.push('áudio da palavra');
       // 2 diálogo + 3 rodadas
       await next();
@@ -37,7 +37,7 @@ const base=process.argv[2]||'http://localhost:8765',from=+process.argv[3]||1,to=
       await next();
       const words=await p.evaluate(()=>document.querySelector('#rdText').textContent.replace(/\s+/g,' ').trim().split(' ').length);
       // palavras da história (sem traduções vazias)
-      if(n>10&&(words<88||words>135))issues.push('leitura com '+words+' palavras');
+      if((LV!=='A1'||n>10)&&(words<(LV==='A1'?88:118)||words>(LV==='A1'?135:185)))issues.push('leitura com '+words+' palavras');
       if((await p.$$('#rdQs .qb')).length!==3)issues.push('leitura sem 3 perguntas');
       await p.click('#rdBtn');await p.waitForFunction(()=>{const e=document.querySelector('#rdQs');return e&&e.offsetParent},null,{timeout:20000}).catch(()=>{});
       if(!(await vis('#rdQs')))issues.push('texto não escondeu após 2 áudios');

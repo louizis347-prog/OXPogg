@@ -2,14 +2,18 @@
 """Valida lotes de aulas A1 (Learning with Poggie) no formato nomeado.
 Uso: python3 tools/mural/validate_a1.py tools/mural/lotes/a1_11_20.json [...]"""
 import json, re, sys
-A1 = json.load(open('professor/mural/data/A1.json'))
+DATA = {}
+def lesson(level, n):
+    if level not in DATA: DATA[level] = json.load(open('professor/mural/data/%s.json' % level))
+    return DATA[level][n - 1]
+RANGE = {'A1': (90, 130), 'A2': (120, 180)}
 PT = re.compile(r'[áàâãéêíóôõúç]', re.I)
 def has_pt(t): return bool(PT.search(re.sub(r'caf[eé]s?|résumé', '', t, flags=re.I)))
 def norm(t): return t.replace('’', "'").replace('‘', "'").lower()
 def words(t): return re.findall(r"[A-Za-z']+", t.replace('’', "'"))
-def check(x):
+def check(x, level='A1'):
     e = []
-    n = x.get('n'); L = A1[n - 1]; lines = [p[0] for p in L['dialogue']]
+    n = x.get('n'); L = lesson(level, n); lines = [p[0] for p in L['dialogue']]
     need = ['n','listen','change','grammar','story','words','questions','mission','turn','examples']
     for k in need:
         if k not in x: e.append('falta o campo ' + k)
@@ -38,7 +42,8 @@ def check(x):
     if has_pt(g.get('sample', '')) or has_pt(g.get('variant', '')) : e.append('grammar.sample/variant devem estar em inglês')
     # story
     w = words(x['story']); c = len(w)
-    if not 90 <= c <= 130: e.append('story tem %d palavras (90–130)' % c)
+    lo, hi = RANGE[level]
+    if not lo <= c <= hi: e.append('story tem %d palavras (%d–%d)' % (c, lo, hi))
     st = norm(x['story']); vocab = [norm(v['en']).rstrip('.…') for v in L['words']]
     hit = [v for v in vocab if v and v in st]
     if len(hit) < 4: e.append('story usa só %d palavras do vocabulário da aula (mín. 4): %s' % (len(hit), hit))
@@ -71,9 +76,10 @@ def check(x):
 bad = 0
 for f in sys.argv[1:]:
     arr = json.load(open(f))
+    level = f.split('/')[-1].split('_')[0].upper()
     seen = set()
     for x in arr:
-        er = check(x)
+        er = check(x, level)
         if x['story'] in seen: er.append('story repetida')
         seen.add(x['story'])
         if er:
