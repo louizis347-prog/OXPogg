@@ -3230,5 +3230,3205 @@
       "Ela pediu que ele colocasse o capacho do lado de fora. Falar do Sr. Hale não responde ao pedido."
     ],
     "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "O desconto vale até as seis",
+      "O desconto vale até as oito",
+      "Até que horas vale o desconto no corredor, segundo o vendedor?"
+    ],
+    "change": [
+      "3",
+      "six",
+      "eight",
+      "Até que horas vale o desconto"
+    ],
+    "grammar": [
+      "Is there a discount on boots today?",
+      "Do you have any discounts on boots today?",
+      "How much ___ these boots?",
+      "are",
+      "is",
+      "Use How much is… para uma coisa só (How much is this bag?) e How much are… para coisas no plural (How much are these boots?). Para pedir desconto, pergunte Is there a discount?",
+      "How much are these boots?",
+      "How much are those boots?",
+      "Escreva uma pergunta para saber o preço de um objeto que você quer comprar.",
+      "How much is this backpack, and is there a discount?",
+      "Reescreva a pergunta de outro jeito, usando Do you have any discounts…?"
+    ],
+    "story": "Lena needed new running shoes, but she was a bargain hunter. At the mall, she found a pair with a sale tag of $95. “That is pricey,” she thought. A clerk showed her another pair. It was inexpensive, but the color was ugly, so she put it back.\n\nLena asked, “Is there a discount on the blue pair?” The clerk said yes. Everything in the back was 20 percent off until Sunday. Lena also had a loyalty card, so she got ten dollars off more. “How much are they now?” she asked. The clerk checked the cash register and smiled. “They’re $66.”\n\nLena was happy because the shoes were affordable now. She paid, and the clerk put the receipt in the bag. Outside, she sent a photo to her sister and wrote, “I’m a real bargain hunter!”",
+    "words": "pricey = caro · loyalty card = cartão de fidelidade · bargain hunter = caçador de pechinchas",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Lena consegue comprar um tênis bom por um preço melhor, pedindo desconto.",
+        "Lena desiste de comprar tênis porque tudo está caro demais.",
+        "Ela acha o primeiro par caro, pergunta sobre desconto e acaba pagando US$ 66 pelo par azul."
+      ],
+      [
+        "Como Lena consegue o preço final de US$ 66?",
+        "Com 20 por cento de desconto e mais dez dólares do cartão de fidelidade.",
+        "Porque o vendedor dá o tênis de graça por ser sábado.",
+        "O texto diz que tudo no fundo estava 20 por cento mais barato e que o cartão tirou mais dez dólares."
+      ],
+      [
+        "Por que Lena escreve I’m a real bargain hunter para a irmã?",
+        "Porque ela está orgulhosa de ter achado um bom preço.",
+        "Porque ela está triste por ter gastado muito dinheiro.",
+        "Depois de conseguir o desconto, Lena fica feliz e manda uma foto, o que mostra orgulho da compra."
+      ]
+    ],
+    "mission": [
+      "Você está numa loja e quer comprar uma mochila. Pergunte o preço e peça um desconto.",
+      "Use How much is… para o preço e Is there a discount? para o desconto.",
+      "Excuse me, how much is this backpack? Is there a discount today?",
+      "It’s $40, but today it’s 10 percent off. Do you have a loyalty card?",
+      "Diga que não tem o cartão e pergunte quanto custa agora.",
+      "No, I don’t have one. How much is it now?",
+      "Com o professor, simule uma compra em loja: pergunte preços, peça desconto e decida o que comprar."
+    ],
+    "turn": [
+      6,
+      "I usually wear a size nine.",
+      "Ele perguntou quanto custa o outro par com desconto. Falar do tamanho do pé não responde ao preço."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "A parcela mensal é de US$ 25",
+      "A parcela mensal é de US$ 15",
+      "Quanto é a parcela mensal do notebook do meio?"
+    ],
+    "change": [
+      "4",
+      "four",
+      "six",
+      "Quantas horas a bateria dura"
+    ],
+    "grammar": [
+      "Then it’s as good as a new one for you.",
+      "It isn’t as fast as a new one.",
+      "The old phone is not as fast ___ the new one.",
+      "as",
+      "than",
+      "Use as + adjetivo + as para dizer que duas coisas são iguais (as good as) e not as + adjetivo + as para dizer que uma é menos que a outra (not as fast as). Depois de not as fast, o certo é as, não than.",
+      "The second-hand one is the cheapest.",
+      "The second-hand one is the best.",
+      "Escreva uma frase comparando dois produtos que você conhece usando as… as.",
+      "My old phone is as good as my new one.",
+      "Reescreva a frase usando not as… as no lugar de as… as."
+    ],
+    "story": "Hana wanted new headphones for school. She opened an online store and found three choices. The first pair was the best, but it cost $120. The second pair was not as expensive, and the third pair was the cheapest.\n\n“Is the cheap pair as good as the others?” she asked her brother Ken. He read the reviews. “The sound is great, but it isn’t as loud as the first pair,” he said. Hana only listened to music at home, so she did not need a loud pair. She also liked the second-hand pair, but Ken said the buyer had no warranty.\n\nBefore she bought them, Ken warned her about one thing. The battery of the cheap pair lasted only five hours. Hana thought about it and then chose the middle pair. It was not the cheapest, but it was the best deal for her. She ordered it and waited for the delivery.",
+    "words": "headphones = fones de ouvido · reviews = avaliações · battery = bateria",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Hana compara três fones online e escolhe o que é melhor para ela.",
+        "Hana compra o fone mais caro porque o irmão mandou.",
+        "Ela compara preço, som e bateria e fica com o par do meio, o melhor negócio para o uso dela."
+      ],
+      [
+        "O que Ken diz sobre o fone mais barato?",
+        "Que o som é ótimo, mas não é tão alto quanto o do primeiro par.",
+        "Que o som é ruim e a bateria dura dez horas.",
+        "O texto diz que o som é great, mas isn’t as loud as the first pair; a bateria dura só cinco horas."
+      ],
+      [
+        "Por que Hana não escolhe o fone mais barato?",
+        "Porque a bateria dele dura pouco, e ela pensou no uso.",
+        "Porque a loja não entrega o fone mais barato.",
+        "Ken avisou que a bateria do par barato dura só cinco horas, então ela escolheu o do meio."
+      ]
+    ],
+    "mission": [
+      "Você precisa escolher entre dois celulares online. Um é mais barato, o outro tem bateria melhor. Explique sua escolha.",
+      "Compare com as… as ou not as… as e use the cheapest ou the best.",
+      "The first phone is the cheapest, but it isn’t as good as the second one. I think the second phone is the best deal.",
+      "The second phone costs $50 more. Can you pay that?",
+      "Responda dizendo que não pode pagar tanto e escolha o mais barato.",
+      "No, I can’t pay that much. I’ll take the cheapest one.",
+      "Com o professor, compare dois produtos que você quer comprar e diga qual é o melhor negócio."
+    ],
+    "turn": [
+      4,
+      "I like to read on the weekends.",
+      "Ela falou da bateria que dura só quatro horas. Falar de leitura no fim de semana não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "6",
+      "A data de entrega é sexta",
+      "A data de entrega é segunda",
+      "Qual é a data de entrega da luminária?"
+    ],
+    "change": [
+      "5",
+      "ten",
+      "twenty",
+      "Quanto o código economiza"
+    ],
+    "grammar": [
+      "First, browse the store and pick one.",
+      "First, look at the store and choose one.",
+      "First, ___ the lamp to your cart.",
+      "add",
+      "adds",
+      "Para dar passos de uma tarefa, use o verbo na forma simples, sem sujeito: Click add to cart, Type the code. Não coloque -s: o imperativo não muda.",
+      "Type the promo code now.",
+      "Type the discount code now.",
+      "Escreva dois passos para comprar algo online, usando First e Then.",
+      "First, add the shoes to your cart. Then go to the checkout page.",
+      "Reescreva a frase usando First… Then… em duas frases."
+    ],
+    "story": "Mr. Chen needed a bike helmet, so he opened his laptop. First, he browsed the online store for ten minutes. The best helmet was blue, and he clicked add to cart. Then he saw a button on the screen: wish list. He pressed it, because he wanted a new bell too.\n\nAt the checkout page, the store asked for his address and a discount code. Mr. Chen remembered a promo code in his email. He typed it, but the screen said, “This code expired yesterday.” He was upset, so he called the store.\n\nA nice worker named Rita answered. She gave him a new code that saved him fifteen dollars. Mr. Chen typed it, and this time it worked. Rita also told him the delivery date: Thursday. “Perfect,” he said. “I’ll ride on Friday!”",
+    "words": "wish list = lista de desejos · expired = vencido · helmet = capacete",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Mr. Chen faz uma compra online e resolve um problema com o código de desconto.",
+        "Mr. Chen desiste de comprar o capacete porque a loja fecha.",
+        "Ele escolhe o capacete, o código vence, mas uma funcionária lhe dá outro e a compra funciona."
+      ],
+      [
+        "O que acontece com o primeiro código promocional?",
+        "Ele expirou ontem e não funcionou.",
+        "Ele funcionou, mas só para a campainha.",
+        "A tela diz que o código expired yesterday, então Mr. Chen liga para a loja."
+      ],
+      [
+        "Por que Mr. Chen diz I’ll ride on Friday?",
+        "Porque o capacete chega na quinta e ele já pode usar.",
+        "Porque a entrega vai demorar até a próxima semana.",
+        "Rita informa que a data de entrega é quinta, então ele já poderá andar de bicicleta na sexta."
+      ]
+    ],
+    "mission": [
+      "Um amigo quer comprar fones online e não sabe como. Explique os passos para ele em duas ou três frases.",
+      "Use First, Then e verbos simples: browse, add, type, click.",
+      "First, browse the store and add the headphones to your cart. Then go to the checkout page and type your discount code.",
+      "The code says it expired. What should I do?",
+      "Diga para ele procurar outro código ou ligar para a loja.",
+      "Look for a new promo code, or call the store and ask for help.",
+      "Com o professor, explique como comprar um produto online, do carrinho até a data de entrega."
+    ],
+    "turn": [
+      2,
+      "My address is a little far from here.",
+      "Ele perguntou onde colocar o endereço. Dizer que o endereço é longe não responde onde digitá-lo."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "6",
+      "Ele comprou a jaqueta há doze dias",
+      "Ele comprou a jaqueta há dois dias",
+      "Há quanto tempo o cliente comprou a jaqueta?"
+    ],
+    "change": [
+      "1",
+      "small",
+      "tight",
+      "O que há de errado com a jaqueta"
+    ],
+    "grammar": [
+      "Hi, I’d like to return this jacket.",
+      "Hi, I want to return this jacket.",
+      "I’d like ___ return this jacket.",
+      "to",
+      "for",
+      "Para pedir algo de forma educada, use I’d like + to + verbo (I’d like to return it). Para explicar o problema, use too + adjetivo: too small, too tight, too loose.",
+      "It is too small.",
+      "It is too tight.",
+      "Escreva uma frase pedindo para devolver uma roupa e dizendo o problema.",
+      "I’d like to return these jeans. They’re too tight.",
+      "Reescreva a frase com I want no lugar de I’d like, mantendo o sentido."
+    ],
+    "story": "Carla bought a pair of sneakers online for her birthday. When they arrived, she put them on, and her heart sank. They were too tight, and she could not walk well. She tried thick socks, but it did not help.\n\nThe next day, Carla went to the store with the receipt. “I’d like to return these sneakers,” she told the clerk. “They’re the wrong size. They’re too small.” The clerk read the return policy and said, “You have thirty days, so no problem.” She also asked if Carla wanted to swap them.\n\nCarla chose a bigger size and tried them on. This time, they fit well. “Much better!” she said, smiling. The clerk put the old shoes in a box. Carla paid nothing more, and she left the store happy, ready to run in the park.",
+    "words": "tight = apertado · receipt = recibo · swap = trocar",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Carla troca um tênis que ficou pequeno por um tamanho maior na loja.",
+        "Carla pede o dinheiro de volta porque o tênis tem defeito.",
+        "O problema é o tamanho (too small), não um defeito, e ela troca por um número maior."
+      ],
+      [
+        "O que Carla leva à loja?",
+        "O recibo e os tênis.",
+        "Um cartão de fidelidade e meias grossas.",
+        "O texto diz que ela foi à loja with the receipt e devolveu os sneakers."
+      ],
+      [
+        "O que a leitura mostra sobre a política de devolução?",
+        "Que Carla ainda estava dentro do prazo de trinta dias.",
+        "Que a loja não aceita trocas depois de uma semana.",
+        "A funcionária diz que ela tem trinta dias, então a troca é possível sem problema."
+      ]
+    ],
+    "mission": [
+      "Você comprou uma camiseta que ficou larga demais. Explique ao vendedor e peça para trocar.",
+      "Use I’d like to… e too loose ou too big.",
+      "Hi, I’d like to swap this T-shirt. It’s too loose. Do you have a smaller size?",
+      "Do you have the receipt? I need it for the return policy.",
+      "Diga que comprou a camiseta há cinco dias e mostre o recibo.",
+      "Yes, here it is. I bought it five days ago.",
+      "Com o professor, simule uma devolução na loja: explique o problema, mostre o recibo e peça uma troca."
+    ],
+    "turn": [
+      4,
+      "I walk to work every morning.",
+      "Ele pediu para trocar a jaqueta grande por uma média. Falar de caminhada para o trabalho não responde ao pedido."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "A gorjeta normal é de uns 18 por cento",
+      "A gorjeta normal é de uns 8 por cento",
+      "Qual gorjeta a Mei pergunta se é normal?"
+    ],
+    "change": [
+      "3",
+      "eighteen",
+      "twenty",
+      "Porcentagem da gorjeta"
+    ],
+    "grammar": [
+      "Let’s split the bill, okay?",
+      "Let’s each pay half.",
+      "I’ll pay ___ the drinks, and you pay for the pizza.",
+      "for",
+      "to",
+      "Use Let’s + verbo para sugerir algo a um amigo (Let’s split the bill). Use I’ll pay for + o que você paga para se oferecer (I’ll pay for the drinks).",
+      "I’ll pay for the tip.",
+      "I’ll pay for the drinks.",
+      "Escreva uma frase oferecendo-se para pagar uma parte da conta.",
+      "I’ll pay for the dessert, and you pay for the pizza.",
+      "Reescreva a frase com Let’s no lugar de I’ll."
+    ],
+    "story": "Jun, Maya, and Theo ate pizza after their basketball game. When the waiter brought the bill, it was $48. “Let’s split the bill,” said Maya. Theo had only a debit card, but the chip reader at the restaurant was slow that night.\n\n“I’ll pay for the tip in cash,” said Jun. He took ten dollars from his wallet, and the others thanked him. Then Maya counted: each person had to pay about $16 for the pizza. Theo owed Jun five dollars for his part of the tip.\n\n“Forget it,” Jun said. “Just pay me back with a pizza next week.” Theo laughed. “Deal. I’ll even pay for the drinks.” The waiter took the money and smiled. The three friends left the restaurant, already planning the next game and the next pizza.",
+    "words": "bill = conta · tip = gorjeta · owe = dever",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Três amigos dividem a conta da pizza e combinam como acertar o que devem.",
+        "Três amigos brigam porque ninguém quer pagar o jantar.",
+        "Eles dividem a conta, Jun paga a gorjeta em dinheiro e tudo termina com um acordo amigável."
+      ],
+      [
+        "Por que Jun paga a gorjeta em dinheiro?",
+        "Porque o leitor de cartão do restaurante estava lento.",
+        "Porque Theo não tinha cartão de débito.",
+        "O texto diz que Theo tinha um cartão, mas que o chip reader estava slow, então Jun usou dinheiro."
+      ],
+      [
+        "O que Jun quer receber de Theo depois?",
+        "Uma pizza na semana seguinte, em vez do dinheiro.",
+        "Cinco dólares no dia seguinte, sem falta.",
+        "Jun diz Forget it e pede que Theo pague com uma pizza na semana seguinte."
+      ]
+    ],
+    "mission": [
+      "Você jantou com dois amigos e a conta chegou. Proponha dividir e diga o que você vai pagar.",
+      "Use Let’s split… e I’ll pay for… com uma parte da conta.",
+      "Let’s split the bill. I’ll pay for the drinks, and you can pay for the dessert.",
+      "I only have cash. Is that okay?",
+      "Diga que não tem problema e ofereça-se para pagar com seu cartão.",
+      "Sure, that’s fine. I’ll pay with my card, and you can pay me back in cash.",
+      "Com o professor, simule o fim de um jantar: divida a conta, fale de gorjeta e combine quem paga o quê."
+    ],
+    "turn": [
+      1,
+      "I think the pizza was great.",
+      "Ela perguntou se pode usar cartão de débito. Falar da comida não responde a essa pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Ele vai guardar uns US$ 200 por mês",
+      "Ele vai guardar uns US$ 100 por mês",
+      "Quanto o Tom vai guardar por mês?"
+    ],
+    "change": [
+      "1",
+      "car",
+      "bike",
+      "Para que o Tom está juntando dinheiro"
+    ],
+    "grammar": [
+      "How much are you going to save each month?",
+      "I’m saving for a car.",
+      "I’m going ___ save $100 each month.",
+      "to",
+      "for",
+      "Use I’m saving for + o objetivo (I’m saving for a trip) para dizer sua meta. Use I’m going to + verbo para falar do plano: I’m going to save $100 each month.",
+      "I’m saving for a trip.",
+      "I’m saving for a bike.",
+      "Escreva uma frase dizendo para que você quer juntar dinheiro e quanto vai guardar por mês.",
+      "I’m saving for a trip, and I’m going to save $80 each month.",
+      "Reescreva a frase contando o plano com going to no lugar de will."
+    ],
+    "story": "Nora wanted to travel to Chile with her cousin next summer. She had a piggy bank, but it was almost empty. “I’m going to save $60 each month,” she said, “and I’m going to cut back on coffee.” She wrote her goal in a notebook.\n\nAt first, it was hard. Her friends went to cafés every Saturday, and Nora stayed home. She kept track of her spending in an app, so she could see the money in her emergency fund grow. After three months, she had $180.\n\nThen Nora got a pay raise at work. She decided to save $100 each month instead of $60. Her cousin was surprised. “Are you serious?” he asked. “Yes,” said Nora. “I’m saving for Chile, and nothing is going to stop me.”",
+    "words": "piggy bank = cofrinho · cut back = cortar gastos · pay raise = aumento de salário",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Nora faz um plano e economiza dinheiro para uma viagem.",
+        "Nora gasta toda a economia em cafés com os amigos.",
+        "Ela define uma meta, corta gastos e guarda dinheiro todo mês para ir ao Chile."
+      ],
+      [
+        "O que Nora usa para controlar seus gastos?",
+        "Um aplicativo no celular.",
+        "Um caderno que o primo lhe deu.",
+        "O texto diz que ela kept track of her spending in an app; o caderno só serviu para anotar o objetivo."
+      ],
+      [
+        "Por que Nora passa a guardar US$ 100 por mês?",
+        "Porque ganhou um aumento no trabalho.",
+        "Porque o primo vai pagar metade da viagem.",
+        "O texto diz que ela recebeu a pay raise e então decidiu economizar mais."
+      ]
+    ],
+    "mission": [
+      "Você quer comprar um notebook no fim do ano. Conte o plano a um amigo: quanto vai guardar e o que vai cortar.",
+      "Use I’m saving for… e I’m going to… para o plano.",
+      "I’m saving for a laptop. I’m going to save $100 each month, and I’m going to cut back on takeout.",
+      "That sounds hard. What if you need money for an emergency?",
+      "Diga que você tem uma reserva de emergência separada.",
+      "I have a small emergency fund, so I’m not going to touch my laptop money.",
+      "Com o professor, fale de uma meta de economia e planeje quanto guardar a cada mês."
+    ],
+    "turn": [
+      2,
+      "I’m going to the gym after work.",
+      "Ele perguntou quanto vai guardar por mês. Falar da academia não responde sobre dinheiro."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "O celular quebrou e o conserto custou US$ 90",
+      "O celular foi roubado e custou US$ 90",
+      "Por que ele está sem dinheiro, segundo a explicação?"
+    ],
+    "change": [
+      "8",
+      "Friday",
+      "Monday",
+      "Dia em que ele vai pagar"
+    ],
+    "grammar": [
+      "Ana, can I borrow $40?",
+      "Sure, I can lend you $40.",
+      "Can you ___ me $20 until Friday?",
+      "lend",
+      "borrow",
+      "Borrow é pegar emprestado (Can I borrow $40?). Lend é emprestar para outra pessoa (I can lend you $40). Em Can you ___ me $20?, quem fala pede que o outro empreste, então use lend.",
+      "Can I borrow $40?",
+      "Can I borrow $50?",
+      "Escreva uma frase pedindo dinheiro emprestado a um amigo e prometendo devolver.",
+      "Can I borrow $30? I’ll pay you back on Monday.",
+      "Reescreva a frase de quem empresta usando lend no lugar de borrow."
+    ],
+    "story": "Leo was short of money in March. His rent money was ready, but his laptop broke, and the repair cost $70. He did not want a big debt, so he decided to ask his friend Sofia for help.\n\n“Can I borrow $70?” he asked. “I’m broke until my next paycheck.” Sofia was happy to help. “Sure, I can lend you the money,” she said. “Just pay me back when you can.” Leo promised to repay her before the end of the month. He wrote the date on his calendar.\n\nTwo weeks later, Leo paid off his debt in full. He also bought Sofia lunch to thank her. “You’re a good friend,” he said. Sofia laughed. “Last year, you lent me money too, remember? Now we’re even.”",
+    "words": "short of = faltando · debt = dívida · pay back = devolver o dinheiro",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Leo pede dinheiro emprestado a uma amiga e devolve o valor combinado.",
+        "Leo rouba dinheiro da amiga e depois tem vergonha.",
+        "Ele pede US$ 70, promete pagar e paga tudo antes do fim do mês."
+      ],
+      [
+        "Por que Leo precisa do dinheiro?",
+        "Porque o notebook quebrou e o conserto custou US$ 70.",
+        "Porque ele não consegue pagar o aluguel deste mês.",
+        "O texto diz que o dinheiro do aluguel estava pronto; o gasto foi o conserto do notebook."
+      ],
+      [
+        "O que Sofia quer dizer com Now we’re even?",
+        "Que os dois já se ajudaram e não devem nada um ao outro.",
+        "Que Leo ainda deve metade do dinheiro a ela.",
+        "Ela lembra que Leo a ajudou no ano passado, então os dois ficaram quites."
+      ]
+    ],
+    "mission": [
+      "Você esqueceu a carteira e precisa de US$ 20 emprestados de um colega. Peça o dinheiro e diga quando vai pagar.",
+      "Use Can I borrow…? e uma promessa com I’ll pay you back.",
+      "Can I borrow $20? I forgot my wallet. I’ll pay you back tomorrow.",
+      "I can lend you $20, but I need it back by Friday.",
+      "Diga que vai devolver na quinta e agradeça.",
+      "No problem. I’ll give it back on Thursday. Thank you so much!",
+      "Com o professor, simule um pedido de empréstimo e combine quando e como vai pagar de volta."
+    ],
+    "turn": [
+      0,
+      "I’m going to the park on Sunday.",
+      "Ele pediu US$ 40 emprestados. Falar de um passeio no domingo não responde ao pedido."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Há uma multa por atraso de US$ 15",
+      "Há uma multa por atraso de US$ 50",
+      "Qual cobrança a Ana encontra no extrato?"
+    ],
+    "change": [
+      "3",
+      "yearly",
+      "monthly",
+      "Tipo de taxa no extrato"
+    ],
+    "grammar": [
+      "There’s a $15 late fee here.",
+      "What is this charge?",
+      "What ___ this charge on my statement?",
+      "is",
+      "are",
+      "Use What is this charge? para perguntar sobre uma cobrança só (singular) e What are these charges? para várias. Também dá para dizer There’s a late fee here para mostrar o item.",
+      "What is this charge?",
+      "What is that charge?",
+      "Escreva uma pergunta ao banco sobre uma cobrança que você não entende.",
+      "What is this $10 charge on my bank statement?",
+      "Reescreva a pergunta no plural, usando What are…?"
+    ],
+    "story": "Mr. Green looked at his bank statement on Sunday night. His balance was lower than he expected. He saw his utilities and his groceries, but one line was new: a subscription of $12 for a music app. He did not remember it.\n\n“What is this charge?” he asked his wife. She laughed. “That is the app our son uses,” she said. “He signed up last month.” Mr. Green was not angry, but he wanted to be careful. He also found a bank fee of $3 and a late fee of $10, and those were a surprise.\n\nThe next morning, he called the bank. The worker explained that his payment arrived one day late. She removed the late fee and told him how to avoid it next time. Mr. Green thanked her and set a reminder on his phone.",
+    "words": "bank statement = extrato bancário · subscription = assinatura · late fee = multa por atraso",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Mr. Green analisa o extrato, entende as cobranças e resolve um problema com o banco.",
+        "Mr. Green fecha a conta no banco porque está com raiva.",
+        "Ele pergunta sobre a cobrança, liga para o banco e consegue remover a multa por atraso."
+      ],
+      [
+        "Quem usa o aplicativo de música da assinatura?",
+        "O filho de Mr. Green.",
+        "A esposa de Mr. Green.",
+        "A esposa explica que o app é usado pelo filho, que se inscreveu no mês anterior."
+      ],
+      [
+        "Por que Mr. Green coloca um lembrete no celular?",
+        "Para não pagar com atraso e evitar outra multa.",
+        "Para lembrar de cancelar a assinatura do banco.",
+        "A funcionária explicou que o pagamento chegou um dia atrasado e disse como evitar a multa."
+      ]
+    ],
+    "mission": [
+      "Você viu uma cobrança de US$ 8 que não conhece no seu extrato. Escreva uma mensagem curta ao banco.",
+      "Use What is this charge? e diga o valor e o motivo da dúvida.",
+      "Hello, what is this $8 charge on my statement? I don’t recognize it. Can you explain it?",
+      "It’s a monthly subscription from last week. Do you want to cancel it?",
+      "Responda que sim, quer cancelar e peça uma confirmação por e-mail.",
+      "Yes, please cancel it. Can you send me an email to confirm?",
+      "Com o professor, leia um extrato imaginário e pergunte sobre taxas, multas e cobranças extras."
+    ],
+    "turn": [
+      4,
+      "I paid my phone bill yesterday.",
+      "Ele perguntou sobre a taxa anual numa conta que era grátis. Falar da conta de telefone não responde sobre a taxa."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Ela precisa pagar US$ 5 antes",
+      "Ela precisa pagar US$ 50 antes",
+      "Quanto a mensagem pede que a Rosa pague antes do suposto prêmio?"
+    ],
+    "change": [
+      "3",
+      "phone",
+      "trip",
+      "O prêmio da mensagem"
+    ],
+    "grammar": [
+      "Be careful, Rosa. Don’t click that link.",
+      "Never share your password.",
+      "___ share your bank password with anyone.",
+      "Never",
+      "Nobody",
+      "Para avisar ou dar um conselho, use o verbo simples: Be careful, Don’t click, Never share. Não existe sujeito na frase. Never reforça que é proibido, sempre.",
+      "Never share your password.",
+      "Never share your number.",
+      "Escreva dois avisos para um amigo se proteger de golpes.",
+      "Be careful with unknown numbers. Never share your password.",
+      "Reescreva Don’t click that link com Never no lugar de Don’t."
+    ],
+    "story": "Mrs. Kim was at home when her phone rang. It was an unknown number. A man said, “Hello, I’m from your bank. We found a problem with your account. Please tell me your password to verify your identity.”\n\nMrs. Kim felt nervous, but she remembered her grandson’s advice: “Be careful with strange calls, and never share your password.” She said, “I’ll call the bank myself,” and hung up the phone. Then she called her grandson, Paul.\n\nPaul told her the call was a scam. “Scammers often sound polite, Grandma,” he said. “Never share your information. Block that number now.” Mrs. Kim blocked it, and then Paul helped her check her account. It was safe. Mrs. Kim smiled and said, “I’m glad I listened to you.”",
+    "words": "scam = golpe · verify = confirmar · block = bloquear",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Mrs. Kim evita um golpe ao não passar a senha para um desconhecido.",
+        "Mrs. Kim perde dinheiro porque confia no homem do telefone.",
+        "Ela lembra do conselho do neto, desliga e liga para o neto, e a conta continua segura."
+      ],
+      [
+        "O que o homem do telefone pede a Mrs. Kim?",
+        "A senha da conta para confirmar sua identidade.",
+        "O número do cartão para enviar um prêmio.",
+        "Ele diz que é do banco e pede a password para verify her identity."
+      ],
+      [
+        "Por que Mrs. Kim diz I’ll call the bank myself?",
+        "Porque ela desconfia e prefere ligar para o número verdadeiro do banco.",
+        "Porque ela acredita no homem e quer ligar de novo mais tarde.",
+        "O aviso do neto a deixa desconfiada, e ligar ela mesma é a forma segura de confirmar."
+      ]
+    ],
+    "mission": [
+      "Sua avó recebeu um e-mail dizendo que ganhou um prêmio. Avise-a para ela não cair no golpe.",
+      "Use Be careful, Don’t click e Never share em frases curtas.",
+      "Be careful, Grandma. Don’t click that link. Never share your password.",
+      "But the email says I only have to pay $2. Is that okay?",
+      "Diga que não é seguro e peça para ela mostrar o e-mail a você.",
+      "No, it isn’t safe. It’s a scam. Please show me the email first.",
+      "Com o professor, dê conselhos para um amigo reconhecer mensagens falsas e proteger sua conta."
+    ],
+    "turn": [
+      1,
+      "I’m going to bake a cake tonight.",
+      "Ela disse que recebeu uma mensagem estranha de um número desconhecido. Falar de um bolo não reage a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "O envio é grátis acima de US$ 35",
+      "O envio é grátis acima de US$ 50",
+      "A partir de qual valor o envio é grátis?"
+    ],
+    "change": [
+      "0",
+      "book",
+      "bike",
+      "O que a Ivy quer comprar"
+    ],
+    "grammar": [
+      "I’m going to wait for payday and buy the cheapest copy.",
+      "Be careful with your bank account.",
+      "Be ___ with your password this week.",
+      "careful",
+      "carefully",
+      "Depois de be, use adjetivo: Be careful. Use going to + verbo para falar de planos: I’m going to wait for payday. Aqui, careful descreve como a pessoa deve ser, então não leva -ly.",
+      "I’m going to wait for payday.",
+      "I’m going to wait for Friday.",
+      "Escreva uma frase com going to dizendo o que você vai fazer com seu dinheiro este mês.",
+      "I’m going to save twenty dollars and buy a gift for my sister.",
+      "Reescreva a frase usando Be careful em um aviso a um amigo."
+    ],
+    "story": "It was the last week of the month, and Ivy had only a few coins in her bank account. Payday was on Friday. She wanted to buy a gift for her mother, but her expenses were high. “I’m going to be careful,” she told herself.\n\nOn Tuesday, Ivy found a nice scarf online. The sale price was $22, and the free shipping started over $20. “It’s worth it,” she thought, but she did not click buy. She waited for payday. Meanwhile, she cooked at home and found a free movie in the library.\n\nOn Friday, Ivy received her salary. She bought the scarf, and it arrived three days later. Her mother loved it. “You saved money and still found a great gift,” she said. Ivy smiled. “I’m going to do this every month.”",
+    "words": "payday = dia do pagamento · expense = despesa · worth = que vale a pena",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Ivy cuida do dinheiro no fim do mês e compra o presente só no dia do pagamento.",
+        "Ivy gasta tudo no primeiro dia e fica sem dinheiro.",
+        "Ela espera até sexta, evita gastos e compra o cachecol quando recebe o salário."
+      ],
+      [
+        "O que Ivy faz enquanto espera o dia do pagamento?",
+        "Cozinha em casa e assiste a um filme grátis na biblioteca.",
+        "Pede dinheiro emprestado a um amigo.",
+        "O texto diz que ela cooked at home e encontrou um filme grátis; não menciona empréstimo."
+      ],
+      [
+        "O que Ivy quer dizer com I’m going to do this every month?",
+        "Que pretende planejar compras e esperar o pagamento todos os meses.",
+        "Que pretende comprar um cachecol novo todo mês.",
+        "A frase mostra que ela gostou do resultado de esperar e economizar, e quer repetir o plano."
+      ]
+    ],
+    "mission": [
+      "É fim de mês e você tem pouco dinheiro. Conte a um amigo seu plano para os próximos dias.",
+      "Misture Be careful, going to e uma palavra de dinheiro (balance, discount, borrow).",
+      "I’m going to be careful this week. I’m going to wait for payday, and I’m going to cook at home.",
+      "I can lend you $20 if you need it. Do you want it?",
+      "Agradeça, aceite o empréstimo e diga quando vai pagar de volta.",
+      "Thank you! Yes, please. I’ll pay you back on Friday.",
+      "Com o professor, revise o bloco: fale de preço, desconto, conta, empréstimo e golpes em uma conversa sobre dinheiro."
+    ],
+    "turn": [
+      5,
+      "The movie starts at seven o’clock.",
+      "Ele disse que ela pode devolver o livro se não gostar. Falar do horário de um filme não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "O app pediu só o e-mail e uma senha",
+      "O app pediu o e-mail e o número do cartão",
+      "O que o app pediu para criar a conta?"
+    ],
+    "change": [
+      "9",
+      "two",
+      "ten",
+      "Em quantos segundos o app abre"
+    ],
+    "grammar": [
+      "First I tapped the icon, and then I signed up.",
+      "I tapped the icon. After that, I signed up.",
+      "First I ___ the icon, and then I signed up.",
+      "tapped",
+      "tap",
+      "Para contar passos que já aconteceram, use o passado simples de cada verbo (tapped, signed up) e ligue os passos com first, then e after that. Com o verbo no presente (tap), a frase parece uma rotina ou uma instrução, não um fato terminado.",
+      "First I downloaded the app.",
+      "First I deleted the app.",
+      "Conte em duas frases o que você fez para começar a usar um app novo.",
+      "First I downloaded the app. Then I signed up with my email.",
+      "Reescreva a frase usando After that no lugar de then."
+    ],
+    "story": "Rosa is sixty-eight years old, and her grandson Leo gave her a smartphone for her birthday. She wanted to use the new bus app, but she was nervous. On Saturday, Leo sat next to her and showed her the steps.\n\nFirst, Rosa downloaded the app. Then she tapped the icon and signed up with her email. A code popped up on the screen, and she typed it carefully. After that, she logged in, opened her profile, and saw a map with all the bus lines. Her phone said there was not enough storage, so Leo helped her delete some old photos.\n\nOn Monday, Rosa took the bus to the market without asking anyone for help. She opened the app in two seconds and saw that the bus was five minutes away. She was so proud that she sent Leo a message with three smiling faces.",
+    "words": "pop up = aparecer de repente · storage = armazenamento · log in = entrar na conta",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Rosa aprende a usar o app de ônibus com a ajuda do neto e depois o usa sozinha.",
+        "Rosa decide que não quer mais usar um celular.",
+        "O texto mostra os passos que Rosa aprendeu com Leo e termina com ela pegando o ônibus sozinha."
+      ],
+      [
+        "O que Rosa fez logo depois de tocar no ícone?",
+        "Ela criou a conta com o e-mail.",
+        "Ela apagou as fotos antigas.",
+        "O texto diz que ela tapped the icon e depois signed up with her email. Apagar fotos veio mais tarde."
+      ],
+      [
+        "Por que Rosa mandou três carinhas sorrindo para o Leo?",
+        "Porque ficou orgulhosa de ter usado o app sozinha.",
+        "Porque o ônibus chegou atrasado.",
+        "O texto diz que ela estava proud depois de abrir o app em dois segundos e pegar o ônibus sem ajuda."
+      ]
+    ],
+    "mission": [
+      "Um amigo vai baixar um app novo e não sabe por onde começar. Conte, em 2 ou 3 frases, o que você fez da primeira vez que usou um app.",
+      "Use First, Then e After that com verbos no passado, como downloaded, tapped e signed up.",
+      "First I downloaded the app. Then I tapped the icon and signed up with my email. After that, I logged in.",
+      "My phone says there isn’t enough storage. What did you do?",
+      "Diga que você apagou algumas fotos e depois baixou o app.",
+      "I deleted some old photos. After that, I downloaded the app again.",
+      "Com o professor, conte os passos que você seguiu para começar a usar um app que você usa todo dia."
+    ],
+    "turn": [
+      2,
+      "I bought a new bike yesterday.",
+      "A pergunta é sobre as informações que o app pediu. Falar de uma bicicleta nova não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "O celular trava e nem vibra",
+      "O celular caiu e a tela quebrou",
+      "Qual é o problema do celular do Omar?"
+    ],
+    "change": [
+      "8",
+      "five",
+      "four",
+      "A que horas ele deve ir à loja"
+    ],
+    "grammar": [
+      "My phone keeps freezing up, and it won’t even vibrate when someone calls.",
+      "My phone freezes up all the time.",
+      "My laptop keeps ___ when I open too many tabs.",
+      "freezing",
+      "freeze",
+      "Depois de keeps, use o verbo com -ing: keeps freezing mostra que o problema acontece de novo e de novo. Won’t + verbo diz que a coisa não quer funcionar: it won’t vibrate. Os dois são muito usados para falar de aparelhos com defeito.",
+      "My phone won’t turn on.",
+      "My phone won’t sync.",
+      "Escreva uma frase dizendo que um aparelho seu fica fazendo algo errado.",
+      "My tablet keeps shutting down in the middle of a video.",
+      "Reescreva a frase usando freezes all the time no lugar de keeps freezing."
+    ],
+    "story": "Daniela works as a delivery driver, and she uses her phone for every address. One Tuesday morning, her phone began to act strange. It kept freezing up, and the screen got very hot. She tried airplane mode, but the problem did not go away.\n\nAt noon, the phone overheated and shut down. Daniela had no map, so she stopped and asked a shop owner for directions. The man smiled and drew a small paper map on a receipt. She was late for three deliveries, but the customers were kind.\n\nAfter work, she went to a repair shop. The technician said the battery was old and the storage was full. He also helped her back up her photos, and the cloud finally started to sync again. Daniela paid forty dollars and went home. “Next time,” she said, “I won’t wait so long.”",
+    "words": "overheat = esquentar demais · shut down = desligar sozinho · back up = fazer backup",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "O celular de Daniela dá problemas no trabalho e ela o leva para consertar.",
+        "Daniela compra um celular novo porque o dela caiu na água.",
+        "O texto conta que o celular travou e esquentou durante o trabalho e que, depois, ela foi a uma loja de conserto."
+      ],
+      [
+        "O que o técnico encontrou de errado no celular?",
+        "A bateria era velha e a memória estava cheia.",
+        "A tela estava quebrada e o chip não funcionava.",
+        "O técnico disse que the battery was old and the storage was full."
+      ],
+      [
+        "O que a frase “I won’t wait so long” mostra sobre Daniela?",
+        "Ela aprendeu que deve cuidar do celular mais cedo.",
+        "Ela vai trocar de emprego no mês que vem.",
+        "Daniela se atrasou por esperar demais; por isso, no futuro, ela não vai esperar tanto para consertar o celular."
+      ]
+    ],
+    "mission": [
+      "Seu celular tem problemas e você precisa explicá-los ao técnico da loja. Descreva o que ele faz de errado e desde quando.",
+      "Use keeps + -ing para o que se repete e won’t para o que não funciona.",
+      "My phone keeps freezing, and it won’t charge. It started yesterday.",
+      "Did you back up your photos?",
+      "Diga que não fez backup e pergunte se as fotos ainda estão lá.",
+      "No, I didn’t. Are my photos still on the phone?",
+      "Com o professor, simule uma conversa numa loja de conserto descrevendo dois problemas de um celular."
+    ],
+    "turn": [
+      2,
+      "I love pizza with extra cheese.",
+      "A Mia sugeriu o modo avião como solução. Falar de pizza não responde à sugestão."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Ele mandou uma mensagem de voz sobre sábado",
+      "Ele mandou uma foto do parque no sábado",
+      "O que o falante mandou para a Priya?"
+    ],
+    "change": [
+      "9",
+      "link",
+      "photo",
+      "O que ele vai mandar às cinco e meia"
+    ],
+    "grammar": [
+      "I sent a voice message about Saturday.",
+      "I’ve sent you a voice message about Saturday.",
+      "I ___ a voice message about Saturday, and she got it.",
+      "sent",
+      "sended",
+      "Send é um verbo irregular: o passado é sent, não sended. Receive é regular: received. Para ligar de novo mais tarde, use I’ll call back; para responder por escrito, text back.",
+      "I sent a voice message.",
+      "I sent a video message.",
+      "Escreva uma frase dizendo qual mensagem você mandou hoje e para quem.",
+      "I sent a voice message to my sister this morning.",
+      "Reescreva a frase com I’ll call back later no lugar de I sent a voice message."
+    ],
+    "story": "Hugo lives in Portland, and his best friend Camila lives in Recife. They talk every Sunday, but last weekend nothing worked. Hugo tried to call her twice, and the call wouldn’t go through. Camila was at the beach, and she had no signal.\n\nHugo sent a voice message instead. “Call me back when you can,” he said. An hour later, Camila received it and answered with a happy emoji. Then she made a group chat with their friend Paulo, and the three of them planned a video call for Sunday at nine.\n\nOn Sunday, Hugo forgot to turn on his camera, so nobody saw him for ten minutes. Camila laughed and wrote, “Say something!” in the chat. Finally, Hugo found the button and appeared on the screen. “I’m here,” he said, “and I’m typing from the kitchen too!” They talked for an hour.",
+    "words": "no signal = sem sinal · go through = completar (chamada) · group chat = conversa em grupo",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Hugo e Camila superam um problema de sinal e conseguem conversar por vídeo com um amigo.",
+        "Hugo e Camila brigam porque ela não atende o telefone.",
+        "O texto mostra a ligação que falhou, a mensagem de voz e a chamada de vídeo em grupo que finalmente acontece."
+      ],
+      [
+        "Por que a chamada de Hugo não completou?",
+        "Camila estava na praia e não tinha sinal.",
+        "O celular de Hugo estava sem bateria.",
+        "O texto diz que Camila was at the beach and had no signal."
+      ],
+      [
+        "O que podemos concluir sobre o final da chamada de vídeo?",
+        "Foi divertida, e os amigos ficaram juntos por bastante tempo.",
+        "Terminou rápido porque a conexão caiu.",
+        "Camila riu, Hugo apareceu na tela e eles conversaram por uma hora."
+      ]
+    ],
+    "mission": [
+      "Você tentou ligar para um amigo, mas a chamada não completou. Mande uma mensagem explicando o que aconteceu e combinando de ligar de volta.",
+      "Use the call wouldn’t go through, I sent… e I’ll call back at… com uma hora.",
+      "I tried to call you, but the call wouldn’t go through. I’ll call back at six. Please text back if you can’t talk.",
+      "Sorry, I’m at work until seven. Can you send me a voice message?",
+      "Aceite a nova hora e diga que vai mandar uma mensagem de voz.",
+      "Sure. I’ll send you a voice message now, and I’ll call back at seven thirty.",
+      "Com o professor, combine uma chamada de vídeo em grupo: diga o dia, a hora e quem vai participar."
+    ],
+    "turn": [
+      0,
+      "My brother has a new job.",
+      "A fala é sobre ligações que não completaram. Falar do emprego do irmão não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Ela não deve clicar e deve apagar a mensagem",
+      "Ela deve clicar e responder à mensagem",
+      "O que a Elena diz que o amigo deve fazer com a mensagem?"
+    ],
+    "change": [
+      "5",
+      "twelve",
+      "eight",
+      "Quantas letras a senha deve ter"
+    ],
+    "grammar": [
+      "You mustn’t click on it. You should delete it.",
+      "Don’t click on it. It’s better to delete it.",
+      "You ___ share your password with anyone.",
+      "mustn’t",
+      "mustn",
+      "Should dá um conselho (You should delete it). Mustn’t proíbe com força: You mustn’t click on it significa que é perigoso e não pode. Must também mostra obrigação forte: You must change it today. Depois dos três, use o verbo sem to.",
+      "You should change it.",
+      "You should delete it.",
+      "Escreva um conselho de segurança para um amigo usando should ou shouldn’t.",
+      "You shouldn’t use the same password for every account.",
+      "Reescreva a frase com Don’t no lugar de You mustn’t."
+    ],
+    "story": "Victor owns a small bakery, and he checks his email every morning. One Monday, he got a message that said, “Your account is closed. Click here now!” He was scared, so he clicked. A strange page opened and asked for his password.\n\nHis daughter Beatriz came home and saw the screen. “Dad, that’s phishing,” she said. “You mustn’t type your password there!” She closed the page and called the bank. Then she explained what to do. “You should change your password today, and you must turn on two-step login. Also, you shouldn’t use the same password for everything.”\n\nBeatriz installed a password manager and an antivirus on the family computer. Victor wrote a note and put it on his desk: “Never click first. Think first.” The next day, a similar message arrived, and Victor deleted it right away. He smiled and said, “Not this time!”",
+    "words": "phishing = golpe de e-mail falso · password manager = gerenciador de senhas · two-step = em duas etapas",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Victor quase cai num golpe de e-mail e aprende a se proteger.",
+        "Victor perde a padaria porque a conta do banco foi fechada.",
+        "O e-mail era um golpe, e a filha explica os conselhos de segurança que Victor passa a seguir."
+      ],
+      [
+        "O que Beatriz disse que Victor deve fazer hoje?",
+        "Trocar a senha e ligar o login em duas etapas.",
+        "Comprar um computador novo para a padaria.",
+        "Ela disse: You should change your password today, and you must turn on two-step login."
+      ],
+      [
+        "O que mostra que Victor aprendeu a lição?",
+        "Ele apagou o novo e-mail falso imediatamente.",
+        "Ele clicou no link para ver se era verdade.",
+        "No dia seguinte, um e-mail parecido chegou e Victor deleted it right away."
+      ]
+    ],
+    "mission": [
+      "Sua avó recebeu um e-mail estranho pedindo a senha do banco. Escreva 2 ou 3 conselhos de segurança para ela.",
+      "Use You mustn’t para o que é perigoso e You should para o que é recomendado.",
+      "You mustn’t click on that link. You should delete the email. Also, you must change your password today.",
+      "But I already clicked on it! What should I do now?",
+      "Diga para ela trocar a senha agora e ligar para o banco.",
+      "Don’t worry. You should change your password now and call the bank.",
+      "Com o professor, dê três conselhos de segurança para quem usa o computador de uma biblioteca."
+    ],
+    "turn": [
+      3,
+      "I usually go to the gym at six.",
+      "A Elena explicou que a mensagem é phishing. Falar da academia não continua a conversa sobre o e-mail."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Agora ela tem mais de 300 seguidores",
+      "Agora ela tem mais de 3.000 seguidores",
+      "Quantos seguidores a Mia tem agora, segundo a fala?"
+    ],
+    "change": [
+      "3",
+      "week",
+      "month",
+      "Quando ela tinha 50 seguidores"
+    ],
+    "grammar": [
+      "I’ve already deleted it.",
+      "I deleted it a minute ago.",
+      "I’ve just ___ a second video.",
+      "posted",
+      "post",
+      "O present perfect (have/has + particípio) liga o passado ao agora: I’ve already deleted it mostra que a ação terminou e o resultado vale hoje. Use já com already e há pouco com just. Para dizer quando foi, use o passado simples: I deleted it a minute ago.",
+      "I’ve already deleted it.",
+      "I’ve already shared it.",
+      "Escreva uma frase com have ou has contando algo que você já fez nas redes sociais.",
+      "I’ve already posted a photo of my lunch today.",
+      "Reescreva a frase usando o passado simples com a expressão a minute ago."
+    ],
+    "story": "Kenji loves skateboarding, and he started a small account to share his tricks. For months, only his cousin watched his videos. He had about forty followers, and he almost stopped posting.\n\nOne Friday, he posted a video of a long jump with the caption “Never give up.” He added a hashtag, #skatelife, and went to bed. In the morning, his phone was full of notifications. A famous skater had mentioned him in a story, and the video went viral. Strangers wrote hundreds of comments, and he gained more than two thousand followers.\n\nKenji was happy, but he saw one rude comment. He deleted it and moved on. “I’ve already read the nice ones twice,” he told his cousin. Then he posted a second video: a tutorial for beginners. “I’ve just shared it,” he wrote. “Try it, and tell me what you think!”",
+    "words": "caption = legenda · viral = viral · mention = mencionar",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um vídeo de Kenji viraliza e ele continua a postar.",
+        "Kenji apaga a conta depois de receber um comentário grosseiro.",
+        "O vídeo ganhou muitos seguidores e, em vez de parar, Kenji postou um segundo vídeo."
+      ],
+      [
+        "Como o vídeo de Kenji ficou conhecido?",
+        "Um skatista famoso o mencionou num story.",
+        "Ele pagou para um site divulgar o vídeo.",
+        "O texto diz que a famous skater had mentioned him in a story."
+      ],
+      [
+        "O que Kenji fez com o comentário grosseiro?",
+        "Ele o apagou e seguiu em frente.",
+        "Ele respondeu com outro comentário grosseiro.",
+        "O texto diz que Kenji deleted it and moved on, ou seja, não perdeu tempo com isso."
+      ]
+    ],
+    "mission": [
+      "Um amigo pergunta o que há de novo no seu perfil. Conte 2 ou 3 coisas que você já fez nas redes sociais esta semana.",
+      "Use I’ve já com posted, shared, followed ou deleted e as palavras already ou just.",
+      "I’ve just posted a new photo. I’ve already shared it with my friends, and I’ve followed two new accounts.",
+      "Someone wrote a rude comment. What should we do?",
+      "Diga que você já apagou o comentário e deixou de seguir a pessoa.",
+      "I’ve already deleted the comment, and I’ve unfollowed that person.",
+      "Com o professor, conte o que já aconteceu no seu perfil na última semana, usando have e has."
+    ],
+    "turn": [
+      0,
+      "I need to buy some milk.",
+      "A fala pergunta se o vídeo foi visto. Falar de comprar leite não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "A bateria dura dois dias e o celular é 120 dólares mais barato",
+      "A bateria dura dois dias e o celular é 12 dólares mais barato",
+      "Que vantagens o vendedor aponta no segundo celular?"
+    ],
+    "change": [
+      "7",
+      "black",
+      "red",
+      "Uma das cores do celular"
+    ],
+    "grammar": [
+      "This one is the newest, but the battery only lasts one day.",
+      "This phone is newer than that one.",
+      "Which phone is the ___, the red one or the blue one?",
+      "newest",
+      "newer",
+      "Use the + adjetivo com -est (the newest) para escolher o mais novo entre três ou mais; para comparar só dois, use -er + than (newer than). Which one…? pergunta qual entre várias opções que estão à vista.",
+      "This one is the newest.",
+      "This one is the cheapest.",
+      "Escreva uma frase dizendo qual celular da loja você prefere e por quê.",
+      "I prefer the blue phone because the battery lasts two days.",
+      "Reescreva a frase usando newer than no lugar de the newest."
+    ],
+    "story": "Nadia needed a new phone because the old one was very slow. On Saturday, she went to a store with her brother Sam. The salesman showed them three devices on a table.\n\n“This is the newest,” he said, “but it costs nine hundred dollars.” Nadia looked at the specs. The battery lasted only one day, and she often forgot to charge her phone. The second one was cheaper, and the battery lasted two days. It also had wireless charging and 128 gigabytes of storage.\n\n“Which one do you like?” Sam asked. Nadia compared the two phones again. Then she chose the blue one. The salesman offered a screen protector, and she said yes. She paid, and they left the store. In the car, Nadia smiled. “I wanted the newest,” she said, “but the best one is the one that lasts longer.”",
+    "words": "specs = especificações · screen protector = película da tela · wireless = sem fio",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Nadia compara três celulares e escolhe um que não é o mais novo.",
+        "Nadia compra o celular mais caro para impressionar o irmão.",
+        "Ela olhou as especificações e escolheu o azul, com bateria melhor, em vez do mais novo."
+      ],
+      [
+        "Por que Nadia não escolheu o celular mais novo?",
+        "A bateria dele durava só um dia.",
+        "Ele não tinha carregamento sem fio.",
+        "O texto diz que a bateria do mais novo lasted only one day, e Nadia esquecia de carregar."
+      ],
+      [
+        "O que a última frase de Nadia mostra?",
+        "Para ela, o melhor aparelho é o que dura mais, não o mais novo.",
+        "Ela se arrependeu de ter comprado o celular azul.",
+        "Ela diz que the best one is the one that lasts longer, então estava satisfeita com a escolha."
+      ]
+    ],
+    "mission": [
+      "Você está numa loja e precisa escolher entre dois celulares. Diga ao vendedor qual você prefere e faça uma pergunta sobre ele.",
+      "Use Which one…?, the newest ou the cheapest, e fale da bateria.",
+      "Which one is the cheapest? I like this one because the battery lasts two days. Does it have wireless charging?",
+      "This one is the newest, but it costs two hundred dollars more.",
+      "Diga que prefere o mais barato e pergunte se há desconto.",
+      "I prefer the cheaper one. Is there a discount?",
+      "Com o professor, simule uma compra: compare dois aparelhos e escolha um."
+    ],
+    "turn": [
+      1,
+      "I walk to school every day.",
+      "Lia pediu ajuda para comparar as especificações. Falar de ir a pé para a escola não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "O pneu de trás está furado",
+      "A corrente da bike quebrou",
+      "Qual é o problema da bike do Noah?"
+    ],
+    "change": [
+      "7",
+      "pump",
+      "helmet",
+      "Um dos itens que ele precisa"
+    ],
+    "grammar": [
+      "I’m trying to find out how to fix it.",
+      "I’m trying to learn how to fix it.",
+      "Wait, I don’t know this word. I’ll ___ the meaning.",
+      "look up",
+      "look at up",
+      "Search for é procurar algo na internet; look up é consultar uma palavra ou informação; find out é descobrir. Look up e find out são verbos com partícula: não separe nem acrescente at. Com a partícula, o sentido muda por completo: look up não é o mesmo que look.",
+      "I’ll look up the meaning.",
+      "I’ll look up the address.",
+      "Escreva uma frase dizendo o que você quer descobrir na internet hoje.",
+      "I want to find out how to cook rice in the microwave.",
+      "Reescreva a frase usando search for no lugar de look up."
+    ],
+    "story": "Carla was cleaning her kitchen when she heard a strange sound. The dishwasher stopped, and water ran onto the floor. She did not know what to do, so she picked up her phone.\n\nFirst, she searched for “dishwasher won’t drain” in her browser. The search engine gave her many results. She clicked on a video from a repair shop because she thought it was more reliable. Then she saw a word she did not know, filter, and she looked it up in a dictionary. After that, she had to scroll down to read the steps.\n\nIn ten minutes, Carla found out the problem: a small piece of food was in the filter. She took it out with a spoon and ran the machine again. The water went down, and the dishes came out clean. “Next time,” she told her husband, “I’ll search before I call a technician.” He laughed and gave her a high five.",
+    "words": "browser = navegador · reliable = confiável · scroll down = rolar a tela para baixo",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Carla pesquisa na internet e conserta a lava-louça sozinha.",
+        "Carla chama um técnico porque não encontra a resposta online.",
+        "Ela seguiu os passos de um vídeo e descobriu que um resto de comida estava no filtro."
+      ],
+      [
+        "Por que Carla escolheu o vídeo da loja de conserto?",
+        "Porque achou que era mais confiável.",
+        "Porque era o vídeo mais curto da lista.",
+        "O texto diz que she thought it was more reliable."
+      ],
+      [
+        "O que podemos concluir sobre a atitude de Carla no final?",
+        "Ela pretende tentar resolver problemas simples por conta própria.",
+        "Ela nunca mais vai usar a lava-louça.",
+        "Ela diz que, da próxima vez, vai pesquisar antes de chamar um técnico."
+      ]
+    ],
+    "mission": [
+      "Sua bicicleta ou seu celular estragou, e você quer consertar sozinho. Conte a um amigo o que vai pesquisar e como vai descobrir a solução.",
+      "Use search for, look up e find out em 2 ou 3 frases.",
+      "I’m going to search for a video in my browser. If I don’t know a word, I’ll look it up. Then I’ll find out how to fix it.",
+      "I saw two million results. Which one should I click on?",
+      "Sugira clicar no site de uma loja, que é mais confiável.",
+      "Click on a shop’s website. It’s more reliable than a random video.",
+      "Com o professor, explique como você descobriu uma informação útil na internet na semana passada."
+    ],
+    "turn": [
+      0,
+      "I have a doctor’s appointment on Friday.",
+      "A pergunta é sobre a bike no corredor. Falar de uma consulta não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "O Wi-Fi está fraco e o celular quase não tem sinal",
+      "O Wi-Fi está bom, mas o notebook está lento",
+      "Como está a conexão do Ben hoje?"
+    ],
+    "change": [
+      "7",
+      "two",
+      "ten",
+      "Quantos minutos ele pede"
+    ],
+    "grammar": [
+      "Please don’t interrupt me if the slides move slowly.",
+      "Please let me finish if the slides move slowly.",
+      "Sorry, I was on mute. I’ll ___ now.",
+      "unmute",
+      "mute",
+      "Mute desliga o som do microfone; unmute liga de novo. Em reuniões online, também é comum dizer log off (sair) e log on (entrar) quando a conexão cai. Pedidos educados usam please + don’t: Please don’t interrupt me.",
+      "I’ll log off.",
+      "I’ll log on.",
+      "Escreva uma frase pedindo educadamente que ninguém interrompa durante sua apresentação.",
+      "Please don’t interrupt me until I finish the slides.",
+      "Reescreva a frase usando Please let me finish no lugar de Please don’t interrupt me."
+    ],
+    "story": "Sofia works from home, and today she has an important meeting with her new team. She sits at her desk at nine o’clock and joins the call. Everybody is waiting, but nobody can hear her. “Sofia, are you on mute?” her boss asks. She clicks the button and says, “Sorry! I’ll unmute now.”\n\nThen the problems begin. The video keeps freezing because her Wi-Fi is weak, and the fan outside makes a lot of background noise. She tries a screen share of her report, but the slides move slowly. “Please don’t interrupt me,” she says, “I’ll finish in five minutes.”\n\nSuddenly, she goes offline. Sofia runs to the kitchen, turns off the router, and turns it on again. Two minutes later, she is back online. She logs on again and finishes her presentation. At the end, her boss says, “Great job. We all have bad connections sometimes!”",
+    "words": "screen share = compartilhar a tela · background noise = barulho de fundo · offline = desconectado",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Sofia enfrenta problemas técnicos numa reunião online, mas termina a apresentação.",
+        "Sofia perde o emprego porque a reunião deu errado.",
+        "Mesmo com microfone no mudo e conexão fraca, ela volta e termina a apresentação."
+      ],
+      [
+        "O que Sofia fez quando ficou offline?",
+        "Ela desligou e ligou o roteador de novo.",
+        "Ela ligou para a empresa de internet.",
+        "O texto diz que ela turns off the router and turns it on again."
+      ],
+      [
+        "O que podemos concluir sobre a reação do chefe no final?",
+        "Ele entende que problemas de conexão acontecem com todo mundo.",
+        "Ele fica irritado e pede que ela faça tudo de novo.",
+        "O chefe diz: We all have bad connections sometimes, ou seja, entendeu a situação."
+      ]
+    ],
+    "mission": [
+      "Você está numa reunião online e sua conexão está ruim. Explique o problema ao grupo e peça um tempo para resolver.",
+      "Use my connection is weak, I’ll log off e Please don’t… para pedir educadamente.",
+      "Sorry, my connection is weak, and the video keeps freezing. I’ll log off and log on again. Please wait two minutes.",
+      "Can you do a screen share of the report first?",
+      "Diga que vai tentar e peça que ninguém o interrompa.",
+      "I’ll try. Please don’t interrupt me if the slides move slowly.",
+      "Com o professor, simule o começo de uma reunião online com um problema de microfone ou de conexão."
+    ],
+    "turn": [
+      2,
+      "I saw a great movie last night.",
+      "A fala pergunta se a conexão está boa. Falar de um filme não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Um post diz que as árvores estão doentes",
+      "Um post diz que o parque vai ser vendido",
+      "O que o post sobre o parque diz?"
+    ],
+    "change": [
+      "3",
+      "Sunday",
+      "Saturday",
+      "Quando a Elena visitou o parque"
+    ],
+    "grammar": [
+      "A post says that the trees are sick and dangerous.",
+      "I heard that the trees are sick and dangerous.",
+      "The city website ___ that the park is open every day.",
+      "says",
+      "say",
+      "Use It says that… ou A post says that… para repetir o que um texto afirma (com says no singular). Use I heard that… para algo que alguém contou e que você ainda não confirmou. Falar “eu ouvi” dá espaço para dúvida: por isso é bom checar os fatos.",
+      "I heard that the park is closing.",
+      "I heard that the park is opening.",
+      "Escreva uma frase contando algo que você ouviu e ainda não sabe se é verdade.",
+      "I heard that the new mall opens next month, but I’m not sure.",
+      "Reescreva a frase usando It says that no lugar de I heard that."
+    ],
+    "story": "Marcos goes to the school gym every day, and last Tuesday he read a message in a group chat. It said that the gym was closing next month. Many parents shared it, and some of them were angry. Marcos told his friend Luana. “I heard that they’re selling the building,” he said.\n\nLuana did not believe it. “Where did you read that?” she asked. Marcos had no proof. There was only a blurry photo of a sign, and nobody knew who wrote the message. So Luana decided to do a fact-check. She visited the school website, and it said that the gym would stay open all year. She also called the director, who laughed. “That’s false,” he said.\n\nLuana told her friends to delete the message and stop sharing it. “Rumors spread fast,” she wrote. “Let’s always check the proof first.” After that, Marcos felt a little silly, but he was glad the gym was safe.",
+    "words": "fact-check = checar os fatos · proof = prova · spread = espalhar",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um boato sobre a academia é desmentido depois de uma checagem de fatos.",
+        "A escola realmente vende a academia no mês que vem.",
+        "A Luana checou o site e falou com o diretor, que disse que o boato era falso."
+      ],
+      [
+        "Por que Luana não acreditou na mensagem?",
+        "Porque não havia prova, só uma foto borrada.",
+        "Porque a mensagem estava escrita em outra língua.",
+        "O texto diz que Marcos had no proof: apenas uma foto borrada de uma placa."
+      ],
+      [
+        "O que Luana quer ensinar aos amigos no final?",
+        "Que é preciso procurar provas antes de compartilhar uma notícia.",
+        "Que nunca se deve conversar em grupos de mensagens.",
+        "Ela pede que apaguem a mensagem e escreve que devem always check the proof first."
+      ]
+    ],
+    "mission": [
+      "Um colega contou um boato sobre o seu bairro. Responda mostrando dúvida e diga como você pode checar se é verdade.",
+      "Use I heard that…, It says that… e I doubt it para mostrar dúvida.",
+      "I doubt it. I heard that too, but there’s no proof. Let’s check the city website. It says that the park is open.",
+      "But the post has three thousand shares. Isn’t that proof?",
+      "Explique que muitos compartilhamentos não são prova.",
+      "No, many shares aren’t proof. People exaggerate online, so we should fact-check it.",
+      "Com o professor, conte um boato que você ouviu e explique como checaria se é falso."
+    ],
+    "turn": [
+      1,
+      "I always drink tea at breakfast.",
+      "Elena perguntou onde o amigo ouviu o boato. Falar de chá no café da manhã não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "A empresa vai restaurar a internet até as sete",
+      "A empresa vai restaurar a internet até as oito",
+      "Até que horas a empresa vai restaurar o Wi-Fi?"
+    ],
+    "change": [
+      "4",
+      "cards",
+      "chess",
+      "O que eles podem jogar"
+    ],
+    "grammar": [
+      "I heard that the company will restore it by seven.",
+      "The company said it would restore it by seven.",
+      "My phone ___ freezing, so I can’t search for anything.",
+      "keeps",
+      "keep",
+      "Esta revisão junta três ideias: o passado simples conta o que aconteceu (I tried), o present perfect mostra resultado agora (I’ve already called) e should/must dão conselhos (You should log out). Com he, she ou it, o verbo de keeps leva -s: My phone keeps freezing.",
+      "I heard that the company will restore it.",
+      "I heard that the company will fix it.",
+      "Escreva duas frases sobre o que você fez em um dia sem internet: uma no passado e um conselho com should.",
+      "Yesterday I read a book for two hours. You should try it too.",
+      "Reescreva a frase com The company said it would no lugar de I heard that the company will."
+    ],
+    "story": "On Saturday afternoon, a storm hit Lisbon, and the power went out in Inês’s building. At first, she was calm. Then she saw that her phone had no signal, and she felt nervous. She was addicted to her videos, and she did not know how to cope with the boredom.\n\nHer brother Tiago opened the window. “Let’s disconnect,” he said. They found an old paper map of the city in a drawer, and Inês laughed. “Nobody relies on this anymore!” They played cards, and Tiago cooked pasta by candlelight. She had not talked to him for so long.\n\nAt seven, the power was back, and the Wi-Fi was working again. Inês checked her phone. She had forty messages, but she did not answer them right away. “You should do this more often,” she said. “Let’s have another evening without screens next month.” Tiago smiled and put the cards away.",
+    "words": "power cut = queda de energia · cope = lidar, dar conta · rely on = depender de",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Sem internet, Inês e o irmão passam uma noite diferente e gostam dela.",
+        "Inês fica irritada e passa a noite tentando consertar o Wi-Fi.",
+        "Eles jogam cartas, cozinham e conversam, e Inês sugere repetir a experiência."
+      ],
+      [
+        "O que Inês sentiu no começo da queda de energia?",
+        "Ficou nervosa, porque era viciada nos vídeos.",
+        "Ficou feliz por ter tempo livre.",
+        "O texto diz que ela saw that her phone had no signal and felt nervous, pois era addicted to her videos."
+      ],
+      [
+        "O que a atitude de Inês no final mostra?",
+        "Ela percebeu que ficar sem telas pode fazer bem.",
+        "Ela decidiu nunca mais usar o celular.",
+        "Ela não respondeu logo às mensagens e sugeriu outra noite sem telas no mês seguinte."
+      ]
+    ],
+    "mission": [
+      "A internet da sua casa caiu à tarde. Conte a um amigo o que aconteceu e o que você fez, e dê um conselho sobre ficar sem tela.",
+      "Use o passado simples para contar e should para o conselho. Pode usar I heard that… para a previsão da empresa.",
+      "The Wi-Fi went out, so I read a book and cooked dinner. I heard that the company will fix it tonight. You should try an evening without screens.",
+      "Wait, did you check the phone for messages?",
+      "Diga que ainda não checou e que só vai olhar o celular depois do jantar.",
+      "No, I haven’t checked it yet. I’ll look at it after dinner.",
+      "Com o professor, conte como foi um dia ou uma noite sem internet e dê um conselho."
+    ],
+    "turn": [
+      0,
+      "My sister lives in Canada.",
+      "A pergunta é sobre o Wi-Fi ter voltado. Falar da irmã no Canadá não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Dá para ir de ônibus ou a pé, são vinte minutos",
+      "Só dá para ir de ônibus, são vinte minutos",
+      "Como o Ben diz que eles podem chegar ao castelo?"
+    ],
+    "change": [
+      "1",
+      "four",
+      "five",
+      "A hora em que o castelo fecha"
+    ],
+    "grammar": [
+      "How do we get there from the hotel?",
+      "How can we get there from the hotel?",
+      "We can go ___ bus to the old town.",
+      "by",
+      "on",
+      "Para dizer o meio de transporte, use by + transporte, sem artigo: by bus, by train. Só a pé é diferente: on foot.",
+      "We go by bus.",
+      "We go by train.",
+      "Escreva como você vai de casa até o trabalho ou a escola, usando by ou on foot.",
+      "I go to work by bus, but on sunny days I go on foot.",
+      "Reescreva a frase We can go by bus usando on foot."
+    ],
+    "story": "Lucia and her brother Tomás had one free day in Lisbon. They did not have a plan, so they sat in a café with a travel guide. The guide listed three sights, and the castle was the most famous one. But it closed at five, and it was already two o’clock.\n\n“How do we get there?” Tomás asked. Lucia checked the map. The bus was slow because of the traffic, and the train station was far away. “It’s only thirty minutes on foot,” she said. They walked through narrow, scenic streets and took photos of the yellow trams.\n\nThey arrived at four, tired but happy. After the castle, they decided to do a walking tour the next day. Lucia bought the tickets online, and Tomás wrote the opening hours in his phone. That night, they were sure about one thing: walking was the best way to see the city.",
+    "words": "narrow = estreitas · tram = bonde · opening hours = horário de funcionamento",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Lucia e Tomás planejam o dia e escolhem ir a pé até o castelo.",
+        "Lucia e Tomás ficam no café porque o castelo está fechado.",
+        "Eles não tinham plano, olharam o guia e decidiram caminhar porque o ônibus era lento."
+      ],
+      [
+        "Por que eles não vão de ônibus?",
+        "Porque o ônibus era lento por causa do trânsito.",
+        "Porque o ônibus custava muito caro.",
+        "O texto diz que o ônibus era slow because of the traffic; o preço não é mencionado."
+      ],
+      [
+        "O que Lucia e Tomás pensam no fim do dia?",
+        "Que caminhar é a melhor maneira de ver a cidade.",
+        "Que da próxima vez vão preferir pegar o trem.",
+        "A última frase diz que walking was the best way to see the city."
+      ]
+    ],
+    "mission": [
+      "Você e um amigo têm um dia livre numa cidade nova. Convide-o para ver um lugar famoso e diga como vão chegar lá.",
+      "Pergunte How do we get there? e responda com by bus, by train ou on foot.",
+      "Let’s see the old castle today. How do we get there? We can go by bus, but I’d rather go on foot.",
+      "It rains a lot today. Is it still a good idea to walk?",
+      "Responda que, com chuva, vocês vão de ônibus.",
+      "No, let’s go by bus because of the rain. It’s only ten minutes.",
+      "Com o professor, explique como você vai da sua casa a três lugares da cidade usando by e on foot."
+    ],
+    "turn": [
+      2,
+      "I forgot my camera at the hotel.",
+      "Ele perguntou como chegar lá. Falar da câmera não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Ele pagou só seis dólares com a carteirinha de estudante",
+      "Ele pagou o preço total no ingresso",
+      "Quanto o Omar pagou pelo ingresso do museu?"
+    ],
+    "change": [
+      "1",
+      "three",
+      "five",
+      "Quantas horas ele ficou no museu"
+    ],
+    "grammar": [
+      "I showed my student card, so I paid only six dollars.",
+      "I paid only six dollars with my student card.",
+      "Yesterday I ___ the audio guide at the museum.",
+      "took",
+      "taked",
+      "No passado simples, verbos regulares terminam em -ed (stayed, showed), mas muitos são irregulares: take vira took, pay vira paid, buy vira bought, leave vira left.",
+      "I paid six dollars.",
+      "I paid ten dollars.",
+      "Escreva duas frases no passado sobre um lugar que você visitou, usando went e took.",
+      "I went to the zoo last Sunday. I took a lot of photos of the monkeys.",
+      "Reescreva I paid six dollars no presente."
+    ],
+    "story": "Hannah visited the city art museum on a rainy Sunday. At the ticket office, she showed her student card, so she got a discount and paid only eight dollars. Then she left her heavy bag in the cloakroom and took a museum map.\n\nShe did not rent the audio guide because the line was long. Instead, she joined a guided tour. The curator, a young woman named Paula, told a funny story about a painting of a cat. Hannah laughed so much that a guard looked at her.\n\nAfter two hours, she was hungry, so she went to the museum café. She bought a sandwich and wrote a message to her friend Rosa: “You must come with me next time!” Before she left, Hannah also bought a small postcard of the cat painting. It was her favorite part of the day.",
+    "words": "rent = alugar · guard = segurança · postcard = cartão-postal",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Hannah conta como foi sua visita divertida ao museu de arte.",
+        "Hannah reclama que o museu estava caro e lotado.",
+        "O texto descreve a visita: desconto, passeio guiado, café e cartão-postal, tudo de forma positiva."
+      ],
+      [
+        "Por que Hannah não alugou o audioguia?",
+        "Porque a fila estava longa e ela fez um passeio guiado.",
+        "Porque o audioguia estava quebrado.",
+        "O texto diz que a line was long e que ela joined a guided tour."
+      ],
+      [
+        "O que podemos concluir sobre a visita de Hannah?",
+        "Ela gostou tanto que quer voltar com a amiga.",
+        "Ela não pretende voltar ao museu.",
+        "Ela escreve para Rosa que ela deve ir junto na próxima vez, e o quadro do gato foi sua parte favorita."
+      ]
+    ],
+    "mission": [
+      "Você foi a um museu ontem. Mande uma mensagem curta a um amigo contando o que fez lá.",
+      "Use o passado: I went, I paid, I took, I bought, I left.",
+      "I went to the science museum yesterday. I paid only five dollars because I showed my student card. I took a tour and I bought a small gift.",
+      "Did you leave your bag in the cloakroom?",
+      "Responda que você deixou a mochila no guarda-volumes e diga quanto tempo ficou.",
+      "Yes, I did. I left my bag there and stayed for three hours.",
+      "Com o professor, conte uma visita que você fez a um lugar turístico usando pelo menos quatro verbos no passado."
+    ],
+    "turn": [
+      2,
+      "My brother plays soccer on Sundays.",
+      "Ele perguntou se Omar pagou o preço total. Falar do irmão e do futebol não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "A música começa às onze e o desfile ao meio-dia",
+      "O desfile começa às onze e a música ao meio-dia",
+      "A que horas começam a música e o desfile?"
+    ],
+    "change": [
+      "4",
+      "Thursday",
+      "Friday",
+      "O dia em que o grupo de dança ensaia"
+    ],
+    "grammar": [
+      "It usually starts at noon, but the music starts at eleven.",
+      "The parade usually begins at noon.",
+      "The parade ___ at noon every year.",
+      "starts",
+      "start",
+      "Para tradições e hábitos, use o presente simples. Com he, she ou it, o verbo ganha -s: the parade starts, she dances. Palavras como every year, usually e always combinam com esse tempo.",
+      "The parade starts at noon.",
+      "The parade starts at eleven.",
+      "Escreva uma frase sobre uma festa do seu bairro ou da sua cidade que acontece todo ano.",
+      "Every June, my town has a big festival. The band usually plays in the main square.",
+      "Reescreva The parade starts at noon with they no lugar de the parade."
+    ],
+    "story": "Every August, the small town of Santa Rita has a local festival. It always starts with a parade at ten in the morning. The marching band walks down Main Street, and people throw flowers from their windows. It is a very old tradition, and the whole town takes part.\n\nThis year, Elena was nervous. She dances in a folk group, and this was her first parade. Her mother made her a long red skirt, but a button came off a minute before the start. Her grandfather quickly sewed it with a needle from his pocket. “Every year, something goes wrong,” he laughed.\n\nThe parade began, and the music was loud and happy. Elena forgot her fear. After the dance, she ate corn cakes from a street food stand with her grandfather. He said the festival always makes him feel young again.",
+    "words": "sewed = costurou · button = botão · throw = jogar",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Elena participa pela primeira vez do desfile tradicional da cidade.",
+        "Elena decide parar de dançar no grupo folclórico.",
+        "O texto conta sua primeira participação no desfile e como ela superou o nervosismo."
+      ],
+      [
+        "O que acontece com a saia de Elena?",
+        "Um botão cai e o avô o costura.",
+        "Ela esquece a saia em casa.",
+        "O texto diz que a button came off e que o avô sewed it with a needle."
+      ],
+      [
+        "O que o avô sente sobre o festival?",
+        "Ele se sente jovem de novo durante a festa.",
+        "Ele acha a festa barulhenta demais.",
+        "A última frase diz que the festival always makes him feel young again."
+      ]
+    ],
+    "mission": [
+      "Um amigo estrangeiro vai visitar sua cidade. Descreva uma festa ou tradição que acontece todo ano.",
+      "Use o presente simples com every year, usually ou always e lembre do -s com it.",
+      "Every year, we have a street festival in June. It starts at noon, and the band usually plays in the square. Everyone eats street food.",
+      "Can tourists take part in the parade?",
+      "Responda que sim, turistas podem participar, e diga a que horas se encontram.",
+      "Yes, they can. Everyone meets at the church at eleven, and the parade starts at noon.",
+      "Com o professor, descreva uma tradição da sua família ou cidade usando every year, usually e always."
+    ],
+    "turn": [
+      1,
+      "My cousin lives in Chicago.",
+      "Ele perguntou a que horas o desfile começa. Falar do primo em Chicago não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "O quarto custa noventa e cinco dólares por noite, com café da manhã",
+      "O quarto custa noventa e cinco dólares por noite, sem café da manhã",
+      "O que o recepcionista diz sobre o preço do quarto?"
+    ],
+    "change": [
+      "1",
+      "Friday",
+      "Sunday",
+      "O dia em que a reserva começa"
+    ],
+    "grammar": [
+      "I'd like to book a room for this Friday and Saturday.",
+      "Could I book a room for Friday and Saturday?",
+      "How much is the room ___ night?",
+      "per",
+      "for",
+      "Use I’d like to + verbo para pedir algo com educação: I’d like to book a room. Para preço por período, use per: ninety-five dollars per night.",
+      "I’d like to book a room.",
+      "I’d like to book a table.",
+      "Escreva uma frase pedindo um quarto de hotel para o fim de semana.",
+      "Hello, I’d like to book a room for two nights, please.",
+      "Reescreva I’d like to book a room usando Could I."
+    ],
+    "story": "Daniel wanted a surprise for his wife Carmen. Their anniversary was next weekend, so he called the Lakeside Hotel. “I’d like to book a room for two nights,” he said. The receptionist checked the availability and found a room with twin beds, but Daniel asked for a bigger bed.\n\nThe price was one hundred and ten dollars per night, and breakfast was included. Daniel thought about the money for a minute. Then he asked about the cancellation policy. “It’s free until Thursday,” she answered. That made him feel safer, so he took the room.\n\nHe also asked for an extra pillow and a confirmation by email. When he hung up, he was proud of his English. On Saturday, Carmen opened the email on his phone and smiled. “How did you do this without me knowing?” she asked. Daniel only said, “Check-in is at three. Let’s go.”",
+    "words": "anniversary = aniversário de casamento · policy = política · hung up = desligou",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Daniel reserva um hotel por telefone para surpreender a esposa.",
+        "Daniel cancela a reserva do hotel por causa do preço.",
+        "O texto mostra a ligação, o preço, a política de cancelamento e a surpresa para Carmen."
+      ],
+      [
+        "Por que Daniel pergunta sobre o cancelamento?",
+        "Porque ele quer ter certeza de que pode cancelar se precisar.",
+        "Porque ele já planeja cancelar a viagem.",
+        "Depois de saber que é grátis até quinta, ele se sente mais seguro e fica com o quarto."
+      ],
+      [
+        "O que podemos concluir sobre a reação de Carmen?",
+        "Ela ficou surpresa e contente com a reserva.",
+        "Ela ficou brava porque não foi consultada.",
+        "Ela sorri e pergunta como ele fez aquilo sem ela saber."
+      ]
+    ],
+    "mission": [
+      "Você quer passar o fim de semana numa cidade pequena. Ligue para o hotel, peça um quarto e pergunte o preço por noite.",
+      "Comece com I’d like to book a room e pergunte How much is it per night?",
+      "Hello, I’d like to book a room for this Saturday and Sunday. How much is it per night? Is breakfast included?",
+      "We only have a room with a view of the parking lot. It costs sixty dollars per night.",
+      "Responda que você aceita o quarto e peça uma confirmação por email.",
+      "That’s fine, I’ll take it. Could you send me a confirmation by email, please?",
+      "Com o professor, simule uma ligação para reservar um quarto e perguntar sobre o café da manhã e o cancelamento."
+    ],
+    "turn": [
+      3,
+      "I think the lobby is on the left.",
+      "Ele perguntou o preço por noite. Falar do saguão do hotel não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "A passagem de ida e volta custa sessenta dólares",
+      "A passagem só de ida custa sessenta dólares",
+      "Quanto custa a passagem que a moça compra e de que tipo é?"
+    ],
+    "change": [
+      "5",
+      "six",
+      "four",
+      "O número da plataforma"
+    ],
+    "grammar": [
+      "Which platform does the train leave from?",
+      "What platform does the train leave from?",
+      "Which platform does the train leave ___?",
+      "from",
+      "to",
+      "Use Which platform...? para perguntar a plataforma. A palavra from fica no fim da pergunta: Which platform does the train leave from? Um single ticket é só de ida; um return ticket é de ida e volta.",
+      "I need a return ticket.",
+      "I need a single ticket.",
+      "Escreva o que você diz na bilheteria para comprar uma passagem de ida e volta.",
+      "I need a return ticket to Boston for Sunday. Which platform is it?",
+      "Reescreva Which platform does the train leave from? usando What platform."
+    ],
+    "story": "Kenji arrived at Union Station at seven in the evening. He wanted to visit his sister in Chicago, but he did not know the system. The ticket machine did not accept his card, so he went to the ticket window. “One return ticket for Friday, please,” he said.\n\nThe agent told him the price and added, “A return ticket is cheaper than two single tickets.” Kenji paid with cash. Then he looked at the departure board. His train was on platform four, but there was a thirty-minute delay because of a problem with the signals.\n\nIt was peak hour, and the station was crowded. Kenji found a bench near the ticket gate and called his sister. “The train is late, but I’ll be there in the morning,” he said. When the board finally showed his train, he ran to the platform and found a seat by the window.",
+    "words": "signals = sinais · crowded = lotada · bench = banco",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Kenji compra uma passagem de trem e espera um trem atrasado.",
+        "Kenji perde o trem e volta para casa.",
+        "O texto mostra a compra da passagem, o atraso e o embarque final de Kenji."
+      ],
+      [
+        "Por que Kenji vai ao guichê?",
+        "Porque a máquina de passagens não aceitou o cartão dele.",
+        "Porque a máquina estava sem papel.",
+        "O texto diz que the ticket machine did not accept his card."
+      ],
+      [
+        "Por que a estação estava cheia?",
+        "Porque era horário de pico.",
+        "Porque havia um festival na cidade.",
+        "O texto diz que it was peak hour e a estação estava crowded."
+      ]
+    ],
+    "mission": [
+      "Você está numa estação de trem e precisa de uma passagem de ida e volta para o domingo. Fale com o atendente.",
+      "Diga I need a return ticket e pergunte Which platform?",
+      "Excuse me, I need a return ticket to Boston for Sunday. How much is it? Which platform does the train leave from?",
+      "The train leaves from platform three, but there is a twenty-minute delay.",
+      "Agradeça e pergunte a que horas o trem vai chegar de verdade.",
+      "Thank you. What time does the train arrive with the delay?",
+      "Com o professor, simule a compra de uma passagem de ida e outra de ida e volta, perguntando a plataforma."
+    ],
+    "turn": [
+      4,
+      "I like to sit by the window.",
+      "Ele perguntou de qual plataforma o trem sai. Falar de sentar na janela não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "O restaurante é um lugar escondido, a dez minutos a pé",
+      "O restaurante é famoso e fica ao lado do hotel",
+      "Como a recepcionista descreve o restaurante Casa Lupe?"
+    ],
+    "change": [
+      "3",
+      "black",
+      "green",
+      "O tipo de molho que ela recomenda"
+    ],
+    "grammar": [
+      "You should try Casa Lupe.",
+      "I recommend Casa Lupe.",
+      "You should ___ the local dish.",
+      "try",
+      "to try",
+      "Para dar uma recomendação, use should + verbo sem to: You should try the soup. Para pedir uma dica, pergunte What do you recommend?",
+      "You should try Casa Lupe.",
+      "You should visit Casa Lupe.",
+      "Escreva uma dica para um turista que vai à sua cidade, começando com You should.",
+      "You should visit the old market on Saturday. It’s cheap and the food is great.",
+      "Reescreva You should try Casa Lupe usando I recommend."
+    ],
+    "story": "Nina arrived in Oaxaca on a Friday night. She was hungry, but she did not want to eat in a tourist trap near the main square. At the hotel desk, she asked, “What do you recommend for dinner?”\n\nThe receptionist, Mr. Vega, smiled. “You should try a small place called Doña Rosa,” he said. “It’s a hidden gem, off the beaten track. The specialty is the local mole, and it’s highly recommended.” He drew a map on a piece of paper.\n\nNina walked twenty minutes in the dark and almost gave up. Then she saw a yellow door and smelled the sauce. She ordered the mole, and it was the best dish of her trip. When she paid, the owner said, “Come tomorrow. We have a special dessert.” Nina promised to come back, and she wrote a good review on her phone before she went to sleep.",
+    "words": "gave up = desistiu · dish = prato · review = avaliação",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Nina pede uma dica de jantar e descobre um bom restaurante escondido.",
+        "Nina janta na praça principal e não gosta da comida.",
+        "Ela evita a armadilha para turistas, segue a dica do recepcionista e adora o prato."
+      ],
+      [
+        "O que o Sr. Vega recomenda?",
+        "Um lugar pequeno chamado Doña Rosa, famoso pelo mole local.",
+        "O restaurante mais famoso da praça principal.",
+        "Ele diz que Doña Rosa é a hidden gem e que a specialty é o mole local."
+      ],
+      [
+        "O que podemos concluir sobre a experiência de Nina?",
+        "Ela ficou tão satisfeita que pretende voltar ao restaurante.",
+        "Ela se arrependeu de seguir a dica.",
+        "Ela promete voltar e escreve uma boa avaliação antes de dormir."
+      ]
+    ],
+    "mission": [
+      "Um turista pergunta onde comer na sua cidade. Dê uma dica de comida local e de um lugar para visitar.",
+      "Use You should try... e diga por que o lugar é bom.",
+      "You should try the grilled fish at Casa Mar. It’s a hidden gem near the beach. You should also see the old market.",
+      "Is it expensive? I don’t have a lot of money.",
+      "Responda que é barato e sugira um horário melhor para ir.",
+      "No, it’s cheap. You should go before seven because it’s crowded later.",
+      "Com o professor, peça e dê três recomendações sobre comida e passeios usando What do you recommend? e You should."
+    ],
+    "turn": [
+      6,
+      "I need to charge my phone.",
+      "Ela perguntou se deveria reservar uma mesa. Falar do carregador do telefone não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Ele foi ao Peru no verão passado com um grupo de turismo",
+      "Ele nunca foi ao Peru, mas quer ir",
+      "O que o Omar diz sobre a viagem ao Peru?"
+    ],
+    "change": [
+      "3",
+      "mountains",
+      "lakes",
+      "O que o Omar nunca tinha visto tão grande"
+    ],
+    "grammar": [
+      "I went there last summer with a tour group.",
+      "I have been to Peru.",
+      "I ___ there last summer.",
+      "went",
+      "have been",
+      "Use have you ever been...? para perguntar sobre experiências. Mas quando você diz quando aconteceu (last summer, in 2022), use o passado simples: I went there last summer.",
+      "I went there last summer.",
+      "I went there last winter.",
+      "Escreva uma frase dizendo um lugar onde você já esteve e quando foi.",
+      "I have been to the beach many times. I went there last January with my family.",
+      "Reescreva I went there last summer sem last summer, usando have been."
+    ],
+    "story": "Marta and Paulo got married in June, and their honeymoon was a trip to Peru. They flew for ten hours, and the jet lag made them sleepy for two days. But on the third day, they took a cable car up to the mountains and forgot their tiredness.\n\nThe best part was the hiking trail. They walked for five hours with a small tour group and a guide named Inés. Paulo said, “I have never seen such a beautiful view.” Marta took many photos. At the top, Inés told them that this trip is once in a lifetime for most people.\n\nLast week, Marta’s friend Bia asked, “Have you ever been to Peru?” Marta smiled and showed her pictures. “Yes, I have. We went there last June, and it was amazing.” Bia said she wanted a road trip there too, and Marta promised to help her plan it.",
+    "words": "honeymoon = lua de mel · view = vista · tiredness = cansaço",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Marta conta como foi a lua de mel dela e de Paulo no Peru.",
+        "Marta e Paulo cancelam a viagem ao Peru.",
+        "O texto descreve o voo, a trilha e as lembranças da lua de mel no Peru."
+      ],
+      [
+        "Qual foi a melhor parte da viagem?",
+        "A trilha de cinco horas nas montanhas.",
+        "O voo de dez horas.",
+        "O texto diz que the best part was the hiking trail, que durou cinco horas."
+      ],
+      [
+        "O que podemos concluir sobre a amiga Bia?",
+        "Ela ficou com vontade de viajar para o Peru também.",
+        "Ela já conhecia o Peru muito bem.",
+        "Bia pergunta se Marta já foi ao Peru e diz que também quer fazer uma viagem de carro lá."
+      ]
+    ],
+    "mission": [
+      "Um colega pergunta se você já viajou para outro país. Responda e conte quando foi.",
+      "Responda Yes, I have e conte com o passado simples: I went there last year.",
+      "Yes, I have. I have been to Argentina. I went there last July with my family, and we saw a lot of beautiful places.",
+      "What was the best part of the trip?",
+      "Responda dizendo qual foi a melhor parte e por que gostou.",
+      "The best part was the food. I have never eaten such good meat.",
+      "Com o professor, pergunte Have you ever been to...? e conte uma viagem sua com o passado simples."
+    ],
+    "turn": [
+      4,
+      "I have a meeting at ten tomorrow.",
+      "Ela perguntou se ele fez a trilha. Falar de uma reunião não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Ela perdeu a conexão porque o primeiro voo atrasou",
+      "Ela perdeu a conexão porque chegou tarde ao aeroporto",
+      "Por que a passageira perdeu a conexão?"
+    ],
+    "change": [
+      "3",
+      "Orlando",
+      "Denver",
+      "A cidade do voo que foi cancelado"
+    ],
+    "grammar": [
+      "I also missed my connection because my first flight was late.",
+      "My first flight was late, so I missed my connection.",
+      "My flight was late, ___ I missed my connection.",
+      "so",
+      "because",
+      "So introduz o resultado: The flight was late, so I missed it. Because introduz a causa: I missed it because the flight was late. As duas frases dizem a mesma coisa, mas em ordem diferente.",
+      "My flight was late, so I waited.",
+      "My flight was late, so I called.",
+      "Escreva uma frase contando um problema de viagem e o resultado, usando so.",
+      "The bus was late, so I took a taxi to the airport.",
+      "Reescreva The flight was late, so I missed my connection usando because."
+    ],
+    "story": "Rafael was flying from São Paulo to Miami for a job interview. His first flight was late because of a storm, so he missed his connection in Atlanta. The next flight left in the morning, and the airline said it was overbooked.\n\nAt the airport, Rafael felt stranded. He went to the baggage claim, but his suitcase was not there. Then he visited the lost and found office and filled out a claim form. The agent told him, “We’ll find your bag, and you’ll get compensation of fifty dollars.” It was not much, but it helped him pay for dinner.\n\nThat night, Rafael slept in an airport hotel. He emailed the company and explained the problem. The next day, they changed his interview to the afternoon. His bag arrived at noon, so he had time to put on a clean suit. He got the job, and he told this story at his first meeting.",
+    "words": "stranded = preso, sem saída · suit = terno · interview = entrevista",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Rafael enfrenta problemas de viagem, mas consegue resolver tudo.",
+        "Rafael desiste da entrevista porque perdeu a mala.",
+        "O texto mostra voo atrasado e mala perdida, mas a entrevista foi remarcada e ele conseguiu o emprego."
+      ],
+      [
+        "Por que Rafael perdeu a conexão em Atlanta?",
+        "Porque o primeiro voo atrasou por causa de uma tempestade.",
+        "Porque ele chegou tarde ao portão de embarque.",
+        "O texto diz que the first flight was late because of a storm."
+      ],
+      [
+        "O que ajudou Rafael a ir bem na entrevista?",
+        "Ele avisou a empresa, que mudou o horário e deu tempo de a mala chegar.",
+        "Ele comprou um terno novo no aeroporto.",
+        "A empresa remarcou a entrevista e a mala chegou ao meio-dia, então ele usou um terno limpo."
+      ]
+    ],
+    "mission": [
+      "Sua mala não chegou ao aeroporto e você perdeu a conexão. Explique o problema ao atendente da companhia aérea.",
+      "Use so para o resultado e because para a causa: The flight was late, so I missed it.",
+      "My first flight was late, so I missed my connection. Also, my suitcase didn’t come out because it stayed in Miami. Can you help me?",
+      "We can put you on a flight tomorrow morning. Is that OK?",
+      "Aceite o voo, mas peça um hotel e preencha o formulário.",
+      "Yes, that’s OK. Could you give me a claim form and a hotel for tonight?",
+      "Com o professor, simule uma conversa no balcão da companhia aérea sobre um voo atrasado e uma mala perdida."
+    ],
+    "turn": [
+      4,
+      "I want a window seat, please.",
+      "Ela perguntou se a companhia vai pagar o hotel. Pedir um assento na janela não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "Há uma lojinha de lembranças depois da esquina",
+      "A lojinha de lembranças fica ao lado da fonte",
+      "Onde fica a lojinha de lembranças?"
+    ],
+    "change": [
+      "2",
+      "fountain",
+      "statue",
+      "O que fica ao lado deles na foto"
+    ],
+    "grammar": [
+      "Could you take one more?",
+      "Can you take one more?",
+      "Could you ___ a photo of us?",
+      "take",
+      "taking",
+      "Use Could you + verbo sem -ing e sem to para fazer um pedido educado: Could you take a photo? Could you tell me where to buy a gift?",
+      "Could you take a photo?",
+      "Could you take a picture?",
+      "Escreva um pedido educado a um desconhecido na rua, usando Could you.",
+      "Could you tell me where the souvenir shop is, please?",
+      "Reescreva Can you take one more? usando Could you."
+    ],
+    "story": "Sofia went to the top of Mount Alvo with her mother, Dona Clara. The view was amazing: the whole city was under them. Sofia wanted a good photo, so she asked a young man, “Could you take a photo of us, please?”\n\nHe took three pictures, but the first two were blurry. Dona Clara laughed and said her eyes were closed in the third one. “Could you take one more?” Sofia asked. This time the picture was perfect. They looked at it together and decided it was their best memory of the trip.\n\nLater, they stopped at a souvenir stand. Sofia asked the seller, “Could you tell me what’s handmade?” He showed her a small fridge magnet made of clay. She bought one for her aunt and one for herself. Dona Clara wanted to bring back a little bag of coffee, too. They put everything in a backpack and walked down the hill happily.",
+    "words": "blurry = tremida · clay = argila · hill = morro",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Sofia e a mãe tiram uma boa foto no mirante e compram lembranças.",
+        "Sofia e a mãe se perdem no alto da montanha.",
+        "O texto conta o pedido de foto, a foto perfeita e a compra de lembrancinhas."
+      ],
+      [
+        "Por que Sofia pede outra foto?",
+        "Porque na terceira foto a mãe estava de olhos fechados.",
+        "Porque a câmera estava sem bateria.",
+        "O texto diz que a mãe riu e falou que seus olhos estavam closed na terceira foto."
+      ],
+      [
+        "O que podemos concluir sobre a visita?",
+        "Elas gostaram do passeio e levaram lembranças para casa.",
+        "Elas ficaram chateadas com o jovem fotógrafo.",
+        "A foto virou a melhor memória e elas desceram o morro felizes, com lembranças na mochila."
+      ]
+    ],
+    "mission": [
+      "Você está num mirante turístico com um amigo. Peça a um desconhecido para tirar uma foto e depois pergunte onde comprar uma lembrança.",
+      "Use Could you... com um verbo simples e diga please.",
+      "Excuse me, could you take a photo of us, please? Thank you! Could you tell me where I can buy a souvenir?",
+      "Sure! There’s a shop around the corner, but it closes at five. Do you want a handmade gift?",
+      "Responda que sim e peça uma sugestão de lembrança barata para sua mãe.",
+      "Yes, I do. Could you recommend something cheap for my mother?",
+      "Com o professor, faça três pedidos educados usando Could you em situações de viagem."
+    ],
+    "turn": [
+      0,
+      "I bought these shoes yesterday.",
+      "Ela pediu uma foto. Falar dos sapatos novos não responde ao pedido."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "O diário de viagem tem todos os preços",
+      "Ele esqueceu o diário de viagem no albergue",
+      "O que o Ben diz sobre o diário de viagem?"
+    ],
+    "change": [
+      "6",
+      "spring",
+      "summer",
+      "A estação em que a pessoa quer viajar"
+    ],
+    "grammar": [
+      "A local guide said I should try the ramen near the station.",
+      "A local guide told me to try the ramen.",
+      "I missed my connection ___ the train was late.",
+      "because",
+      "so",
+      "Because explica a causa: I missed my connection because the train was late. So mostra o resultado: The train was late, so I missed my connection. Esta revisão junta passado, should, would like e Could you.",
+      "I would like to go in spring.",
+      "I would like to go in summer.",
+      "Escreva duas frases contando uma viagem sua: uma no passado e outra com would like.",
+      "I went to Rio last year. I would like to go back next summer.",
+      "Reescreva A local guide said I should try the ramen usando You should try the ramen."
+    ],
+    "story": "When Mia came home from Korea, she opened her travel diary and smiled. She wrote everything down: the hostel, the airport shuttle, the street food, and the last day at the market. Her bucket list had ten places, and she saw eight of them.\n\nOne day was not easy. She went to the boarding gate in Seoul, but the flight was overbooked, so she had to wait for another plane. She was angry for a minute, but a local guide told her, “You should try the shop next to the gate.” She bought a warm sweet bread, and the wait felt shorter.\n\nNow Mia has new travel plans. She would like to go to Japan next spring. “Could you help me choose a good hostel?” she asked her friend Ben yesterday. Ben opened his phone and showed her a cheap one near the station. Mia wrote its name on the first page of a new diary.",
+    "words": "bucket list = lista de desejos de viagem · sweet bread = pão doce · shuttle = van de traslado",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Mia relembra sua viagem à Coreia e já planeja a próxima.",
+        "Mia decide nunca mais viajar de avião.",
+        "O texto mostra o diário da viagem à Coreia e os novos planos para o Japão."
+      ],
+      [
+        "Por que Mia teve de esperar por outro avião?",
+        "Porque o voo estava com excesso de passageiros.",
+        "Porque ela perdeu o passaporte.",
+        "O texto diz que the flight was overbooked, então ela esperou outro avião."
+      ],
+      [
+        "Por que Mia pede ajuda a Ben?",
+        "Porque ela quer escolher um bom albergue no Japão.",
+        "Porque ela quer vender seu diário para ele.",
+        "Ela pergunta Could you help me choose a good hostel? e Ben mostra um albergue barato."
+      ]
+    ],
+    "mission": [
+      "Você acabou de voltar de uma viagem. Conte a um amigo como foi e diga para onde gostaria de ir depois.",
+      "Misture passado simples, because ou so e I would like to.",
+      "I went to Salvador last month. The flight was late, so I missed dinner. The food was amazing, and I would like to go back next year.",
+      "Could you recommend a good place to stay there?",
+      "Recomende um lugar e diga por que você gostou dele.",
+      "You should stay near the beach because it’s safe. I stayed in a small hostel, and it was cheap.",
+      "Com o professor, conte uma viagem usando passado simples, so, because, should e would like."
+    ],
+    "turn": [
+      2,
+      "I need to buy new shoes.",
+      "Ele perguntou se foram a pé ou de ônibus. Falar de sapatos novos não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Despejar os tomates, levar à fervura e depois abaixar o fogo",
+      "Despejar os tomates, deixar esfriar e depois desligar o fogo",
+      "O que o Ben tem que fazer depois de pôr as cebolas na panela?"
+    ],
+    "change": [
+      "2",
+      "two",
+      "three",
+      "Quantas cebolas picar"
+    ],
+    "grammar": [
+      "Pour in the tomatoes and bring to a boil.",
+      "First pour in the tomatoes, then bring them to a boil.",
+      "First, ___ two onions and fry them in a little oil.",
+      "chop up",
+      "chopping up",
+      "Numa receita, o verbo vem no imperativo, sem sujeito: Pour in, Chop up, Stir. Para mostrar a ordem, use First, Then e After that: First, chop up the onions. Then pour in the tomatoes.",
+      "Pour in the milk.",
+      "Pour in the water.",
+      "Explique em duas frases os primeiros passos de uma receita que você sabe fazer, usando First e Then.",
+      "First, preheat the oven. Then mix the flour and the eggs in a bowl.",
+      "Reescreva a frase usando First e Then: Pour in the tomatoes and bring to a boil."
+    ],
+    "story": "Camila wanted to bake banana bread for her grandmother’s birthday, but she had never baked before. Her grandmother’s old note said, “First, preheat the oven. Then mix well and bake for fifty minutes.” The note had no more details, so Camila called her cousin Pedro for help.\n\nPedro explained the steps slowly. “First, preheat the oven to 350 degrees. Then mash three bananas and stir in the flour and the sugar. Mix well, but don’t mix too much.” Camila wrote every step on a card. After that, she put the batter in a pan and set the timer. While the bread was baking, she cleaned the kitchen, and the whole house smelled sweet.\n\nFifty minutes later, the bread looked golden. Camila set it aside to cool, then served a warm slice to her grandmother. “This tastes like my mother’s recipe,” her grandmother said. Now Camila keeps the card in a small box in the kitchen.",
+    "words": "mash = amassar · batter = massa (líquida) · golden = dourado",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Camila aprende uma receita passo a passo e faz um pão de banana para a avó.",
+        "Camila compra um pão de banana pronto para a festa da avó.",
+        "A leitura mostra Camila pedindo ajuda ao primo, seguindo os passos e assando o pão para o aniversário."
+      ],
+      [
+        "O que Camila faz logo depois de pôr a massa na forma?",
+        "Ela ajusta o timer.",
+        "Ela limpa a cozinha e depois assa o pão.",
+        "O texto diz que ela colocou a massa na forma e ajustou o timer; a cozinha foi limpa enquanto o pão assava."
+      ],
+      [
+        "Por que Camila guarda o cartão numa caixinha?",
+        "Porque agora ela tem a receita completa e quer usá-la de novo.",
+        "Porque a receita da avó era errada e ela quer esquecê-la.",
+        "A avó elogia o sabor, e Camila guarda o cartão com todos os passos para repetir a receita."
+      ]
+    ],
+    "mission": [
+      "Um amigo quer fazer uma sopa pela primeira vez e pede ajuda por mensagem. Explique em ordem os primeiros passos de uma receita simples.",
+      "Comece com First e use o imperativo (chop up, pour in, stir). Depois use Then para o passo seguinte.",
+      "First, chop up two onions and fry them in a little oil. Then pour in the tomatoes and stir for one minute. After that, turn down the heat.",
+      "Wait, I don’t have tomatoes. Can I use something else?",
+      "Sugira outro ingrediente e diga em que passo ele entra.",
+      "Yes, use red peppers. Chop them up and pour them in after the onions.",
+      "Com o professor, explique em ordem uma receita simples usando First, Then e After that."
+    ],
+    "turn": [
+      3,
+      "I think the bread is on the table.",
+      "O Ben perguntou qual é o próximo passo da receita. Falar do pão na mesa não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Um maço de morangos e uma dúzia de ovos",
+      "Um maço de morangos e meia dúzia de ovos",
+      "O que a Rosa precisa comprar para os cupcakes?"
+    ],
+    "change": [
+      "5",
+      "sauce",
+      "soup",
+      "Para que serve a colher de sopa de açúcar"
+    ],
+    "grammar": [
+      "I still have half a cup, and that's enough.",
+      "I still have a little milk, and that's enough.",
+      "I need a ___ of strawberries for the sauce.",
+      "bunch",
+      "pinch",
+      "Para medir ingredientes, use a + medida + of: a cup of flour, a spoonful of vanilla, a stick of butter. Para pequenas quantidades, use a pinch of salt. Com mais de um, a medida vai para o plural: two cups of flour.",
+      "I need a cup of sugar.",
+      "I need a cup of flour.",
+      "Diga quanto de dois ingredientes você usa em uma receita, com a cup of ou a spoonful of.",
+      "I use a cup of sugar and a spoonful of vanilla.",
+      "Reescreva a frase com meia xícara: I still have a cup of milk."
+    ],
+    "story": "Rosa is a mother of two, and she promised to bring a dozen cupcakes to her daughter’s school party. On Friday night, she opened the recipe and checked the kitchen. She had a stick of butter and a bag of flour, but there were no eggs and no vanilla. “I need to go to the store right now,” she said.\n\nAt the store, Rosa bought a dozen eggs and a small bottle of vanilla. Then she met her neighbor, Mr. Diaz, who was buying strawberries. “For the sauce, I use a pinch of salt and a spoonful of honey,” he told her. Rosa liked the idea and bought a bunch of strawberries, too.\n\nBack home, she measured everything carefully. She used a cup of sugar, two cups of flour, and half a cup of milk. She leveled off the flour with a knife, as her mom always said. The next morning, the children loved the cupcakes, and the strawberry sauce was the favorite.",
+    "words": "measure = medir · level off = nivelar · favorite = preferido",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Rosa descobre que faltam ingredientes, compra o que precisa e faz cupcakes para a festa.",
+        "Rosa decide não levar cupcakes porque não encontra a receita.",
+        "Ela vai ao mercado comprar ovos, baunilha e morangos e prepara os cupcakes para a escola."
+      ],
+      [
+        "O que o Sr. Diaz coloca na calda de morango?",
+        "Uma pitada de sal e uma colherada de mel.",
+        "Uma xícara de açúcar e uma colherada de baunilha.",
+        "Ele diz que usa a pinch of salt e a spoonful of honey; o açúcar e a baunilha são da receita dos cupcakes."
+      ],
+      [
+        "Por que Rosa nivela a farinha com uma faca?",
+        "Porque quer a quantidade certa de farinha.",
+        "Porque a farinha estava molhada e ela precisava secá-la.",
+        "A mãe dela sempre dizia para nivelar a farinha, assim a medida fica exata e a receita dá certo."
+      ]
+    ],
+    "mission": [
+      "Você vai fazer panquecas para a sua família e escreve a lista de quantidades para um amigo que vai ao mercado. Diga quanto de cada ingrediente você precisa.",
+      "Use a cup of, a spoonful of ou a pinch of antes de cada ingrediente e diga quantas unidades de ovos.",
+      "I need two cups of flour, a spoonful of sugar, and a pinch of salt. Please get a dozen eggs, too.",
+      "The store has only small bags of flour. How many do you need?",
+      "Diga quantos sacos pequenos você quer e explique por quê.",
+      "Please get two small bags, because I need two cups of flour.",
+      "Com o professor, diga as quantidades de uma receita que você gosta usando a cup of, a spoonful of e a pinch of."
+    ],
+    "turn": [
+      4,
+      "I’ll see you at the park on Sunday.",
+      "A Rosa perguntou quanto açúcar a amiga usa. Falar do parque no domingo não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Dois pacotes de arroz e três libras de frango",
+      "Três pacotes de arroz e duas libras de frango",
+      "O que a Lia diz que vai pegar no mercado?"
+    ],
+    "change": [
+      "9",
+      "six",
+      "five",
+      "A que horas a Lia chega em casa"
+    ],
+    "grammar": [
+      "We're going to run out of milk tomorrow morning.",
+      "We have no more milk.",
+      "We ___ of rice, so I need to go to the store.",
+      "ran out",
+      "run in",
+      "Run out of significa ficar sem algo: We ran out of rice (passado) ou We’re going to run out of milk (futuro). Depois de of, vem o item que acabou. Use a lista para não esquecer o que comprar.",
+      "We ran out of rice.",
+      "We ran out of milk.",
+      "Diga o que acabou na sua casa e o que você precisa comprar.",
+      "We ran out of eggs, so I need to buy a dozen.",
+      "Reescreva a frase no futuro com going to: We ran out of milk."
+    ],
+    "story": "Daniel was going to cook dinner for his dad’s sixtieth birthday on Saturday. On Thursday night, he looked in the pantry and saw a problem. They had run out of rice, and the eggs were almost gone. “I need a grocery list,” he said, and he wrote everything on a piece of paper.\n\nOn Friday, Daniel went to the supermarket after work. He chose the store brand rice, because it was cheaper, and he bought the chicken by the pound. Then he saw a sign: buy one get one on cheese. “Great,” he thought, and he took two bags. He crossed off every item on his list and went to the express lane.\n\nThere was one more problem at the cash register. Daniel had forgotten his reusable bag, so the cashier put everything in a paper bag. When he got home, his sister helped him unpack. On Saturday, the dinner was ready at seven, and his dad was very happy.",
+    "words": "pantry = despensa · cheaper = mais barato · cashier = caixa (pessoa)",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Daniel faz uma lista e compra o que falta para o jantar de aniversário do pai.",
+        "Daniel cancela o jantar porque não consegue ir ao mercado.",
+        "Ele percebe que faltam itens, escreve a lista, faz as compras e prepara o jantar no sábado."
+      ],
+      [
+        "Por que Daniel compra o arroz da marca do mercado?",
+        "Porque é mais barato.",
+        "Porque a marca famosa tinha acabado.",
+        "O texto diz que ele escolheu o arroz da marca do mercado porque era cheaper."
+      ],
+      [
+        "O que se pode concluir sobre a ajuda da irmã dele?",
+        "Ela ajuda a guardar as compras quando ele chega em casa.",
+        "Ela faz as compras no lugar dele.",
+        "O texto diz que a irmã o ajudou a unpack, ou seja, a guardar as compras em casa."
+      ]
+    ],
+    "mission": [
+      "Você vai fazer um jantar de aniversário e percebe que acabaram dois itens. Escreva uma mensagem curta para um familiar dizendo o que acabou e o que ele deve comprar.",
+      "Use run out of para o que acabou e depois diga a quantidade do que comprar (por exemplo, two bags).",
+      "We ran out of rice and milk. Please buy two bags of rice, a gallon of milk, and the store brand cheese.",
+      "The store brand rice is sold out. Should I get the other one?",
+      "Diga que ele pode comprar a outra marca, mas que deve conferir o preço.",
+      "Yes, get the other brand, but check the price first.",
+      "Com o professor, faça uma lista de compras para um jantar e diga o que acabou em casa."
+    ],
+    "turn": [
+      4,
+      "I took the bus to work today.",
+      "O Ben perguntou se precisam de leite para o bolo. Falar do ônibus não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "6",
+      "Ele pergunta se o filho dela quer o cardápio infantil",
+      "Ele pergunta se o filho dela quer sobremesa",
+      "O que o garçom pergunta sobre o filho da cliente?"
+    ],
+    "change": [
+      "5",
+      "chicken",
+      "tuna",
+      "Qual salada ela pede"
+    ],
+    "grammar": [
+      "He would like the cheese pizza from the kids' menu, please.",
+      "He’d like the cheese pizza from the kids’ menu, please.",
+      "I’m ___ to nuts, so please leave them out.",
+      "allergic",
+      "afraid",
+      "Para pedir educadamente, use I’d like (I would like) + o prato: I’d like the chicken salad. Para avisar sobre uma alergia, diga I’m allergic to + o alimento: I’m allergic to nuts. Com he/she, use He’d like ou She’s allergic to.",
+      "I’d like a salad, please.",
+      "I’d like a pizza, please.",
+      "Peça um prato num restaurante e avise sobre uma alergia.",
+      "I’d like the chicken salad, please. I’m allergic to nuts.",
+      "Reescreva de forma mais educada: I want the chicken salad."
+    ],
+    "story": "Elena and her son Leo went to a small Italian restaurant on Saturday night. A waiter brought two menus and said, “Welcome! A table for two?” Leo smiled and looked at the kids’ menu. His mother looked at the daily special, a pasta with pesto, but she remembered something important. She was allergic to nuts.\n\n“Excuse me, does the pesto have nuts?” she asked. The waiter checked with the chef and said, “Yes, it has pine nuts.” Elena thanked him and ordered the chicken salad with the dressing on the side. Leo wanted a cheese pizza and a glass of sparkling water.\n\nWhen the food arrived, everything looked fresh. Leo ate his pizza fast, and Elena enjoyed her salad. At the end, the waiter asked, “Would you like dessert?” They shared a small ice cream. Elena told the waiter, “Thank you for checking about the nuts. I’ll come back next week.”",
+    "words": "pine nuts = pinoli · fresh = fresco · shared = dividiram",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Elena faz o pedido com cuidado por causa da alergia e a refeição dá certo.",
+        "Elena sai do restaurante porque não gosta do cardápio.",
+        "Ela avisa sobre a alergia, o garçom confirma os ingredientes e eles terminam o jantar felizes."
+      ],
+      [
+        "Por que Elena não pede o macarrão com pesto?",
+        "Porque o pesto tem pinoli e ela é alérgica a nozes.",
+        "Porque o macarrão estava muito caro.",
+        "O garçom confirma com o chef que o pesto tem pine nuts, e Elena é alérgica a nozes."
+      ],
+      [
+        "O que a atitude de Elena no final mostra?",
+        "Ela gostou do atendimento e pretende voltar.",
+        "Ela ficou irritada com o garçom e não quer voltar.",
+        "Ela agradece por ele ter verificado as nozes e diz que vai voltar na semana seguinte."
+      ]
+    ],
+    "mission": [
+      "Você está num restaurante com um amigo. Peça o seu prato e avise o garçom sobre uma alergia ou algo que você não pode comer.",
+      "Use I’d like para pedir e I’m allergic to para a alergia. Você também pode pedir o molho on the side.",
+      "Hi, I’d like the chicken salad, please. I’m allergic to nuts, so could you leave them out?",
+      "Would you like the dressing on the side?",
+      "Diga que sim e peça também uma água com gás.",
+      "Yes, please, on the side. And I’d like a glass of sparkling water, too.",
+      "Com o professor, simule um pedido num restaurante, avisando sobre uma alergia."
+    ],
+    "turn": [
+      5,
+      "My brother plays the guitar every weekend.",
+      "O garçom perguntou sobre o pedido do filho. Falar do irmão que toca violão não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "A sopa está salgada demais e o arroz está cozido demais",
+      "A sopa está fria demais e o arroz está queimado",
+      "O que está errado na refeição do Kenji?"
+    ],
+    "change": [
+      "3",
+      "fries",
+      "noodles",
+      "Qual acompanhamento está gorduroso demais"
+    ],
+    "grammar": [
+      "Well, the fries are too greasy, and the sauce doesn't taste like anything.",
+      "The sauce has no flavor.",
+      "My soup is ___ salty, and I can’t eat it.",
+      "too",
+      "very much",
+      "Too + adjetivo mostra que algo passou do limite: too salty = salgado demais. Para dizer que algo não tem sabor, use doesn’t taste like anything. Para reclamar com educação, comece com I’m sorry, but… ou Excuse me.",
+      "The soup is too salty.",
+      "The soup is too hot.",
+      "Reclame de um prato com too + adjetivo, de forma educada.",
+      "Excuse me, the soup is too salty. Could I get a new one?",
+      "Reescreva usando too: The chicken is burnt, so it is hard to cut."
+    ],
+    "story": "Mia and Kenji went to a new restaurant for lunch. Mia ordered the grilled chicken, and Kenji ordered a bowl of soup with rice. The food came fast, but the problems started with the first bite. Mia’s chicken was burnt on the outside and undercooked inside. Her fries were greasy, too.\n\n“Excuse me,” Mia said to the waiter. “I’m sorry, but the chicken is burnt. Can I send it back?” Kenji had a problem as well. “The soup is too salty,” he said, “and my rice is overcooked.” The waiter apologized, took both plates, and talked to the cook.\n\nTen minutes later, he brought two new plates. This time, the chicken looked golden, and the soup was just right. “Delicious!” said Kenji. The manager came to the table and offered them a free lunch. Mia smiled and said, “Please give our compliments to the chef.”",
+    "words": "bite = mordida · apologized = pediu desculpas · manager = gerente",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Mia e Kenji reclamam da comida com educação e o restaurante resolve o problema.",
+        "Mia e Kenji saem do restaurante sem pagar a conta.",
+        "Eles devolvem os pratos com educação, recebem pratos novos e ganham o almoço grátis."
+      ],
+      [
+        "O que está errado no frango da Mia?",
+        "Está queimado por fora e malcozido por dentro.",
+        "Está frio e sem sal.",
+        "O texto diz que o frango estava burnt on the outside e undercooked inside."
+      ],
+      [
+        "Por que Mia elogia o cozinheiro no final?",
+        "Porque os pratos novos estavam bons.",
+        "Porque ela quer outro desconto.",
+        "Depois de receber os pratos novos, que estavam no ponto, ela manda os parabéns ao chef."
+      ]
+    ],
+    "mission": [
+      "Você está num restaurante e seu prato chega com dois problemas. Chame o garçom, reclame com educação e peça uma solução.",
+      "Comece com Excuse me ou I’m sorry, but. Use too + adjetivo (too salty, too greasy) para o problema e peça para trocar o prato.",
+      "Excuse me, the soup is too salty, and the rice is overcooked. Could you bring me a new plate, please?",
+      "I’m so sorry! Would you like the same dish or something different?",
+      "Escolha outro prato e agradeça ao garçom.",
+      "Something different, please. I’ll have the chicken salad. Thank you for your help.",
+      "Com o professor, simule uma reclamação num restaurante e depois elogie o prato novo."
+    ],
+    "turn": [
+      2,
+      "I’m going to the beach tomorrow.",
+      "A atendente perguntou se havia mais algum problema. Falar da praia não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Sem leite e sem ovos, e o bolo é sem laticínios",
+      "Sem carne e sem peixe, e o bolo é sem glúten",
+      "O que a Priya diz sobre o jantar da Mina, que é vegana?"
+    ],
+    "change": [
+      "9",
+      "honey",
+      "sugar",
+      "O que sai do molho"
+    ],
+    "grammar": [
+      "Yes, I use rice flour instead of wheat flour.",
+      "I don’t use wheat flour. I use rice flour.",
+      "I use black beans ___ of chicken.",
+      "instead",
+      "without",
+      "Without significa sem: tacos without cheese. Instead of significa em vez de: beans instead of chicken. Use without para tirar um ingrediente, e instead of para colocar outro no lugar.",
+      "Tacos without cheese.",
+      "Tacos without meat.",
+      "Descreva um prato que você faz usando without e instead of.",
+      "I make pasta without cheese, and I use olive oil instead of butter.",
+      "Reescreva usando instead of: I use rice flour. I don’t use wheat flour."
+    ],
+    "story": "Priya’s sister Mina became vegan last year, and her birthday was coming. Priya wanted to prepare a special dinner, but she was nervous. “I don’t want Mina to feel different,” she told her friend Omar. So she planned a whole plant-based menu.\n\nFirst, she made tacos without cheese and used black beans instead of chicken. Then she baked a cake that was dairy-free, with no milk and no eggs. Her cousin Ana can’t eat bread, so Priya used rice flour instead of wheat flour. She also left out the honey in the dressing and used lemon juice instead.\n\nOn Saturday, ten people came to dinner. Everyone filled up on tacos, and nobody asked what was missing. At the end, Mina hugged her sister and said, “This is my best birthday dinner.” Priya wrote down the recipes, because her aunt wanted to cook the same menu next month.",
+    "words": "plant-based = à base de plantas · nervous = nervosa · missing = faltando",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Priya faz um cardápio vegano para o aniversário da irmã e todos gostam.",
+        "Priya faz um jantar com carne porque os convidados preferem.",
+        "Ela planeja um cardápio à base de plantas, e a Mina diz que foi o melhor jantar de aniversário."
+      ],
+      [
+        "Por que Priya usa farinha de arroz em vez de farinha de trigo?",
+        "Porque a prima Ana não pode comer pão.",
+        "Porque a farinha de trigo estava cara.",
+        "O texto diz que a prima Ana não pode comer pão (glúten), por isso a farinha de trigo foi trocada."
+      ],
+      [
+        "O que se pode concluir sobre o jantar?",
+        "Ninguém sentiu falta da carne e do queijo.",
+        "Os convidados reclamaram de fome.",
+        "O texto diz que todos ficaram satisfeitos e que ninguém perguntou o que estava faltando."
+      ]
+    ],
+    "mission": [
+      "Um amigo vegano vem jantar na sua casa. Mande uma mensagem dizendo que prato você vai fazer e o que vai trocar para respeitar a dieta dele.",
+      "Use without para o que não vai no prato e instead of para o que entra no lugar. Diga que o prato é vegan ou dairy-free.",
+      "I’m making tacos without cheese. I’m using black beans instead of chicken, so it’s vegan.",
+      "Great! Is the dessert vegan too? I can’t eat eggs.",
+      "Diga que a sobremesa não tem ovos e diga o que você usa em vez deles.",
+      "Yes, it’s egg-free. I use bananas instead of eggs.",
+      "Com o professor, descreva um prato para uma pessoa com dieta especial usando without e instead of."
+    ],
+    "turn": [
+      4,
+      "I bought new shoes yesterday.",
+      "A Priya perguntou se o bolo é sem glúten por causa da prima. Falar de sapatos novos não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "Ela vai programar o timer do forno para quarenta minutos",
+      "Ela vai programar o timer do forno para quinze minutos",
+      "Por quanto tempo a Elena vai programar o timer do forno?"
+    ],
+    "change": [
+      "8",
+      "ice",
+      "water",
+      "O que o Sam vai trazer em um saco grande"
+    ],
+    "grammar": [
+      "Yes, we have to get ice and bread.",
+      "We need to get ice and bread.",
+      "She ___ to double the recipe for eight people.",
+      "has",
+      "have",
+      "Have to significa ter que, uma obrigação: I have to pick up my dad. Com he, she ou it, use has to: She has to set the table. In time significa a tempo: We’ll finish in time. Just in time quer dizer em cima da hora.",
+      "I have to buy bread.",
+      "I have to buy ice.",
+      "Diga duas tarefas que você tem que fazer antes de receber convidados.",
+      "I have to clean the living room, and I have to set the table.",
+      "Reescreva com has to: Sam sets the table at five."
+    ],
+    "story": "Elena was having a dinner party for eight people. She started at two o’clock, because the guests were coming at seven. Her lasagna recipe was for four people, so she had to double the recipe. “I need more cheese and more tomato sauce,” she thought, and she sent a message to her husband Sam.\n\nSam had a long list of tasks. He had to set the table, clean the living room, and buy ice and bread. At five o’clock, he drove to the store, but there was a long line. “I’m going to be late,” he wrote. Elena took a deep breath. “We have to finish in time,” she wrote back.\n\nSam came home at six with a big bag of ice. Together, they lit the candles, and the oven timer rang. The lasagna came out just in time. When the guests arrived, the table was ready, and the house smelled wonderful. Elena was tired, but she was proud of the feast.",
+    "words": "tasks = tarefas · line = fila · proud = orgulhosa",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Elena e Sam dividem as tarefas e terminam o jantar a tempo.",
+        "Elena cancela o jantar porque a lasanha queimou.",
+        "Os dois dividem as tarefas e a lasanha fica pronta just in time, antes de os convidados chegarem."
+      ],
+      [
+        "Por que Elena precisa dobrar a receita?",
+        "Porque a receita era para quatro pessoas e virão oito.",
+        "Porque ela quer sobrar comida para a semana toda.",
+        "O texto diz que a receita da lasanha era para quatro pessoas e o jantar era para oito."
+      ],
+      [
+        "O que a frase “We have to finish in time” mostra sobre Elena?",
+        "Ela está preocupada com o horário dos convidados.",
+        "Ela está calma porque ainda tem muito tempo.",
+        "Sam avisa que vai se atrasar, e Elena respira fundo e lembra que precisam terminar a tempo."
+      ]
+    ],
+    "mission": [
+      "Você vai receber amigos em casa hoje à noite. Mande uma mensagem a um familiar dizendo o que cada um tem que fazer antes de os convidados chegarem.",
+      "Use have to ou has to para cada tarefa e diga que vocês vão terminar in time. Mencione um horário.",
+      "I have to cook dinner, and you have to set the table. We have to finish before seven, so we’ll be ready in time.",
+      "I can’t set the table at five. I have a meeting. Can you do it?",
+      "Mude o plano: diga que você põe a mesa e que ele faz outra tarefa.",
+      "OK, I’ll set the table. You have to buy the ice after your meeting.",
+      "Com o professor, divida as tarefas de um jantar com convidados usando have to e in time."
+    ],
+    "turn": [
+      5,
+      "I usually walk to the library on Fridays.",
+      "A pessoa perguntou se a Rosa come carne. Falar da biblioteca não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Um saco de mangas custa quatro dólares, mas só aceita dinheiro",
+      "Um saco de mangas custa quatro dólares, e aceita cartão",
+      "O que o vendedor diz sobre o saco de mangas?"
+    ],
+    "change": [
+      "7",
+      "nine",
+      "eight",
+      "O total da compra"
+    ],
+    "grammar": [
+      "And how much for a bag of mangoes?",
+      "How much is a bag of mangoes?",
+      "How much ___ a large cup of juice?",
+      "for",
+      "to",
+      "How much for…? é uma forma curta e comum de perguntar o preço: How much for the corn? Para pedir uma porção, use a bag of, a slice of ou a scoop of: a bag of mangoes, a slice of watermelon, a scoop of ice cream.",
+      "How much for the corn?",
+      "How much for the juice?",
+      "Pergunte o preço de dois itens numa feira e peça uma porção.",
+      "How much for a bag of mangoes? I’d like a slice of watermelon, too.",
+      "Reescreva de outra forma: How much is a large cup of juice?"
+    ],
+    "story": "Lia visited a street fair on Sunday morning with her cousin Ravi. The street was full of vendors, music, and good smells. Lia was hungry, so she went to a corn stand first. “How much for the corn?” she asked. The vendor said, “One dollar each, or three for two dollars.” She took three and shared one with Ravi.\n\nNext, they stopped at a fruit stand. “How much for a bag of mangoes?” Ravi asked. “Four dollars, but it’s cash only,” said the vendor. Ravi had only a credit card, so Lia paid with small bills. Then she bought a slice of watermelon and a scoop of coconut ice cream. The vendor gave them a free sample of fresh-squeezed orange juice.\n\nBefore they left, Lia said, “Keep the change.” The vendor smiled and gave her a bag of lemons for the road. Ravi laughed. “Next time, I’ll bring cash too,” he said.",
+    "words": "vendor = vendedor · stand = barraca · share = dividir",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Lia e Ravi fazem compras na feira, perguntam preços e pagam em dinheiro.",
+        "Lia e Ravi visitam um museu e não compram nada.",
+        "Eles passam pelas barracas, perguntam preços e compram milho, manga, melancia e sorvete."
+      ],
+      [
+        "Por que Ravi não consegue pagar as mangas?",
+        "Porque só tem cartão de crédito e o vendedor só aceita dinheiro.",
+        "Porque as mangas eram muito caras para ele.",
+        "O vendedor avisa que é cash only, e Ravi tinha só cartão; por isso Lia paga com notas pequenas."
+      ],
+      [
+        "O que a atitude do vendedor no final mostra?",
+        "Ele gostou do gesto da Lia e quis retribuir.",
+        "Ele ficou chateado porque não recebeu gorjeta.",
+        "Depois que Lia diz Keep the change, ele sorri e dá um saco de limões para a viagem."
+      ]
+    ],
+    "mission": [
+      "Você está numa feira de rua e quer comprar uma fruta e uma bebida. Pergunte o preço, peça uma porção e diga como vai pagar.",
+      "Use How much for…? para o preço e a bag of, a slice of ou a scoop of para a porção. Pergunte se aceitam cartão.",
+      "Hi, how much for a bag of mangoes? I’d like a slice of watermelon, too. Do you take cards?",
+      "It’s cash only today. Do you have small bills?",
+      "Diga que você tem dez dólares em notas pequenas e peça para ficar com o troco.",
+      "Yes, I have ten dollars in small bills. Keep the change, please.",
+      "Com o professor, simule uma compra numa feira de rua perguntando o preço e pedindo porções."
+    ],
+    "turn": [
+      4,
+      "My sister lives in a small town.",
+      "O vendedor disse que só aceita dinheiro. Falar da irmã que mora numa cidade pequena não responde à situação."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Um pouco de pimenta-do-reino",
+      "Um pouco de queijo ralado",
+      "Qual era o ingrediente secreto da avó?"
+    ],
+    "change": [
+      "7",
+      "hand",
+      "spoon",
+      "Com o que a avó misturava tudo"
+    ],
+    "grammar": [
+      "She used to keep it in her head, so I watched her for a whole afternoon.",
+      "She kept it in her head.",
+      "My grandma ___ to make bread every Sunday.",
+      "used",
+      "use",
+      "Used to + verbo conta um hábito do passado que não existe mais: She used to add black pepper. Para uma ação em um momento do passado, use o passado simples: I watched her for an afternoon. Não use used to com a forma do verbo no passado.",
+      "She used to make bread.",
+      "She used to make soup.",
+      "Conte algo que a sua avó ou outra pessoa da família costumava fazer na cozinha.",
+      "My grandma used to make soup every Sunday, and she never measured anything.",
+      "Reescreva com used to: She added black pepper every time."
+    ],
+    "story": "When Mia was a child, her grandma used to make cheese bread every Sunday. The whole family waited for it, crispy outside and soft inside. But Grandma never wrote down the recipe. She used to say, “It’s a secret.” She made everything from scratch, mixed it by hand, and never measured anything.\n\nLast year, Mia decided to learn the recipe. She spent a whole afternoon in her grandma’s kitchen and watched every step. At the end, Grandma smiled and whispered, “The secret ingredient is a little black pepper.” Mia wrote it down on a small card, and she also took a picture of her grandma’s hands.\n\nNow Mia makes the cheese bread for her own daughter. She says, “My grandma used to cook with love, and now I have to pass it down.” Next Sunday, the whole family will cook together, just like before.",
+    "words": "crispy = crocante · whispered = sussurrou · hands = mãos",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Mia aprende a receita secreta da avó e quer passá-la adiante.",
+        "Mia compra o pão de queijo pronto na padaria.",
+        "Ela passa a tarde observando a avó, anota a receita e planeja ensinar a filha."
+      ],
+      [
+        "Qual era o ingrediente secreto?",
+        "Um pouco de pimenta-do-reino.",
+        "Um pouco de açúcar.",
+        "A avó sussurra que o ingrediente secreto é a little black pepper."
+      ],
+      [
+        "Por que Mia tira uma foto das mãos da avó?",
+        "Porque quer lembrar como a avó cozinhava.",
+        "Porque a avó pediu para ela publicar a receita.",
+        "A avó fazia tudo à mão, e a foto ajuda Mia a guardar a lembrança de como ela cozinhava."
+      ]
+    ],
+    "mission": [
+      "Conte a um amigo como a sua avó, ou outra pessoa da sua família, cozinhava. Diga o que ela costumava fazer e como era o prato.",
+      "Use used to para os hábitos do passado e o passado simples para um dia especial. Diga como a comida era (crispy, soft).",
+      "My grandma used to make cheese bread every Sunday. She made everything by hand, and it was crispy outside and soft inside.",
+      "That sounds delicious! Did she ever write down the recipe?",
+      "Responda que ela nunca anotou a receita e diga o que você fez para guardá-la.",
+      "No, she never wrote it down. I watched her one afternoon, and then I wrote it myself.",
+      "Com o professor, conte como alguém da sua família cozinhava usando used to e o passado simples."
+    ],
+    "turn": [
+      4,
+      "I have a meeting at nine tomorrow.",
+      "A pessoa perguntou se havia um ingrediente secreto. Falar de uma reunião não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "Sobrou muita sopa e ele quer levar um pouco para a escola",
+      "Sobrou muito pão e ele quer levar um pouco para o trabalho",
+      "O que o Tom diz depois de ver a sopa que sobrou?"
+    ],
+    "change": [
+      "3",
+      "glasses",
+      "cups",
+      "O que a mãe pede para encher de novo"
+    ],
+    "grammar": [
+      "Thanks, Mom. I'll clear the table and do the dishes after dessert, I promise.",
+      "I have to clear the table and do the dishes.",
+      "Dinner is ready. ___ in, everybody!",
+      "Dig",
+      "Digging",
+      "Na mesa, use o imperativo para convidar e pedir: Dig in! (pode comer), Help yourself (sirva-se), Pass the bowl, please. Para tarefas, use have to: I have to clear the table. Para hábitos antigos, use used to.",
+      "Pass the bowl, please.",
+      "Pass the bread, please.",
+      "Diga uma tarefa da casa que você tem que fazer depois de um jantar.",
+      "I have to clear the table and do the dishes after dinner.",
+      "Reescreva de forma mais educada: Pass the bowl."
+    ],
+    "story": "Every Sunday, Rosa makes a big pot of soup for the whole family. This week, her son Tom and his sister Nina were hungry after soccer practice. Rosa put the pot in the middle of the table and said, “Dig in, everybody! Help yourself to bread, too.” Before dinner, everyone had to wash up.\n\nThe soup was so good that Tom asked for a second helping. “Pass the bowl,” Rosa said, “and I’ll fill it.” Then Nina tried to refill the glasses, but she spilled some water on the table. “Wipe up the spill, please,” Rosa said calmly. “Then we’ll have dessert.”\n\nAfter dinner, there was a lot of soup left over. Tom asked, “Can I take some to school tomorrow?” Rosa put it in a box and wrote his name on it. “Thanks, Mom,” Tom said. “I’ll clear the table and do the dishes, I promise.” Nina helped, and the kitchen was clean in twenty minutes.",
+    "words": "pot = panela grande · spilled = derramou · calmly = com calma",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "A família almoça junto, divide as tarefas e ninguém desperdiça a comida.",
+        "A família decide pedir comida porque a sopa não ficou boa.",
+        "Todos elogiam a sopa, repetem o prato, ajudam a limpar e ainda levam o que sobrou."
+      ],
+      [
+        "O que a Nina faz de errado durante o jantar?",
+        "Derrama água na mesa quando vai encher os copos.",
+        "Esquece de lavar as mãos antes de comer.",
+        "O texto diz que ela tentou encher os copos de novo e derramou água; a mãe pede que ela limpe."
+      ],
+      [
+        "O que a atitude da Rosa mostra sobre ela?",
+        "Ela é paciente e organiza bem a família.",
+        "Ela fica brava e para o jantar.",
+        "Ela fala com calma sobre o derramamento e escreve o nome do Tom na caixa de sopa."
+      ]
+    ],
+    "mission": [
+      "Você está num jantar em família. Convide todos para comer, peça algo à mesa e diga qual tarefa você tem que fazer depois.",
+      "Use Dig in ou Help yourself para convidar, Pass the… para pedir e have to para a tarefa.",
+      "Dig in, everybody! Pass the bread, please. After dinner, I have to clear the table and do the dishes.",
+      "Can I have a second helping? I’m still hungry.",
+      "Diga que sim, peça o prato dele e diga que ainda sobrou muita comida.",
+      "Of course. Pass your plate, and I’ll fill it. There’s a lot left over.",
+      "Com o professor, simule um jantar em família usando Dig in, Help yourself, have to e used to."
+    ],
+    "turn": [
+      2,
+      "I have to buy new shoes tomorrow.",
+      "O filho pediu para repetir a sopa e a mãe respondeu ao pedido. Falar de sapatos novos não continua a conversa."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Só restam duas vagas na turma",
+      "Só restam cinco vagas na turma",
+      "O que a funcionária diz sobre a turma noturna?"
+    ],
+    "change": [
+      "6",
+      "three",
+      "four",
+      "Em quantas parcelas dá para pagar"
+    ],
+    "grammar": [
+      "you have to take a placement test",
+      "Do I have to do it today?",
+      "She ___ pay a deposit today.",
+      "has to",
+      "have to",
+      "Use have to com I, you, we e they: You have to bring a photo ID. Com he, she e it, use has to: She has to pay a deposit. Para perguntar, use Do/Does + have to: Do I have to do it today?",
+      "I have to take the test today.",
+      "I have to take the test tomorrow.",
+      "Escreva uma frase dizendo uma coisa que você tem que fazer para se matricular num curso.",
+      "I have to fill in the enrollment form and pay a deposit.",
+      "Transforme em pergunta: You have to take a placement test."
+    ],
+    "story": "Lucia wanted to take an evening class because she works during the day. On Monday, she went to the language school near her office. A woman at the desk gave her an enrollment form and said, “First, you have to take a placement test.” Lucia was nervous, but the test was short, and she did well.\n\nThen she asked about the price. The tuition fee was high, so she asked, “Do I have to pay everything today?” The woman smiled. “No, you have to pay a deposit today, and you can pay the rest in installments.” There were only two spots left, so Lucia did not wait. She paid the deposit and signed the form.\n\nOn the way home, she wrote a list on her phone: bring a photo ID, buy a notebook, and arrive early on Wednesday. She felt happy because her plan finally started.",
+    "words": "desk = balcão · tuition fee = mensalidade · installments = parcelas",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Lucia se matricula numa aula noturna e cumpre os passos exigidos.",
+        "Lucia desiste do curso porque o preço é muito alto.",
+        "Ela faz o teste, paga o sinal e assina a ficha, ou seja, conclui a matrícula."
+      ],
+      [
+        "Como Lucia pode pagar o resto da mensalidade?",
+        "Em parcelas.",
+        "Tudo no primeiro dia de aula.",
+        "A funcionária diz que ela paga um sinal hoje e o resto in installments, isto é, em parcelas."
+      ],
+      [
+        "Por que Lucia não espera para se matricular?",
+        "Porque restam poucas vagas na turma.",
+        "Porque a escola vai fechar na terça.",
+        "O texto diz que havia só duas vagas, então ela pagou o sinal logo."
+      ]
+    ],
+    "mission": [
+      "Você vai se matricular numa aula noturna de inglês. Diga à atendente o que você quer e pergunte o que precisa fazer hoje.",
+      "Use I’d like to sign up e Do I have to…? e peça uma informação sobre pagamento.",
+      "Hi, I’d like to sign up for an evening class. Do I have to take a placement test today? And can I pay in installments?",
+      "You have to bring a photo ID on the first day, and the deposit is fifty dollars. Is that okay?",
+      "Responda que está tudo bem, diga o que você vai levar e pergunte a data da primeira aula.",
+      "Yes, that’s okay. I’ll bring my photo ID. When is the first class?",
+      "Com o professor, simule uma matrícula: um de vocês é a atendente e o outro explica o que tem que fazer usando have to / has to."
+    ],
+    "turn": [
+      3,
+      "I like the blue notebook.",
+      "A pergunta era se ele tem que fazer o teste hoje. Falar do caderno azul não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Ela usou cartões de estudo e decorou as palavras",
+      "Ela copiou o capítulo três vezes",
+      "Como a amiga decorou as palavras?"
+    ],
+    "change": [
+      "6",
+      "alarm",
+      "phone",
+      "O que não pode ser esquecido"
+    ],
+    "grammar": [
+      "don’t forget to set your alarm",
+      "I’ll remember to set it.",
+      "Remember ___ your book tomorrow.",
+      "to bring",
+      "bringing",
+      "Depois de remember to e don’t forget to, use o verbo na forma base: Remember to bring your book. Don’t forget to call me. As duas formas servem para lembrar alguém de uma tarefa que ainda vai acontecer.",
+      "Remember to set your alarm.",
+      "Remember to set your phone.",
+      "Escreva um lembrete para um amigo antes de uma prova usando don’t forget to.",
+      "Don’t forget to bring your pencil and your ID.",
+      "Reescreva com remember to: Don’t forget to set your alarm."
+    ],
+    "story": "Ben had a biology exam on Friday, and he was worried. On Thursday night, he tried to cram, but he could not remember the names of the bones. His sister, Carla, saw the open book and said, “Make flashcards. It works for me.”\n\nBen wrote a word on one side of each card and the meaning on the other side. Then he practiced with Carla. She said, “Don’t forget to say the words out loud.” At ten o’clock, he knew most of the names by heart. He wanted to keep studying, but Carla said, “Get some sleep, and remember to set your alarm.”\n\nThe next morning, Ben woke up on time. He wrote a note on his hand: bring a pen. In the exam, the words did not slip his mind. He walked out of the room with a big smile.",
+    "words": "bones = ossos · out loud = em voz alta · note = anotação",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Ben se prepara para a prova com a ajuda da irmã e vai bem.",
+        "Ben estuda a noite toda e perde a hora da prova.",
+        "Ele usa cartões, dorme um pouco, acorda no horário e sai sorrindo da prova."
+      ],
+      [
+        "O que Carla pede que Ben faça antes de dormir?",
+        "Colocar o despertador.",
+        "Copiar o capítulo de novo.",
+        "Ela diz get some sleep e remember to set your alarm."
+      ],
+      [
+        "Por que Ben escreve um bilhete na mão?",
+        "Para não esquecer de levar a caneta.",
+        "Para não esquecer o nome dos ossos.",
+        "O bilhete diz bring a pen: é um lembrete de tarefa, como os lembretes com remember to."
+      ]
+    ],
+    "mission": [
+      "Seu amigo tem uma prova amanhã. Mande uma mensagem com duas dicas e dois lembretes para ele.",
+      "Use Use… ou Make… nas dicas e Remember to… / Don’t forget to… nos lembretes.",
+      "Good luck tomorrow! Make some flashcards and get some sleep. Don’t forget to bring your ID, and remember to set your alarm.",
+      "Thanks! But I always forget my pencil case. Any other idea?",
+      "Responda sugerindo que ele coloque o estojo na mochila hoje à noite.",
+      "Put your pencil case in your bag tonight, and don’t forget to check it in the morning.",
+      "Com o professor, combine como estudar para uma prova usando remember to e don’t forget to."
+    ],
+    "turn": [
+      5,
+      "My brother plays soccer on Sundays.",
+      "Ele perguntou se deve dormir ou continuar estudando. Falar do futebol do irmão não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "6",
+      "O atendimento é na quinta-feira",
+      "O atendimento é na terça-feira",
+      "Quando é o horário de atendimento da professora?"
+    ],
+    "change": [
+      "6",
+      "Thursday",
+      "Friday",
+      "Dia do atendimento"
+    ],
+    "grammar": [
+      "Could you explain it, please?",
+      "I don’t understand this word.",
+      "___ you go slower, please?",
+      "Could",
+      "Are",
+      "Para pedir ajuda com educação, use Could you + verbo: Could you explain it? Could you repeat that? Para dizer que você não entende, use I don’t understand + a coisa: I don’t understand this word.",
+      "Could you explain it, please?",
+      "Could you repeat it, please?",
+      "Escreva um pedido de ajuda para o professor usando Could you e please.",
+      "Could you say that one more time, please?",
+      "Reescreva dizendo que você não entende: Explain this word."
+    ],
+    "story": "Mina is an exchange student in Boston. On her first week, she sat in the back of the class and did not say much. The teacher talked fast, and Mina felt confused. She wrote the words in her notebook, but many of them did not make sense.\n\nAfter class, she walked to the teacher’s desk. “Excuse me. I don’t understand the homework. Could you explain it one more time, please?” The teacher smiled and used simple words. Then Mina asked, “Could you go slower?” The teacher said, “Of course. Next time, raise your hand. You don’t need to be shy.”\n\nOn Thursday, Mina went to the office hours with a list of questions. She asked three of them, and the teacher helped with all of them. Mina finally felt that she belonged in the class.",
+    "words": "desk = mesa · homework = dever de casa · shy = tímida",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Mina aprende a pedir ajuda ao professor quando não entende.",
+        "Mina decide parar de ir às aulas porque tudo é muito rápido.",
+        "Ela pede explicações, pede para ir mais devagar e vai ao atendimento."
+      ],
+      [
+        "O que o professor diz para Mina fazer na próxima vez?",
+        "Levantar a mão.",
+        "Falar com o diretor.",
+        "O professor diz raise your hand, e que ela não precisa ter vergonha."
+      ],
+      [
+        "Como Mina se sente no fim do texto?",
+        "Ela se sente parte da turma.",
+        "Ela ainda se sente perdida e triste.",
+        "O texto termina dizendo que ela felizmente sentiu que pertencia à turma, depois de ser ajudada."
+      ]
+    ],
+    "mission": [
+      "Você não entendeu uma explicação na aula. Peça ajuda ao professor e peça que ele fale mais devagar.",
+      "Comece com I don’t understand… e depois use Could you… please?",
+      "Excuse me. I don’t understand this part. Could you explain it again, please? And could you go slower?",
+      "Of course. Which word is difficult for you?",
+      "Responda dizendo qual palavra é difícil e peça que o professor repita o significado.",
+      "The word “deadline” is difficult. Could you say what it means, please?",
+      "Com o professor, simule uma conversa no atendimento: faça duas perguntas com Could you…?"
+    ],
+    "turn": [
+      3,
+      "My bus is late today.",
+      "Ele pediu para ir mais devagar. Falar do ônibus atrasado não responde ao pedido."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "A Priya faltou hoje de novo",
+      "O Tom faltou hoje de novo",
+      "Quem faltou à aula hoje?"
+    ],
+    "change": [
+      "2",
+      "plastic",
+      "paper",
+      "Tema do artigo"
+    ],
+    "grammar": [
+      "Let’s share ideas first",
+      "Let’s write in turn.",
+      "___ start with the introduction.",
+      "Let’s",
+      "Let",
+      "Use Let’s + verbo para sugerir algo ao grupo: Let’s share ideas. Let’s divide up the work. Let’s é a forma curta de Let us. A expressão in turn quer dizer um de cada vez, na sua vez.",
+      "Let’s write in turn.",
+      "Let’s read in turn.",
+      "Escreva uma sugestão para o seu grupo de estudo usando Let’s.",
+      "Let’s divide up the work and meet again on Thursday.",
+      "Reescreva a sugestão com Let’s: We should share ideas first."
+    ],
+    "story": "Tom and Priya had a group project about recycling. On Monday, they met in the library with their classmate, Leo. Tom said, “Let’s share ideas first.” Leo wanted to talk about glass, and Priya liked the idea of plastic bags. They agreed on a title: “Small Changes, Big Planet.”\n\nThen they had a problem. Leo was sick on Wednesday, so he could not come. Tom was afraid he would fall behind. “Let’s divide up the work,” said Priya. She wrote the introduction, Tom wrote about glass, and they sent Leo a short part about paper.\n\nOn Friday, each student read a part in turn. The teacher said, “Good teamwork. Everyone did their part.” After class, Leo thanked his friends. Tom smiled and said, “Next time, let’s start earlier.”",
+    "words": "recycling = reciclagem · glass = vidro · teamwork = trabalho em equipe",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Três colegas dividem o trabalho e conseguem terminar o projeto juntos.",
+        "Três colegas brigam e entregam o projeto atrasado.",
+        "Eles combinam o título, dividem as tarefas e a professora elogia o trabalho em equipe."
+      ],
+      [
+        "Por que Leo não vai à biblioteca na quarta?",
+        "Porque ele está doente.",
+        "Porque ele esqueceu o horário.",
+        "O texto diz que Leo was sick on Wednesday."
+      ],
+      [
+        "O que se pode concluir da última frase de Tom?",
+        "Ele quer se organizar melhor da próxima vez.",
+        "Ele não quer mais trabalhar em grupo.",
+        "Ao dizer let’s start earlier, ele mostra que aprendeu algo e quer começar mais cedo."
+      ]
+    ],
+    "mission": [
+      "Você está num grupo com um colega que faltou. Mande uma mensagem ao grupo para organizar o trabalho.",
+      "Use Let’s para sugerir e diga quem faz qual parte.",
+      "Let’s divide up the work. I can write the introduction, and you can look for a source. Let’s meet on Friday at four.",
+      "I can’t come on Friday. Can we meet on Thursday?",
+      "Responda aceitando a quinta-feira e sugerindo um lugar para o encontro.",
+      "Okay, Thursday is fine. Let’s meet at the library at four.",
+      "Com o professor, planeje um trabalho em grupo e use Let’s três vezes."
+    ],
+    "turn": [
+      4,
+      "The movie starts at eight.",
+      "Ele sugeriu dividir o trabalho. Falar do filme não responde a essa ideia."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Dizer a palavra dez vezes",
+      "Dizer a palavra cinco vezes",
+      "Que dica a amiga dá para a pronúncia?"
+    ],
+    "change": [
+      "8",
+      "Tuesday",
+      "Friday",
+      "Dia da prática"
+    ],
+    "grammar": [
+      "I practice speaking every day, but I still make mistakes.",
+      "Practice saying it ten times.",
+      "She practices ___ English every day.",
+      "speaking",
+      "to speak",
+      "Depois de practice, use o verbo com -ing: practice speaking, practice writing. Make mistakes quer dizer cometer erros, e é normal quando se aprende um idioma: Everybody makes mistakes.",
+      "I practice speaking every day.",
+      "I practice writing every day.",
+      "Escreva uma frase dizendo o que você pratica para melhorar seu inglês.",
+      "I practice listening to songs in English every night.",
+      "Reescreva com practice + -ing: I practice. I speak English."
+    ],
+    "story": "Omar joined a language exchange group at the public library. Every Tuesday, he met Julia, a native speaker, and they talked for an hour. At first, Omar was nervous. He made many mistakes, and sometimes he translated word for word. Julia laughed kindly and said, “Everybody does that.”\n\nOne day, Omar could not pronounce the word “comfortable.” Julia gave him a tip: “Practice saying it ten times.” He tried at home, in the bus, and even in the shower. The next Tuesday, he said it perfectly. Julia clapped and said, “You’re making progress!”\n\nAfter three months, Omar called a hotel in English to ask about a room. He had a small slip of the tongue, but the woman understood him. Omar was proud. That night, he sent Julia a message: “Thank you. Let’s keep practicing!”",
+    "words": "native speaker = falante nativo · tip = dica · clapped = bateu palmas",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Omar melhora o inglês praticando com uma falante nativa.",
+        "Omar desiste do inglês porque comete muitos erros.",
+        "Ele pratica toda semana, supera a pronúncia e consegue ligar para um hotel."
+      ],
+      [
+        "Que dica Julia dá para a palavra comfortable?",
+        "Dizer a palavra dez vezes.",
+        "Escrever a palavra em um caderno.",
+        "O texto diz practice saying it ten times."
+      ],
+      [
+        "Por que Omar se sente orgulhoso no fim?",
+        "Porque conseguiu ser entendido numa ligação em inglês, mesmo com um errinho.",
+        "Porque não cometeu nenhum erro durante a ligação.",
+        "Ele teve um slip of the tongue, mas a mulher o entendeu: o importante foi se comunicar."
+      ]
+    ],
+    "mission": [
+      "Você entrou num grupo de conversação. Apresente-se e diga o que você pratica e o que ainda é difícil.",
+      "Use practice + -ing e make mistakes.",
+      "Hi, I’m Ana. I practice speaking every day, but I still make mistakes. I can’t pronounce “three” very well.",
+      "Don’t worry! Say “three” slowly. Can you practice with me every week?",
+      "Aceite o convite e diga em que dia você pode praticar.",
+      "Yes, I can practice with you every Wednesday. Thank you for helping me!",
+      "Com o professor, escolha uma palavra difícil e pratique dizê-la dez vezes, depois conte o que você pratica."
+    ],
+    "turn": [
+      6,
+      "I need to buy some milk.",
+      "Ele perguntou se o trava-língua é difícil. Falar de comprar leite não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "O Mark tirou cinco e reprovou",
+      "O Mark tirou nove e passou",
+      "Qual foi o resultado do Mark?"
+    ],
+    "change": [
+      "3",
+      "tired",
+      "sick",
+      "Motivo de não terminar a prova"
+    ],
+    "grammar": [
+      "I didn’t finish the last page.",
+      "I passed the final exam!",
+      "Yesterday I ___ the final exam.",
+      "passed",
+      "pass",
+      "Para contar o resultado de uma prova no passado, use passed, failed ou got: I passed the exam. He failed the test. She got a nine. Na negativa, use didn’t + verbo base: I didn’t finish the last page.",
+      "I passed the final exam.",
+      "I failed the final exam.",
+      "Escreva uma frase contando o resultado de uma prova usando passed, failed ou got.",
+      "I got an eight, so I passed the final exam.",
+      "Reescreva no passado: I fail the test."
+    ],
+    "story": "Sara studied for her final exam for two weeks. She made flashcards, did old tests, and went to bed early on the last night. On Monday, she arrived at school and sat near the window. The test was hard, but she did not stop. She answered every question and checked her work.\n\nA week later, the grades were on the board. Sara looked for her name and saw a nine. She passed! Then she saw her friend Mark. He got a five, so he failed. “I was so tired that I didn’t finish,” he said. Sara felt sorry for him.\n\n“You can retake it next month,” she said. “I can help you study.” Mark smiled for the first time that day. “Thanks. I won’t give up,” he said. They made a plan to meet every afternoon.",
+    "words": "board = quadro de avisos · checked = conferiu · give up = desistir",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Sara passa na prova e ajuda o amigo que reprovou.",
+        "Sara reprova e abandona o curso.",
+        "Ela tirou nove e oferece ajuda a Mark, que tirou cinco."
+      ],
+      [
+        "Por que Mark reprovou, segundo ele?",
+        "Porque estava cansado e não terminou a prova.",
+        "Porque não estudou nada.",
+        "Ele diz que was so tired that he didn’t finish."
+      ],
+      [
+        "O que a oferta de Sara mostra sobre ela?",
+        "Ela é uma amiga solidária.",
+        "Ela quer competir com Mark.",
+        "Ela sente pena de Mark e se oferece para estudar com ele todas as tardes."
+      ]
+    ],
+    "mission": [
+      "Você acabou de receber a nota de uma prova. Conte o resultado a um amigo e diga como você se sente.",
+      "Use passed, failed ou got e o passado simples.",
+      "I got a seven on the final exam, so I passed! I studied a lot last week, and I’m really happy.",
+      "Congratulations! What about the writing part? Was it hard?",
+      "Responda dizendo se a parte escrita foi difícil e por quê.",
+      "Yes, it was hard. I didn’t finish the last question, but I got a good grade.",
+      "Com o professor, conte o resultado de uma prova real ou imaginária usando passed, failed e got."
+    ],
+    "turn": [
+      4,
+      "The cafeteria opens at noon.",
+      "Ele falou sobre refazer a prova. Falar do horário da cantina não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Os livros novos devem ser devolvidos em 12 de maio",
+      "Os livros novos devem ser devolvidos em 2 de maio",
+      "Quando o aluno precisa devolver os livros novos?"
+    ],
+    "change": [
+      "7",
+      "two",
+      "three",
+      "Horário da sala de estudo"
+    ],
+    "grammar": [
+      "The new books are due on May 12.",
+      "If you renew it online, it’s due in a month.",
+      "The report is due ___ two weeks.",
+      "in",
+      "on",
+      "Use due on com uma data exata: due on May 12. Use due in com um período a partir de agora: due in two weeks, due in a month. Due quer dizer que o prazo termina nessa data.",
+      "The book is due on May 12.",
+      "The book is due on June 12.",
+      "Escreva uma frase dizendo quando você precisa devolver algo, usando due on ou due in.",
+      "My library book is due in ten days.",
+      "Reescreva com due in: The book is due on May 12, and today is April 28."
+    ],
+    "story": "Nina is a university student, and she loves the campus library. On Friday, she went there with three books on her list. She showed her reading card and borrowed them. The librarian said, “These books are due on May 12.” Nina checked her calendar. That was only two weeks away.\n\nThen she remembered an overdue book in her bag. She paid a two-dollar fine and felt better. She also asked, “Is the study room free this afternoon?” The librarian wrote her name down for room 4. Nina printed out a few pages and sat in the quiet zone.\n\nBefore she left, she opened her phone and set a reminder for May 10. “Next time, I won’t pay a fine,” she thought. She renewed one book online, and now it was due in a month.",
+    "words": "librarian = bibliotecária · reminder = lembrete · fine = multa",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Nina usa a biblioteca e se organiza para não perder os prazos.",
+        "Nina perde a carteirinha e não consegue pegar livros.",
+        "Ela pega livros, paga a multa, reserva a sala e cria um lembrete para o prazo."
+      ],
+      [
+        "Quando os três livros novos vencem?",
+        "Em 12 de maio.",
+        "Em 2 de maio.",
+        "A bibliotecária diz que os livros are due on May 12."
+      ],
+      [
+        "Por que Nina cria um lembrete para 10 de maio?",
+        "Para devolver os livros antes do prazo e não pagar outra multa.",
+        "Para reservar a sala de estudo de novo.",
+        "Ela pensa que next time não pagará multa, então se avisa dois dias antes do vencimento."
+      ]
+    ],
+    "mission": [
+      "Você pegou dois livros na biblioteca. Pergunte quando precisa devolvê-los e se pode renovar.",
+      "Use due on para datas e due in para períodos.",
+      "Excuse me, when are these books due? Are they due on May 12? And can I renew one online?",
+      "Yes, you can renew it online. Then it’s due in three weeks.",
+      "Agradeça e repita a nova data de devolução, usando due in.",
+      "Great, thank you. So the book is due in three weeks. I’ll renew it tonight.",
+      "Com o professor, combine prazos de entrega de três tarefas usando due on e due in."
+    ],
+    "turn": [
+      4,
+      "My phone is in my bag.",
+      "Ele perguntou se pode ficar com um livro por mais tempo. Falar do celular não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Ela também pediu uma bolsa de estudos",
+      "Ela também pediu um visto de estudante",
+      "O que a amiga pediu além da vaga na escola?"
+    ],
+    "change": [
+      "4",
+      "July",
+      "June",
+      "Mês do resultado"
+    ],
+    "grammar": [
+      "I also applied for a scholarship.",
+      "I didn’t know you applied to a school in Canada.",
+      "She applied ___ a scholarship.",
+      "for",
+      "to",
+      "Use apply for + o que você quer pedir: apply for a scholarship, apply for a job. Use apply to + o lugar onde você se candidata: apply to a school, apply to a company. Para planos, use will: I’ll apply in May.",
+      "I applied for a scholarship.",
+      "I applied for a job.",
+      "Escreva uma frase sobre um plano de estudar fora usando apply for ou apply to e will.",
+      "I’ll apply to a school in Canada and apply for a scholarship.",
+      "Reescreva com will: I apply for the program in May."
+    ],
+    "story": "Elena wanted to study abroad. She spent months looking at schools, and in the end she chose a small college in Toronto. She filled in the application form and asked her teacher for a recommendation letter. “I’ll write it this weekend,” the teacher said.\n\nElena also applied for a scholarship because the program was expensive. Every day, she checked her email. One morning, she got the acceptance letter! She called her friend Tom and shouted, “I’m going to Canada!” Tom said, “That’s great! Will you get the scholarship too?” Elena answered, “I don’t know yet. I’ll find out in July.”\n\nThat night, she wrote a list: buy a coat, read about culture shock, and write to her host mother. She was nervous, but she smiled. “I’ll send you photos,” she told Tom.",
+    "words": "college = faculdade · scholarship = bolsa de estudos · expensive = caro",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Elena se candidata a um intercâmbio e recebe a carta de aceitação.",
+        "Elena desiste de estudar fora porque o programa é caro.",
+        "Ela preenche o formulário, recebe a carta de aceitação e começa a se preparar."
+      ],
+      [
+        "Quando Elena vai saber da bolsa?",
+        "Em julho.",
+        "No fim de semana.",
+        "Ela diz I’ll find out in July. O fim de semana é quando a professora escreve a carta."
+      ],
+      [
+        "Como Elena se sente no fim do texto?",
+        "Nervosa, mas animada.",
+        "Tranquila e sem planos.",
+        "O texto diz que ela estava nervosa, mas sorriu e já fez uma lista de preparativos."
+      ]
+    ],
+    "mission": [
+      "Você quer fazer um intercâmbio. Conte a um amigo a que programa você vai se candidatar e o que vai pedir.",
+      "Use apply to para o lugar, apply for para o que pede, e will para o plano.",
+      "I’ll apply to an exchange program in Canada. I’ll also apply for a scholarship. I’ll send the form in May.",
+      "Nice! Do you have a recommendation letter?",
+      "Responda dizendo quem vai escrever a carta e quando.",
+      "Not yet. My English teacher will write it next week.",
+      "Com o professor, planeje um intercâmbio e use apply to, apply for e will."
+    ],
+    "turn": [
+      3,
+      "I bought a new jacket.",
+      "Ela perguntou se ele vai receber a bolsa. Falar da jaqueta nova não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Ele olhou as fichas e fez contato visual",
+      "Ele leu o texto em voz alta sem parar",
+      "O que o Sam fez depois que deu branco?"
+    ],
+    "change": [
+      "3",
+      "teacher",
+      "audience",
+      "Com quem ele fez contato visual"
+    ],
+    "grammar": [
+      "First of all, I was shaking, and then my mind went blank.",
+      "In other words, I just need to rehearse more.",
+      "___ of all, I want to say hello.",
+      "First",
+      "Before",
+      "Para organizar uma apresentação, use first of all para começar, then para continuar, all in all ou to sum up para fechar: First of all, I’ll say hello. Then I’ll show my slide. To sum up, practice helps.",
+      "First of all, I said hello.",
+      "First of all, I said thanks.",
+      "Escreva duas frases de uma apresentação: uma com first of all e outra com to sum up.",
+      "First of all, I’ll talk about my school. To sum up, it’s a great place to study.",
+      "Reescreva com then: After that, I showed my slide."
+    ],
+    "story": "Sam had to give a short talk about his city. On Sunday night, he made note cards and rehearsed in front of the mirror. His sister listened and said, “Speak clearly, and look at me.”\n\nOn Monday, Sam stood up in front of the class. First of all, he said hello and smiled. Then his hands began to shake, and his mind went blank. He looked at his note cards, took a breath, and made eye contact with his teacher. The words came back. He talked about the park, the old library, and the best pizza place.\n\nTo sum up, he said, “My city is small, but it is a nice place to live.” The class clapped. After the talk, his teacher said, “All in all, it was a good job.” Sam was relieved and decided to rehearse even more next time.",
+    "words": "talk = apresentação · shake = tremer · relieved = aliviado",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Sam supera o nervosismo e faz uma boa apresentação.",
+        "Sam esquece tudo e sai da sala sem terminar.",
+        "Mesmo com o branco, ele usa as fichas, respira fundo e conclui a apresentação."
+      ],
+      [
+        "O que Sam faz quando a mente fica em branco?",
+        "Olha as fichas e respira fundo.",
+        "Pede ajuda para a irmã.",
+        "O texto diz que ele looked at his note cards, took a breath e fez contato visual."
+      ],
+      [
+        "O que podemos concluir sobre Sam no final?",
+        "Ele aprendeu que ensaiar ajuda e quer praticar mais.",
+        "Ele nunca mais quer falar em público.",
+        "Ele fica aliviado e decide ensaiar ainda mais da próxima vez."
+      ]
+    ],
+    "mission": [
+      "Você vai apresentar um tema curto na aula. Escreva três frases com o começo, o meio e o fim da apresentação.",
+      "Use first of all, then e to sum up.",
+      "First of all, I’ll talk about my school. Then I’ll show a photo of my class. To sum up, I love studying here.",
+      "You have only two minutes. Can you make it shorter?",
+      "Responda cortando uma parte e dizendo que você vai falar mais devagar.",
+      "Yes. I’ll skip the photo, and I’ll speak clearly and slowly.",
+      "Com o professor, faça uma apresentação de um minuto e use first of all, then e to sum up."
+    ],
+    "turn": [
+      2,
+      "I like pizza with onions.",
+      "Ele perguntou o que ela fez quando deu branco. Falar de pizza não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Ele vai se inscrever em maio",
+      "Ele vai se inscrever em junho",
+      "Quando o Sam vai se inscrever no programa de intercâmbio?"
+    ],
+    "change": [
+      "8",
+      "history",
+      "math",
+      "Matéria em que passaram"
+    ],
+    "grammar": [
+      "We passed every class, even history!",
+      "I’ll apply in May.",
+      "Last year, we ___ every class.",
+      "passed",
+      "pass",
+      "Revisão: use o passado simples para contar o que já aconteceu (passed, forgot, practiced), have to para obrigações, Let’s para sugestões e apply for / apply to com will para planos: I’ll apply in May.",
+      "We passed every class.",
+      "We passed every test.",
+      "Escreva uma frase contando algo que você fez neste semestre e outra com um plano usando will.",
+      "I practiced English every week. Next year, I’ll apply for an exchange program.",
+      "Reescreva no passado: We pass every class."
+    ],
+    "story": "On the last day of the semester, Ana and Sam met at the school garden. They sat on a bench and thought back. “Do you remember our first class?” Ana asked. Sam laughed. “I forgot my book, and then I lost my pen.”\n\nThey talked about the hard moments. Sam pulled an all-nighter before his term paper, and Ana had to study every day for the final exam. In the end, both of them passed every class. “I’m proud of us,” said Ana.\n\nThen they made plans for the break. “Let’s study English on Mondays and relax on weekends,” Sam said. Ana added, “I’ll apply for an exchange program in May.” Sam took out his phone and wrote a list of dates. “To sum up,” he said, “we worked hard, and now we have to enjoy the summer.” They shook hands and walked home.",
+    "words": "bench = banco (de praça) · pulled an all-nighter = virou a noite · shook hands = apertaram as mãos",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Dois amigos lembram o semestre e fazem planos para as férias.",
+        "Dois amigos reprovam e decidem sair da escola.",
+        "Eles passaram em tudo, falam do que viveram e planejam estudar e relaxar."
+      ],
+      [
+        "O que Sam esqueceu na primeira aula?",
+        "O livro.",
+        "O caderno.",
+        "Ele diz I forgot my book, and then I lost my pen."
+      ],
+      [
+        "O que Ana pretende fazer em maio?",
+        "Candidatar-se a um programa de intercâmbio.",
+        "Terminar o trabalho do semestre.",
+        "Ela diz I’ll apply for an exchange program in May: é um plano com will."
+      ]
+    ],
+    "mission": [
+      "É o último dia do semestre. Conte a um amigo como foi seu semestre e quais são seus planos para as férias.",
+      "Use o passado simples para o que aconteceu, Let’s para sugerir e will ou apply for para os planos.",
+      "This semester, I studied a lot, and I passed every class. Let’s make plans for the summer. I’ll apply for an exchange program next year.",
+      "Sounds great! But I have to work in July. Can we meet in August?",
+      "Responda aceitando agosto e sugerindo uma atividade para fazerem juntos.",
+      "Sure, August is fine. Let’s go to the beach and practice English there.",
+      "Com o professor, faça um balanço do bloco: conte três coisas que você fez, uma que você tem que fazer e um plano com will."
+    ],
+    "turn": [
+      6,
+      "My sister has a red bike.",
+      "Ela sugeriu fazer planos para o verão e se revezar na escolha. Falar da bicicleta da irmã não responde."
+    ],
+    "examples": {}
   }
 ].forEach(function (x, i) { a[s + i] = x; }); })();

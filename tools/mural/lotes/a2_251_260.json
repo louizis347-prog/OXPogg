@@ -1,0 +1,222 @@
+[
+{
+ "n": 251,
+ "listen": {"index": 3, "fact": "O desconto vale até as seis", "distractor": "O desconto vale até as oito", "question": "Até que horas vale o desconto no corredor, segundo o vendedor?"},
+ "change": {"source": 3, "old": "six", "new": "eight", "topic": "Até que horas vale o desconto"},
+ "grammar": {"quote": "Is there a discount on boots today?", "variant": "Do you have any discounts on boots today?",
+  "gap": "How much ___ these boots?", "right": "are", "wrong": "is",
+  "rule": "Use How much is… para uma coisa só (How much is this bag?) e How much are… para coisas no plural (How much are these boots?). Para pedir desconto, pergunte Is there a discount?",
+  "before": "How much are these boots?", "after": "How much are those boots?",
+  "task": "Escreva uma pergunta para saber o preço de um objeto que você quer comprar.",
+  "sample": "How much is this backpack, and is there a discount?",
+  "change": "Reescreva a pergunta de outro jeito, usando Do you have any discounts…?"},
+ "story": "Lena needed new running shoes, but she was a bargain hunter. At the mall, she found a pair with a sale tag of $95. “That is pricey,” she thought. A clerk showed her another pair. It was inexpensive, but the color was ugly, so she put it back.\n\nLena asked, “Is there a discount on the blue pair?” The clerk said yes. Everything in the back was 20 percent off until Sunday. Lena also had a loyalty card, so she got ten dollars off more. “How much are they now?” she asked. The clerk checked the cash register and smiled. “They’re $66.”\n\nLena was happy because the shoes were affordable now. She paid, and the clerk put the receipt in the bag. Outside, she sent a photo to her sister and wrote, “I’m a real bargain hunter!”",
+ "words": "pricey = caro · loyalty card = cartão de fidelidade · bargain hunter = caçador de pechinchas",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Lena consegue comprar um tênis bom por um preço melhor, pedindo desconto.", "wrong": "Lena desiste de comprar tênis porque tudo está caro demais.", "why": "Ela acha o primeiro par caro, pergunta sobre desconto e acaba pagando US$ 66 pelo par azul."},
+  {"q": "Como Lena consegue o preço final de US$ 66?", "right": "Com 20 por cento de desconto e mais dez dólares do cartão de fidelidade.", "wrong": "Porque o vendedor dá o tênis de graça por ser sábado.", "why": "O texto diz que tudo no fundo estava 20 por cento mais barato e que o cartão tirou mais dez dólares."},
+  {"q": "Por que Lena escreve I’m a real bargain hunter para a irmã?", "right": "Porque ela está orgulhosa de ter achado um bom preço.", "wrong": "Porque ela está triste por ter gastado muito dinheiro.", "why": "Depois de conseguir o desconto, Lena fica feliz e manda uma foto, o que mostra orgulho da compra."}
+ ],
+ "mission": {"mission": "Você está numa loja e quer comprar uma mochila. Pergunte o preço e peça um desconto.", "hint": "Use How much is… para o preço e Is there a discount? para o desconto.", "model": "Excuse me, how much is this backpack? Is there a discount today?", "surprise": "It’s $40, but today it’s 10 percent off. Do you have a loyalty card?", "adapt": "Diga que não tem o cartão e pergunte quanto custa agora.", "reply": "No, I don’t have one. How much is it now?", "live": "Com o professor, simule uma compra em loja: pergunte preços, peça desconto e decida o que comprar."},
+ "turn": {"index": 6, "offTopic": "I usually wear a size nine.", "why": "Ele perguntou quanto custa o outro par com desconto. Falar do tamanho do pé não responde ao preço."},
+ "examples": {}
+},
+{
+ "n": 252,
+ "listen": {"index": 7, "fact": "A parcela mensal é de US$ 25", "distractor": "A parcela mensal é de US$ 15", "question": "Quanto é a parcela mensal do notebook do meio?"},
+ "change": {"source": 4, "old": "four", "new": "six", "topic": "Quantas horas a bateria dura"},
+ "grammar": {"quote": "Then it’s as good as a new one for you.", "variant": "It isn’t as fast as a new one.",
+  "gap": "The old phone is not as fast ___ the new one.", "right": "as", "wrong": "than",
+  "rule": "Use as + adjetivo + as para dizer que duas coisas são iguais (as good as) e not as + adjetivo + as para dizer que uma é menos que a outra (not as fast as). Depois de not as fast, o certo é as, não than.",
+  "before": "The second-hand one is the cheapest.", "after": "The second-hand one is the best.",
+  "task": "Escreva uma frase comparando dois produtos que você conhece usando as… as.",
+  "sample": "My old phone is as good as my new one.",
+  "change": "Reescreva a frase usando not as… as no lugar de as… as."},
+ "story": "Hana wanted new headphones for school. She opened an online store and found three choices. The first pair was the best, but it cost $120. The second pair was not as expensive, and the third pair was the cheapest.\n\n“Is the cheap pair as good as the others?” she asked her brother Ken. He read the reviews. “The sound is great, but it isn’t as loud as the first pair,” he said. Hana only listened to music at home, so she did not need a loud pair. She also liked the second-hand pair, but Ken said the buyer had no warranty.\n\nBefore she bought them, Ken warned her about one thing. The battery of the cheap pair lasted only five hours. Hana thought about it and then chose the middle pair. It was not the cheapest, but it was the best deal for her. She ordered it and waited for the delivery.",
+ "words": "headphones = fones de ouvido · reviews = avaliações · battery = bateria",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Hana compara três fones online e escolhe o que é melhor para ela.", "wrong": "Hana compra o fone mais caro porque o irmão mandou.", "why": "Ela compara preço, som e bateria e fica com o par do meio, o melhor negócio para o uso dela."},
+  {"q": "O que Ken diz sobre o fone mais barato?", "right": "Que o som é ótimo, mas não é tão alto quanto o do primeiro par.", "wrong": "Que o som é ruim e a bateria dura dez horas.", "why": "O texto diz que o som é great, mas isn’t as loud as the first pair; a bateria dura só cinco horas."},
+  {"q": "Por que Hana não escolhe o fone mais barato?", "right": "Porque a bateria dele dura pouco, e ela pensou no uso.", "wrong": "Porque a loja não entrega o fone mais barato.", "why": "Ken avisou que a bateria do par barato dura só cinco horas, então ela escolheu o do meio."}
+ ],
+ "mission": {"mission": "Você precisa escolher entre dois celulares online. Um é mais barato, o outro tem bateria melhor. Explique sua escolha.", "hint": "Compare com as… as ou not as… as e use the cheapest ou the best.", "model": "The first phone is the cheapest, but it isn’t as good as the second one. I think the second phone is the best deal.", "surprise": "The second phone costs $50 more. Can you pay that?", "adapt": "Responda dizendo que não pode pagar tanto e escolha o mais barato.", "reply": "No, I can’t pay that much. I’ll take the cheapest one.", "live": "Com o professor, compare dois produtos que você quer comprar e diga qual é o melhor negócio."},
+ "turn": {"index": 4, "offTopic": "I like to read on the weekends.", "why": "Ela falou da bateria que dura só quatro horas. Falar de leitura no fim de semana não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 253,
+ "listen": {"index": 6, "fact": "A data de entrega é sexta", "distractor": "A data de entrega é segunda", "question": "Qual é a data de entrega da luminária?"},
+ "change": {"source": 5, "old": "ten", "new": "twenty", "topic": "Quanto o código economiza"},
+ "grammar": {"quote": "First, browse the store and pick one.", "variant": "First, look at the store and choose one.",
+  "gap": "First, ___ the lamp to your cart.", "right": "add", "wrong": "adds",
+  "rule": "Para dar passos de uma tarefa, use o verbo na forma simples, sem sujeito: Click add to cart, Type the code. Não coloque -s: o imperativo não muda.",
+  "before": "Type the promo code now.", "after": "Type the discount code now.",
+  "task": "Escreva dois passos para comprar algo online, usando First e Then.",
+  "sample": "First, add the shoes to your cart. Then go to the checkout page.",
+  "change": "Reescreva a frase usando First… Then… em duas frases."},
+ "story": "Mr. Chen needed a bike helmet, so he opened his laptop. First, he browsed the online store for ten minutes. The best helmet was blue, and he clicked add to cart. Then he saw a button on the screen: wish list. He pressed it, because he wanted a new bell too.\n\nAt the checkout page, the store asked for his address and a discount code. Mr. Chen remembered a promo code in his email. He typed it, but the screen said, “This code expired yesterday.” He was upset, so he called the store.\n\nA nice worker named Rita answered. She gave him a new code that saved him fifteen dollars. Mr. Chen typed it, and this time it worked. Rita also told him the delivery date: Thursday. “Perfect,” he said. “I’ll ride on Friday!”",
+ "words": "wish list = lista de desejos · expired = vencido · helmet = capacete",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Mr. Chen faz uma compra online e resolve um problema com o código de desconto.", "wrong": "Mr. Chen desiste de comprar o capacete porque a loja fecha.", "why": "Ele escolhe o capacete, o código vence, mas uma funcionária lhe dá outro e a compra funciona."},
+  {"q": "O que acontece com o primeiro código promocional?", "right": "Ele expirou ontem e não funcionou.", "wrong": "Ele funcionou, mas só para a campainha.", "why": "A tela diz que o código expired yesterday, então Mr. Chen liga para a loja."},
+  {"q": "Por que Mr. Chen diz I’ll ride on Friday?", "right": "Porque o capacete chega na quinta e ele já pode usar.", "wrong": "Porque a entrega vai demorar até a próxima semana.", "why": "Rita informa que a data de entrega é quinta, então ele já poderá andar de bicicleta na sexta."}
+ ],
+ "mission": {"mission": "Um amigo quer comprar fones online e não sabe como. Explique os passos para ele em duas ou três frases.", "hint": "Use First, Then e verbos simples: browse, add, type, click.", "model": "First, browse the store and add the headphones to your cart. Then go to the checkout page and type your discount code.", "surprise": "The code says it expired. What should I do?", "adapt": "Diga para ele procurar outro código ou ligar para a loja.", "reply": "Look for a new promo code, or call the store and ask for help.", "live": "Com o professor, explique como comprar um produto online, do carrinho até a data de entrega."},
+ "turn": {"index": 2, "offTopic": "My address is a little far from here.", "why": "Ele perguntou onde colocar o endereço. Dizer que o endereço é longe não responde onde digitá-lo."},
+ "examples": {}
+},
+{
+ "n": 254,
+ "listen": {"index": 6, "fact": "Ele comprou a jaqueta há doze dias", "distractor": "Ele comprou a jaqueta há dois dias", "question": "Há quanto tempo o cliente comprou a jaqueta?"},
+ "change": {"source": 1, "old": "small", "new": "tight", "topic": "O que há de errado com a jaqueta"},
+ "grammar": {"quote": "Hi, I’d like to return this jacket.", "variant": "Hi, I want to return this jacket.",
+  "gap": "I’d like ___ return this jacket.", "right": "to", "wrong": "for",
+  "rule": "Para pedir algo de forma educada, use I’d like + to + verbo (I’d like to return it). Para explicar o problema, use too + adjetivo: too small, too tight, too loose.",
+  "before": "It is too small.", "after": "It is too tight.",
+  "task": "Escreva uma frase pedindo para devolver uma roupa e dizendo o problema.",
+  "sample": "I’d like to return these jeans. They’re too tight.",
+  "change": "Reescreva a frase com I want no lugar de I’d like, mantendo o sentido."},
+ "story": "Carla bought a pair of sneakers online for her birthday. When they arrived, she put them on, and her heart sank. They were too tight, and she could not walk well. She tried thick socks, but it did not help.\n\nThe next day, Carla went to the store with the receipt. “I’d like to return these sneakers,” she told the clerk. “They’re the wrong size. They’re too small.” The clerk read the return policy and said, “You have thirty days, so no problem.” She also asked if Carla wanted to swap them.\n\nCarla chose a bigger size and tried them on. This time, they fit well. “Much better!” she said, smiling. The clerk put the old shoes in a box. Carla paid nothing more, and she left the store happy, ready to run in the park.",
+ "words": "tight = apertado · receipt = recibo · swap = trocar",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Carla troca um tênis que ficou pequeno por um tamanho maior na loja.", "wrong": "Carla pede o dinheiro de volta porque o tênis tem defeito.", "why": "O problema é o tamanho (too small), não um defeito, e ela troca por um número maior."},
+  {"q": "O que Carla leva à loja?", "right": "O recibo e os tênis.", "wrong": "Um cartão de fidelidade e meias grossas.", "why": "O texto diz que ela foi à loja with the receipt e devolveu os sneakers."},
+  {"q": "O que a leitura mostra sobre a política de devolução?", "right": "Que Carla ainda estava dentro do prazo de trinta dias.", "wrong": "Que a loja não aceita trocas depois de uma semana.", "why": "A funcionária diz que ela tem trinta dias, então a troca é possível sem problema."}
+ ],
+ "mission": {"mission": "Você comprou uma camiseta que ficou larga demais. Explique ao vendedor e peça para trocar.", "hint": "Use I’d like to… e too loose ou too big.", "model": "Hi, I’d like to swap this T-shirt. It’s too loose. Do you have a smaller size?", "surprise": "Do you have the receipt? I need it for the return policy.", "adapt": "Diga que comprou a camiseta há cinco dias e mostre o recibo.", "reply": "Yes, here it is. I bought it five days ago.", "live": "Com o professor, simule uma devolução na loja: explique o problema, mostre o recibo e peça uma troca."},
+ "turn": {"index": 4, "offTopic": "I walk to work every morning.", "why": "Ele pediu para trocar a jaqueta grande por uma média. Falar de caminhada para o trabalho não responde ao pedido."},
+ "examples": {}
+},
+{
+ "n": 255,
+ "listen": {"index": 3, "fact": "A gorjeta normal é de uns 18 por cento", "distractor": "A gorjeta normal é de uns 8 por cento", "question": "Qual gorjeta a Mei pergunta se é normal?"},
+ "change": {"source": 3, "old": "eighteen", "new": "twenty", "topic": "Porcentagem da gorjeta"},
+ "grammar": {"quote": "Let’s split the bill, okay?", "variant": "Let’s each pay half.",
+  "gap": "I’ll pay ___ the drinks, and you pay for the pizza.", "right": "for", "wrong": "to",
+  "rule": "Use Let’s + verbo para sugerir algo a um amigo (Let’s split the bill). Use I’ll pay for + o que você paga para se oferecer (I’ll pay for the drinks).",
+  "before": "I’ll pay for the tip.", "after": "I’ll pay for the drinks.",
+  "task": "Escreva uma frase oferecendo-se para pagar uma parte da conta.",
+  "sample": "I’ll pay for the dessert, and you pay for the pizza.",
+  "change": "Reescreva a frase com Let’s no lugar de I’ll."},
+ "story": "Jun, Maya, and Theo ate pizza after their basketball game. When the waiter brought the bill, it was $48. “Let’s split the bill,” said Maya. Theo had only a debit card, but the chip reader at the restaurant was slow that night.\n\n“I’ll pay for the tip in cash,” said Jun. He took ten dollars from his wallet, and the others thanked him. Then Maya counted: each person had to pay about $16 for the pizza. Theo owed Jun five dollars for his part of the tip.\n\n“Forget it,” Jun said. “Just pay me back with a pizza next week.” Theo laughed. “Deal. I’ll even pay for the drinks.” The waiter took the money and smiled. The three friends left the restaurant, already planning the next game and the next pizza.",
+ "words": "bill = conta · tip = gorjeta · owe = dever",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Três amigos dividem a conta da pizza e combinam como acertar o que devem.", "wrong": "Três amigos brigam porque ninguém quer pagar o jantar.", "why": "Eles dividem a conta, Jun paga a gorjeta em dinheiro e tudo termina com um acordo amigável."},
+  {"q": "Por que Jun paga a gorjeta em dinheiro?", "right": "Porque o leitor de cartão do restaurante estava lento.", "wrong": "Porque Theo não tinha cartão de débito.", "why": "O texto diz que Theo tinha um cartão, mas que o chip reader estava slow, então Jun usou dinheiro."},
+  {"q": "O que Jun quer receber de Theo depois?", "right": "Uma pizza na semana seguinte, em vez do dinheiro.", "wrong": "Cinco dólares no dia seguinte, sem falta.", "why": "Jun diz Forget it e pede que Theo pague com uma pizza na semana seguinte."}
+ ],
+ "mission": {"mission": "Você jantou com dois amigos e a conta chegou. Proponha dividir e diga o que você vai pagar.", "hint": "Use Let’s split… e I’ll pay for… com uma parte da conta.", "model": "Let’s split the bill. I’ll pay for the drinks, and you can pay for the dessert.", "surprise": "I only have cash. Is that okay?", "adapt": "Diga que não tem problema e ofereça-se para pagar com seu cartão.", "reply": "Sure, that’s fine. I’ll pay with my card, and you can pay me back in cash.", "live": "Com o professor, simule o fim de um jantar: divida a conta, fale de gorjeta e combine quem paga o quê."},
+ "turn": {"index": 1, "offTopic": "I think the pizza was great.", "why": "Ela perguntou se pode usar cartão de débito. Falar da comida não responde a essa pergunta."},
+ "examples": {}
+},
+{
+ "n": 256,
+ "listen": {"index": 3, "fact": "Ele vai guardar uns US$ 200 por mês", "distractor": "Ele vai guardar uns US$ 100 por mês", "question": "Quanto o Tom vai guardar por mês?"},
+ "change": {"source": 1, "old": "car", "new": "bike", "topic": "Para que o Tom está juntando dinheiro"},
+ "grammar": {"quote": "How much are you going to save each month?", "variant": "I’m saving for a car.",
+  "gap": "I’m going ___ save $100 each month.", "right": "to", "wrong": "for",
+  "rule": "Use I’m saving for + o objetivo (I’m saving for a trip) para dizer sua meta. Use I’m going to + verbo para falar do plano: I’m going to save $100 each month.",
+  "before": "I’m saving for a trip.", "after": "I’m saving for a bike.",
+  "task": "Escreva uma frase dizendo para que você quer juntar dinheiro e quanto vai guardar por mês.",
+  "sample": "I’m saving for a trip, and I’m going to save $80 each month.",
+  "change": "Reescreva a frase contando o plano com going to no lugar de will."},
+ "story": "Nora wanted to travel to Chile with her cousin next summer. She had a piggy bank, but it was almost empty. “I’m going to save $60 each month,” she said, “and I’m going to cut back on coffee.” She wrote her goal in a notebook.\n\nAt first, it was hard. Her friends went to cafés every Saturday, and Nora stayed home. She kept track of her spending in an app, so she could see the money in her emergency fund grow. After three months, she had $180.\n\nThen Nora got a pay raise at work. She decided to save $100 each month instead of $60. Her cousin was surprised. “Are you serious?” he asked. “Yes,” said Nora. “I’m saving for Chile, and nothing is going to stop me.”",
+ "words": "piggy bank = cofrinho · cut back = cortar gastos · pay raise = aumento de salário",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Nora faz um plano e economiza dinheiro para uma viagem.", "wrong": "Nora gasta toda a economia em cafés com os amigos.", "why": "Ela define uma meta, corta gastos e guarda dinheiro todo mês para ir ao Chile."},
+  {"q": "O que Nora usa para controlar seus gastos?", "right": "Um aplicativo no celular.", "wrong": "Um caderno que o primo lhe deu.", "why": "O texto diz que ela kept track of her spending in an app; o caderno só serviu para anotar o objetivo."},
+  {"q": "Por que Nora passa a guardar US$ 100 por mês?", "right": "Porque ganhou um aumento no trabalho.", "wrong": "Porque o primo vai pagar metade da viagem.", "why": "O texto diz que ela recebeu a pay raise e então decidiu economizar mais."}
+ ],
+ "mission": {"mission": "Você quer comprar um notebook no fim do ano. Conte o plano a um amigo: quanto vai guardar e o que vai cortar.", "hint": "Use I’m saving for… e I’m going to… para o plano.", "model": "I’m saving for a laptop. I’m going to save $100 each month, and I’m going to cut back on takeout.", "surprise": "That sounds hard. What if you need money for an emergency?", "adapt": "Diga que você tem uma reserva de emergência separada.", "reply": "I have a small emergency fund, so I’m not going to touch my laptop money.", "live": "Com o professor, fale de uma meta de economia e planeje quanto guardar a cada mês."},
+ "turn": {"index": 2, "offTopic": "I’m going to the gym after work.", "why": "Ele perguntou quanto vai guardar por mês. Falar da academia não responde sobre dinheiro."},
+ "examples": {}
+},
+{
+ "n": 257,
+ "listen": {"index": 2, "fact": "O celular quebrou e o conserto custou US$ 90", "distractor": "O celular foi roubado e custou US$ 90", "question": "Por que ele está sem dinheiro, segundo a explicação?"},
+ "change": {"source": 8, "old": "Friday", "new": "Monday", "topic": "Dia em que ele vai pagar"},
+ "grammar": {"quote": "Ana, can I borrow $40?", "variant": "Sure, I can lend you $40.",
+  "gap": "Can you ___ me $20 until Friday?", "right": "lend", "wrong": "borrow",
+  "rule": "Borrow é pegar emprestado (Can I borrow $40?). Lend é emprestar para outra pessoa (I can lend you $40). Em Can you ___ me $20?, quem fala pede que o outro empreste, então use lend.",
+  "before": "Can I borrow $40?", "after": "Can I borrow $50?",
+  "task": "Escreva uma frase pedindo dinheiro emprestado a um amigo e prometendo devolver.",
+  "sample": "Can I borrow $30? I’ll pay you back on Monday.",
+  "change": "Reescreva a frase de quem empresta usando lend no lugar de borrow."},
+ "story": "Leo was short of money in March. His rent money was ready, but his laptop broke, and the repair cost $70. He did not want a big debt, so he decided to ask his friend Sofia for help.\n\n“Can I borrow $70?” he asked. “I’m broke until my next paycheck.” Sofia was happy to help. “Sure, I can lend you the money,” she said. “Just pay me back when you can.” Leo promised to repay her before the end of the month. He wrote the date on his calendar.\n\nTwo weeks later, Leo paid off his debt in full. He also bought Sofia lunch to thank her. “You’re a good friend,” he said. Sofia laughed. “Last year, you lent me money too, remember? Now we’re even.”",
+ "words": "short of = faltando · debt = dívida · pay back = devolver o dinheiro",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Leo pede dinheiro emprestado a uma amiga e devolve o valor combinado.", "wrong": "Leo rouba dinheiro da amiga e depois tem vergonha.", "why": "Ele pede US$ 70, promete pagar e paga tudo antes do fim do mês."},
+  {"q": "Por que Leo precisa do dinheiro?", "right": "Porque o notebook quebrou e o conserto custou US$ 70.", "wrong": "Porque ele não consegue pagar o aluguel deste mês.", "why": "O texto diz que o dinheiro do aluguel estava pronto; o gasto foi o conserto do notebook."},
+  {"q": "O que Sofia quer dizer com Now we’re even?", "right": "Que os dois já se ajudaram e não devem nada um ao outro.", "wrong": "Que Leo ainda deve metade do dinheiro a ela.", "why": "Ela lembra que Leo a ajudou no ano passado, então os dois ficaram quites."}
+ ],
+ "mission": {"mission": "Você esqueceu a carteira e precisa de US$ 20 emprestados de um colega. Peça o dinheiro e diga quando vai pagar.", "hint": "Use Can I borrow…? e uma promessa com I’ll pay you back.", "model": "Can I borrow $20? I forgot my wallet. I’ll pay you back tomorrow.", "surprise": "I can lend you $20, but I need it back by Friday.", "adapt": "Diga que vai devolver na quinta e agradeça.", "reply": "No problem. I’ll give it back on Thursday. Thank you so much!", "live": "Com o professor, simule um pedido de empréstimo e combine quando e como vai pagar de volta."},
+ "turn": {"index": 0, "offTopic": "I’m going to the park on Sunday.", "why": "Ele pediu US$ 40 emprestados. Falar de um passeio no domingo não responde ao pedido."},
+ "examples": {}
+},
+{
+ "n": 258,
+ "listen": {"index": 2, "fact": "Há uma multa por atraso de US$ 15", "distractor": "Há uma multa por atraso de US$ 50", "question": "Qual cobrança a Ana encontra no extrato?"},
+ "change": {"source": 3, "old": "yearly", "new": "monthly", "topic": "Tipo de taxa no extrato"},
+ "grammar": {"quote": "There’s a $15 late fee here.", "variant": "What is this charge?",
+  "gap": "What ___ this charge on my statement?", "right": "is", "wrong": "are",
+  "rule": "Use What is this charge? para perguntar sobre uma cobrança só (singular) e What are these charges? para várias. Também dá para dizer There’s a late fee here para mostrar o item.",
+  "before": "What is this charge?", "after": "What is that charge?",
+  "task": "Escreva uma pergunta ao banco sobre uma cobrança que você não entende.",
+  "sample": "What is this $10 charge on my bank statement?",
+  "change": "Reescreva a pergunta no plural, usando What are…?"},
+ "story": "Mr. Green looked at his bank statement on Sunday night. His balance was lower than he expected. He saw his utilities and his groceries, but one line was new: a subscription of $12 for a music app. He did not remember it.\n\n“What is this charge?” he asked his wife. She laughed. “That is the app our son uses,” she said. “He signed up last month.” Mr. Green was not angry, but he wanted to be careful. He also found a bank fee of $3 and a late fee of $10, and those were a surprise.\n\nThe next morning, he called the bank. The worker explained that his payment arrived one day late. She removed the late fee and told him how to avoid it next time. Mr. Green thanked her and set a reminder on his phone.",
+ "words": "bank statement = extrato bancário · subscription = assinatura · late fee = multa por atraso",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Mr. Green analisa o extrato, entende as cobranças e resolve um problema com o banco.", "wrong": "Mr. Green fecha a conta no banco porque está com raiva.", "why": "Ele pergunta sobre a cobrança, liga para o banco e consegue remover a multa por atraso."},
+  {"q": "Quem usa o aplicativo de música da assinatura?", "right": "O filho de Mr. Green.", "wrong": "A esposa de Mr. Green.", "why": "A esposa explica que o app é usado pelo filho, que se inscreveu no mês anterior."},
+  {"q": "Por que Mr. Green coloca um lembrete no celular?", "right": "Para não pagar com atraso e evitar outra multa.", "wrong": "Para lembrar de cancelar a assinatura do banco.", "why": "A funcionária explicou que o pagamento chegou um dia atrasado e disse como evitar a multa."}
+ ],
+ "mission": {"mission": "Você viu uma cobrança de US$ 8 que não conhece no seu extrato. Escreva uma mensagem curta ao banco.", "hint": "Use What is this charge? e diga o valor e o motivo da dúvida.", "model": "Hello, what is this $8 charge on my statement? I don’t recognize it. Can you explain it?", "surprise": "It’s a monthly subscription from last week. Do you want to cancel it?", "adapt": "Responda que sim, quer cancelar e peça uma confirmação por e-mail.", "reply": "Yes, please cancel it. Can you send me an email to confirm?", "live": "Com o professor, leia um extrato imaginário e pergunte sobre taxas, multas e cobranças extras."},
+ "turn": {"index": 4, "offTopic": "I paid my phone bill yesterday.", "why": "Ele perguntou sobre a taxa anual numa conta que era grátis. Falar da conta de telefone não responde sobre a taxa."},
+ "examples": {}
+},
+{
+ "n": 259,
+ "listen": {"index": 3, "fact": "Ela precisa pagar US$ 5 antes", "distractor": "Ela precisa pagar US$ 50 antes", "question": "Quanto a mensagem pede que a Rosa pague antes do suposto prêmio?"},
+ "change": {"source": 3, "old": "phone", "new": "trip", "topic": "O prêmio da mensagem"},
+ "grammar": {"quote": "Be careful, Rosa. Don’t click that link.", "variant": "Never share your password.",
+  "gap": "___ share your bank password with anyone.", "right": "Never", "wrong": "Nobody",
+  "rule": "Para avisar ou dar um conselho, use o verbo simples: Be careful, Don’t click, Never share. Não existe sujeito na frase. Never reforça que é proibido, sempre.",
+  "before": "Never share your password.", "after": "Never share your number.",
+  "task": "Escreva dois avisos para um amigo se proteger de golpes.",
+  "sample": "Be careful with unknown numbers. Never share your password.",
+  "change": "Reescreva Don’t click that link com Never no lugar de Don’t."},
+ "story": "Mrs. Kim was at home when her phone rang. It was an unknown number. A man said, “Hello, I’m from your bank. We found a problem with your account. Please tell me your password to verify your identity.”\n\nMrs. Kim felt nervous, but she remembered her grandson’s advice: “Be careful with strange calls, and never share your password.” She said, “I’ll call the bank myself,” and hung up the phone. Then she called her grandson, Paul.\n\nPaul told her the call was a scam. “Scammers often sound polite, Grandma,” he said. “Never share your information. Block that number now.” Mrs. Kim blocked it, and then Paul helped her check her account. It was safe. Mrs. Kim smiled and said, “I’m glad I listened to you.”",
+ "words": "scam = golpe · verify = confirmar · block = bloquear",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Mrs. Kim evita um golpe ao não passar a senha para um desconhecido.", "wrong": "Mrs. Kim perde dinheiro porque confia no homem do telefone.", "why": "Ela lembra do conselho do neto, desliga e liga para o neto, e a conta continua segura."},
+  {"q": "O que o homem do telefone pede a Mrs. Kim?", "right": "A senha da conta para confirmar sua identidade.", "wrong": "O número do cartão para enviar um prêmio.", "why": "Ele diz que é do banco e pede a password para verify her identity."},
+  {"q": "Por que Mrs. Kim diz I’ll call the bank myself?", "right": "Porque ela desconfia e prefere ligar para o número verdadeiro do banco.", "wrong": "Porque ela acredita no homem e quer ligar de novo mais tarde.", "why": "O aviso do neto a deixa desconfiada, e ligar ela mesma é a forma segura de confirmar."}
+ ],
+ "mission": {"mission": "Sua avó recebeu um e-mail dizendo que ganhou um prêmio. Avise-a para ela não cair no golpe.", "hint": "Use Be careful, Don’t click e Never share em frases curtas.", "model": "Be careful, Grandma. Don’t click that link. Never share your password.", "surprise": "But the email says I only have to pay $2. Is that okay?", "adapt": "Diga que não é seguro e peça para ela mostrar o e-mail a você.", "reply": "No, it isn’t safe. It’s a scam. Please show me the email first.", "live": "Com o professor, dê conselhos para um amigo reconhecer mensagens falsas e proteger sua conta."},
+ "turn": {"index": 1, "offTopic": "I’m going to bake a cake tonight.", "why": "Ela disse que recebeu uma mensagem estranha de um número desconhecido. Falar de um bolo não reage a isso."},
+ "examples": {}
+},
+{
+ "n": 260,
+ "listen": {"index": 4, "fact": "O envio é grátis acima de US$ 35", "distractor": "O envio é grátis acima de US$ 50", "question": "A partir de qual valor o envio é grátis?"},
+ "change": {"source": 0, "old": "book", "new": "bike", "topic": "O que a Ivy quer comprar"},
+ "grammar": {"quote": "I’m going to wait for payday and buy the cheapest copy.", "variant": "Be careful with your bank account.",
+  "gap": "Be ___ with your password this week.", "right": "careful", "wrong": "carefully",
+  "rule": "Depois de be, use adjetivo: Be careful. Use going to + verbo para falar de planos: I’m going to wait for payday. Aqui, careful descreve como a pessoa deve ser, então não leva -ly.",
+  "before": "I’m going to wait for payday.", "after": "I’m going to wait for Friday.",
+  "task": "Escreva uma frase com going to dizendo o que você vai fazer com seu dinheiro este mês.",
+  "sample": "I’m going to save twenty dollars and buy a gift for my sister.",
+  "change": "Reescreva a frase usando Be careful em um aviso a um amigo."},
+ "story": "It was the last week of the month, and Ivy had only a few coins in her bank account. Payday was on Friday. She wanted to buy a gift for her mother, but her expenses were high. “I’m going to be careful,” she told herself.\n\nOn Tuesday, Ivy found a nice scarf online. The sale price was $22, and the free shipping started over $20. “It’s worth it,” she thought, but she did not click buy. She waited for payday. Meanwhile, she cooked at home and found a free movie in the library.\n\nOn Friday, Ivy received her salary. She bought the scarf, and it arrived three days later. Her mother loved it. “You saved money and still found a great gift,” she said. Ivy smiled. “I’m going to do this every month.”",
+ "words": "payday = dia do pagamento · expense = despesa · worth = que vale a pena",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Ivy cuida do dinheiro no fim do mês e compra o presente só no dia do pagamento.", "wrong": "Ivy gasta tudo no primeiro dia e fica sem dinheiro.", "why": "Ela espera até sexta, evita gastos e compra o cachecol quando recebe o salário."},
+  {"q": "O que Ivy faz enquanto espera o dia do pagamento?", "right": "Cozinha em casa e assiste a um filme grátis na biblioteca.", "wrong": "Pede dinheiro emprestado a um amigo.", "why": "O texto diz que ela cooked at home e encontrou um filme grátis; não menciona empréstimo."},
+  {"q": "O que Ivy quer dizer com I’m going to do this every month?", "right": "Que pretende planejar compras e esperar o pagamento todos os meses.", "wrong": "Que pretende comprar um cachecol novo todo mês.", "why": "A frase mostra que ela gostou do resultado de esperar e economizar, e quer repetir o plano."}
+ ],
+ "mission": {"mission": "É fim de mês e você tem pouco dinheiro. Conte a um amigo seu plano para os próximos dias.", "hint": "Misture Be careful, going to e uma palavra de dinheiro (balance, discount, borrow).", "model": "I’m going to be careful this week. I’m going to wait for payday, and I’m going to cook at home.", "surprise": "I can lend you $20 if you need it. Do you want it?", "adapt": "Agradeça, aceite o empréstimo e diga quando vai pagar de volta.", "reply": "Thank you! Yes, please. I’ll pay you back on Friday.", "live": "Com o professor, revise o bloco: fale de preço, desconto, conta, empréstimo e golpes em uma conversa sobre dinheiro."},
+ "turn": {"index": 5, "offTopic": "The movie starts at seven o’clock.", "why": "Ele disse que ela pode devolver o livro se não gostar. Falar do horário de um filme não responde a isso."},
+ "examples": {}
+}
+]
