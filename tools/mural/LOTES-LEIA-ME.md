@@ -72,3 +72,10 @@ Como os campos são usados no player (`professor/mural/a1.js`):
 - Missões com mais autonomia: 3 a 4 frases, dar opinião com justificativa, resolver um problema com mais de uma etapa; `surprise` deve forçar uma mudança de plano ou de ponto de vista.
 - `gap`: só uma opção correta e natural; evite distratores absurdos, prefira confusões reais de aprendizes (tempo verbal, preposição, ordem).
 - Diálogos-base podem ter pequenas falhas: não use frases suspeitas em `quote`, `fact` ou `change`.
+
+## Lotes do B2 (arquivo `tools/mural/lotes/b2_N_M.json`)
+- Mesmo formato; base em `professor/mural/data/B2.json`.
+- Leitura (`story`): 180 a 260 palavras em 3 ou 4 parágrafos (separados por \n\n), com personagem, dilema/decisão e consequência; registro de B2 (conectores como nevertheless, as a result, in spite of; voz passiva, condicionais mistas, discurso indireto, estruturas de ênfase).
+- Planeje a história em torno de pelo menos 4 palavras do vocabulário da aula; não as encaixe à força depois.
+- Missões mais abertas: 4 a 5 frases, argumentar, comparar opções, negociar; o `surprise` deve introduzir um contra-argumento ou uma restrição nova.
+- `gap` e demais itens como nos outros níveis: só uma opção correta, natural em inglês americano; evite termos britânicos (use fall, apartment, truck, cookie, etc.).
