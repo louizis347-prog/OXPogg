@@ -1,0 +1,352 @@
+[
+ {
+  "n": 11,
+  "listen": {"index": 4, "fact": "Ben vai vigiar logins não autorizados até sexta", "distractor": "Ben vai trocar todas as senhas hoje", "question": "O que Ben vai fazer?"},
+  "change": {"source": 1, "old": "month", "new": "week", "topic": "Quando o e-mail de ransomware foi enviado"},
+  "grammar": {
+   "quote": "All the passwords should be changed today, before the fallout gets worse.",
+   "variant": "We should change all the passwords today, before the fallout gets worse.",
+   "gap": "Some customer files ___ been copied last night, but we can’t be sure.",
+   "right": "might have", "wrong": "might",
+   "rule": "Para falar de uma possibilidade no passado na voz passiva, use modal + have been + particípio: might have been copied, must have been stolen. Para uma recomendação no presente, use modal + be + particípio: should be changed.",
+   "before": "The passwords should be changed today.",
+   "after": "The passwords should be changed tomorrow.",
+   "task": "Escreva uma frase na passiva dizendo o que deve ser feito depois de um problema de segurança na sua empresa.",
+   "sample": "All the accounts should be protected with stronger authentication, and the old server must be replaced this week.",
+   "change": "Reescreva “We should change all the passwords” na passiva, começando por All the passwords."
+  },
+  "story": "Dana had been the security manager at a small online pharmacy for only three months when the alert arrived at two in the morning. Someone had tried to hijack the admin accounts, and a strange piece of malware was running on one of the servers. By sunrise, the team had found the cause: an old vulnerability that nobody had fixed because the system “had always worked.”\n\nThe owner, Mr. Farias, wanted to keep everything quiet. “If customers hear about this intrusion, they will leave,” he said. Dana disagreed. She explained that some files might have been copied, and that the customers should be told before they read about it online. She also warned that a second attack would be far worse if the company had hidden the first one.\n\nAfter a tense hour, Mr. Farias agreed, but only if Dana presented a clear plan. She wrote that every password should be changed, that stronger authentication must be added, and that unauthorized logins would be blocked automatically. Nevertheless, the cost worried him, so Dana offered a compromise: the team would start with the most critical servers and keep tabs on the rest until the budget allowed a full upgrade.\n\nThe next morning, the email to customers went out. To everyone’s surprise, only a handful of people canceled their accounts, and many thanked the company for being honest.",
+  "words": "hijack = sequestrar (conta) · intrusion = invasão · keep tabs on = ficar de olho em · unauthorized = não autorizado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dana convence o dono a contar a verdade aos clientes sobre uma invasão e propõe um plano realista.", "wrong": "Dana descobre que o dono foi o responsável pelo ataque e decide pedir demissão.", "why": "O texto mostra o conflito entre esconder o ataque e ser transparente, resolvido com um plano e um e-mail aos clientes."},
+   {"q": "Qual foi a causa do problema, segundo o texto?", "right": "Uma vulnerabilidade antiga que ninguém tinha corrigido.", "wrong": "Uma senha fraca que Dana criou nas primeiras semanas de trabalho.", "why": "O texto diz que a equipe encontrou “an old vulnerability that nobody had fixed” no sistema que sempre funcionou."},
+   {"q": "Por que Dana propôs começar pelos servidores mais críticos?", "right": "Porque o custo preocupava o dono, e ela buscou um meio-termo.", "wrong": "Porque os outros servidores não podiam ser atacados.", "why": "Depois de “the cost worried him”, ela oferece um acordo: priorizar o mais crítico e vigiar o restante até haver orçamento."}
+  ],
+  "mission": {
+   "mission": "Você é responsável pela segurança de uma empresa que sofreu uma invasão. Convença o diretor de que os clientes devem ser avisados e proponha o que deve ser feito. Escreva 4 ou 5 frases.",
+   "hint": "Use modal + be/have been + particípio: should be told, might have been copied, must be fixed. Compare avisar agora com esconder o problema.",
+   "model": "I think the customers should be told today. Some data might have been copied, and if we say nothing, we could lose their trust for good. All the passwords must be changed, and stronger authentication should be added by Friday. In spite of the cost, it is much cheaper than a lawsuit.",
+   "surprise": "I understand, but our biggest client is about to renew the contract. What if the news makes them cancel?",
+   "adapt": "Responda ao contra-argumento: avise esse cliente pessoalmente antes do comunicado geral.",
+   "reply": "Then that client should be called first, and the explanation must be honest. Nevertheless, a cancellation would be less damaging than a leak that is discovered later.",
+   "live": "Com o professor, simule uma reunião de crise e use três frases com modal + be/have been + particípio."
+  },
+  "turn": {"index": 5, "offTopic": "I think the cafeteria opens at noon on Fridays.", "why": "Ele perguntou se algum dado de cliente foi copiado. Falar do horário da cafeteria não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 12,
+  "listen": {"index": 4, "fact": "O prefeito está em impasse com a empreiteira sobre quem paga", "distractor": "O prefeito já pagou a empreiteira", "question": "O que se acredita sobre o prefeito?"},
+  "change": {"source": 2, "old": "forty", "new": "twenty", "topic": "Quantos minutos o desvio acrescenta"},
+  "grammar": {
+   "quote": "It’s said that the pipes under the road were over fifty years old.",
+   "variant": "The pipes under the road are said to have been over fifty years old.",
+   "gap": "The mayor is believed ___ in a stalemate with the contractor.",
+   "right": "to be", "wrong": "be",
+   "rule": "It is said/believed that… pode virar Sujeito + is said/believed + to + infinitivo: The mayor is believed to be in a stalemate. Para algo anterior, use to have + particípio: said to have been.",
+   "before": "It is expected to begin on Monday.",
+   "after": "It is expected to begin on Friday.",
+   "task": "Escreva uma frase com “is said to” ou “is believed to” sobre algo que acontece no seu bairro ou cidade.",
+   "sample": "The old bridge in my town is said to be unsafe, and it is believed to have been built in the 1950s.",
+   "change": "Reescreva “It’s said that the pipes were old” começando por The pipes."
+  },
+  "story": "On Tuesday morning, Elena found the street in front of her bakery cordoned off with yellow tape. A sinkhole, wide enough to swallow a small truck, had opened overnight. It was said that the water pipes underneath were more than fifty years old, and the city engineer was believed to have warned about them twice.\n\nElena’s problem was simple: no customers could reach her shop. A crew with a jackhammer arrived at noon, but the noise made it worse, and the dust covered her pastries. She called the mayor’s office and was told that the excavation would begin on Monday, once the city and the contractor agreed on who would pay. In the meantime, the whole block would be closed.\n\nInstead of waiting, Elena made a decision. She loaded her best bread into her car and sold it on the next street, where a small market was held every week. Nevertheless, she was losing money, so she also posted a message online asking neighbors to order by phone. To her surprise, dozens of people answered, and some even offered to pick up the orders themselves.\n\nBy the time the workers resurfaced the road three weeks later, Elena had a new delivery service. The infrastructure of the city had failed her, but her customers had not.",
+  "words": "sinkhole = cratera no solo · cordon off = isolar · jackhammer = britadeira · excavation = escavação · resurface = repavimentar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma dona de padaria encontra uma solução criativa depois que uma cratera isola sua rua.", "wrong": "Uma dona de padaria fecha o negócio porque a prefeitura não conserta a rua.", "why": "Elena vende em outra rua, aceita encomendas por telefone e termina com um novo serviço de entrega."},
+   {"q": "Por que a obra não começou logo?", "right": "Porque a prefeitura e a empreiteira ainda discutiam quem pagaria.", "wrong": "Porque o engenheiro da cidade estava de férias.", "why": "A escavação só começaria na segunda, “once the city and the contractor agreed on who would pay”."},
+   {"q": "O que a atitude de Elena sugere sobre ela?", "right": "Que ela prefere agir a esperar que o problema seja resolvido por outros.", "wrong": "Que ela culpa os clientes pela queda nas vendas.", "why": "“Instead of waiting, Elena made a decision”: ela vendeu em outro lugar e criou entregas."}
+  ],
+  "mission": {
+   "mission": "Uma obra interditou a rua do seu trabalho por três semanas. Explique a um colega o que se diz sobre o problema e proponha como a equipe pode trabalhar nesse período. Escreva 4 ou 5 frases.",
+   "hint": "Use It is said that… e He/She/It is believed to…; depois compare duas opções, como trabalhar de casa ou em outro lugar.",
+   "model": "It is said that the road will be closed for three weeks, and the contractor is believed to be late with the payments. We could work from home, or we could rent a small room near the station. In spite of the extra cost, I think working from home is the safer option, because the detour takes forty minutes.",
+   "surprise": "Working from home sounds fine, but the clients said they prefer to meet us in person. What should we do?",
+   "adapt": "Negocie: proponha reuniões presenciais em um café ou sala alugada perto dos clientes, uma ou duas vezes por semana.",
+   "reply": "In that case, we could meet them twice a week at a coworking space. The rest of the work can be done from home, so nobody has to deal with the traffic every day.",
+   "live": "Com o professor, comente uma notícia da sua cidade usando duas frases com is said to e duas com is believed to."
+  },
+  "turn": {"index": 2, "offTopic": "I usually take the bus on Sundays.", "why": "Ele pergunta se a prefeitura está fazendo algo sobre o congestionamento. Falar de ônibus aos domingos não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 13,
+  "listen": {"index": 1, "fact": "Ele renovou o passaporte no consulado do centro em dois dias", "distractor": "Ele renovou o passaporte pelo correio em duas semanas", "question": "Como a pessoa renovou o passaporte?"},
+  "change": {"source": 1, "old": "two", "new": "five", "topic": "Quantos dias a renovação levou"},
+  "grammar": {
+   "quote": "I had it done at the consulate downtown, and it took two days.",
+   "variant": "I got it done at the consulate downtown, and it took two days.",
+   "gap": "I ___ my documents notarized yesterday, so now I can apply.",
+   "right": "had", "wrong": "made",
+   "rule": "Have/get + objeto + particípio indica um serviço feito por outra pessoa: I had my passport renewed. Get é um pouco mais informal. Não se usa make nessa estrutura.",
+   "before": "I had it done at the consulate.",
+   "after": "I had it done at the bank.",
+   "task": "Escreva uma frase com have/get something done sobre um serviço que você contratou ou gostaria de contratar.",
+   "sample": "Last month I had my car repaired, and next week I’m going to get my hair cut.",
+   "change": "Reescreva “The consulate renewed my passport” usando I had my passport…"
+  },
+  "story": "Rafael had finally received a job offer in Lisbon, but the company needed his diploma to be legalized before the first day of work. He had never dealt with this kind of paperwork, and the deadline was only three weeks away.\n\nFirst, he had his diploma notarized at a local office. Then he learned that an apostille was also required, so he stood in line at a government building for almost four hours. When he reached the window, the clerk told him that his passport was about to expire, and that the consulate would not accept it. “You should have had it renewed months ago,” she said, without smiling.\n\nA coworker, Bruno, suggested a shortcut: he knew a man who could prepare the papers faster, even without all the documents. Rafael was tempted, since time was running out, but he refused. A document that looked like a forgery could cost him the job, or even worse. Instead, he booked an early appointment, took a book, and prepared to wait.\n\nIt worked, though not perfectly. His passport was renewed in two days, and he got his affidavit signed the same afternoon. Because he had skipped nothing, the consulate approved everything on the first try. Rafael left feeling that the honest way had been slower, but at least it had been safe.",
+  "words": "notarize = autenticar em cartório · apostille = apostila (de Haia) · expiry = vencimento · affidavit = declaração juramentada · forgery = falsificação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Rafael cumpre todas as etapas legais para validar seus documentos, em vez de usar um atalho arriscado.", "wrong": "Rafael desiste do emprego em Lisboa porque os documentos custam muito caro.", "why": "O texto mostra que ele recusa o atalho de Bruno e consegue a aprovação na primeira tentativa."},
+   {"q": "Por que a atendente criticou Rafael?", "right": "Porque o passaporte dele estava perto de vencer e deveria ter sido renovado antes.", "wrong": "Porque ele chegou ao guichê depois do horário de fechamento.", "why": "Ela diz “You should have had it renewed months ago” ao notar que o passaporte estava prestes a expirar."},
+   {"q": "O que se pode inferir sobre a decisão de Rafael de recusar o atalho?", "right": "Que ele considerou o risco de perder o emprego maior do que o benefício de ganhar tempo.", "wrong": "Que ele não confiava em Bruno porque os dois eram concorrentes.", "why": "O texto diz que um documento com aparência de falsificação poderia custar o emprego."}
+  ],
+  "mission": {
+   "mission": "Você vai se mudar para outro país e precisa de vários documentos. Conte a um amigo o que já mandou fazer, o que ainda precisa fazer e por que prefere o caminho oficial. Escreva 4 ou 5 frases.",
+   "hint": "Use have/get something done: I had my diploma notarized, I need to get my passport renewed. Compare a opção oficial com um atalho.",
+   "model": "I had my diploma notarized last week, and I still need to get my passport renewed. A friend suggested a shortcut, but I would rather wait than risk a problem later. In spite of the long lines, the official way is safer, so I’m going to book an appointment tomorrow morning.",
+   "surprise": "You could pay an agency to get everything done for you. It costs more, but you wouldn’t have to wait in line. What do you think?",
+   "adapt": "Considere a proposta: aceite uma parte do serviço (como a tradução), mas diga o que ainda fará por conta própria.",
+   "reply": "That’s a fair point. I’ll have the translation done by the agency, but I’ll take the documents to the consulate myself, because I want to check everything before they are submitted.",
+   "live": "Com o professor, simule uma conversa sobre serviços que você contrata e use três frases com have/get something done."
+  },
+  "turn": {"index": 2, "offTopic": "I think the exam is next Tuesday afternoon.", "why": "Ele comenta que ouviu dizer que o prazo de processamento é horrível. Falar de uma prova na terça não responde a isso."},
+  "examples": {"forgery": ["The clerk spotted the forgery immediately because the stamp looked wrong.", "A atendente percebeu a falsificação imediatamente porque o carimbo parecia errado."]}
+ },
+ {
+  "n": 14,
+  "listen": {"index": 3, "fact": "Mia negou que os prazos dela tivessem atrasado", "distractor": "Mia admitiu que os prazos dela tinham atrasado", "question": "O que a Mia disse sobre os prazos?"},
+  "change": {"source": 1, "old": "three", "new": "two", "topic": "Quantos dias por semana no escritório"},
+  "grammar": {
+   "quote": "He insisted that everyone come in three days a week.",
+   "variant": "He insisted that everyone should come in three days a week.",
+   "gap": "She denied ___ the report before the meeting.",
+   "right": "deleting", "wrong": "to delete",
+   "rule": "Deny e admit são seguidos de -ing ou de that: She denied deleting it, She admitted that she was late. Insist that pede o verbo na forma base ou com should: He insisted that everyone come.",
+   "before": "Mia denied that her deadlines had slipped.",
+   "after": "Mia admitted that her deadlines had slipped.",
+   "task": "Escreva uma frase com claim, insist, admit ou deny para relatar o que alguém disse sobre o trabalho.",
+   "sample": "My manager claimed that remote workers are less productive, but I denied it and showed him my results.",
+   "change": "Reescreva “I will admit that I miss the office” com I admitted…"
+  },
+  "story": "When the company announced that everyone had to return to the office, Priya felt a knot in her stomach. She managed a team of seven people spread across four timezones, and they had worked well together for two years, without ever sharing a room.\n\nAt the staff meeting, the director insisted that creativity needed face-to-face contact. He claimed that productivity dropped when people telecommuted, and he suggested that the team might fit the company culture better if they were onsite. Priya did not deny that some conversations were easier in person. She even admitted that she missed the lunches. Nevertheless, she pointed out that her best developer lived eight hours away, and that moving him would cost the company more than the supposed loss.\n\nInstead of arguing, Priya proposed a trial. For one month, the team would meet in person twice a week, and everyone would keep a record of their results. If productivity fell, the director’s plan would be adopted. If it stayed the same, the team would decide how to work.\n\nThe director hesitated, but he finally accepted. Four weeks later, the numbers showed no drop, and the team members who once complained of isolation said that the two shared days were enough. The director admitted that he had been wrong about visibility, though he still insisted that culture mattered. Priya did not argue. She had already won the point that mattered.",
+  "words": "telecommute = trabalhar à distância · productivity = produtividade · onsite = presencial · timezone = fuso horário · isolation = isolamento",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Priya propõe um teste de um mês para resolver um desacordo sobre trabalho remoto com dados reais.", "wrong": "Priya aceita as ordens do diretor e muda toda a equipe de cidade.", "why": "Em vez de discutir, ela propõe uma experiência de um mês, e os resultados mostram que a produtividade não caiu."},
+   {"q": "O que Priya admitiu durante a reunião?", "right": "Que algumas conversas são mais fáceis pessoalmente e que ela sentia falta dos almoços.", "wrong": "Que a equipe dela estava com os prazos atrasados.", "why": "O texto diz que ela não negou o valor das conversas presenciais e que “missed the lunches”."},
+   {"q": "O que o final do texto sugere sobre o diretor?", "right": "Que ele aceitou os dados, mas manteve a opinião sobre a importância da cultura da empresa.", "wrong": "Que ele passou a defender o trabalho remoto para todos.", "why": "Ele admitiu que errou sobre a visibilidade, mas “still insisted that culture mattered”."}
+  ],
+  "mission": {
+   "mission": "Sua empresa quer que todos voltem ao escritório. Relate o que o diretor disse, o que você pensa e proponha uma solução. Escreva 4 ou 5 frases.",
+   "hint": "Use claim, insist, admit ou deny para relatar falas (He claimed that…, I admit that…) e termine com uma proposta de teste ou de acordo.",
+   "model": "The director claimed that people are more productive in the office, and he insisted that everyone come in four days a week. I admit that some meetings are better in person, but I deny that working from home hurts our results. In my opinion, we should try two onsite days for one month and then compare the numbers.",
+   "surprise": "That sounds fair, but the managers say they can’t see who is working when the team is at home. How would you solve that?",
+   "adapt": "Responda com uma medida concreta para dar visibilidade ao trabalho, como relatórios curtos ou reuniões diárias de dez minutos.",
+   "reply": "We could send a short report every Friday and have a ten-minute call each morning. That way, the managers would see the progress without watching anyone.",
+   "live": "Com o professor, relate uma discussão recente usando claimed, insisted, admitted e denied."
+  },
+  "turn": {"index": 7, "offTopic": "I usually eat lunch at around noon.", "why": "Ele propõe um teste de um mês antes de decidir e a resposta natural é sobre enviar a proposta. Falar do almoço não tem relação."},
+  "examples": {}
+ },
+ {
+  "n": 15,
+  "listen": {"index": 3, "fact": "Um especialista alertou para não confiar em sistemas sem transparência", "distractor": "Um especialista pediu mais carros autônomos nas ruas", "question": "Sobre o que o especialista alertou?"},
+  "change": {"source": 5, "old": "strict", "new": "simple", "topic": "Que tipo de regras a professora pediu"},
+  "grammar": {
+   "quote": "A speaker accused the company of hiding how its algorithm makes decisions.",
+   "variant": "A speaker said that the company was hiding how its algorithm makes decisions.",
+   "gap": "The expert warned us ___ any system without transparency.",
+   "right": "not to trust", "wrong": "don’t trust",
+   "rule": "Warn, urge e advise são seguidos de pessoa + (not) to + infinitivo: She warned us not to trust it. Accuse usa a preposição of + -ing: He accused them of hiding the data.",
+   "before": "A professor urged lawmakers to pass strict rules.",
+   "after": "A professor urged lawmakers to pass clear rules.",
+   "task": "Escreva uma frase com warn, urge ou accuse of sobre uma discussão sobre tecnologia.",
+   "sample": "A journalist warned us not to share personal data, and she accused the company of selling it.",
+   "change": "Reescreva “Be careful with this app,” she told us, com She warned us…"
+  },
+  "story": "Tomás had always loved technology, so he was proud to work for a company that built a hiring program driven by artificial intelligence. The software read thousands of resumes and chose the best candidates in minutes. Nobody asked how it made its choices, and nobody needed to, because the results seemed objective.\n\nThat changed when a journalist wrote that the program discriminated against women over forty. She accused the company of hiding the problem and urged the public to demand transparency. The CEO denied it, and insisted that the system was fair, but Tomás wondered. He had noticed that the training data came mostly from young men.\n\nFacing a moral dilemma, he checked the numbers himself. The pattern was clear: candidates with career breaks received lower scores. Tomás knew that if he disclosed this, he might lose his job, yet staying quiet meant that people were being hurt by a machine. He warned his manager first, who advised him to “keep it internal.” Nevertheless, Tomás felt that internal solutions had already failed.\n\nIn the end, he sent his findings to the journalist and signed his name. The company suspended the program for review and promised a public audit. Tomás was not fired, but his coworkers treated him coldly for months. He never regretted it, though. A system that makes decisions about people, he said later, must always be accountable to them.",
+  "words": "discriminate = discriminar · disclose = divulgar · moral dilemma = dilema moral · transparency = transparência · accountable = responsável",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um funcionário revela que um programa de IA discrimina candidatos e enfrenta as consequências.", "wrong": "Um funcionário cria um programa de IA que acaba com o desemprego.", "why": "O texto mostra a descoberta do viés, o dilema de Tomás e sua decisão de divulgar os dados."},
+   {"q": "O que a jornalista fez?", "right": "Acusou a empresa de esconder o problema e pediu transparência ao público.", "wrong": "Elogiou a empresa por contratar mais mulheres acima de quarenta anos.", "why": "O texto diz que ela “accused the company of hiding the problem and urged the public to demand transparency”."},
+   {"q": "Por que Tomás decidiu procurar a jornalista?", "right": "Porque a resolução interna já havia falhado e ele não queria que pessoas fossem prejudicadas.", "wrong": "Porque queria ser demitido e receber uma indenização.", "why": "Depois do conselho de manter tudo interno, ele sente que as soluções internas “had already failed”."}
+  ],
+  "mission": {
+   "mission": "Você assistiu a um debate sobre o uso de IA em contratações. Relate o que foi dito e dê sua opinião sobre o que as empresas devem fazer. Escreva 4 ou 5 frases.",
+   "hint": "Use warn, urge e accuse of para relatar o debate; depois compare as vantagens e os riscos da tecnologia.",
+   "model": "At the debate, a speaker warned us not to trust any program without transparency, and another urged the government to pass new rules. Some people accused the companies of hiding how their systems work. In my opinion, AI can save time, but it should be checked by people, since a machine can discriminate without anyone noticing.",
+   "surprise": "But if a human checks every decision, the company won’t save any time. Isn’t that the whole point of using AI?",
+   "adapt": "Responda ao contra-argumento: proponha que humanos revisem apenas uma amostra e os casos duvidosos.",
+   "reply": "Not necessarily. People could review a sample of the decisions and every case with a low score. That would still save time, and it would make the company accountable.",
+   "live": "Com o professor, relate um debate ou uma notícia usando warned, urged e accused…of."
+  },
+  "turn": {"index": 5, "offTopic": "Yes, I had pasta for dinner yesterday.", "why": "Ele pergunta se os legisladores vão ouvir. Falar do jantar não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 16,
+  "listen": {"index": 5, "fact": "O editor viu cada documento duas vezes", "distractor": "O editor leu cada documento uma única vez", "question": "O que foi feito com os documentos antes da publicação?"},
+  "change": {"source": 1, "old": "nurse", "new": "doctor", "topic": "Quem recebeu o pedido para assinar o relatório falso"},
+  "grammar": {
+   "quote": "A nurse was asked to sign a false report, and she sent me a tip-off.",
+   "variant": "Someone asked a nurse to sign a false report, and she sent me a tip-off.",
+   "gap": "The clerk was ___ to hide the documents before the audit.",
+   "right": "asked", "wrong": "asking",
+   "rule": "A passiva com to + infinitivo usa be + particípio + to: She was asked to sign it, He was seen to leave. Com give/promise, a pessoa pode ser o sujeito: She was promised protection.",
+   "before": "She was promised protection.",
+   "after": "She was offered protection.",
+   "task": "Escreva uma frase na passiva contando algo que pediram ou prometeram a alguém numa investigação.",
+   "sample": "The source was promised that her name would not be revealed, and she was asked to bring copies of the documents.",
+   "change": "Reescreva “They promised her protection” começando por She."
+  },
+  "story": "Lucas was a young reporter at a regional newspaper when a stranger left a note on his desk. It said that city inspectors had been paid to ignore broken fire alarms in several apartment buildings. There was no name, only a phone number and the words “off the record.”\n\nThe caller turned out to be a clerk in the city office. She was afraid, because she had been told that anyone who talked would be fired. At the same time, she could not sleep, knowing that a bribe might cost someone’s life. After three meetings, she was given a promise: Lucas would not reveal her name, and the newspaper’s lawyer would check every fact.\n\nThe real challenge was proving the story. Lucas was shown a few receipts, but nothing that could not have been fabricated. His editor warned him that one mistake would mean a lawsuit for libel, and that the paper would not sensationalize anything. So Lucas spent six weeks collecting records, interviewing tenants, and visiting buildings. Nevertheless, two inspectors tried to smear him online, saying that he made up stories for attention.\n\nWhen the article was finally published, the city opened an investigation. Three inspectors resigned, and the alarms were repaired within a month. The clerk never learned how many people had been protected by her tip-off, but Lucas always told young reporters that one brave source is worth a hundred rumors.",
+  "words": "tip-off = dica · bribe = suborno · fabricate = forjar · libel = difamação escrita · smear = difamar · sensationalize = sensacionalizar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um repórter verifica com cuidado uma denúncia de corrupção e a publica, protegendo sua fonte.", "wrong": "Um repórter publica uma denúncia sem provas e perde o emprego.", "why": "O texto mostra seis semanas de apuração, a proteção da fonte e a investigação aberta pela prefeitura depois da matéria."},
+   {"q": "Por que a funcionária hesitou em falar?", "right": "Porque lhe disseram que quem falasse seria demitido.", "wrong": "Porque ela já havia assinado um acordo com o jornal.", "why": "O texto diz que ela “had been told that anyone who talked would be fired”."},
+   {"q": "O que o editor queria evitar ao exigir tantas provas?", "right": "Um processo por difamação causado por um erro na matéria.", "wrong": "Que o jornal perdesse leitores por uma notícia muito longa.", "why": "Ele avisou que “one mistake would mean a lawsuit for libel”."}
+  ],
+  "mission": {
+   "mission": "Você é editor de um jornal e recebeu uma denúncia anônima. Explique ao repórter o que deve ser verificado antes de publicar e o que será feito para proteger a fonte. Escreva 4 ou 5 frases.",
+   "hint": "Use a passiva: every fact must be checked, the source should be protected, she was promised… Compare publicar já com esperar mais provas.",
+   "model": "Every document must be checked twice before the story is published. The source should be protected, and her name must never be mentioned. We could publish today, but the risk is too high, so I think we should wait another week until the facts are confirmed.",
+   "surprise": "If we wait, another newspaper might publish it first. Doesn’t that worry you?",
+   "adapt": "Defenda sua decisão: explique por que a precisão vale mais do que ser o primeiro a publicar.",
+   "reply": "It does, but a wrong story is much worse than a late one. If the facts were fabricated, the paper could be sued, and the source could be exposed.",
+   "live": "Com o professor, conte uma história de apuração usando duas frases na passiva com to + infinitivo."
+  },
+  "turn": {"index": 4, "offTopic": "I think the weather will improve on Saturday.", "why": "Ele pergunta se ela ficou preocupada em publicar. Falar do tempo no sábado não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 17,
+  "listen": {"index": 4, "fact": "Mais de um milhão de doses foram entregues esta semana", "distractor": "Mais de um milhão de pessoas foram vacinadas hoje", "question": "O que foi lido sobre as doses?"},
+  "change": {"source": 4, "old": "week", "new": "month", "topic": "Em que período as doses foram entregues"},
+  "grammar": {
+   "quote": "The doses are still being prepared.",
+   "variant": "They are still preparing the doses.",
+   "gap": "The vaccine ___ been approved by the health authority already.",
+   "right": "has", "wrong": "is",
+   "rule": "A passiva contínua é be + being + particípio (are being prepared) e descreve o que acontece agora. A passiva perfeita é have/has + been + particípio (has been approved) e liga o passado ao presente.",
+   "before": "More than a million doses have been delivered this week.",
+   "after": "More than a million doses have been delivered this month.",
+   "task": "Escreva duas frases sobre uma campanha de saúde: uma com is/are being + particípio e outra com has/have been + particípio.",
+   "sample": "Free flu shots are being given at the clinic, and more than two thousand people have been vaccinated so far.",
+   "change": "Reescreva “They are building a new clinic” na passiva, começando por A new clinic."
+  },
+  "story": "Dr. Okafor had been preparing for this day for months. A small clinic in a rural town was about to receive its first batch of a new vaccine, and the whole community was invited, since the pandemic had left many people without enough antibodies against the new virus. The challenge was that the town had only one refrigerator suitable for the doses, and nobody was sure it would hold up.\n\nOn the morning of the campaign, a long line formed in front of the door. Samuel, a farmer, had brought his elderly mother, who was nervous about needles. “Will it protect her?” he asked. Dr. Okafor explained that the vaccine had been approved after many tests, and that the dosage had been calculated carefully for older adults. She also said that the more people were vaccinated, the more the whole town would benefit from herd immunity.\n\nAround noon, the power went out. For twenty tense minutes, the doses were kept in a cooler with ice while the staff tried to fix the problem. Dr. Okafor refused to give the vaccine until she was sure it was safe, even though people were getting impatient. Eventually, the electricity returned, and the work continued.\n\nBy sunset, more than three hundred people had been vaccinated. Samuel’s mother held his hand and said, to his surprise, that it had not hurt at all. A nurse smiled. The next day, the clinic was already planning a second round, and this time a new generator was being installed.",
+  "words": "vaccination = vacinação · dosage = dosagem · herd immunity = imunidade coletiva · pandemic = pandemia · antibody = anticorpo",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma médica enfrenta imprevistos para vacinar a população de uma cidade pequena com segurança.", "wrong": "Uma médica recusa vacinar a população porque a vacina não foi aprovada.", "why": "O texto mostra a fila, a queda de energia e a decisão de só continuar quando as doses estivessem seguras."},
+   {"q": "O que aconteceu por volta do meio-dia?", "right": "A energia acabou e as doses foram guardadas numa caixa térmica com gelo.", "wrong": "As doses acabaram e a clínica fechou mais cedo.", "why": "O texto diz que “the power went out” e que as doses ficaram em um cooler com gelo por vinte minutos."},
+   {"q": "O que o final do texto sugere sobre a clínica?", "right": "Que ela aprendeu com o problema e já se preparava melhor para a próxima etapa.", "wrong": "Que ela decidiu nunca mais organizar uma campanha.", "why": "O gerador estava sendo instalado (“was being installed”) para a segunda rodada."}
+  ],
+  "mission": {
+   "mission": "Você trabalha numa campanha de vacinação. Explique a um colega o que já foi feito, o que está sendo feito agora e proponha uma solução para um problema de organização. Escreva 4 ou 5 frases.",
+   "hint": "Use has/have been + particípio para o que já foi feito e is/are being + particípio para o que está acontecendo agora.",
+   "model": "More than two hundred people have been vaccinated this morning, and the next group is being registered right now. The line is too long, so I think more tables should be set up. In spite of the extra cost, it is better than leaving elderly people waiting for hours.",
+   "surprise": "We don’t have enough staff for more tables. Should we stop the campaign until tomorrow?",
+   "adapt": "Negocie uma solução intermediária, como chamar voluntários ou atender os idosos primeiro, em vez de parar.",
+   "reply": "I don’t think we should stop. Volunteers could be called to help with the registration, and the elderly could be served first. That way, the line would move faster.",
+   "live": "Com o professor, descreva uma campanha de saúde usando duas frases com is being e duas com has been."
+  },
+  "turn": {"index": 5, "offTopic": "My brother works at a bank downtown.", "why": "Ele diz que o processo parece organizado pela primeira vez e a resposta natural concorda. Falar do irmão no banco não tem relação."},
+  "examples": {}
+ },
+ {
+  "n": 18,
+  "listen": {"index": 4, "fact": "O regulador vai suspender a licença até a conformidade melhorar", "distractor": "O regulador vai fechar a fábrica para sempre", "question": "O que o regulador vai fazer?"},
+  "change": {"source": 0, "old": "fifty", "new": "twenty", "topic": "O valor da multa do dono, em milhares de dólares"},
+  "grammar": {
+   "quote": "If her name got out, she could get fired within a day.",
+   "variant": "If her name got out, she could be fired within a day.",
+   "gap": "The owner got ___ for ignoring the safety rules.",
+   "right": "fined", "wrong": "fine",
+   "rule": "Get + particípio indica algo que acontece com alguém, muitas vezes inesperado: got fined, got caught, got fired. Informal, é mais comum que be + particípio nessas situações.",
+   "before": "The owner got fined fifty thousand dollars.",
+   "after": "The owner got fined fifty thousand euros.",
+   "task": "Escreva uma frase com get + particípio sobre algo inesperado que aconteceu com alguém que você conhece.",
+   "sample": "My neighbor got caught driving without a license, and he got fined on the spot.",
+   "change": "Reescreva “The police caught him” com He got…"
+  },
+  "story": "Carla owned a small garment factory with thirty workers, and for years she had dealt with the same problem: big brands wanted lower prices, faster delivery, and no questions. To survive, she had started to subcontract part of the work to a workshop in another neighborhood, which she rarely visited.\n\nOne afternoon, a regulator knocked on her door. An anonymous complaint had said that the workshop was a sweatshop, with locked exits and teenagers working twelve hours a day. Carla swore that she had not known. The regulator replied calmly that ignorance was not a defense, and that the factory could be suspended while the investigation went on.\n\nFor the first time, Carla visited the workshop herself. She was shocked. The conditions were exactly as described, and she felt ashamed. She could have hidden the facts, as other owners had done, but she chose to cooperate. She stopped the subcontract, paid the workers what they were owed, and promised an overhaul of her whole supply chain.\n\nThe consequences were heavy. Carla got fined, two brands canceled their orders, and the factory almost closed. Nevertheless, a smaller brand that valued compliance offered her a long contract. “They want the truth,” she told her staff, “and the truth is cheaper than a shutdown.” A year later, the factory was smaller but safer, and Carla finally slept well.",
+  "words": "sweatshop = fábrica de trabalho precário · subcontract = terceirizar · suspend = suspender · overhaul = reforma completa · compliance = conformidade",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma dona de fábrica descobre abusos numa oficina terceirizada e escolhe corrigir o problema, mesmo com prejuízo.", "wrong": "Uma dona de fábrica esconde as irregularidades e fecha a oficina sem ser punida.", "why": "Carla coopera com o regulador, paga os trabalhadores, reforma a cadeia de produção e arca com a multa."},
+   {"q": "Por que o regulador apareceu na fábrica?", "right": "Por causa de uma denúncia anônima sobre a oficina terceirizada.", "wrong": "Porque Carla pediu uma inspeção para conseguir um novo contrato.", "why": "O texto diz que “an anonymous complaint” descrevia as más condições na oficina."},
+   {"q": "O que se pode inferir sobre o contrato com a marca menor?", "right": "Que agir com transparência acabou trazendo uma nova oportunidade de negócio.", "wrong": "Que a marca menor também usava trabalho precário.", "why": "A marca “valued compliance” e ofereceu um contrato longo, o que mostra que a honestidade teve retorno."}
+  ],
+  "mission": {
+   "mission": "Uma marca descobriu que um fornecedor da sua empresa tem condições de trabalho ruins. Aconselhe seu chefe: cancelar o contrato ou exigir mudanças? Escreva 4 ou 5 frases.",
+   "hint": "Use get + particípio (got caught, got fined, could get fired) e compare cancelar o contrato com exigir mudanças.",
+   "model": "If the supplier gets caught, our brand could get fined, and our reputation would suffer. We could cancel the contract immediately, but then the workers might lose their jobs. In my opinion, we should demand a clear plan and a visit within two weeks, and we should cancel the contract if nothing changes.",
+   "surprise": "The supplier says the changes will double his prices. Can we really afford that?",
+   "adapt": "Negocie: proponha dividir o custo ou mudar os prazos em vez de abandonar o fornecedor.",
+   "reply": "We could share part of the cost and sign a longer contract in return. In spite of the higher price, it would be cheaper than a scandal or a shutdown.",
+   "live": "Com o professor, conte uma notícia usando três frases com get + particípio (got fined, got caught, got fired)."
+  },
+  "turn": {"index": 2, "offTopic": "Yes, I’m going shopping at the mall on Saturday.", "why": "Ele comenta que uma denunciante procurou a imprensa mas pediu anonimato. Falar de compras no sábado não é uma resposta natural."},
+  "examples": {}
+ },
+ {
+  "n": 19,
+  "listen": {"index": 1, "fact": "O habitat precisa ser protegido do desmatamento ilegal", "distractor": "O habitat precisa ser aberto a mais turistas", "question": "O que o guia disse sobre o habitat?"},
+  "change": {"source": 5, "old": "tourists", "new": "children", "topic": "Quem poderia aprender sobre responsabilidade na floresta"},
+  "grammar": {
+   "quote": "It deserves to be saved, and tourists could learn about accountability here.",
+   "variant": "It should be saved, and tourists could learn about accountability here.",
+   "gap": "The old trees need ___ from illegal logging.",
+   "right": "to be protected", "wrong": "to protect",
+   "rule": "Need, deserve e require seguidos de to be + particípio indicam o que precisa ou merece acontecer ao sujeito: needs to be protected, deserves to be saved. Com sujeito que sofre a ação, não use o infinitivo ativo.",
+   "before": "The forest deserves to be declared a national park.",
+   "after": "The forest deserves to be named a national park.",
+   "task": "Escreva uma frase com needs to be, deserves to be ou requires… para falar de algo da natureza que precisa de proteção.",
+   "sample": "The river near my town deserves to be cleaned, and the surrounding wetland needs to be protected from construction.",
+   "change": "Reescreva “We must protect this forest” na passiva, começando por This forest."
+  },
+  "story": "The class trip to the forest reserve was supposed to be a simple science lesson. Instead, it changed how Inês thought about her own country. The guide, a quiet man named Mr. Duarte, led the group along a muddy trail while explaining that the reserve held more than two hundred endemic species, found nowhere else on Earth.\n\nHe pointed at moss growing on a fallen log, then at small fungi that helped the wood decay and feed the soil. “Everything here depends on everything else,” he said. A tiny frog, thriving in the dense undergrowth, was now on the brink of extinction because its habitat was shrinking. Mr. Duarte told them that the reserve needed to be protected from illegal logging, but that the local government had little money to enforce the rules.\n\nInês was upset. Her classmates wanted to take photos and go home, but she kept thinking about the frog. On the bus, she suggested that the class write a letter to the mayor, asking for more rangers and for the reserve to be declared a national park. Some students laughed, while others agreed that biodiversity deserved to be defended.\n\nTwo weeks later, forty letters were sent. The mayor did not promise anything, but a local newspaper published the story. Mr. Duarte called the school to say that three new rangers would be hired. Inês realized that even a small action, if it is shared, can protect something much larger than a class trip.",
+  "words": "endemic = endêmico · on the brink of = à beira de · undergrowth = vegetação rasteira · thrive = prosperar · biodiversity = biodiversidade",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma aluna se mobiliza para proteger uma reserva depois de aprender sobre sua importância em uma saída de campo.", "wrong": "Uma aluna desiste de estudar ciências porque a saída de campo foi entediante.", "why": "O texto mostra Inês sugerindo uma carta à prefeitura e conseguindo repercussão na imprensa."},
+   {"q": "Por que a reserva tinha dificuldade de se proteger?", "right": "Porque o governo local tinha pouco dinheiro para fazer cumprir as regras.", "wrong": "Porque os turistas eram proibidos de visitar o lugar.", "why": "O guia explicou que o governo “had little money to enforce the rules”."},
+   {"q": "O que a atitude de Inês mostra?", "right": "Que ações pequenas, se divulgadas, podem gerar resultados reais.", "wrong": "Que cartas escritas por alunos nunca são lidas pelas autoridades.", "why": "Depois das cartas e da notícia no jornal, três novos guardas foram contratados."}
+  ],
+  "mission": {
+   "mission": "Você quer proteger uma área natural da sua cidade. Convença uma autoridade a agir, explicando o que precisa ser feito e o que o lugar merece. Escreva 4 ou 5 frases.",
+   "hint": "Use needs to be, deserves to be e requires… + particípio, e compare o custo da proteção com o dano de não fazer nada.",
+   "model": "The park near my house needs to be protected from construction, and it deserves to be declared a nature reserve. It requires more rangers, but the cost is small compared to the damage we would suffer if it disappeared. Nevertheless, the decision must be made soon, because the trees are already being cut.",
+   "surprise": "We understand, but a developer promises to build houses and create two hundred jobs. Why should the park matter more?",
+   "adapt": "Responda ao contra-argumento: proponha que as casas sejam construídas em outro terreno e destaque o valor do parque.",
+   "reply": "Jobs matter, but the houses could be built on empty land nearby. The park cannot be replaced once it is gone, and it also attracts visitors, which creates jobs too.",
+   "live": "Com o professor, fale de um lugar natural que merece proteção usando needs to be e deserves to be."
+  },
+  "turn": {"index": 2, "offTopic": "I forgot my notebook at home yesterday.", "why": "Ele concorda e propõe que o regulador reprima as empresas; a resposta natural continua o assunto da conformidade. Falar do caderno esquecido não tem relação."},
+  "examples": {}
+ },
+ {
+  "n": 20,
+  "listen": {"index": 3, "fact": "O CEO insistiu que todas as fábricas tinham sido inspecionadas", "distractor": "O CEO admitiu que nenhuma fábrica foi inspecionada", "question": "O que o CEO disse na declaração?"},
+  "change": {"source": 1, "old": "forty", "new": "fifteen", "topic": "A porcentagem da queda nas vendas"},
+  "grammar": {
+   "quote": "He did, and he insisted that every factory had been inspected, but nobody believed him.",
+   "variant": "He did, and he insisted that they had inspected every factory, but nobody believed him.",
+   "gap": "If they ___ the product earlier, they would have avoided the worst.",
+   "right": "had recalled", "wrong": "recalled",
+   "rule": "A terceira condicional usa if + past perfect e would have + particípio: If they had recalled it, they would have avoided the crisis. Na voz passiva do relato, a ação anterior usa had been + particípio.",
+   "before": "It’s said that sales have dropped by forty percent.",
+   "after": "It’s said that sales have dropped by fifty percent.",
+   "task": "Escreva uma frase de relato sobre uma crise de marca, usando insisted, admitted ou denied com uma passiva.",
+   "sample": "The company admitted that the product had been tested only twice, and it denied that anyone had been warned.",
+   "change": "Reescreva “They should have recalled the product” na passiva, começando por The product."
+  },
+  "story": "Helena had been the communications manager at a sneaker company for exactly eleven days when the first viral video appeared. It showed a customer’s ankle badly injured by a defective shoe, and within hours, thousands of comments had been posted. The company was accused of ignoring warnings, and the word “boycott” began to trend.\n\nThe CEO’s first instinct was to deny everything. He insisted that the shoes had passed every test and claimed that the video was a deepfake. Helena disagreed. She had read the internal reports, and they showed that at least fifty complaints had been received in the past six months. “If we recall the product today,” she told him, “we can still limit the damage.” He hesitated, because a recall would cost millions, and the retailers would be furious.\n\nHelena stayed calm and prepared a plan. First, an apology would be posted online, with no excuses. Second, every customer would be offered a refund. Third, an independent expert would be asked to inspect the factories and publish the results. Reluctantly, the CEO accepted, though he warned her that bad news travels faster than good news.\n\nSales plummeted anyway, and the brand was tarnished for months. Nevertheless, because the company had acted honestly, many customers returned the following year. Helena kept a note on her desk: “Damage control begins with the truth.”",
+  "words": "backlash = reação negativa · boycott = boicote · recall = recolher produto · retailer = varejista · plummet = despencar · tarnish = manchar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma gerente de comunicação convence o CEO a assumir o erro e recolher o produto, em vez de negar o problema.", "wrong": "Uma gerente de comunicação esconde as reclamações para proteger as vendas.", "why": "Helena defende o recall, as desculpas públicas e as inspeções independentes."},
+   {"q": "O que o CEO afirmou no começo da crise?", "right": "Que os tênis tinham passado em todos os testes e que o vídeo era falso.", "wrong": "Que a empresa pagaria todos os clientes feridos imediatamente.", "why": "O texto diz que ele “insisted that the shoes had passed every test and claimed that the video was a deepfake”."},
+   {"q": "O que o final do texto sugere?", "right": "Que a honestidade pode ter custos imediatos, mas ajuda a recuperar a confiança com o tempo.", "wrong": "Que a empresa nunca conseguiu recuperar nenhum cliente.", "why": "As vendas caíram, mas muitos clientes voltaram no ano seguinte porque a empresa agiu com honestidade."}
+  ],
+  "mission": {
+   "mission": "Uma marca que você conhece está em crise por causa de um produto defeituoso. Escreva o que aconteceu e proponha ao diretor um plano de controle de danos. Escreva 4 ou 5 frases.",
+   "hint": "Misture a passiva (the product was recalled, complaints had been ignored), um verbo de relato (the CEO insisted…) e se possível uma condicional (If they had acted earlier…).",
+   "model": "The CEO insisted that the product was safe, but hundreds of complaints had been ignored. If the company had recalled it earlier, the backlash would have been smaller. Now the product should be recalled, and an apology must be published today. In spite of the cost, it is the only way to keep tabs on the damage.",
+   "surprise": "A recall would cost millions, and the retailers say they won’t return the money. Should we really do it?",
+   "adapt": "Responda com uma proposta: compare o custo do recall com o custo de perder a confiança dos clientes e sugira negociar com os varejistas.",
+   "reply": "I think so. If we wait, the losses will be much higher, and some customers might be injured. We could negotiate with the retailers and offer them a discount on the next collection.",
+   "live": "Com o professor, conte uma crise de marca usando uma passiva, um verbo de relato e have something done."
+  },
+  "turn": {"index": 8, "offTopic": "My car got its oil changed on Monday.", "why": "Ele pergunta se a pessoa ainda pretende aderir ao boicote. Falar da troca de óleo do carro não responde à pergunta."},
+  "examples": {"bad news": ["Nobody likes to deliver bad news, but waiting only makes it worse.", "Ninguém gosta de dar más notícias, mas esperar só piora."]}
+ }
+]

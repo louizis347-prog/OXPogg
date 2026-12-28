@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "listen": {"index": 3, "fact": "O fornecedor pode ter estado esperando por eles", "distractor": "O fornecedor com certeza ignorou o pedido", "question": "O que a pessoa sugere sobre o fornecedor?"},
+  "change": {"source": 4, "old": "Monday", "new": "Friday", "topic": "O dia em que os ventiladores novos chegam"},
+  "grammar": {
+   "quote": "Someone must have been ignoring the signs.",
+   "variant": "I’m sure someone was ignoring the signs.",
+   "gap": "He must have been ___ the report when the power went out.",
+   "right": "reading",
+   "wrong": "read",
+   "rule": "Para deduzir o que estava em andamento no passado, usamos must/might/can’t have been + verbo com -ing: She must have been working late. Sem o -ing, a frase fica sem sentido nesse contexto.",
+   "before": "She must have been working late.",
+   "after": "She must have been sleeping late.",
+   "task": "Escreva uma frase deduzindo o que um colega estava fazendo ontem à noite, usando must have been ou might have been.",
+   "sample": "The lights were on in his office, so he must have been working late on the report.",
+   "change": "Reescreva “I’m sure someone was ignoring the signs” com must have been."
+  },
+  "story": "Dr. Priya Raman opened the new materials lab in Columbus with great pride, but three weeks later the project was in trouble. A fan had failed in the main room, and the air smelled of solvent. Nobody was hurt, yet the inspector ordered everyone out, and the ventilation system had to be rebuilt.\n\nAt the emergency meeting, her team argued about whose oversight it had been. The safety officer insisted that someone must have been ignoring the warning lights for days. The engineers replied that they couldn’t have been ignoring them, since they had asked for an inspection twice. Priya listened and said nothing. In hindsight, she had misjudged the schedule, and she had overlooked a small line in the contractor’s report that mentioned weak airflow.\n\nInstead of blaming anyone, she wrote a contingency plan that evening. It listed backup suppliers, a second set of filters, and a weekly check by an outside expert. Some colleagues felt she was being too cautious, since the lab was already six weeks behind. Nevertheless, she believed that foresight was cheaper than another shutdown.\n\nThe plan worked. When a filter failed in March, the backup was installed within an hour, and nobody even noticed. Priya never mentioned it at the next meeting. As a result, her team trusted her more than ever.",
+  "words": "oversight = descuido · airflow = fluxo de ar · shutdown = paralisação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Depois de uma falha, a chefe prefere criar um plano preventivo a procurar culpados.", "wrong": "Depois de uma falha, a chefe demite os engenheiros responsáveis pelo erro.", "why": "Priya não acusa ninguém: ela escreve um contingency plan com fornecedores reserva e verificações externas."},
+   {"q": "Por que Priya se culpa em retrospecto?", "right": "Porque avaliou mal o cronograma e deixou passar um aviso sobre o fluxo de ar.", "wrong": "Porque ignorou os avisos do fiscal durante semanas.", "why": "O texto diz que ela had misjudged the schedule e had overlooked uma linha do relatório do empreiteiro."},
+   {"q": "O que o final do texto sugere sobre a liderança de Priya?", "right": "Que resolver o problema em silêncio fez a equipe confiar mais nela.", "wrong": "Que a equipe começou a duvidar dela por ser cautelosa demais.", "why": "Ela não comenta o filtro trocado no meeting seguinte, e o texto conclui que a equipe a respeita ainda mais."}
+  ],
+  "mission": {
+   "mission": "Um projeto do seu trabalho atrasou e a equipe está dividida sobre o motivo. Faça deduções sobre o que pode ter acontecido e proponha um plano. Escreva 4 ou 5 frases.",
+   "hint": "Use must have been, might have been e can’t have been com -ing para as deduções, e termine com uma proposta concreta.",
+   "model": "Someone must have been using the old schedule, because the dates in the report don’t match. The designers can’t have been waiting for the client, since they sent two emails last week. The supplier might have been having problems with deliveries, too. I suggest that we write a contingency plan today and review it together on Friday.",
+   "surprise": "I see your point, but the manager says we don’t have time for another plan. She wants everyone back on the project tomorrow. What would you say to her?",
+   "adapt": "Argumente com a gerente que o plano economiza tempo no futuro, sem recusar o prazo dela.",
+   "reply": "I understand, but a short plan now could save us weeks later. If we had one, the delay wouldn’t have been so serious. I can finish it in two hours, and then we can all go back to work.",
+   "live": "Com o professor, discuta um problema recente usando duas deduções com must have been e uma com can’t have been."
+  },
+  "turn": {"index": 5, "offTopic": "I think the cafeteria opens at noon today.", "why": "Ele pediu que os filtros da ventilação fossem conferidos antes de alguém entrar. Falar do horário da cafeteria não responde a esse pedido."},
+  "examples": {}
+ },
+ {
+  "n": 2,
+  "listen": {"index": 5, "fact": "O contrato pode ser nulo se contradisser a parte de responsabilidade", "distractor": "O contrato é válido e não pode ser contestado", "question": "O que o advogado disse sobre o contrato?"},
+  "change": {"source": 7, "old": "afternoon", "new": "morning", "topic": "Quando ele vai ligar para o advogado"},
+  "grammar": {
+   "quote": "If they had signed the revised version, we could have ended this months ago.",
+   "variant": "Had they signed the revised version, we could have ended this months ago.",
+   "gap": "If we had hired a lawyer, we ___ have avoided the lawsuit.",
+   "right": "could",
+   "wrong": "can",
+   "rule": "Na terceira condicional, a oração principal usa would/could/might + have + particípio: If we had hired a lawyer, we could have avoided the lawsuit. Could e might deixam o resultado incerto; would o apresenta como certo. Can não combina com have + particípio nesse caso.",
+   "before": "If we had signed, we could have left.",
+   "after": "If we had signed, we could have stayed.",
+   "task": "Escreva uma frase sobre uma decisão do passado e um resultado possível, usando If I had… e might have ou could have.",
+   "sample": "If I had read the contract more carefully, I might have noticed the strange clause.",
+   "change": "Reescreva “If they had signed the revised version, we could have ended this” começando por Had they."
+  },
+  "story": "Marcus ran a small furniture workshop in Portland, and in the spring he signed a large contract with a hotel chain. The deal was so important that he signed it quickly, without showing it to a lawyer. Six months later, the hotel refused to pay for forty tables, claiming that they had arrived late. Marcus was furious, because the delay had been caused by the hotel itself.\n\nHe finally paid for a lawyer, who read the document and sighed. “There’s a clause here that makes you responsible for any delay,” she said. “But there’s also a loophole. The liability section contradicts it, so the whole paragraph might be null and void.” Marcus felt both relieved and ashamed. If he had hired her earlier, he might have avoided months of stress.\n\nThe hotel threatened a lawsuit, but the lawyer advised him not to waive his rights. Instead, she suggested that they renegotiate. After three tense meetings, the hotel agreed to pay sixty percent of the bill and to add a fairer indemnity wording to the next contract.\n\nMarcus did not win everything. Nevertheless, he kept his workshop open. Today, he never signs a binding document without reading it twice, and he keeps the lawyer’s number on his phone.",
+  "words": "loophole = brecha · lawsuit = processo judicial · wording = redação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um empresário assina um contrato sem cuidado, mas consegue renegociar com ajuda de uma advogada.", "wrong": "Um empresário vence o processo e recebe tudo o que pedia do hotel.", "why": "O acordo final foi parcial: o hotel pagou sessenta por cento depois de uma renegociação."},
+   {"q": "Por que o parágrafo do atraso podia ser nulo?", "right": "Porque a seção de responsabilidade o contradizia.", "wrong": "Porque Marcus não tinha assinado a última página.", "why": "A advogada diz que the liability section contradicts it, então o parágrafo might be null and void."},
+   {"q": "O que a última frase sugere sobre a mudança de Marcus?", "right": "Que ele aprendeu a ser mais cuidadoso com documentos importantes.", "wrong": "Que ele decidiu não fazer mais contratos com hotéis.", "why": "Ele agora lê cada documento duas vezes e guarda o contato da advogada."}
+  ],
+  "mission": {
+   "mission": "Seu colega assinou um contrato de aluguel sem ler e agora tem problemas. Diga o que ele poderia ter feito diferente e o que deve fazer agora. Escreva 4 ou 5 frases.",
+   "hint": "Use If you had… + could/might have… para o passado e um conselho com should para o presente.",
+   "model": "If you had read the contract before signing, you might have noticed the clause about extra fees. If you had asked a lawyer, you could have avoided this problem. Now I think you should write to the landlord and ask to renegotiate. You shouldn’t waive your right to a refund.",
+   "surprise": "My landlord says the contract is binding and that a lawyer would cost more than the fees. Honestly, maybe I should just pay. What do you think?",
+   "adapt": "Responda ao contra-argumento: compare o custo do advogado com o custo de aceitar a cobrança.",
+   "reply": "I understand the cost, but a short consultation is usually cheaper than paying extra fees every month. If you had paid without checking, you could have lost much more. Ask first, and decide after that.",
+   "live": "Com o professor, conte uma decisão que você tomaria diferente hoje usando If I had… I could have… duas vezes."
+  },
+  "turn": {"index": 3, "offTopic": "I’m going to order a sandwich for lunch.", "why": "Ele perguntou se a cláusula antiga ainda vale e se é vinculante. Falar do almoço não responde a essa dúvida."},
+  "examples": {}
+ },
+ {
+  "n": 3,
+  "listen": {"index": 1, "fact": "Ele acorda às três da manhã", "distractor": "Ele acorda às cinco da manhã", "question": "A que horas o paciente acorda?"},
+  "change": {"source": 2, "old": "email", "new": "meeting", "topic": "Um exemplo de gatilho citado pelo terapeuta"},
+  "grammar": {
+   "quote": "No matter what I do, I can’t switch my brain off.",
+   "variant": "Whatever I do, I can’t switch my brain off.",
+   "gap": "No matter ___ hard she tries, she can’t relax.",
+   "right": "how",
+   "wrong": "what",
+   "rule": "No matter how + adjetivo/advérbio indica intensidade: No matter how hard she tries. No matter what fala de coisa, e no matter who fala de pessoa: No matter what I do, no matter who calls. O verbo vem na ordem normal, sem inversão.",
+   "before": "No matter who calls, I won’t answer.",
+   "after": "No matter who comes, I won’t answer.",
+   "task": "Escreva uma frase sobre algo que não muda, qualquer que seja o seu esforço, usando No matter how.",
+   "sample": "No matter how early I go to bed, I still wake up tired.",
+   "change": "Reescreva “No matter what I do, I can’t switch my brain off” com Whatever."
+  },
+  "story": "Tomás had been a resilient student all his life, but during his final year of law school something changed. Every night he lay awake and replayed the day in his head: a hard question in class, a remark from a classmate, a deadline that was only two weeks away. His friends told him to stop. No matter how hard he tried, he could not.\n\nHis sister finally convinced him to see a therapist. Dr. Alves explained that what he was experiencing was rumination, a habit of overthinking that fed his apprehension. She asked him to identify his triggers. Tomás realized that almost every sleepless night began with a message from a professor. “Fear is not a weakness,” she told him. “But you need a coping mechanism, because no matter what you do, the loop will return if you ignore it.”\n\nThey agreed on a small routine. Every evening, Tomás wrote his worries in a notebook, closed it, and took a deep sigh before turning off the light. At first, it felt silly. After two weeks, however, he slept five hours in a row.\n\nThe distress did not disappear completely. Even so, he learned that he could face the exam without losing himself. On the day of the results, he was nervous, but he opened the notebook and read the last page: “No matter how it ends, I will be fine.”",
+  "words": "rumination = ruminação · trigger = gatilho · coping mechanism = mecanismo de enfrentamento",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um estudante com ansiedade aprende uma rotina simples que o ajuda a dormir melhor.", "wrong": "Um estudante abandona a faculdade de direito por causa do estresse.", "why": "Tomás começa a escrever suas preocupações antes de dormir e, depois de duas semanas, consegue dormir cinco horas seguidas."},
+   {"q": "O que costumava dar início às noites sem sono de Tomás?", "right": "Mensagens de um professor.", "wrong": "Brigas com os colegas de turma.", "why": "O texto diz que quase toda noite sem sono began with a message from a professor."},
+   {"q": "O que a frase final do caderno sugere?", "right": "Que ele passou a aceitar o resultado, seja ele qual for.", "wrong": "Que ele tem certeza de que vai passar no exame.", "why": "A frase No matter how it ends mostra que ele aceita qualquer resultado, não que o garanta."}
+  ],
+  "mission": {
+   "mission": "Um amigo está sempre estressado antes de provas ou entrevistas. Explique o que ele sente e dê um conselho. Escreva 4 ou 5 frases.",
+   "hint": "Use No matter how, No matter what e No matter who, e termine com um conselho prático.",
+   "model": "No matter how much you prepare, you always feel nervous before an interview. No matter what people say, you keep thinking about the worst result. I understand that, but overthinking won’t help. Try writing your worries down the night before, and take a deep breath before you walk in.",
+   "surprise": "I tried writing things down once, but it made me more anxious because I saw all my worries on paper. Why would it work now?",
+   "adapt": "Reconheça a objeção e proponha um ajuste: por exemplo, escrever também o que está sob controle.",
+   "reply": "That’s fair. This time, also write what you can control, like arriving early or reading the job description. No matter how long the list of worries is, the list of solutions can be longer.",
+   "live": "Com o professor, fale de algo que você não consegue mudar, usando No matter how, No matter what e No matter who."
+  },
+  "turn": {"index": 3, "offTopic": "I really like the color of your office.", "why": "Ele disse que não consegue desligar o cérebro. Elogiar a cor do consultório não responde ao que o paciente contou."},
+  "examples": {}
+ },
+ {
+  "n": 4,
+  "listen": {"index": 1, "fact": "Um voo por Madri amanhã às nove", "distractor": "Um voo por Paris hoje à noite", "question": "Que opção a atendente oferece?"},
+  "change": {"source": 7, "old": "midnight", "new": "eleven", "topic": "Até que horas a sala VIP fica aberta"},
+  "grammar": {
+   "quote": "What I can do is send you the hotel voucher right now.",
+   "variant": "I can send you the hotel voucher right now.",
+   "gap": "The train was late again, ___ made me miss the meeting.",
+   "right": "which",
+   "wrong": "what",
+   "rule": "Depois de vírgula, which comenta a frase inteira: The train was late, which made me miss the meeting. What equivale a “a coisa que” e abre uma oração no começo ou no meio: What I need is a hotel. Não se usa what para comentar a frase anterior.",
+   "before": "She was late, which annoyed us.",
+   "after": "She was late, which surprised us.",
+   "task": "Escreva uma frase com vírgula e which comentando algo que aconteceu, e outra começando com What.",
+   "sample": "The flight was canceled, which was a real hassle. What I need now is a quiet place to rest.",
+   "change": "Reescreva “I can send you the hotel voucher right now” começando por What I can do is."
+  },
+  "story": "Omar had planned the trip for months. His sister was getting married in Lisbon on Saturday, and he had a ticket with a short stopover in Frankfurt. When he reached the gate on Thursday evening, a screen announced that the flight was canceled because of a strike. Dozens of passengers began to complain at the same time.\n\nOmar decided not to join the crowd. He called the airline’s hotline, which was busy, so he walked to the counter instead. The agent explained that the company would reroute him through Madrid the next morning. It was a real hassle, because he had to disembark and collect his bag again, and he was at the mercy of a schedule he could not control. What annoyed him most was that nobody had warned the passengers.\n\nThe agent gave him a hotel voucher and a pass for the lounge. In the lounge, Omar sat next to an older woman who was also flying to Lisbon. They talked for hours, and she told him about her own wedding fifty years earlier. Somehow, the delay stopped feeling so heavy.\n\nOmar arrived on Friday afternoon, tired but in time. At the wedding, he gave a short speech, which made his sister cry. He did not mention the strike once.",
+  "words": "stopover = escala · voucher = vale · hassle = aborrecimento",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um viajante lida com um cancelamento sem perder a calma e chega a tempo ao casamento.", "wrong": "Um viajante perde o casamento da irmã por causa de uma greve.", "why": "Omar é redirecionado por Madri e chega na sexta à tarde, a tempo da festa."},
+   {"q": "O que mais irritou Omar na situação?", "right": "O fato de ninguém ter avisado os passageiros sobre a greve.", "wrong": "O preço do hotel oferecido pela companhia.", "why": "O texto diz que What annoyed him most was that nobody had warned the passengers."},
+   {"q": "O que a conversa com a senhora na sala VIP sugere?", "right": "Que conversar ajudou Omar a ver o atraso com menos peso.", "wrong": "Que ela o convenceu a mudar de companhia aérea.", "why": "O texto afirma que, depois da conversa, o atraso stopped feeling so heavy."}
+  ],
+  "mission": {
+   "mission": "Seu voo foi cancelado. Escreva uma mensagem curta à companhia aérea explicando o problema, o que você quer e o que aceitaria. Escreva 4 ou 5 frases.",
+   "hint": "Use which depois de vírgula para comentar o problema e What I need is… para pedir a solução.",
+   "model": "My flight to Lisbon was canceled, which is a serious problem because my sister’s wedding is on Saturday. What I need is a seat on the earliest flight. I’m willing to take a stopover, as long as I arrive by Friday. Please also tell me if the airline will pay for my hotel tonight.",
+   "surprise": "The earliest seat is on Saturday at eight in the morning, which means you would land two hours before the wedding. Do you want it?",
+   "adapt": "Avalie a nova restrição: aceite ou peça outra alternativa, explicando o risco.",
+   "reply": "That’s too close to the wedding, which makes me nervous. What I’d prefer is a train to a nearby city tonight, with a flight tomorrow morning. Could you check that option, please?",
+   "live": "Com o professor, simule uma reclamação num aeroporto usando duas frases com which e duas com What."
+  },
+  "turn": {"index": 2, "offTopic": "I always sit near the window on long flights.", "why": "A atendente respondeu a uma reclamação sobre ficar preso a noite toda. Falar do assento preferido não conversa com o problema."},
+  "examples": {}
+ },
+ {
+  "n": 5,
+  "listen": {"index": 6, "fact": "Ele dorme de casaco no inverno", "distractor": "Ele dorme com o aquecedor no máximo", "question": "O que o inquilino diz sobre o inverno?"},
+  "change": {"source": 7, "old": "Thursday", "new": "Tuesday", "topic": "O dia em que o técnico vem vedar as janelas"},
+  "grammar": {
+   "quote": "it’s so drafty that the curtains move",
+   "variant": "The curtains move because it’s very drafty.",
+   "gap": "The room was so small ___ the bed barely fit.",
+   "right": "that",
+   "wrong": "than",
+   "rule": "So + adjetivo + that + oração mostra a consequência: It was so cold that I wore a coat. Than é usado em comparações (colder than), não em consequências. So much so that retoma a ideia anterior de forma enfática.",
+   "before": "It was so cold that we left.",
+   "after": "It was so late that we left.",
+   "task": "Escreva uma frase sobre um lugar usando so + adjetivo + that, e outra usando so much so that.",
+   "sample": "The apartment was so noisy that I couldn’t sleep. The street is busy, so much so that I keep the windows closed.",
+   "change": "Reescreva “The curtains move because it’s very drafty” com so… that."
+  },
+  "story": "Kayla, an American student, moved to Dublin for a semester and found a bedsit through a letting agent. The room was cheap and bright, and the building had been refurbished the year before. On the first night, however, she noticed that it was so drafty that the curtains moved even with the windows closed. Worse still, the walls were so thin that she could hear every word her neighbor said on the phone.\n\nShe had signed the tenancy without reading it carefully. When she asked the agent to fix the windows, he reminded her of a clause about rent arrears and said that repairs would take time. Kayla was annoyed, but she also needed a place to live. She decided to be strategic: she sent him photos of the windows every week and politely asked for a date.\n\nMeanwhile, the lodger next door, an older man named Declan, taught her tricks to stay warm. He showed her how to use a rolled towel under the door and a heavy rug on the floor. The winter was harsh, so much so that she slept in her coat for three weeks.\n\nIn January, a worker finally sealed the windows. Kayla could have complained louder, but she preferred to stay calm. Declan had become a good friend, and she had learned something about patience.",
+  "words": "drafty = com correntes de ar · bedsit = quitinete · lodger = inquilino de quarto",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma estudante enfrenta os problemas de um quarto alugado com paciência e ajuda de um vizinho.", "wrong": "Uma estudante rompe o contrato e volta aos Estados Unidos no primeiro mês.", "why": "Kayla insiste com o corretor, aprende truques com Declan e espera até a janela ser vedada."},
+   {"q": "Como Kayla pressionou o corretor sem brigar?", "right": "Mandando fotos das janelas toda semana e pedindo uma data.", "wrong": "Deixando de pagar o aluguel até o conserto.", "why": "O texto diz que ela sent him photos of the windows every week and politely asked for a date."},
+   {"q": "O que a atitude final de Kayla sugere?", "right": "Que ela valorizou a amizade e a paciência mais do que uma discussão.", "wrong": "Que ela estava satisfeita com a qualidade do quarto.", "why": "Ela diz que could have complained louder, mas preferiu a calma, pois ganhou um amigo e aprendeu sobre paciência."}
+  ],
+  "mission": {
+   "mission": "Você alugou um apartamento com vários problemas. Escreva ao proprietário descrevendo as consequências e pedindo providências. Escreva 4 ou 5 frases.",
+   "hint": "Use so + adjetivo + that e so much so that para mostrar o efeito de cada problema.",
+   "model": "The apartment is lovely, but the windows are so drafty that the curtains move all night. The walls are so thin that I can hear my neighbor’s television. The heating is weak, so much so that I wear my coat inside. Could you send someone to seal the windows this week?",
+   "surprise": "I can send someone next month, but the repair is expensive, so the rent might go up by fifty dollars. Is that acceptable?",
+   "adapt": "Negocie: aceite o conserto, mas questione o aumento do aluguel e proponha uma alternativa.",
+   "reply": "I’d rather not pay more, because the problem existed before I moved in. What if you reduce the cost by letting me choose the date? Otherwise, I’ll have to look for another place.",
+   "live": "Com o professor, descreva um lugar em que você morou usando so… that e so much so that."
+  },
+  "turn": {"index": 3, "offTopic": "The new coffee shop on my street is great.", "why": "O corretor lembrou a cláusula de aluguel atrasado e o inquilino precisava reagir a isso. Falar de uma cafeteria não responde ao assunto."},
+  "examples": {}
+ },
+ {
+  "n": 6,
+  "listen": {"index": 1, "fact": "A música só parou às duas da manhã", "distractor": "A música parou à meia-noite", "question": "Até que horas a música continuou?"},
+  "change": {"source": 5, "old": "ceiling", "new": "floor", "topic": "O que o proprietário poderia isolar contra o som"},
+  "grammar": {
+   "quote": "I wish he would stop",
+   "variant": "I want him to stop.",
+   "gap": "I wish my neighbor ___ turn the music down.",
+   "right": "would",
+   "wrong": "will",
+   "rule": "Usamos wish + would para reclamar de um hábito irritante ou pedir mudança no comportamento de alguém: I wish he would stop. Wish + will não existe. Também usamos If only he would… com a mesma ideia, de forma mais emotiva.",
+   "before": "I wish he would stop.",
+   "after": "I wish she would stop.",
+   "task": "Escreva duas frases reclamando de hábitos que irritam você, uma com I wish… would e outra com If only… would.",
+   "sample": "I wish my roommate would wash the dishes. If only the neighbors would close the door quietly.",
+   "change": "Reescreva “I want him to stop” com I wish."
+  },
+  "story": "Nadia moved into a small apartment in Chicago in September. The rent was fair, the kitchen was bright, and the building was quiet during the day. The problem began at night. Every evening at eleven, a heavy thudding started above her bedroom, followed by loud music and the slamming of a door. Her upstairs neighbor, a young man named Ryan, seemed to have a rowdy group of friends.\n\nAfter two weeks without proper sleep, Nadia became irritable at work. She wished that Ryan would simply stop, but she didn’t want to lose her temper in front of the whole building. Instead, she knocked on his door and politely explained the situation. He apologized, yet the next night was exactly the same. If only the landlord would answer her emails, she thought. He did not.\n\nFinally, she bought thick rugs and a pair of earplugs to muffle the noise. A friend recommended that she document everything, so she kept a log of the dates and times. After a month, she sent the log to the landlord with a formal complaint, which got his attention. He agreed to make the ceiling soundproof, and he warned Ryan in writing.\n\nThe building became quiet again. Nadia kept the earplugs just in case, but she mostly forgot them. She also learned that a calm complaint, when it comes with evidence, is hard to ignore.",
+  "words": "thudding = batida surda · muffle = abafar · soundproof = à prova de som",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma moradora resolve o barulho do vizinho com uma reclamação calma e documentada.", "wrong": "Uma moradora se muda porque o vizinho se recusa a baixar o som.", "why": "Nadia registra datas e horários, envia uma reclamação formal e o proprietário isola o teto."},
+   {"q": "O que Nadia fez depois que o vizinho se desculpou e nada mudou?", "right": "Comprou tapetes e protetores de ouvido e passou a registrar o barulho.", "wrong": "Chamou a polícia na mesma noite.", "why": "O texto diz que ela comprou thick rugs e earplugs e começou a manter um log."},
+   {"q": "O que a última frase do texto sugere?", "right": "Que reclamar com calma e provas costuma ser mais eficaz.", "wrong": "Que reclamar diretamente com o vizinho é sempre inútil.", "why": "A conclusão do texto é que uma reclamação calma com evidências é hard to ignore."}
+  ],
+  "mission": {
+   "mission": "Você tem um vizinho ou colega que faz barulho e atrapalha. Descreva o problema ao proprietário ou ao chefe e sugira uma solução. Escreva 4 ou 5 frases.",
+   "hint": "Use I wish… would e If only… would para o comportamento, e sugira uma solução prática.",
+   "model": "I wish my upstairs neighbor would stop slamming the door at night. If only he would turn the music down after eleven. I have tried to talk to him twice, but nothing has changed. Could you add a rule about quiet hours or make the ceiling soundproof?",
+   "surprise": "Quiet hours already exist, and other tenants say you are the only one who is bothered. Are you sure it’s not just your apartment?",
+   "adapt": "Responda ao contra-argumento: apresente uma prova ou proponha uma forma de verificar o barulho.",
+   "reply": "I understand, but I’ve kept a log of the dates and times. If you come to my apartment at midnight, you’ll hear the thudding yourself. I wish other tenants would speak up, too.",
+   "live": "Com o professor, reclame de três hábitos de pessoas próximas usando I wish… would e If only… would."
+  },
+  "turn": {"index": 3, "offTopic": "I think I’ll buy a new bicycle next week.", "why": "Ele perguntou se ela já conversou com o vizinho. Falar de comprar uma bicicleta não responde à pergunta."},
+  "examples": {"lose one's temper": ["It’s easy to lose one’s temper in heavy traffic.", "É fácil perder a paciência no trânsito pesado."]}
+ },
+ {
+  "n": 7,
+  "listen": {"index": 1, "fact": "A avaliação é menor do que ele esperava", "distractor": "A avaliação é maior do que ele esperava", "question": "O que ele diz sobre a proposta dos investidores?"},
+  "change": {"source": 4, "old": "quarter", "new": "month", "topic": "Prazo para a startup mostrar tração"},
+  "grammar": {
+   "quote": "Had we raised more last year, we would be in a stronger position now.",
+   "variant": "If we had raised more last year, we would be in a stronger position now.",
+   "gap": "___ we signed the first offer, we would be at the mercy of that fund.",
+   "right": "Had",
+   "wrong": "Have",
+   "rule": "Na inversão da condicional, tiramos o if e colocamos had antes do sujeito: Had we raised more, we would be stronger. Isso é típico de textos formais ou escritos. Have we não forma essa estrutura.",
+   "before": "Had we listened, we would be safer.",
+   "after": "Had we waited, we would be safer.",
+   "task": "Escreva uma frase formal sobre uma decisão passada e seu efeito hoje, começando com Had I… ou Had we….",
+   "sample": "Had I saved more last year, I would be able to travel now.",
+   "change": "Reescreva “If we had raised more last year, we would be in a stronger position now” começando por Had."
+  },
+  "story": "Leila and her cofounder, Sam, had bootstrapped a meal-planning app in Austin for two years. They had no outside money, and the app was growing slowly but steadily. When a venture fund offered them a seed round, they met in a coffee shop to read the term sheet together.\n\nThe valuation was lower than they had hoped, and the offer required them to give up twenty percent of their equity. Sam wanted to accept at once. Had they raised money earlier, he argued, they would be much further along now. Leila disagreed. She was worried about dilution and about being at the mercy of investors who did not understand their users. In her opinion, the traction they had built was worth more than the fund realized.\n\nAfter a long evening, they decided to negotiate. Leila called the fund and asked for a higher valuation and a smaller stake. To their surprise, the investor agreed to a compromise: fifteen percent instead of twenty, plus a mentor from the fund.\n\nThe deal was not perfect, but both founders felt that it was fair. Months later, Sam admitted that he had been too eager. Leila smiled and said that, in hindsight, he had been right about one thing: they should have started the conversation sooner.",
+  "words": "term sheet = proposta de investimento · stake = participação · mentor = mentor",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dois cofundadores negociam uma proposta de investimento em vez de aceitá-la na pressa.", "wrong": "Dois cofundadores recusam a proposta e continuam sem investidores.", "why": "Eles negociam e chegam a um acordo com quinze por cento de participação e um mentor."},
+   {"q": "Qual era a preocupação principal de Leila?", "right": "Diluição e dependência de investidores que não entendessem os usuários.", "wrong": "O barulho da cafeteria durante a reunião.", "why": "Ela tinha medo da dilution e de ficar at the mercy de investidores sem conhecimento do produto."},
+   {"q": "O que a última frase do texto sugere?", "right": "Que cada um tinha uma parte da razão sobre o caminho a seguir.", "wrong": "Que Leila se arrependeu de ter negociado.", "why": "Sam admite que foi apressado, e Leila reconhece que ele tinha razão ao querer começar antes."}
+  ],
+  "mission": {
+   "mission": "Seu sócio quer aceitar a primeira oferta de um investidor. Argumente a favor ou contra, comparando as duas opções. Escreva 4 ou 5 frases.",
+   "hint": "Use Had we… para falar de decisões passadas e mostre uma comparação entre aceitar e negociar.",
+   "model": "I think we should negotiate. Had we accepted the first offer last year, we would be at the mercy of that fund today. The valuation is low, and the dilution would be painful. If we wait a few weeks, we can ask for better terms and still keep our traction.",
+   "surprise": "The investor says the offer expires on Friday, and another startup is interested. If we wait, we might lose the money. What now?",
+   "adapt": "Reconsidere com essa restrição: decida o que fazer até sexta-feira e explique por quê.",
+   "reply": "Then let’s ask for two more days and prepare a counteroffer today. Had we known about the deadline, we would have started earlier, but it’s still possible. If they refuse, we can decide on Friday morning.",
+   "live": "Com o professor, discuta uma decisão financeira do passado usando Had I… e Had we… uma vez cada."
+  },
+  "turn": {"index": 5, "offTopic": "I always drink my coffee without sugar.", "why": "Ele disse que, com a primeira oferta, ficariam à mercê do fundo, e a resposta natural continua o assunto do financiamento (o título conversível). Falar de café não tem relação com isso."},
+  "examples": {"good news": ["I have good news: the investors accepted our plan.", "Tenho uma boa notícia: os investidores aceitaram nosso plano."]}
+ },
+ {
+  "n": 8,
+  "listen": {"index": 2, "fact": "Eles ajustaram a iluminação até as três da manhã", "distractor": "Eles ajustaram a iluminação até as sete da noite", "question": "Até que horas trabalharam na iluminação?"},
+  "change": {"source": 4, "old": "door", "new": "window", "topic": "Onde fica a instalação artística"},
+  "grammar": {
+   "quote": "You look as if you hadn’t slept for days.",
+   "variant": "It looks like you haven’t slept for days.",
+   "gap": "She looked as though she ___ seen a ghost.",
+   "right": "had",
+   "wrong": "has",
+   "rule": "Depois de as if/as though, usamos o passado ou o past perfect para falar de aparência irreal ou de algo anterior: She looked as though she had seen a ghost. Se a descrição está no passado, usar has não combina com looked.",
+   "before": "He looks as if he hadn’t slept.",
+   "after": "He looks as if he hadn’t eaten.",
+   "task": "Escreva uma frase comparando a aparência de alguém com uma situação imaginária, usando as if ou as though com had.",
+   "sample": "He talked about the city as though he had lived there all his life.",
+   "change": "Reescreva “It looks like you haven’t slept for days” com as if."
+  },
+  "story": "Teresa had spent six months preparing a retrospective of the photographer Elena Ruiz, who had died the year before. The vernissage was scheduled for Friday, and on Thursday afternoon the museum was still in chaos. Workers were moving a heavy plinth, and the lighting in the main hall was too bright. Teresa felt tired, as if she had not slept for a week.\n\nThe most delicate piece was an installation that recreated Elena’s old darkroom. It included her tools, her red lamp, and a few of her most provocative prints. The board of directors, however, wanted to remove the last photograph, arguing that it might upset some visitors. Teresa disagreed. In her view, the layout of the show would feel incomplete without it. “Hiding it would be a mistake,” she told them. “It would look as though we were afraid of her.”\n\nAfter a tense discussion, the board agreed to keep the photograph, but only with a short text explaining its context. Teresa worked behind the scenes until three in the morning to write it.\n\nOn Friday evening, visitors walked slowly through the rooms. Some of them stood before the darkroom as if they had entered a church. When Teresa saw an older woman wipe a tear in front of the last photograph, she knew that the effort had been worth it.",
+  "words": "retrospective = retrospectiva · plinth = pedestal · darkroom = câmara escura",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma curadora defende manter uma foto polêmica numa exposição importante.", "wrong": "Uma curadora cancela a exposição por falta de apoio da diretoria.", "why": "Teresa convence a diretoria a manter a foto, com um texto explicativo."},
+   {"q": "Qual foi a condição imposta pela diretoria?", "right": "Incluir um texto curto explicando o contexto da fotografia.", "wrong": "Trocar a fotografia por outra menos provocadora.", "why": "O texto diz que a foto ficou, but only with a short text explaining its context."},
+   {"q": "O que a cena final sugere?", "right": "Que a decisão de Teresa teve efeito emocional positivo nos visitantes.", "wrong": "Que os visitantes ficaram incomodados com a foto mantida.", "why": "Uma senhora chora diante da foto, e Teresa conclui que o esforço valeu a pena."}
+  ],
+  "mission": {
+   "mission": "Você está organizando um evento e precisa explicar à equipe como ele deve parecer e por que uma decisão é importante. Escreva 4 ou 5 frases.",
+   "hint": "Use as if e as though com had para comparar aparência e realidade, e defenda sua escolha.",
+   "model": "I want the entrance to look as if a real artist had decorated it. The lighting should feel as though we were walking into a private studio. Some people think the last photo is too strong, but removing it would look as if we had something to hide. I suggest that we keep it and add a short text.",
+   "surprise": "That’s a nice idea, but the budget is tight, and a new text means a new print. Could we use a cheaper layout instead?",
+   "adapt": "Aceite a restrição de orçamento e proponha uma versão mais barata que mantenha sua ideia.",
+   "reply": "Yes, we could print the text on regular paper and place it near the plinth. It would still look as though it belonged there. Let’s keep the strong photo and save money on the frames.",
+   "live": "Com o professor, descreva uma pessoa ou lugar usando as if e as though, uma com had e outra com o passado simples."
+  },
+  "turn": {"index": 6, "offTopic": "My cousin lives in a small town near Seattle.", "why": "Ela comentou que a gráfica garante o catálogo até as seis e que ainda sente apreensão. Falar do primo em Seattle não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 9,
+  "listen": {"index": 0, "fact": "O prazo de Boston é na sexta-feira", "distractor": "O prazo de Boston é na segunda-feira", "question": "Qual é o prazo mencionado?"},
+  "change": {"source": 7, "old": "morning", "new": "afternoon", "topic": "Quando ela vai ligar para a secretaria de admissões"},
+  "grammar": {
+   "quote": "it’s time you decided",
+   "variant": "You should decide now.",
+   "gap": "I’d rather you ___ me alone while I think.",
+   "right": "left",
+   "wrong": "leave",
+   "rule": "Depois de It’s time you… e I’d rather you…, usamos o passado para falar do presente ou do futuro: It’s time you decided. I’d rather you didn’t push me. Esse passado não indica tempo passado, e sim um pedido ou uma pressão.",
+   "before": "It’s time you decided.",
+   "after": "It’s time you left.",
+   "task": "Escreva uma frase pedindo educadamente que alguém mude de atitude, usando It’s time you… ou I’d rather you….",
+   "sample": "It’s time you told me the truth, and I’d rather you didn’t make excuses.",
+   "change": "Reescreva “You should decide now” com It’s time."
+  },
+  "story": "Mei had two choices, and both made her anxious. A postgraduate program in Boston had offered her a place with a generous stipend, while a smaller university in Lisbon had put her on the waitlist for a program she liked more. The deadline to enroll in Boston was on Friday, and her father kept repeating that it was time she decided.\n\nShe had read the prospectus from both schools many times. Boston had famous professors, some with tenure for thirty years. Lisbon, on the other hand, had a small cohort and a more flexible schedule. She wanted to take a sabbatical year, work for a nonprofit, and then continue her studies. Her father said he would rather she didn’t waste time. Mei replied that she would rather he trusted her.\n\nOn Thursday night, she called an old friend who had studied in Boston. The friend told her that the program was excellent, but that half of her cohort felt exhausted. That answer helped Mei more than any brochure.\n\nOn Friday morning, she wrote to Boston and asked to postpone her enrollment for one year. To her surprise, the office agreed. Her father was not completely convinced, but he hugged her. Mei felt that, for the first time, the decision was truly hers.",
+  "words": "prospectus = guia do curso · waitlist = lista de espera · cohort = turma",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma jovem toma sua decisão acadêmica por conta própria, apesar da pressão do pai.", "wrong": "Uma jovem aceita imediatamente a vaga em Boston para agradar ao pai.", "why": "Mei pede para adiar a matrícula e planeja um ano sabático, e a decisão é dela."},
+   {"q": "O que ajudou Mei na decisão?", "right": "A conversa com uma amiga que tinha estudado em Boston.", "wrong": "O guia do curso de Lisboa.", "why": "O texto diz que a resposta da amiga helped Mei more than any brochure."},
+   {"q": "O que o abraço final do pai sugere?", "right": "Que ele não concordou totalmente, mas aceitou a escolha da filha.", "wrong": "Que ele mudou de opinião e concordou com tudo.", "why": "O texto diz que ele was not completely convinced, mas a abraçou."}
+  ],
+  "mission": {
+   "mission": "Um amigo está indeciso entre duas ofertas (curso ou emprego) e perde tempo. Dê um conselho firme, mas respeitoso. Escreva 4 ou 5 frases.",
+   "hint": "Use It’s time you… e I’d rather you…, comparando as duas opções.",
+   "model": "It’s time you decided, because the deadline is next week. I’d rather you chose the program you really like than the one your family prefers. The job pays more, but the course gives you more freedom. I’d rather you didn’t wait until the last minute.",
+   "surprise": "I know, but if I choose the course, I’ll have no income for a year. Would you still say the same?",
+   "adapt": "Considere essa restrição: sugira uma forma de reduzir o risco financeiro sem desistir da escolha.",
+   "reply": "That’s a serious point. It’s time you looked for a stipend or a part-time job, so the course doesn’t put you in trouble. I’d rather you tried that before saying no.",
+   "live": "Com o professor, dê conselhos a um colega usando It’s time you… e I’d rather you… duas vezes cada."
+  },
+  "turn": {"index": 0, "offTopic": "I think it will rain on the weekend.", "why": "O pai lembrou que o prazo de Boston é na sexta e pediu uma decisão. Falar da chuva no fim de semana não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 10,
+  "listen": {"index": 3, "fact": "Ele queria ter apontado o impasse mais cedo", "distractor": "Ele queria ter mudado a fonte tipográfica mais cedo", "question": "O que ele lamenta não ter feito?"},
+  "change": {"source": 5, "old": "mockup", "new": "layout", "topic": "O que já está pronto para mostrar na sexta"},
+  "grammar": {
+   "quote": "If only the client had answered our emails, we would have avoided the fallout.",
+   "variant": "I wish the client had answered our emails.",
+   "gap": "If we had set a firm date, we ___ in this crunch now.",
+   "right": "wouldn’t be",
+   "wrong": "wouldn’t have been",
+   "rule": "Na condicional mista, uma condição do passado (If we had set) produz um resultado no presente (we wouldn’t be in this crunch now). Para resultados já passados usamos would have + particípio; com now, usamos would + verbo. I wish/If only + past perfect expressam arrependimento.",
+   "before": "I wish I had called earlier.",
+   "after": "I wish I had written earlier.",
+   "task": "Escreva uma frase de arrependimento com I wish I had… e uma condicional com If I had… + would hoje.",
+   "sample": "I wish I had asked for help earlier. If I had started sooner, I wouldn’t be so stressed today.",
+   "change": "Reescreva “I wish the client had answered our emails” com If only."
+  },
+  "story": "Theo, a senior designer at a small agency in Denver, was supposed to deliver a rebrand for a coffee company by the first of the month. By the twentieth, he had nothing ready. The client kept changing the typeface, the logo, and even the name of the product. As a result, the project fell into a stalemate, and the slippage reached three weeks.\n\nEveryone in the office was irritable. The producers blamed the designers, and the designers blamed the client. Theo knew that part of the problem was his. He had been afraid to say no, and he had not asked for a firm sign-off date at the start. If he had done that, the team wouldn’t be in this crunch today. He wished he had flagged the problem earlier.\n\nOn Monday, he gathered the team and owned up to his mistake. He did not make excuses. Then he proposed a plan: a new mockup by Wednesday, a single round of changes, and a final approval on Friday. Some people were skeptical, but nobody had a better idea.\n\nThe fallout was smaller than they feared. The client was annoyed by the delay, but she loved the new mockup and approved it within two days. Later, Theo told a younger designer that it is better to say a difficult thing early than a polite thing late.",
+  "words": "slippage = atraso · stalemate = impasse · sign-off = aprovação final",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um designer assume sua parte no atraso e organiza um plano para resolver a crise.", "wrong": "Um designer culpa o cliente e abandona o projeto.", "why": "Theo owns up to his mistake, não dá desculpas e propõe um plano com datas."},
+   {"q": "Qual foi o erro inicial de Theo?", "right": "Não ter pedido uma data firme de aprovação no começo.", "wrong": "Ter entregue o logo antes do prazo.", "why": "O texto diz que ele had not asked for a firm sign-off date at the start."},
+   {"q": "O que a lição final de Theo sugere?", "right": "Que é melhor dizer algo difícil cedo do que ser educado tarde demais.", "wrong": "Que é melhor evitar clientes que mudam de ideia.", "why": "Ele diz à colega mais jovem que a verdade difícil, dita cedo, vale mais do que uma gentileza tardia."}
+  ],
+  "mission": {
+   "mission": "Seu projeto atrasou e você precisa explicar à equipe o que deu errado, o que lamenta e o que mudaria. Escreva 4 ou 5 frases.",
+   "hint": "Combine If I had… (terceira condicional), If I had… + would hoje (condicional mista) e I wish/If only para o arrependimento.",
+   "model": "I wish I had asked for a clear deadline at the beginning. If I had done that, we wouldn’t be in this crunch now. If only the client had answered our emails, we would have avoided most of the delay. From now on, I will set a sign-off date before we start any project.",
+   "surprise": "I agree with your plan, but a sign-off date might scare the client away. Some clients hate being controlled. How would you handle that?",
+   "adapt": "Responda ao contra-argumento: explique como apresentar a data de aprovação de forma amigável.",
+   "reply": "I would present it as a way to protect their time, not as a rule. If they had known the cost of delays, they might have agreed from the start. I would also offer a short call each week to keep everyone calm.",
+   "live": "Com o professor, conte uma crise de prazo usando uma terceira condicional, uma condicional mista e I wish… had."
+  },
+  "turn": {"index": 1, "offTopic": "I usually drive to work on Tuesdays.", "why": "Ele disse que não deviam se culpar e explicou o motivo da correria. Falar do trajeto para o trabalho não responde a isso."},
+  "examples": {}
+ }
+]

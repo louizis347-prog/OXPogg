@@ -37,7 +37,7 @@ const base=process.argv[2]||'http://localhost:8765',from=+process.argv[3]||1,to=
       await next();
       const words=await p.evaluate(()=>document.querySelector('#rdText').textContent.replace(/\s+/g,' ').trim().split(' ').length);
       // palavras da história (sem traduções vazias)
-      if((LV!=='A1'||n>10)&&(words<({A1:88,A2:118,B1:146}[LV])||words>({A1:135,A2:185,B1:238}[LV])))issues.push('leitura com '+words+' palavras');
+      if((LV!=='A1'||n>10)&&(words<({A1:88,A2:118,B1:146,B2:176}[LV])||words>({A1:135,A2:185,B1:238,B2:268}[LV])))issues.push('leitura com '+words+' palavras');
       if((await p.$$('#rdQs .qb')).length!==3)issues.push('leitura sem 3 perguntas');
       await p.click('#rdBtn');await p.waitForFunction(()=>{const e=document.querySelector('#rdQs');return e&&e.offsetParent},null,{timeout:20000}).catch(()=>{});
       if(!(await vis('#rdQs')))issues.push('texto não escondeu após 2 áudios');

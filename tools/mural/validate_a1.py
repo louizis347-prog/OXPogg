@@ -6,7 +6,7 @@ DATA = {}
 def lesson(level, n):
     if level not in DATA: DATA[level] = json.load(open('professor/mural/data/%s.json' % level))
     return DATA[level][n - 1]
-RANGE = {'A1': (90, 130), 'A2': (120, 180), 'B1': (150, 230)}
+RANGE = {'A1': (90, 130), 'A2': (120, 180), 'B1': (150, 230), 'B2': (180, 260)}
 PT = re.compile(r'[áàâãéêíóôõúç]', re.I)
 def has_pt(t): return bool(PT.search(re.sub(r'caf[eé]s?|résumé', '', t, flags=re.I)))
 def norm(t): return t.replace('’', "'").replace('‘', "'").lower()
