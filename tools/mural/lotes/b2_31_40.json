@@ -1,0 +1,362 @@
+[
+{
+ "n": 31,
+ "listen": {"index": 2, "fact": "Vai pegar o ônibus até o centro de conexão toda manhã", "distractor": "Vai de bicicleta até a prefeitura toda manhã", "question": "O que a pessoa diz que estará fazendo daqui a dez anos, de manhã?"},
+ "change": {"source": 2, "old": "shuttle", "new": "train", "topic": "O meio de transporte que ela usará"},
+ "grammar": {
+  "quote": "this time next year, we'll be arguing about it",
+  "variant": "this time next year, we will be arguing about it",
+  "gap": "This time tomorrow, I ___ on a beach in Bahia.",
+  "right": "will be lying",
+  "wrong": "am lying",
+  "rule": "O future continuous (will be + -ing) descreve uma ação que estará em andamento num momento futuro: this time tomorrow, at eight next Monday. O presente contínuo (am lying) não combina com esse marcador de tempo futuro distante e soa como algo que já está acontecendo agora.",
+  "before": "At eight tomorrow, I'll be riding the shuttle.",
+  "after": "At nine tomorrow, I'll be riding the shuttle.",
+  "task": "Escreva uma frase com will be + -ing dizendo o que você estará fazendo daqui a cinco anos.",
+  "sample": "Five years from now, I'll be working in a small office downtown, and I'll be cycling to work every day.",
+  "change": "Reescreva “Ten years from now, I'll live here” com o future continuous, para enfatizar a ação em andamento."
+ },
+ "story": "Renata Alves has run a small bakery near the old market for twenty years, and she is not sure she likes the plans for the new smart district. The city wants driverless shuttles on every main street, and a new transport hub will replace the parking lot behind her shop. Next to it, a vertical farm will grow lettuce and herbs on six floors.\n\nAt a public meeting, an engineer explained that this time next year, delivery trucks will be using a special lane, and bollards will keep cars away from the sidewalks. Renata liked the idea of cleaner streets and more fresh air. Nevertheless, she asked who would own the dataset collected by the shuttles. If the system tracks every customer who walks past her door, she said, people will lose their autonomy without noticing it.\n\nThe engineer admitted that the rules were not final. As a result, the council invited Renata to join a small committee that will be reviewing privacy questions all spring. She agreed, although she complained that she would rather be baking. By the time the first shuttle runs, she hopes the district will be sustainable not only for the environment but also for the people who already live there. In the meantime, she is testing a new recipe for rye bread made with flour from the vertical farm, and the engineer has already ordered two loaves.",
+ "words": "driverless = sem motorista · dataset = conjunto de dados · autonomy = autonomia · bollard = poste de proteção",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Renata aceita ajudar a discutir a privacidade no novo distrito, apesar das suas dúvidas sobre o projeto.", "wrong": "Renata decide fechar a padaria porque o distrito inteligente vai eliminar os clientes.", "why": "O texto mostra que ela questiona o projeto, mas aceita participar do comitê sobre privacidade e até testa uma receita com farinha da fazenda vertical."},
+  {"q": "Por que Renata perguntou sobre o conjunto de dados (dataset)?", "right": "Ela temia que os ônibus registrassem os clientes que passam pela porta da padaria.", "wrong": "Ela queria vender os dados dos clientes para a prefeitura.", "why": "Ela diz que, se o sistema rastrear cada cliente, as pessoas perderão a autonomia sem perceber."},
+  {"q": "O que o final do texto sugere sobre a atitude de Renata?", "right": "Que ela continua cética, mas está disposta a colaborar e a ver as vantagens do projeto.", "wrong": "Que ela mudou completamente de opinião e já não tem nenhuma preocupação.", "why": "Ela só aceita o comitê depois de reclamar, e espera que o distrito seja sustentável também para os moradores atuais."}
+ ],
+ "mission": {
+  "mission": "A prefeitura quer instalar ônibus sem motorista na sua rua. Escreva 4 ou 5 frases em um fórum do bairro: diga o que estará acontecendo daqui a um ano, compare as vantagens e os riscos e proponha uma condição para apoiar o projeto.",
+  "hint": "Use will be + -ing para falar do futuro em andamento e um conector de contraste, como although ou nevertheless.",
+  "model": "This time next year, driverless shuttles will be running down our street, and children will be breathing cleaner air. Nevertheless, the system will be collecting data about every passenger. I support the project, as long as the city explains who will own that data. Otherwise, we will be paying for a convenience that costs us our privacy.",
+  "surprise": "The shuttle company says the service will only be free during the first year. After that, will you still be using it every day?",
+  "adapt": "Responda que depende do preço e proponha uma alternativa, como um passe mensal para moradores.",
+  "reply": "It depends on the price. If the fare is reasonable, I'll be riding it every morning, but a monthly pass for residents would make the decision much easier.",
+  "live": "Com o professor, descreva em voz alta como será o seu bairro daqui a dez anos usando três frases com will be + -ing."
+ },
+ "turn": {"index": 1, "offTopic": "Yes, I bought a car last month, and it was quite expensive.", "why": "A pergunta é sobre o que a pessoa vai fazer o dia todo sem carro. Falar de ter comprado um carro não responde a isso."},
+ "examples": {"fresh air": ["After a week in the office, I needed some fresh air and a long walk.", "Depois de uma semana no escritório, eu precisava de ar fresco e de uma longa caminhada."]}
+},
+{
+ "n": 32,
+ "listen": {"index": 3, "fact": "Ele vai adiar o prazo, mas só por uma semana", "distractor": "Ele vai cancelar o prazo e recomeçar o trabalho", "question": "O que a pessoa fará se a orientadora pedir mais mudanças?"},
+ "change": {"source": 0, "old": "chapters", "new": "pages", "topic": "O que será escrito até o fim de março"},
+ "grammar": {
+  "quote": "By then I'll have collected all the survey data.",
+  "variant": "By then I will have finished collecting all the survey data.",
+  "gap": "By the end of the year, she ___ her degree.",
+  "right": "will have finished",
+  "wrong": "will be finishing",
+  "rule": "O future perfect (will have + particípio) mostra que algo estará concluído antes de um prazo marcado com by: by Friday, by June. O future continuous (will be finishing) fala de uma ação em andamento, não de uma ação já terminada naquele ponto.",
+  "before": "By Friday I will have sorted the whole backlog.",
+  "after": "By Monday I will have sorted the whole backlog.",
+  "task": "Escreva uma frase com will have + particípio e by dizendo o que você terá concluído até o fim do mês.",
+  "sample": "By the end of this month, I will have saved enough money to buy a new laptop.",
+  "change": "Reescreva “I'll finish the report by Friday” com will have + particípio."
+ },
+ "story": "Diego Moreira teaches ninth-grade math, and in January he promised his principal that his classes would have reached the district benchmark by June. At the time, the goal seemed attainable. By March, however, his progress felt sluggish, and a backlog of ungraded tests was growing on his desk.\n\nOn a quiet Sunday, Diego sat down with a calendar and listed every pending task. He put grading first, because students cannot improve without feedback, and he moved the science fair to the bottom of his list of priorities. Then he made a plan: by the end of April he would have graded every test, and by the middle of May he would have met each struggling student at least once.\n\nHis colleague Priya warned him not to be too ambitious. In her view, a stretch goal is useful only when the basic plan is already working. Diego disagreed at first. If he never aimed higher, he said, he would not have discovered how much he could do. Nevertheless, he accepted her advice and kept his stretch goal, a school-wide math night, as a bonus rather than a requirement.\n\nIn June, the results arrived. His classes had not quite reached the benchmark, but they had come closer than ever before, and the principal asked him to share his method with the other teachers.",
+ "words": "benchmark = parâmetro de referência · backlog = acúmulo de pendências · pending = pendente · sluggish = lento",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Diego reorganiza suas prioridades para cumprir uma meta e, mesmo sem alcançá-la totalmente, melhora seus resultados.", "wrong": "Diego desiste da meta porque a diretora a considera impossível.", "why": "O texto mostra o plano com prazos, o conselho da colega e um resultado próximo do parâmetro, elogiado pela diretora."},
+  {"q": "O que Diego colocou em primeiro lugar na lista de tarefas?", "right": "Corrigir as provas atrasadas.", "wrong": "Organizar a feira de ciências.", "why": "Ele colocou a correção em primeiro lugar e levou a feira de ciências para o fim da lista de prioridades."},
+  {"q": "O que se pode concluir sobre a opinião de Priya em relação a metas ousadas?", "right": "Ela acha que elas só funcionam quando o plano básico já está funcionando.", "wrong": "Ela acha que metas ousadas devem ser o primeiro passo de qualquer plano.", "why": "Priya diz que a meta ousada só é útil quando o plano básico já funciona, e por isso Diego a trata como um bônus."}
+ ],
+ "mission": {
+  "mission": "Você precisa convencer seu chefe a mudar um prazo. Escreva 4 ou 5 frases explicando o que terá sido concluído até a data final, o que ainda estará pendente e o que você propõe como alternativa.",
+  "hint": "Use will have + particípio com by e um contraste com however ou although.",
+  "model": "By the end of the month, I will have finished the main report and sent it to the team. However, the financial section will still be pending, because we are waiting for new numbers. If you agree, I will deliver that part a week later. In the meantime, I will have reviewed everything else, so nothing will be left to chance.",
+  "surprise": "The client wants the whole report on Friday, no exceptions. What will you have done by then if we change the schedule?",
+  "adapt": "Diga o que terá sido concluído até sexta e peça ajuda de um colega para o restante.",
+  "reply": "By Friday I will have finished everything except the financial section. If a colleague can help me with that part, I will have the complete report ready on time.",
+  "live": "Com o professor, fale de três metas com prazo para o seu semestre usando will have + particípio."
+ },
+ "turn": {"index": 2, "offTopic": "I think the survey was sent to the wrong department.", "why": "A pessoa perguntou o que acontece se a orientadora pedir mais mudanças. Falar da pesquisa enviada ao departamento errado não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 33,
+ "listen": {"index": 5, "fact": "A meta ousada é cinquenta mil reais, mas quarenta parece mais realista", "distractor": "A meta é dez mil reais, e a equipe já a alcançou", "question": "Qual é a meta de doações e o que se acha dela?"},
+ "change": {"source": 3, "old": "twenty", "new": "ten", "topic": "O número de convidados na mesa"},
+ "grammar": {
+  "quote": "I'll have been working nights and weekends since March.",
+  "variant": "I will have been working nights and weekends since March.",
+  "gap": "By June, they ___ in this building for ten years.",
+  "right": "will have been working",
+  "wrong": "will be working",
+  "rule": "O future perfect contínuo (will have been + -ing) mostra quanto tempo uma ação estará em andamento até um ponto futuro: by June, for ten years. O future continuous (will be working) diz só que a ação estará acontecendo, sem a ideia de duração acumulada.",
+  "before": "By the gala, I will have been organizing this campaign for eight months.",
+  "after": "By the gala, I will have been organizing this campaign for six months.",
+  "task": "Escreva uma frase com will have been + -ing dizendo há quanto tempo você estará estudando inglês no fim deste ano.",
+  "sample": "By December, I will have been studying English for three years, and I will have been practicing every single day.",
+  "change": "Reescreva “I'll be working here until June” com will have been + -ing e for two years."
+ },
+ "story": "Helena Duarte runs a small, volunteer-run food bank in Recife. By the time of the annual gala in November, she will have been preparing the event for eight months, and she is exhausted. Her outreach team has visited schools, churches, and local businesses, and a trustee has promised to host a table of twenty guests.\n\nThe problem is money. Helena's grant proposal was rejected in August, and the fund she was counting on will not reopen until next year. Without it, the food bank may have to cut its program for beneficiaries, mostly elderly people who depend on a weekly basket. One trustee suggested spending more on the gala, with expensive centerpieces and live music, to impress wealthy guests. Helena disagreed. In her view, a night of glamour would be less valuable than a base of small monthly donors who believe in the cause.\n\nAs a result, she changed the plan. Instead of luxury, the gala would celebrate solidarity: neighbors would bring dishes, children would make the centerpieces from recycled paper, and every guest would hear a beneficiary tell her own story. Although she worried that the event would raise less money, the trustees agreed to try it.\n\nOn the night, forty families signed up as monthly donors. Helena went home at midnight, still tired, but by next spring the program will have been running for three years.",
+ "words": "volunteer-run = tocado por voluntários · grant proposal = proposta de financiamento · centerpiece = centro de mesa · solidarity = solidariedade",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Helena troca um baile luxuoso por um evento de solidariedade para conquistar doadores mensais.", "wrong": "Helena cancela o baile porque os conselheiros não querem participar.", "why": "Depois da rejeição da proposta, ela muda o plano: o baile fica simples e comunitário, e quarenta famílias se tornam doadoras mensais."},
+  {"q": "Por que o banco de alimentos corria risco?", "right": "Porque a proposta de financiamento foi recusada e o fundo só reabriria no ano seguinte.", "wrong": "Porque os voluntários pararam de trabalhar durante o inverno.", "why": "O texto diz que a proposta foi rejeitada em agosto e que o fundo só reabre no próximo ano."},
+  {"q": "O que a atitude de Helena sugere sobre o que ela valoriza?", "right": "Ela valoriza uma base estável de apoio mais do que uma noite de glamour.", "wrong": "Ela valoriza a impressão dos convidados ricos acima de qualquer outra coisa.", "why": "Ela discorda do conselheiro e afirma que doadores mensais valem mais do que uma noite de glamour."}
+ ],
+ "mission": {
+  "mission": "Você coordena a campanha de uma ONG e precisa explicar o andamento a um novo patrocinador. Escreva 4 ou 5 frases: há quanto tempo a equipe estará trabalhando até o evento, o que já foi feito e o que você pede.",
+  "hint": "Use will have been + -ing com for e by, e mencione um resultado e uma dificuldade.",
+  "model": "By the event, our volunteers will have been working on this campaign for six months. Our outreach team will have visited more than fifty schools, and we will be hosting two hundred guests. However, our budget is tight, so we are looking for a sponsor for the food. Your support would help us reach one thousand families.",
+  "surprise": "We usually donate to programs that have been running for at least five years. How long will your program have been operating by next year?",
+  "adapt": "Explique que o programa é novo, mas mostre os resultados que ele terá alcançado até lá.",
+  "reply": "By next year, the program will have been running for three years, and it will have served more than two thousand families. We may be young, but our results are strong.",
+  "live": "Com o professor, fale de um projeto seu usando will have been + -ing e for para mostrar quanto tempo ele terá durado."
+ },
+ "turn": {"index": 2, "offTopic": "I'm thinking of buying a new laptop before the gala.", "why": "A pessoa perguntou se os conselheiros estão ajudando. Falar de comprar um notebook não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 34,
+ "listen": {"index": 6, "fact": "Alguém deixou cobertura grudenta na maçaneta da porta", "distractor": "Alguém deixou farelos de bolo em cima da mesa", "question": "O que foi encontrado na porta?"},
+ "change": {"source": 5, "old": "eggs", "new": "nuts", "topic": "A alergia de Kim"},
+ "grammar": {
+  "quote": "We might as well go to lunch while the camera loads.",
+  "variant": "We may as well go to lunch while the camera loads.",
+  "gap": "The bus left five minutes ago, so we ___ walk.",
+  "right": "might as well",
+  "wrong": "might as well to",
+  "rule": "Might as well (ou may as well) é seguido do verbo no infinitivo sem to e sugere fazer algo porque não há opção melhor: We might as well wait. Não se usa to depois dessa expressão.",
+  "before": "We might as well wait here.",
+  "after": "We might as well leave here.",
+  "task": "Escreva uma frase com might as well sugerindo o que fazer enquanto você espera por algo.",
+  "sample": "The train is delayed again, so we might as well have a coffee at the station.",
+  "change": "Reescreva “There is nothing better to do, so let's go home” com might as well."
+ },
+ "story": "On the opening night of the community theater's new play, the cast cake vanished from the green room. Dana Whitfield, the stage manager, found only an empty tray, a few crumbs, and a plastic fork among the cutlery. The whole thing was baffling, because she had locked the door herself at six o'clock.\n\nDana had a hunch that someone inside the theater had taken it. She decided to leave no stone unturned, so she questioned everyone, starting with the lighting crew. The first theory, that the janitor had thrown it out by mistake, was plausible, but he said he never entered the room. The second suspect had a clear motive: Ben, the lead actor, had complained that the cake was too sweet. Ben denied it, and a smear of pink icing on the doorknob was the only evidence.\n\nWith the curtain going up in an hour, Dana realized she could not solve the case before the show. She might as well stop searching and help with the costumes. As a result, she noticed something odd while fixing a jacket: the pocket was full of pink icing. The jacket belonged to the director's nephew, a ten-year-old who had been hiding backstage all evening. He confessed with a sticky grin, and nobody could stay angry.\n\nAfter the final bow, the audience got cupcakes in the lobby, and Dana laughed all the way home.",
+ "words": "hunch = palpite · motive = motivo · plausible = plausível · icing = cobertura",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma gerente de palco investiga o sumiço de um bolo e acaba descobrindo o culpado por acaso.", "wrong": "Uma gerente de palco cancela a peça porque o bolo desapareceu.", "why": "A peça continua; é durante uma tarefa sem relação, o conserto de um paletó, que Dana encontra a pista decisiva."},
+  {"q": "Qual foi o único indício que Dana encontrou durante a investigação?", "right": "Uma mancha de cobertura rosa na maçaneta.", "wrong": "Um garfo de plástico quebrado na bolsa de Ben.", "why": "O texto diz que a cobertura rosa na maçaneta era a única evidência, antes de ela achar mais cobertura no bolso."},
+  {"q": "O que o final do texto sugere sobre a reação de Dana?", "right": "Ela encarou o caso com bom humor e não guardou rancor do culpado.", "wrong": "Ela ficou furiosa e puniu o sobrinho do diretor.", "why": "Ninguém conseguiu ficar bravo, e Dana vai para casa rindo, o que mostra bom humor."}
+ ],
+ "mission": {
+  "mission": "Um objeto sumiu do seu escritório (por exemplo, o projetor da sala de reuniões). Escreva 4 ou 5 frases para um colega: dê um palpite sobre quem pode ter pegado, justifique e proponha o que fazer agora, usando might as well.",
+  "hint": "Combine uma suposição (it could be...) com might as well para sugerir o próximo passo.",
+  "model": "The projector has vanished, and I have a hunch that someone borrowed it for a meeting. It is plausible, because the sales team asked about it yesterday. We could check the camera, but it might take hours. We might as well ask the sales team first, and then, if that fails, we will leave no stone unturned.",
+  "surprise": "The sales team says they never touched it, and the camera was broken last week. What do you suggest now?",
+  "adapt": "Mude a sugestão: aceite que a pista não funcionou e proponha uma alternativa, como pedir ao suporte técnico.",
+  "reply": "Then we might as well ask the IT department. They keep a record of all equipment, so they should be able to tell us who had it last.",
+  "live": "Com o professor, invente um pequeno mistério de escritório e use might as well duas vezes para sugerir o que fazer."
+ },
+ "turn": {"index": 3, "offTopic": "My notebook is in the car, so I'll get it later.", "why": "A pergunta é se a festa foi cancelada. Falar do caderno no carro não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 35,
+ "listen": {"index": 6, "fact": "Ele a mandou do cais, pouco antes de o navio partir", "distractor": "Ele a mandou de casa, depois de chegar ao novo país", "question": "De onde e quando o avô enviou a foto de passaporte?"},
+ "change": {"source": 0, "old": "shoebox", "new": "suitcase", "topic": "Onde estavam guardadas as cartas"},
+ "grammar": {
+  "quote": "he was never put off by bad news",
+  "variant": "bad news never put him off",
+  "gap": "The proposal was turned ___ by the committee.",
+  "right": "down",
+  "wrong": "off",
+  "rule": "Na passiva, o phrasal verb mantém a partícula: be turned down (recusado), be put off (desanimado ou adiado), be looked after (cuidado). Turn off significa desligar, e não combina com uma proposta.",
+  "before": "He was put off by the news.",
+  "after": "He was put off by the price.",
+  "task": "Escreva uma frase com a passiva de um phrasal verb contando algo que foi recusado, adiado ou cuidado.",
+  "sample": "My application was turned down at first, but the meeting was put off, so I was given a second chance.",
+  "change": "Reescreva “They looked after the children” na passiva."
+ },
+ "story": "When Ines Barbosa opened her great-grandfather's shoebox, a smell of old paper rose out of it. Inside were forty letters, a passport photo, and a faded ticket for a steamer that left from the quay in Lisbon in 1921. Her great-grandfather Manuel was an emigrant who had gone to Brazil with almost nothing. In the first letter, he wrote that his application for a better job had been turned down twice, but he was not put off.\n\nInes read the letters one by one. Manuel described how he was looked after by a landlady who made him soup every night. Many sentences ended in an ellipsis, as if he did not want to say too much. In one letter, he promised to send for his future wife, Rosa, but their wedding had been put off three times because he could not afford the trip.\n\nInes's aunt wanted to sell the box to a collector, but Ines refused. She argued that an heirloom should be kept in the family, not sold. Her aunt was upset at first. Nevertheless, after they sat together and read the last letter, she agreed. They decided that the letters would be looked after in a fireproof box, and that Ines would scan every page so that nothing would be lost. By the end of the summer, the story that had once been kept in a shoebox was shared with the whole family.",
+ "words": "emigrant = emigrante · steamer = navio a vapor · quay = cais · ellipsis = reticências",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Ines descobre a história do bisavô emigrante nas cartas e decide preservá-las para a família.", "wrong": "Ines vende as cartas a um colecionador para pagar uma viagem.", "why": "A tia queria vender, mas Ines recusa, convence a tia e as cartas são guardadas e digitalizadas."},
+  {"q": "O que aconteceu com o casamento de Manuel e Rosa?", "right": "Foi adiado três vezes porque ele não tinha dinheiro para a viagem.", "wrong": "Foi cancelado porque Rosa não quis emigrar.", "why": "O texto diz que o casamento foi adiado (put off) três vezes por falta de dinheiro para a viagem."},
+  {"q": "O que o fato de as frases terminarem em reticências sugere sobre Manuel?", "right": "Que ele evitava contar tudo, talvez para não preocupar a família.", "wrong": "Que ele escrevia com pressa porque o navio estava partindo.", "why": "O texto diz que ele parecia não querer dizer demais, o que sugere discrição sobre as dificuldades."}
+ ],
+ "mission": {
+  "mission": "Você encontrou um objeto antigo de família. Escreva 4 ou 5 frases contando o que foi encontrado, como o objeto foi guardado ou cuidado ao longo dos anos e o que você pretende fazer com ele.",
+  "hint": "Use a passiva com phrasal verbs, como was looked after, was put off e was turned down, e explique a sua decisão.",
+  "model": "Yesterday, an old watch was found in my grandmother's drawer. It had been looked after for years, and it still works. My uncle wants to sell it, but his offer was turned down by the whole family. I think it should be kept as an heirloom, and I plan to have it cleaned so that it can be passed on to my cousin.",
+  "surprise": "A collector has offered us a lot of money for the watch. Don't you think the offer shouldn't be turned down?",
+  "adapt": "Mantenha sua posição, mas reconheça o argumento financeiro e proponha uma alternativa.",
+  "reply": "I understand the offer is tempting, but I think it should be turned down. If we need money, we can find another way, and the watch will be looked after by someone who loves it.",
+  "live": "Com o professor, conte a história de um objeto de família usando três verbos na passiva com phrasal verbs."
+ },
+ "turn": {"index": 3, "offTopic": "She lives in the apartment next to the library now.", "why": "A pergunta é se a avó respondia às cartas toda semana. Dizer onde ela mora agora não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 36,
+ "listen": {"index": 3, "fact": "Ele enrolava em cada tarefinha e nada ficava pronto", "distractor": "Ele terminava todas as tarefas antes do prazo", "question": "Como Max descreve o jeito como trabalhava antes?"},
+ "change": {"source": 1, "old": "week", "new": "month", "topic": "A frequência da meta"},
+ "grammar": {
+  "quote": "I used to be scatterbrained",
+  "variant": "I was scatterbrained back then",
+  "gap": "When I was a kid, I ___ afraid of the dark.",
+  "right": "used to be",
+  "wrong": "would be",
+  "rule": "Used to serve para hábitos e estados passados: I used to be shy. Would só serve para hábitos repetidos, não para estados: I would walk to school, mas não I would be shy. Com verbos de estado, como be e have, use used to.",
+  "before": "I used to dawdle every morning.",
+  "after": "I used to linger every morning.",
+  "task": "Escreva duas frases sobre a sua infância: uma com would para um hábito e outra com used to para um estado.",
+  "sample": "When I was a child, I would visit my grandmother every Sunday. I used to be very shy at school.",
+  "change": "Reescreva “I was always late” com used to."
+ },
+ "story": "Felipe Costa, a freelance designer, used to be the most scatterbrained person he knew. Every morning he would sit at his desk with a cup of coffee, open his laptop, and dawdle for an hour before touching a single project. He would check the news, answer random messages, and linger over breakfast until noon. At night he felt guilty and promised himself that tomorrow would be different.\n\nThe rut lasted two years. His clients grew impatient, and one of them said that she would never hire him again. That was the moment he decided to change. He did not buy an expensive app. Instead, he wrote a simple checklist on a piece of paper and stuck it above his monitor. Each day he chose three tasks, and he did not allow himself to check his phone until they were done.\n\nAt first, it felt strange. He had no knack for planning, and he often forgot the list. Nevertheless, after a month he noticed that he could get things done in half the time. He used to be idle in the afternoons, but now he would take short walks and come back with new ideas.\n\nToday Felipe gives talks about discipline. He still jokes that he is scatterbrained, but his clients trust him again, and the paper checklist is still above his monitor.",
+ "words": "dawdle = enrolar · rut = rotina estagnada · knack = jeito · checklist = lista de tarefas",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Felipe sai de uma rotina improdutiva usando um método simples e passa a trabalhar melhor.", "wrong": "Felipe compra um aplicativo caro e consegue finalmente trabalhar sem esforço.", "why": "O texto diz que ele não comprou um aplicativo, e sim escreveu uma lista de tarefas em papel."},
+  {"q": "O que fez Felipe decidir mudar?", "right": "Uma cliente disse que nunca mais o contrataria.", "wrong": "Ele perdeu o emprego numa empresa grande.", "why": "A frase da cliente foi o momento em que ele decidiu mudar, conforme o segundo parágrafo."},
+  {"q": "O que o último parágrafo sugere sobre a mudança de Felipe?", "right": "Que ela foi duradoura, mas que ele continua com algumas características do passado.", "wrong": "Que ele deixou todos os seus antigos defeitos para trás.", "why": "Ele ainda brinca que é distraído e mantém a lista de papel acima do monitor, mostrando que o hábito continua."}
+ ],
+ "mission": {
+  "mission": "Você vai participar de um podcast sobre mudança de hábitos. Escreva 4 ou 5 frases contando como você era antes, o que fazia com frequência no passado, o que mudou e por quê.",
+  "hint": "Use used to para estados, would para hábitos repetidos e um conector como but now ou nevertheless.",
+  "model": "I used to be very disorganized. Every night I would stay up until two o'clock, and every morning I would wake up exhausted. Then I started writing a checklist before going to bed. Now I go to sleep earlier, and I get things done much faster, although I still forget my keys from time to time.",
+  "surprise": "That sounds nice, but many people try a checklist and give up after a week. What was different for you?",
+  "adapt": "Explique o que fez a mudança durar e dê um exemplo concreto, usando would para um hábito do passado.",
+  "reply": "I kept the list very short. I used to write twenty tasks and feel defeated, but now I choose only three, and I would reward myself with a walk every time I finished them.",
+  "live": "Com o professor, compare sua rotina de cinco anos atrás com a de hoje, usando used to e would."
+ },
+ "turn": {"index": 4, "offTopic": "I used to live in a small apartment near the beach.", "why": "A pergunta é se a disciplina de Max se mantém hoje. Falar de onde morava antes não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 37,
+ "listen": {"index": 5, "fact": "Tentou escanear duas vezes e nada apareceu", "distractor": "Escaneou uma vez e achou o número do microchip", "question": "O que aconteceu quando tentaram escanear o cachorro?"},
+ "change": {"source": 0, "old": "market", "new": "bridge", "topic": "Onde o vira-lata foi encontrado"},
+ "grammar": {
+  "quote": "I stopped to read the tag",
+  "variant": "I stopped reading the tag",
+  "gap": "I stopped ___ coffee because the doctor told me to cut down on caffeine.",
+  "right": "drinking",
+  "wrong": "to drink",
+  "rule": "Com stop, o gerúndio (stop drinking) indica que a ação parou; o infinitivo (stop to drink) indica o motivo da parada, como em stopped to read the tag. Aqui o médico mandou parar de beber café, então se usa drinking.",
+  "before": "I stopped to read the tag.",
+  "after": "I stopped to check the tag.",
+  "task": "Escreva duas frases mostrando a diferença entre stop to + verbo e stop + gerúndio.",
+  "sample": "I stopped to buy some water on my way home. After the doctor's visit, I stopped eating sugar.",
+  "change": "Reescreva “I remember to lock the door” para dizer que você lembra de ter trancado a porta ontem."
+ },
+ "story": "Marisol Vega works at a small animal clinic in San Antonio. One rainy evening, she stopped to check a noise behind the building, and she found a thin stray dog near the dumpster. The dog gave a low growl, but when she knelt down, it began to whimper and pushed its snout into her hand.\n\nShe decided to take in the dog for the night. At the clinic, the vet scanned it for a microchip, but there was nothing. Marisol remembered seeing a missing-dog poster near the bakery, so she tried calling the number. Nobody answered. She regretted not taking a photo of the poster, and she tried to remember the street, without success.\n\nOver the next week, Marisol stopped worrying about the owner and started thinking about the dog's future. The vet explained that it needed to be neutered before it could be adopted. She also reminded Marisol not to put a muzzle on the dog unless it really became aggressive, because it would only increase its fear. Marisol did not regret adopting it, though she knew it would be difficult.\n\nA month later, the dog, now called Biscuit, sleeps in her kitchen. She still remembers to bring the microchip card every time they visit the vet.",
+ "words": "stray = vira-lata · growl = rosnar · whimper = choramingar · snout = focinho",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Marisol acolhe um cachorro abandonado, procura o dono sem sucesso e acaba adotando o animal.", "wrong": "Marisol devolve o cachorro ao dono depois de ver um cartaz na padaria.", "why": "Ninguém atendeu o telefone do cartaz, e o texto termina com o cachorro, Biscuit, dormindo na cozinha dela."},
+  {"q": "O que o veterinário descobriu ao escanear o cachorro?", "right": "Que ele não tinha microchip.", "wrong": "Que o microchip estava com o número errado.", "why": "O texto diz que o veterinário o escaneou e não encontrou nada."},
+  {"q": "O que se pode inferir da frase “Marisol did not regret adopting it, though she knew it would be difficult”?", "right": "Que ela estava satisfeita com a decisão, mas sabia que haveria desafios.", "wrong": "Que ela adotou o cachorro por obrigação e se arrependeu depois.", "why": "Did not regret mostra satisfação com a escolha, e though she knew it would be difficult mostra que ela previa as dificuldades."}
+ ],
+ "mission": {
+  "mission": "Você encontrou um animal abandonado e precisa convencer um amigo a ajudar a cuidar dele por uma semana. Escreva 4 ou 5 frases contando o que você fez, do que se lembra, o que lamenta e o que pede.",
+  "hint": "Use stop, remember e regret com gerúndio ou infinitivo e explique a diferença de sentido.",
+  "model": "I stopped to look at a stray cat near the school, and it began to whimper. I remember seeing it there yesterday, too. I regret not taking it home immediately, because it was raining. Could you stop by tonight to help me find a warm blanket and some food? I would be very grateful.",
+  "surprise": "I can help, but my apartment doesn't allow pets. Did you try asking a shelter before calling me?",
+  "adapt": "Responda que você tentou o abrigo, explique o resultado e peça uma solução temporária.",
+  "reply": "I tried calling a shelter this morning, but they are full until Friday. If you can't take it in, could you at least stop by to help me build a small shelter in my yard?",
+  "live": "Com o professor, descreva três situações usando stop, remember e try, mostrando a diferença entre gerúndio e infinitivo."
+ },
+ "turn": {"index": 1, "offTopic": "Thank you, the clinic opens at nine tomorrow morning.", "why": "A pessoa disse como segurar o focinho e deixar a focinheira à mão. Falar do horário do dia seguinte não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 38,
+ "listen": {"index": 4, "fact": "Esqueceu de marinar o frango ontem à noite", "distractor": "Esqueceu de comprar o frango no mercado", "question": "O que a pessoa esqueceu de fazer?"},
+ "change": {"source": 9, "old": "basil", "new": "parsley", "topic": "A erva usada para decorar"},
+ "grammar": {
+  "quote": "I didn't mean to burn the garlic.",
+  "variant": "I didn't intend to burn the garlic.",
+  "gap": "If you want to lose weight, it means ___ less sugar.",
+  "right": "eating",
+  "wrong": "to eat",
+  "rule": "Mean + infinitivo expressa intenção (I meant to call you). Mean + gerúndio expressa consequência: Losing weight means eating less. Por isso, no exemplo da frase, o sentido é consequência e o gerúndio é o correto.",
+  "before": "I forgot to marinate the chicken.",
+  "after": "I forgot to wash the chicken.",
+  "task": "Escreva uma frase com mean to e outra com mean + gerúndio, mostrando a diferença de sentido.",
+  "sample": "I didn't mean to wake you up. Becoming a chef means working long hours.",
+  "change": "Reescreva “She continued cooking after dinner” usando go on + gerúndio."
+ },
+ "story": "Gustavo Reyes had never cooked for his girlfriend's parents, and he meant to impress them with a Thai dinner. He had practiced the recipe three times, but on Saturday afternoon, he forgot to marinate the chicken. He stood in the kitchen with a grater in one hand and a lime in the other, wondering whether to cancel the whole dinner.\n\nInstead, he decided to go on cooking and to change the menu. He cut the chicken into thin strips and seared it quickly in a hot pan until it began to sizzle. Then he fried garlic and onions, and he had to fold in a little coconut milk to make the sauce smoother. A friend had told him to remember to pass the sauce through a sieve, so he did, and the result was silky.\n\nWhen the guests arrived, the apartment smelled wonderful. Gustavo explained that he had meant to marinate the chicken overnight, but he had run out of time. Her father tried the dish and went on to ask for a second plate. Her mother praised the zest of lime on top and the simple garnish of basil.\n\nLater, while they were washing the dishes, Gustavo admitted that cooking without a plan means taking risks, and that he needs to start earlier next time. Everyone laughed, and he promised to remember the marinade for the next dinner.",
+ "words": "marinate = marinar · sear = selar · sizzle = chiar · sieve = peneira",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Gustavo improvisa depois de esquecer um passo da receita e consegue um jantar bem-sucedido.", "wrong": "Gustavo cancela o jantar porque esqueceu de marinar o frango.", "why": "Ele decide continuar cozinhando e adaptar o cardápio, e os convidados elogiam o prato."},
+  {"q": "O que Gustavo fez para o molho ficar mais suave?", "right": "Incorporou leite de coco e passou o molho pela peneira.", "wrong": "Acrescentou mais alho e deixou o molho cozinhar por uma hora.", "why": "O texto diz que ele incorporou (fold in) leite de coco e passou o molho por uma peneira."},
+  {"q": "O que o final do texto sugere sobre o que Gustavo aprendeu?", "right": "Que cozinhar sem planejamento envolve riscos e que ele precisa começar mais cedo.", "wrong": "Que improvisar é sempre melhor do que seguir uma receita.", "why": "Ele admite que cozinhar sem um plano significa correr riscos e que da próxima vez precisa começar mais cedo."}
+ ],
+ "mission": {
+  "mission": "Você ajuda um amigo a preparar um jantar e algo deu errado. Escreva 4 ou 5 frases: diga o que você esqueceu de fazer, o que não quis fazer, o que decidiu continuar fazendo e o que isso significa para o jantar.",
+  "hint": "Use forget to, mean to, go on + gerúndio e mean + gerúndio, e termine com uma solução.",
+  "model": "I forgot to buy the rice, and I didn't mean to make it a problem. Going to a supermarket now means arriving late. I think we should go on preparing the vegetables, and then I will go on to cook some pasta instead. Nobody will complain, as long as the dinner is warm.",
+  "surprise": "Pasta? But our guests are vegetarian, and the sauce has chicken stock. Did you remember to check that?",
+  "adapt": "Admita que esqueceu, mude o plano e proponha um molho vegetariano.",
+  "reply": "I forgot to check, sorry. I'll go on to make a tomato sauce with garlic and basil, which means skipping the stock completely. I promise it will taste great.",
+  "live": "Com o professor, conte um erro seu na cozinha usando forget to, mean to e go on."
+ },
+ "turn": {"index": 2, "offTopic": "I think the market closes at six o'clock on Sundays.", "why": "A pergunta é se deve continuar mexendo ou pôr as raspas agora. Falar do horário do mercado não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 39,
+ "listen": {"index": 1, "fact": "Viu a amiga escorregar e ouviu o grito dela", "distractor": "Viu a amiga cair no rio e ouviu uma música", "question": "O que a pessoa viu e ouviu quando a amiga escorregou?"},
+ "change": {"source": 6, "old": "clouds", "new": "birds", "topic": "O que ela vê sobre a crista"},
+ "grammar": {
+  "quote": "I saw you slip, yes, and I heard you shout.",
+  "variant": "I saw you slipping, and I heard you shouting.",
+  "gap": "I watched her ___ the whole race, from the start to the finish.",
+  "right": "run",
+  "wrong": "to run",
+  "rule": "Depois de see, hear e watch + objeto, usa-se o verbo sem to (I saw him fall) para uma ação completa, ou o gerúndio (I saw him falling) para uma ação em andamento. O infinitivo com to não é usado depois desses verbos de percepção.",
+  "before": "I saw you slip.",
+  "after": "I saw you fall.",
+  "task": "Escreva duas frases sobre algo que você viu ou ouviu, uma com verbo no infinitivo sem to e outra com gerúndio.",
+  "sample": "I heard the door close behind me. I saw a man running toward the bus stop.",
+  "change": "Reescreva “I saw that he was falling” com see + objeto + verbo."
+ },
+ "story": "Nadia and her friend Oscar left the trailhead at five in the morning, determined to reach the summit before noon. Nadia carried a heavy rucksack, and she wanted to push her limits because she was training for a mountain race. Oscar, who had more experience, kept telling her to save her endurance for the ascent.\n\nHalfway up, the path crossed a field of loose scree. Nadia heard the stones sliding under her boots, and a moment later she felt herself slipping. Oscar saw her fall and ran to help. She was not hurt, but she was dehydrated, and her hands were shaking. He watched her drink almost a liter of water without saying a word.\n\nThey continued slowly, following one cairn after another. Near the top, Nadia noticed clouds gathering over the ridge. She could see them moving fast, and she heard thunder in the distance. Oscar wanted to keep going, but she insisted that they turn back. Although she was disappointed, she knew that a dangerous descent in a storm was not worth a photo at the summit.\n\nOn the way down, they saw a group of hikers hurrying up the path without jackets. Nadia and Oscar warned them, and the group turned around. Later, in the valley, Oscar admitted that Nadia's decision had been the right one. Pushing your limits, he said, does not mean ignoring the mountain.",
+ "words": "trailhead = início da trilha · rucksack = mochila · scree = pedregulho solto · cairn = marco de pedras",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Nadia decide voltar antes do cume por causa da tempestade, e a decisão se mostra acertada.", "wrong": "Nadia chega ao cume antes do meio-dia e comemora com Oscar.", "why": "Ao ver as nuvens e ouvir o trovão, ela insiste em voltar, e Oscar reconhece depois que a decisão foi correta."},
+  {"q": "O que aconteceu com Nadia no trecho de pedregulhos?", "right": "Ela escorregou e caiu, mas não se machucou; estava só desidratada.", "wrong": "Ela torceu o tornozelo e precisou ser carregada por Oscar.", "why": "O texto diz que ela não se machucou, mas estava desidratada e com as mãos tremendo."},
+  {"q": "O que a frase final de Oscar sugere?", "right": "Que superar os próprios limites exige respeitar as condições da montanha.", "wrong": "Que superar os próprios limites significa continuar a subir sem parar.", "why": "Ele diz que superar limites não significa ignorar a montanha, ou seja, é preciso respeitar o perigo."}
+ ],
+ "mission": {
+  "mission": "Você viu algo importante durante uma caminhada ou viagem e precisa contar a um amigo. Escreva 4 ou 5 frases descrevendo o que viu, ouviu e sentiu, a decisão que tomou e o que aprendeu.",
+  "hint": "Use see/hear/watch + objeto + verbo (ou -ing) e um conector como although ou as a result.",
+  "model": "Last weekend, I saw a hiker slip on some loose rocks, and I heard him shout. Although he was not hurt, I watched him sit down and breathe heavily for a while. As a result, we decided to share our water and wait until he felt better. I realized that endurance matters less than good judgment.",
+  "surprise": "That was brave, but the park rules say you shouldn't have left the trail. Would you do it again?",
+  "adapt": "Defenda a sua decisão, reconhecendo a regra e explicando o motivo.",
+  "reply": "I understand the rule, but I couldn't watch him struggle alone. If I saw someone fall again, I would stay with them, and I would call the park rangers right away.",
+  "live": "Com o professor, descreva em voz alta uma cena em que você viu, ouviu e observou três ações diferentes."
+ },
+ "turn": {"index": 4, "offTopic": "I left my rucksack at the hotel this morning.", "why": "A pergunta é se chegarão ao cume antes do meio-dia. Falar da mochila esquecida no hotel não responde a isso."},
+ "examples": {"push one's limits": ["She wants to push her limits and run a full marathon this year.", "Ela quer superar os próprios limites e correr uma maratona completa este ano."]}
+},
+{
+ "n": 40,
+ "listen": {"index": 6, "fact": "A tia passou a semana passada costurando os vestidos", "distractor": "A tia comprou os vestidos numa loja do centro", "question": "O que a tia fez com os vestidos de madrinha?"},
+ "change": {"source": 6, "old": "blue", "new": "green", "topic": "A cor dos vestidos das madrinhas"},
+ "grammar": {
+  "quote": "By Saturday they will have been married for fifty years.",
+  "variant": "By Saturday they will have been married for half a century.",
+  "gap": "The lights are off, so they ___ left already.",
+  "right": "must have",
+  "wrong": "can have",
+  "rule": "Must have + particípio expressa uma dedução quase certa sobre o passado: They must have left. Can have não é usado em frases afirmativas para dedução; ele aparece em perguntas e negativas, como They can't have left.",
+  "before": "My aunt was sewing them all last week.",
+  "after": "My aunt was sewing them all last month.",
+  "task": "Escreva três frases curtas: uma com will have been, uma com must have e uma com used to.",
+  "sample": "By June, we will have been living here for ten years. She must have forgotten the keys. We used to spend every summer at the lake.",
+  "change": "Reescreva “I'm sure she forgot the tickets” com must have."
+ },
+ "story": "Clara Mendes is planning a party for her grandparents' fiftieth anniversary, and nothing is going smoothly. By Saturday, they will have been married for half a century, yet nobody can agree on the guest list. Her uncle Raul, who used to be a groomsman at every family wedding, wants to bring an entourage of twelve friends. Her aunt thinks he will steal the limelight, as he always does.\n\nClara found an old photo album in the attic. In one picture, her grandmother is wearing a plain dress, and her grandfather is wearing a borrowed tuxedo that is clearly too large. Clara guessed that they must have eloped, because there is no bridesmaid, no altar, and no guests. Her grandmother laughed and corrected her: they had been planning a big wedding, but the priest who was going to officiate fell sick, so they married in the kitchen with two neighbors as witnesses. She said that they would celebrate every anniversary with a small dinner, and that they had never regretted choosing love over decoration.\n\nBecause of this story, Clara changed her plans. She called the caterer and canceled the expensive menu. This time next Saturday, she will be serving homemade soup in her grandparents' yard, and a small band will be playing the song they used to dance to. Raul can bring five friends, not twelve, and he must promise not to give a long speech.",
+ "words": "elope = fugir para casar · officiate = oficiar · caterer = buffet · tuxedo = smoking",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Clara descobre como os avós realmente se casaram e, por isso, simplifica a festa de aniversário.", "wrong": "Clara cancela a festa porque o tio Raul se recusa a mudar a lista de convidados.", "why": "A história do casamento na cozinha a inspira a cancelar o cardápio caro e organizar um jantar simples no quintal."},
+  {"q": "Por que Clara achou que os avós haviam fugido para se casar?", "right": "Porque na foto não havia madrinha, altar nem convidados.", "wrong": "Porque a avó contou que eles viajaram para outra cidade.", "why": "Ela deduziu pelo que viu na foto, com must have eloped, mas a avó a corrigiu."},
+  {"q": "O que a decisão final sobre o tio Raul sugere?", "right": "Que Clara quer limitar o exagero dele sem excluí-lo da festa.", "wrong": "Que Clara decidiu não convidar o tio Raul.", "why": "Ele pode levar cinco amigos, não doze, e deve prometer não fazer um discurso longo; ou seja, há limites, mas ele continua convidado."}
+ ],
+ "mission": {
+  "mission": "Você vai ajudar a organizar uma festa de família. Escreva 4 ou 5 frases: o que estará acontecendo na festa, o que terá sido concluído até lá, como era um evento de família antigo (used to/would) e uma dedução sobre algo que deu errado.",
+  "hint": "Misture will be + -ing, will have + particípio, used to e must have, e feche com um plano.",
+  "model": "By next Saturday, we will have sent all the invitations, and the caterer will be preparing the food. We used to celebrate every birthday at my grandmother's house, but now it is too small. The cake must have been delivered to the wrong address, because it hasn't arrived. I'll call the bakery, and then we'll decide what to do.",
+  "surprise": "The caterer says he can't come on Saturday after all. What will you do now?",
+  "adapt": "Proponha uma solução alternativa e diga o que terá sido resolvido até o dia da festa.",
+  "reply": "Then I'll ask my cousin, who used to work at a restaurant, to help us. By Friday we will have decided on a simple menu, and everyone will be enjoying the party on Saturday.",
+  "live": "Com o professor, conte a história de uma festa que você viu usando um futuro, uma dedução e um hábito do passado."
+ },
+ "turn": {"index": 7, "offTopic": "My cousin is sitting at the table near the window.", "why": "A pessoa pediu para não deixá-la esquecer o álbum de família. Falar de uma prima à mesa não responde a isso."},
+ "examples": {}
+}
+]
