@@ -1,0 +1,652 @@
+[
+ {
+  "n": 231,
+  "listen": {
+   "index": 3,
+   "fact": "Suavizar o ruído semanal e manter só a visão mensal",
+   "distractor": "Apagar o painel e recomeçar do zero",
+   "question": "O que a pessoa propõe fazer com os dados semanais?"
+  },
+  "change": {
+   "source": 6,
+   "old": "red",
+   "new": "blue",
+   "topic": "A cor do limite mínimo no gráfico"
+  },
+  "grammar": {
+   "quote": "We should simplify it before Friday's meeting.",
+   "variant": "We should make it simpler before Friday's meeting.",
+   "gap": "The city plans to ___ the road to four lanes next year.",
+   "right": "widen",
+   "wrong": "wide",
+   "rule": "Podemos criar verbos de mudança juntando -en, -ify ou -ize a adjetivos e substantivos: wide → widen, simple → simplify, digital → digitize. A forma wide é adjetivo e não pode ficar depois de to.",
+   "before": "We need to simplify the chart.",
+   "after": "We need to digitize the chart.",
+   "task": "Escreva uma frase sobre um gráfico ou relatório do seu trabalho usando um verbo terminado em -en, -ify ou -ize.",
+   "sample": "Before the meeting, I will shorten the report and simplify the main chart.",
+   "change": "Reescreva “We should make the chart simpler” com um verbo terminado em -ify."
+  },
+  "story": "Marcela Duarte ran sales for a small coffee roaster in Portland, and every Monday her team stared at a dashboard that nobody trusted. The weekly lines jumped up and down like a heart monitor, so each meeting ended in an argument about whether business was growing or collapsing. Her boss, Mr. Keller, had already hinted that he might cut the marketing budget.\n\nMarcela decided to simplify the screen instead of defending it. She flattened the weekly noise with a moving average, lengthened the time scale to three years, and added last year as a baseline. Then she drew a trendline and a red threshold for the minimum revenue the company needed. The result was uncomfortable: quarter on quarter, sales had fallen twice. Nevertheless, the chart also showed that every July had been weak, which meant the latest drop was partly a seasonal dip.\n\nAt the next meeting, she did not hide the bad news. She pointed to September, when orders had bounced back, and called it the turning point. Mr. Keller, who had expected excuses, asked her to repeat the numbers. He kept the marketing budget, although he demanded a monthly update.\n\nLooking back, Marcela admitted that the old dashboard had not been wrong. It had simply been too crowded for anyone to see what mattered. By removing detail, she had made the real story visible.",
+  "words": "bounce back = reagir, recuperar-se · break even = empatar, cobrir os custos · crowded = lotado, cheio de informação",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Simplificar um painel confuso ajudou a mostrar a situação real das vendas.",
+    "wrong": "Esconder as quedas de vendas convenceu o chefe a manter o orçamento.",
+    "why": "Marcela suavizou o ruído e acrescentou linha de base e tendência, mas não escondeu as más notícias."
+   },
+   {
+    "q": "O que o painel novo revelou sobre as quedas?",
+    "right": "Parte da queda mais recente era sazonal, porque julho sempre foi fraco.",
+    "wrong": "A queda mais recente foi causada pelo corte do marketing.",
+    "why": "O texto diz que every July had been weak, então the latest drop was partly a seasonal dip."
+   },
+   {
+    "q": "O que a reação do Sr. Keller sugere?",
+    "right": "Que ele esperava desculpas e se surpreendeu com a honestidade dela.",
+    "wrong": "Que ele já tinha decidido cortar o orçamento de qualquer jeito.",
+    "why": "Ele had expected excuses e pediu que ela repetisse os números; no fim, manteve o orçamento."
+   }
+  ],
+  "mission": {
+   "mission": "Você precisa apresentar um relatório confuso para a sua chefe amanhã. Explique o que vai simplificar, o que vai manter e por quê. Escreva 4 ou 5 frases.",
+   "hint": "Use verbos de mudança como simplify, shorten, widen ou digitize e explique o que o leitor vai conseguir ver com o novo formato.",
+   "model": "I will simplify the report before tomorrow. First, I will shorten the text and flatten the weekly numbers into a monthly view. Then I will keep only one chart, because three charts hide the main message. I will also add last year as a baseline, so you can see the change at a glance.",
+   "surprise": "I like the idea, but the board wants to see every weekly number. Won’t a monthly view hide important problems?",
+   "adapt": "Convença a chefe de que a visão mensal ajuda, e ofereça uma solução para quem quiser ver os dados semanais.",
+   "reply": "That’s a fair concern. I can keep the weekly numbers in an appendix, so nothing is hidden. The main page will stay simple, and anyone who wants detail can open the extra table.",
+   "live": "Com o professor, descreva um gráfico ou relatório que você já viu e diga como o simplificaria usando dois verbos de mudança."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "I think the printer on the second floor is broken again.",
+   "why": "Ele propôs suavizar o ruído semanal e deixar só a visão mensal. Falar da impressora não responde à proposta."
+  },
+  "examples": {}
+ },
+ {
+  "n": 232,
+  "listen": {
+   "index": 5,
+   "fact": "A última bateria acabou rápido demais",
+   "distractor": "A etiqueta acústica caiu no mar",
+   "question": "Qual foi o problema com o equipamento?"
+  },
+  "change": {
+   "source": 9,
+   "old": "nine",
+   "new": "six",
+   "topic": "O horário do encontro na enseada"
+  },
+  "grammar": {
+   "quote": "the data won't go stale again",
+   "variant": "the data won't become useless again",
+   "gap": "After a month without rain, the creek ran ___.",
+   "right": "dry",
+   "wrong": "drying",
+   "rule": "Com run, go e turn, o adjetivo descreve o novo estado: run dry, go stale, turn sour. Depois desses verbos usamos adjetivo (dry), não forma com -ing.",
+   "before": "The milk went sour.",
+   "after": "The milk turned sour.",
+   "task": "Escreva uma frase descrevendo uma mudança de estado, como algo que ficou velho, azedou ou secou, usando go, run ou turn.",
+   "sample": "By the time we found the notes, the ink had run dry and the files had gone stale.",
+   "change": "Reescreva “The battery stopped working too quickly” com ran dry."
+  },
+  "story": "Dr. Hana Ito had studied humpback whales in the same cove for eleven years, and her funding was about to run dry. A foundation would decide in March whether to renew her grant, and it wanted a clear result: proof that the local pod was changing its routes.\n\nHer student, Leo, had attached an acoustic tag to the fluke of a young female. For two days the device sent beautiful chirps and tail slaps to the hydrophone. Then the battery died, and Leo realized that nobody had uploaded the last files. Without a backup, the recordings would go stale, and the foundation would hear nothing new.\n\nA storm was coming, and the cove was dangerous. Leo wanted to take the boat out immediately to recover the tag. Hana hesitated. If they waited, the data could be lost, yet if they went out, the waves might flip the boat. Eventually she chose a compromise: they would leave at dawn, check the sonar first, and turn back if the water was too rough.\n\nThe next morning the sea was calm enough. They found the tag floating near a spout of mist, still holding the files. Hana did not feel proud, only relieved. She promised herself that every recording would be copied the same day, so that no result would ever go stale again.",
+  "words": "grant = bolsa de pesquisa, verba · backup = cópia de segurança · rough = agitado (mar)",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma pesquisadora arrisca menos do que o aluno queria para recuperar dados importantes.",
+    "wrong": "Uma pesquisadora desiste do projeto depois que a tempestade destrói o equipamento.",
+    "why": "Hana escolhe sair ao amanhecer e voltar se o mar estiver perigoso; o tag é recuperado com os arquivos."
+   },
+   {
+    "q": "Por que a bateria do tag causou preocupação?",
+    "right": "Porque ela acabou antes de os últimos arquivos serem enviados.",
+    "wrong": "Porque o tag foi engolido pela baleia durante a noite.",
+    "why": "O texto diz que the battery died e que nobody had uploaded the last files."
+   },
+   {
+    "q": "O que podemos concluir sobre a Hana no final?",
+    "right": "Que ela aprendeu a copiar os dados no mesmo dia para não perdê-los.",
+    "wrong": "Que ela decidiu confiar apenas no instinto do aluno.",
+    "why": "Ela promete copiar cada gravação no mesmo dia, e não segue o plano imediato do Leo."
+   }
+  ],
+  "mission": {
+   "mission": "Um projeto seu corre o risco de perder informações importantes porque ninguém fez backup. Explique o que aconteceu, como as coisas mudaram de estado e como vai evitar o problema. Escreva 4 ou 5 frases.",
+   "hint": "Use go stale, run dry ou turn sour para descrever o que mudou e termine com uma regra nova para a equipe.",
+   "model": "Last week our shared folder ran out of space, and the newest files went missing. The old reports had gone stale, so nobody noticed the problem until Friday. I suggest that we copy the data every evening. If the folder runs dry again, we will have a second copy ready.",
+   "surprise": "Copying everything every evening sounds like a lot of work, and the team is already tired. Is there a cheaper solution?",
+   "adapt": "Proponha uma alternativa mais leve, como uma cópia automática ou semanal, sem abrir mão da segurança.",
+   "reply": "You’re right, so let’s automate it. A program can copy the files at night while we sleep, and I will check once a week that it works. That way the data won’t go stale, and nobody has extra work.",
+   "live": "Com o professor, conte uma situação em que algo ficou obsoleto, azedou ou secou, usando dois verbos de ligação."
+  },
+  "turn": {
+   "index": 1,
+   "offTopic": "I always order the soup at that restaurant on Fifth Street.",
+   "why": "A pessoa disse que o grupo de baleias devia estar perto e a resposta natural é olhar o sonar. Falar de sopa não acompanha o assunto."
+  },
+  "examples": {}
+ },
+ {
+  "n": 233,
+  "listen": {
+   "index": 4,
+   "fact": "O valor do imóvel pode cair e ninguém fala das aves",
+   "distractor": "A conta de luz do vale vai aumentar",
+   "question": "Que desvantagens a pessoa menciona?"
+  },
+  "change": {
+   "source": 1,
+   "old": "five",
+   "new": "three",
+   "topic": "A distância até a primeira casa"
+  },
+  "grammar": {
+   "quote": "It's a trade-off between clean energy and the quiet we have now.",
+   "variant": "We have to choose between clean energy and the quiet we have now.",
+   "gap": "There is a trade-off ___ speed and safety.",
+   "right": "between",
+   "wrong": "among",
+   "rule": "Trade-off between X and Y indica a escolha entre duas coisas que não podemos ter ao mesmo tempo. Usamos between para dois elementos; among é para três ou mais.",
+   "before": "The upside is clear.",
+   "after": "The downside is clear.",
+   "task": "Escreva uma frase pesando uma vantagem e uma desvantagem de uma obra ou mudança na sua cidade, com The upside is… e On the downside…",
+   "sample": "The upside is that the new bus line saves time, but on the downside it will bring more traffic to our street.",
+   "change": "Reescreva “Cheap energy is good, but the noise is bad” com the upside e on the downside."
+  },
+  "story": "Rosa Delgado owned forty acres of corn in a quiet valley, and a company wanted to lease half of them for wind turbines. The offer was generous. It would pay more each year than her best harvest, and the new grid connection promised cheaper power for the whole county. At the public hearing, however, her neighbors lined up to speak against the project.\n\nSome worried about shadow flicker on their kitchen windows. Others pointed out that the setback distance was too short, and one retired teacher reminded everyone that thousands of birds crossed the valley during migration every fall. Rosa listened quietly. As a local resident, she understood their fears, but she also knew that her family could not survive another dry summer.\n\nWhen her turn came, she did not defend the company. Instead, she described the trade-off honestly. The upside was income and cleaner power, but on the downside, the valley would never look the same. Then she asked the company to move two turbines farther from the nearest house and to fund a bird study before construction.\n\nThe room was silent for a moment, and then some neighbors nodded. Nothing was decided that night, but Rosa had changed the conversation. For the first time, people were discussing conditions instead of shouting yes or no.",
+  "words": "lease = alugar, arrendar · acre = acre (medida de área) · resident = morador",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma fazendeira reconhece vantagens e desvantagens e propõe condições em vez de aceitar ou rejeitar.",
+    "wrong": "Uma fazendeira convence todos os vizinhos a aceitar o parque eólico sem mudanças.",
+    "why": "Rosa pesa o trade-off e pede mais distância e um estudo sobre as aves; nada é decidido naquela noite."
+   },
+   {
+    "q": "Que preocupações os vizinhos apresentaram na audiência?",
+    "right": "Cintilação de sombra, distância curta das casas e a migração das aves.",
+    "wrong": "Aumento da conta de luz e perda de empregos na região.",
+    "why": "O texto cita shadow flicker, a setback distance curta e a bird migration."
+   },
+   {
+    "q": "Por que Rosa pede que as turbinas sejam afastadas e que se faça um estudo?",
+    "right": "Porque quer reduzir os riscos sem perder a renda do arrendamento.",
+    "wrong": "Porque pretende desistir do contrato com a empresa.",
+    "why": "Ela precisa da renda, mas entende os medos dos vizinhos; por isso propõe condições, e não a recusa."
+   }
+  ],
+  "mission": {
+   "mission": "Sua cidade vai construir uma obra polêmica, como um estacionamento ou uma ciclovia. Escreva o que diria em uma audiência pública, pesando vantagens e desvantagens e propondo uma condição. Escreva 4 ou 5 frases.",
+   "hint": "Use The upside is…, On the downside… e a trade-off between… e termine com uma condição concreta.",
+   "model": "I support the new bike lane, but I want to be honest about the trade-off. The upside is safer streets for children. On the downside, we will lose about twenty parking spaces near the school. It’s a trade-off between safety and convenience, and I think safety should win. However, the city should build a small parking lot nearby before construction starts.",
+   "surprise": "The shop owners say they will lose customers without parking. Why should they accept your condition?",
+   "adapt": "Responda aos comerciantes reconhecendo a preocupação deles e oferecendo uma vantagem para o comércio.",
+   "reply": "I understand their concern, and that’s why the parking lot matters. Studies in other towns show that more people on bikes often means more people stopping at small shops. If sales drop, we can review the plan after one year.",
+   "live": "Com o professor, escolha uma mudança na sua cidade e defenda-a pesando duas vantagens contra uma desvantagem."
+  },
+  "turn": {
+   "index": 3,
+   "offTopic": "I usually take the train to work on Tuesdays.",
+   "why": "A pessoa apontou uma vantagem do parque eólico, e a resposta natural traz a desvantagem. Falar do trem não participa do debate."
+  },
+  "examples": {}
+ },
+ {
+  "n": 234,
+  "listen": {
+   "index": 4,
+   "fact": "Só quarenta pessoas participaram e ninguém conferiu com outro laboratório",
+   "distractor": "Quatrocentas pessoas participaram e dois laboratórios repetiram o teste",
+   "question": "O que a pessoa diz sobre a pesquisa?"
+  },
+  "change": {
+   "source": 4,
+   "old": "forty",
+   "new": "sixty",
+   "topic": "O número de participantes do estudo"
+  },
+  "grammar": {
+   "quote": "The authors argue that sleep helps memory",
+   "variant": "According to the authors, sleep helps memory",
+   "gap": "In a ___, the main finding is promising, but we need more research.",
+   "right": "nutshell",
+   "wrong": "bottle",
+   "rule": "In a nutshell significa “em poucas palavras” e abre um resumo curto. É uma expressão fixa: trocar a palavra por bottle faz a frase perder o sentido.",
+   "before": "The study found a clear effect.",
+   "after": "The study found a small effect.",
+   "task": "Resuma em uma frase um filme ou artigo que você conhece, usando The authors argue that… ou In a nutshell…",
+   "sample": "In a nutshell, the article argues that short naps improve focus, but the sample was small.",
+   "change": "Reescreva “The authors think that sleep helps memory” com argue that."
+  },
+  "story": "Caleb Moreno worked at a science news site, and his editor had just given him a ten-minute deadline. A study from a research team in Boston claimed that a new sleep program improved memory. The editor wanted a headline immediately: “Sleep Program Cures Forgetfulness.”\n\nCaleb read the paper twice. The authors argued that students who followed the program remembered more words than the control group, and the p-value looked impressive. However, the sample size was only forty people, and the confidence interval was wide. Even worse, nobody had tried to cross-check the results in another lab. The main finding was interesting, yet it was far from a cure.\n\nHe refused the headline. His editor was annoyed and said readers wanted simple stories, not statistics. Caleb answered that a simple story could still be accurate. He wrote a summary in three sentences: the study found a clear effect, the sample was small, and more research was needed. In a nutshell, it was promising but unproven.\n\nThe article attracted fewer clicks than the editor had hoped. Nevertheless, a week later two scientists wrote to thank him, and one of them offered to explain the next paper to him. The editor never admitted she was wrong, but she began to ask Caleb for his opinion before choosing headlines.",
+  "words": "deadline = prazo final · claim = afirmar, alegar · cure = cura",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um jornalista resume um estudo com cuidado, mesmo sob pressão para exagerar o resultado.",
+    "wrong": "Um jornalista descobre que o estudo foi falsificado e o denuncia.",
+    "why": "Caleb não acusa fraude: ele recusa a manchete exagerada e escreve um resumo que menciona as limitações."
+   },
+   {
+    "q": "Que limitações do estudo Caleb encontrou?",
+    "right": "Amostra pequena, intervalo de confiança largo e nenhuma conferência em outro laboratório.",
+    "wrong": "Ausência de grupo de controle e valor p muito alto.",
+    "why": "O texto menciona o control group, mas critica o sample size de quarenta, o confidence interval e a falta de cross-check."
+   },
+   {
+    "q": "O que o final do texto sugere sobre a editora?",
+    "right": "Que ela passou a valorizar a opinião de Caleb, embora não admitisse o erro.",
+    "wrong": "Que ela demitiu Caleb por ter recusado a manchete.",
+    "why": "Ela never admitted she was wrong, mas começou a pedir a opinião dele antes de escolher manchetes."
+   }
+  ],
+  "mission": {
+   "mission": "Um amigo quer compartilhar um artigo com uma notícia empolgante que parece exagerada. Resuma o que o texto afirma e aponte uma limitação. Escreva 4 ou 5 frases.",
+   "hint": "Use The authors argue that…, The study found that… e In a nutshell…, e mencione o tamanho da amostra ou a falta de conferência.",
+   "model": "The authors argue that drinking coffee improves memory. The study found that people who drank two cups remembered more words. However, the sample size was small, and nobody cross-checked the results. In a nutshell, the finding is interesting, but I wouldn’t share it as a fact.",
+   "surprise": "But the article was published in a serious journal. Why shouldn’t we trust it?",
+   "adapt": "Explique que uma revista séria não elimina as limitações do estudo, sem desqualificar a pesquisa.",
+   "reply": "I’m not saying it’s wrong. A good journal can still publish a study with a small sample. I would simply say that the finding is promising and wait for another team to confirm it.",
+   "live": "Com o professor, resuma em três frases um artigo ou notícia recente, incluindo uma limitação."
+  },
+  "turn": {
+   "index": 3,
+   "offTopic": "I left my umbrella at the library yesterday.",
+   "why": "Ele perguntou o tamanho da amostra do estudo. Falar de um guarda-chuva esquecido não responde à pergunta."
+  },
+  "examples": {}
+ },
+ {
+  "n": 235,
+  "listen": {
+   "index": 4,
+   "fact": "A avó fiou lã por doze horas e ainda não conseguia comprar pão",
+   "distractor": "A avó trabalhava poucas horas e comprava pão com facilidade",
+   "question": "O que o exemplo da avó mostra?"
+  },
+  "change": {
+   "source": 4,
+   "old": "twelve",
+   "new": "ten",
+   "topic": "As horas de trabalho da avó"
+  },
+  "grammar": {
+   "quote": "This suggests that the revolution helped owners much more than workers.",
+   "variant": "I think the revolution clearly helped owners more than workers.",
+   "gap": "A case ___ point is her grandmother.",
+   "right": "in",
+   "wrong": "on",
+   "rule": "A case in point é uma expressão fixa que introduz um exemplo claro da ideia que você acabou de afirmar. A preposição é sempre in, nunca on.",
+   "before": "One key factor was the steam engine.",
+   "after": "One key factor was the textile mill.",
+   "task": "Escreva um parágrafo curto com frase de tópico (One key factor was…) e um exemplo introduzido por A case in point is…",
+   "sample": "One key factor was the growth of cities. A case in point is Manchester, whose population doubled in thirty years.",
+   "change": "Reescreva “Owners earned more than workers” com This suggests that…"
+  },
+  "story": "Elena Ruiz was a community college student in Massachusetts, and her history paper on the Lowell textile mills was due on Friday. Her professor had warned the class that every opinion needed proof, so Elena filled her notes with primary sources: a diary, a factory owner’s letter, and an oral history from a weaver’s granddaughter.\n\nHer topic sentence was bold: “One key factor in the Industrial Revolution was cheap labor.” The diary supported it, because a young girl described waking at four in the morning to run the machines. Then Elena found a letter from a factory owner claiming that working conditions had improved. She was tempted to ignore it, since it weakened her argument. Her roommate told her that nobody would notice.\n\nElena hesitated, but she knew a historical record was not a story she could choose freely. She decided to include the letter and compare it with the diary. A case in point was the owner’s claim of shorter shifts, which the diary directly contradicted. This suggested that the owners were describing a world they did not live in.\n\nOn Friday, she handed in the paper. Her professor wrote that the paper was her best work because it had faced the evidence against it, and she called the comparison a watershed moment in Elena’s writing. Elena smiled, though she was already thinking about her next topic.",
+  "words": "diary = diário · weaver = tecelã · contradict = contradizer",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma estudante fortalece seu ensaio ao incluir uma fonte que enfraquece sua tese.",
+    "wrong": "Uma estudante esconde uma carta para manter sua tese intacta.",
+    "why": "Elena decide incluir a carta do dono da fábrica e compará-la com o diário, em vez de ignorá-la."
+   },
+   {
+    "q": "Qual fonte primária contradiz a carta do dono da fábrica?",
+    "right": "O diário da jovem trabalhadora.",
+    "wrong": "A história oral da neta da tecelã.",
+    "why": "O texto diz que the diary directly contradicted a alegação de jornadas mais curtas."
+   },
+   {
+    "q": "O que a avaliação da professora sugere?",
+    "right": "Que ela valoriza ensaios que enfrentam evidências contrárias.",
+    "wrong": "Que ela prefere ensaios sem fontes primárias.",
+    "why": "A professora diz que o ensaio foi o melhor porque had faced the evidence against it."
+   }
+  ],
+  "mission": {
+   "mission": "Você escreve um parágrafo para um trabalho sobre uma mudança importante na história ou na sua profissão. Escreva uma frase de tópico, uma explicação e um exemplo. Escreva 4 ou 5 frases.",
+   "hint": "Use One key factor was…, This suggests that… e A case in point is… e deixe claro qual evidência apoia a sua ideia.",
+   "model": "One key factor in the growth of online shopping was faster delivery. This suggests that customers care more about time than about price. A case in point is my neighbor, who now buys most of her groceries online because the truck arrives within two hours. Of course, faster delivery also puts pressure on small stores.",
+   "surprise": "That’s only one example. Why should the reader believe that it’s true for everyone?",
+   "adapt": "Reconheça que um exemplo não basta e acrescente uma segunda evidência ou uma restrição à sua afirmação.",
+   "reply": "You’re right, one example is not enough. A survey from last year found that most people ranked delivery speed above price. So the claim is true for many customers, though perhaps not for everyone.",
+   "live": "Com o professor, desenvolva um parágrafo oral com uma frase de tópico e um exemplo claro."
+  },
+  "turn": {
+   "index": 3,
+   "offTopic": "The cafeteria runs out of sandwiches by noon.",
+   "why": "Mia perguntou como a história oral se liga às condições de trabalho. A resposta deve trazer um exemplo; falar de sanduíches foge do assunto."
+  },
+  "examples": {}
+ },
+ {
+  "n": 236,
+  "listen": {
+   "index": 4,
+   "fact": "Só uma fração do problema vem do planejamento; a maior parte é falta de pessoal",
+   "distractor": "A maior parte do problema vem do planejamento",
+   "question": "O que a pessoa diz sobre a causa do problema?"
+  },
+  "change": {
+   "source": 2,
+   "old": "thirty",
+   "new": "ten",
+   "topic": "O prazo da reinternação em dias"
+  },
+  "grammar": {
+   "quote": "only a fraction of the problem comes from planning",
+   "variant": "planning explains just a small part of the problem",
+   "gap": "Roughly one ___ five patients came back within a month.",
+   "right": "in",
+   "wrong": "of",
+   "rule": "Para frações informais usamos one in five, one in ten. Dizer one of five não expressa proporção; a estrutura natural é one in + número.",
+   "before": "The bulk of the cost is staff.",
+   "after": "A fraction of the cost is staff.",
+   "task": "Escreva uma frase de relatório sobre uma proporção da sua escola ou empresa, usando roughly one in… ou the bulk of…",
+   "sample": "Roughly one in four employees works from home, and the bulk of them live outside the city.",
+   "change": "Reescreva “About twenty percent of patients returned” com roughly one in five."
+  },
+  "story": "Denise Okafor was the nursing director of a hospital in Ohio, and on Thursday she had to present the quarterly report to the board. The numbers were not good. Bed occupancy had climbed for six months, and the emergency room often kept patients on stretchers for hours. A bed shortage was now routine.\n\nShe had prepared two charts. The first showed that roughly one in five patients came back within thirty days. The second showed that staff turnover had doubled, because nurses were exhausted after long shifts. The board chair, Mr. Hale, suggested hiring temporary nurses at once. Denise disagreed. A fraction of the readmissions came from weak discharge planning, she said, but the bulk of them came from patients who had not received enough attention during their stay.\n\nThe chair frowned. He pointed out that a stable workforce would cost more than the temporary plan. Denise admitted that this was true, although she added that the cost of constant readmission was also high. If the hospital kept patients longer, it would need fewer beds in the long run.\n\nBy the end of the meeting, the board did not approve everything. Nevertheless, it agreed to fund twenty new full-time positions and to review the numbers again in three months. Denise left tired, but she felt that the report had finally been read as an argument, not just a list.",
+  "words": "stretcher = maca · workforce = quadro de funcionários · approve = aprovar",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma diretora usa números para convencer o conselho a investir em equipe fixa.",
+    "wrong": "Uma diretora convence o conselho a contratar apenas enfermeiros temporários.",
+    "why": "Denise argumenta contra a solução temporária, e o conselho aprova vinte vagas em tempo integral."
+   },
+   {
+    "q": "Segundo Denise, qual é a principal causa das reinternações?",
+    "right": "Pacientes que não receberam atenção suficiente durante a internação.",
+    "wrong": "A falta de planejamento de alta como causa única.",
+    "why": "Ela diz que a fraction vem do planejamento de alta, mas the bulk vem da pouca atenção durante a internação."
+   },
+   {
+    "q": "O que o final do texto sugere sobre a reunião?",
+    "right": "Que o conselho aceitou parte do pedido e deixou o resto para ser revisto depois.",
+    "wrong": "Que o conselho recusou o relatório por considerá-lo pessimista.",
+    "why": "O conselho não aprova tudo, mas financia novas vagas e marca nova revisão em três meses."
+   }
+  ],
+  "mission": {
+   "mission": "Você precisa escrever um parágrafo de relatório sobre um problema da sua escola ou empresa, com proporções, causa principal e pedido. Escreva 4 ou 5 frases.",
+   "hint": "Use roughly one in…, a fraction of e the bulk of para descrever proporções, e termine com uma recomendação.",
+   "model": "Roughly one in three customers waits more than ten minutes on the phone. A fraction of the delay comes from technical problems, but the bulk of it comes from the lack of staff on Mondays. I recommend hiring two part-time agents for the busiest days. This would cost less than losing customers.",
+   "surprise": "The budget is already tight, and the director thinks the real problem is the phone system. How would you respond?",
+   "adapt": "Reconheça a possibilidade de o sistema telefônico ser parte do problema, sem abandonar seu argumento sobre a falta de pessoal.",
+   "reply": "The phone system may explain a fraction of the delay, and we should fix it. But even with a perfect system, the bulk of the waiting would remain, because there are too few agents on Mondays.",
+   "live": "Com o professor, descreva três proporções de um relatório que você conhece usando roughly one in, a fraction of e the bulk of."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "I’m thinking about repainting my kitchen this weekend.",
+   "why": "Ela mencionou que cerca de um em cada cinco pacientes voltou ao hospital. Falar da pintura da cozinha não comenta o dado."
+  },
+  "examples": {}
+ },
+ {
+  "n": 237,
+  "listen": {
+   "index": 6,
+   "fact": "Ela vai entrar com uma ação judicial se nada mudar",
+   "distractor": "Ela vai se mudar do prédio no mês que vem",
+   "question": "O que a moradora diz que fará se nada mudar?"
+  },
+  "change": {
+   "source": 7,
+   "old": "Friday",
+   "new": "Monday",
+   "topic": "O dia da visita do pedreiro"
+  },
+  "grammar": {
+   "quote": "I wish to draw your attention to how fast it's spreading.",
+   "variant": "I want to point out how fast it’s spreading.",
+   "gap": "I wish to draw your attention ___ the damp patch in the bedroom.",
+   "right": "to",
+   "wrong": "at",
+   "rule": "Em cartas formais, draw someone’s attention to something chama a atenção do leitor para um problema. A preposição que acompanha a expressão é to.",
+   "before": "I trust that you will reply soon.",
+   "after": "I doubt that you will reply soon.",
+   "task": "Escreva duas frases formais para o síndico reclamando de um problema no prédio, com I wish to draw your attention to… e I trust that…",
+   "sample": "I wish to draw your attention to the broken elevator. I trust that it will be repaired within a week.",
+   "change": "Reescreva “Look at the stain on the ceiling” de forma formal com I wish to draw your attention to."
+  },
+  "story": "Samuel Brooks had lived in the same apartment in Chicago for six years, and he had never complained about anything. Then a damp patch appeared in the corner of his bedroom. Within a month it had become a ceiling stain the size of a pizza, and the paint was peeling off the wall.\n\nHe called the building manager twice. Both times he was told that remedial work would be scheduled soon, but nothing happened. Frustrated, Samuel considered withholding his service charge until the repair was done. A friend urged him to take legal action immediately. Samuel disliked both ideas. He thought they would turn a repair problem into a war.\n\nInstead, he wrote a formal complaint. He described the rising damp in plain language, attached photographs, and added three dates when he had asked for help. “I wish to draw your attention to how quickly the stain is spreading,” he wrote. “I trust that you will contact me within ten days. Otherwise, I will have no choice but to consider other options.” He sent the letter by certified mail so that he would have written notice of delivery.\n\nA week later the building manager called to apologize and said that a builder would visit on Friday. Samuel was relieved, although he kept a copy of the letter. In his experience, a polite but firm tone worked better than anger, as long as there was a record of every step.",
+  "words": "peeling = descascando · certified mail = correspondência registrada · withhold = reter",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um morador resolve um problema escrevendo uma carta formal, firme e bem documentada.",
+    "wrong": "Um morador consegue o reparo depois de processar o prédio.",
+    "why": "Samuel descarta a ação judicial e a retenção da taxa; a carta formal é o que leva o síndico a ligar."
+   },
+   {
+    "q": "O que Samuel incluiu na carta?",
+    "right": "Fotos, datas dos pedidos anteriores e um prazo de dez dias.",
+    "wrong": "Uma ameaça de processar o prédio no mesmo dia.",
+    "why": "Ele anexou fotografias, listou três datas e pediu contato em dez dias; não ameaçou processar de imediato."
+   },
+   {
+    "q": "O que a atitude de Samuel sugere sobre a sua estratégia?",
+    "right": "Que ele prefere manter a relação civilizada, mas guardando provas.",
+    "wrong": "Que ele acha que a raiva resolve problemas mais rápido.",
+    "why": "Ele acredita que um tom educado e firme funciona melhor do que a raiva, desde que haja registro de cada passo."
+   }
+  ],
+  "mission": {
+   "mission": "Há um problema no seu prédio ou escritório e ninguém responde aos seus pedidos. Escreva um trecho de carta formal explicando o problema, pedindo uma providência e indicando um prazo. Escreva 4 ou 5 frases.",
+   "hint": "Use I wish to draw your attention to… e I trust that…, e deixe claro o que acontecerá se nada for feito.",
+   "model": "Dear Ms. Reed, I wish to draw your attention to the broken heater in apartment 4B. I have reported the problem three times since November. I trust that you will arrange a repair within ten days. If the problem remains, I will have to send a formal complaint to the owners.",
+   "surprise": "The manager says the repair company is on vacation until next month. Would you accept that excuse?",
+   "adapt": "Responda de forma firme, mas educada, pedindo uma solução temporária enquanto o conserto definitivo não vem.",
+   "reply": "I understand that the company is unavailable, but I cannot live without heat for a month. I trust that you can send another technician, or at least provide a temporary heater until the repair is done.",
+   "live": "Com o professor, simule uma conversa em que você cobra uma solução do síndico de forma firme e cortês."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "Did you watch the game last night?",
+   "why": "Ela pediu atenção à rapidez com que o problema se espalha, e o síndico responde com uma providência. Falar de um jogo não tem relação com a reclamação."
+  },
+  "examples": {}
+ },
+ {
+  "n": 238,
+  "listen": {
+   "index": 5,
+   "fact": "Trinta pessoas não equivalem ao clube inteiro",
+   "distractor": "Trinta pessoas bastam para decidir pelo clube",
+   "question": "Que objeção a pessoa faz à pesquisa?"
+  },
+  "change": {
+   "source": 8,
+   "old": "hands",
+   "new": "ballots",
+   "topic": "O que será contado junto com os votos por procuração"
+  },
+  "grammar": {
+   "quote": "may I just add something",
+   "variant": "could I add one thing",
+   "gap": "___ I just add something before we vote?",
+   "right": "May",
+   "wrong": "Am",
+   "rule": "Para pedir a palavra com educação, usamos May I…? ou Could I…? Depois de I, a pergunta com Am não forma um pedido natural em inglês.",
+   "before": "Let me finish my point.",
+   "after": "Let me start my point.",
+   "task": "Escreva uma frase para interromper educadamente uma reunião e outra para pedir que a pessoa deixe você terminar.",
+   "sample": "May I come in here for a moment? And please let me finish my point first.",
+   "change": "Reescreva “Stop talking, I want to speak” de forma educada com May I come in here?"
+  },
+  "story": "Walter Banks had been treasurer of the Harbor Rowing Club for nineteen years, and he was nervous before the annual meeting. The boathouse roof was leaking, and he wanted to raise the annual dues by forty dollars. He had prepared a long speech, but he feared that some members would reject the idea before he reached the numbers.\n\nHis biggest critic was Jess Patel, a young member who had joined only two years earlier. When Walter finished presenting the agenda item, Jess raised her hand and asked, “May I come in here?” Walter wanted to say yes, but he also asked her to let him finish his point. Jess waited, though she was visibly impatient. Then she argued that the club had never surveyed the members who could not attend, so a vote might exclude them. She suggested using proxy votes.\n\nWalter had not expected this, because he had always thought that proxy votes made meetings longer. A longtime member shouted a point of order, claiming that the discussion had left the agenda. The chair calmly answered that the question was relevant.\n\nIn the end, the club agreed to count both the hands in the room and the proxy votes. The fee increase passed by a narrow margin, and a motion to adjourn followed. Walter walked home feeling uncomfortable but respected. To his surprise, Jess volunteered to help repair the roof.",
+  "words": "treasurer = tesoureiro · raise = aumentar · narrow margin = margem estreita",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma reunião tensa terminou bem porque os dois lados ouviram um ao outro e aceitaram um procedimento justo.",
+    "wrong": "Uma reunião tensa terminou com a derrota total do tesoureiro.",
+    "why": "O aumento passou por margem estreita e Jess se ofereceu para ajudar; a discussão foi resolvida com votos presenciais e por procuração."
+   },
+   {
+    "q": "Que argumento Jess apresentou contra a votação?",
+    "right": "Que os sócios que não podiam comparecer ficariam de fora.",
+    "wrong": "Que o telhado não precisava de conserto.",
+    "why": "Ela disse que o clube nunca ouviu os membros ausentes e sugeriu votos por procuração."
+   },
+   {
+    "q": "O que o final do texto sugere sobre a relação entre Walter e Jess?",
+    "right": "Que o conflito aproximou os dois, apesar do desconforto do tesoureiro.",
+    "wrong": "Que Jess saiu do clube depois da votação.",
+    "why": "Walter se sente desconfortável mas respeitado, e Jess voluntariamente oferece ajuda com o telhado."
+   }
+  ],
+  "mission": {
+   "mission": "Você está numa reunião e um colega fala demais, enquanto você precisa fazer uma objeção importante. Escreva como pediria a palavra, apresentaria sua objeção e responderia a uma interrupção. Escreva 4 ou 5 frases.",
+   "hint": "Use May I come in here?, Let me finish my point e May I just add something? e mantenha um tom educado.",
+   "model": "May I come in here for a moment? I agree that the budget is tight, but I think we are ignoring one issue. Let me finish my point: if we cancel the training, the new employees will make more mistakes. May I just add something? The extra cost of those mistakes could be higher than the cost of the course.",
+   "surprise": "We have only five minutes left, and three people still want to speak. Could you summarize your point in one sentence?",
+   "adapt": "Resuma sua objeção em uma frase e proponha deixar o resto para a próxima reunião.",
+   "reply": "Of course. In short, cutting the training may cost us more than it saves. I’m happy to share the details by email, and we can vote on it next week.",
+   "live": "Com o professor, simule uma reunião em que você interrompe com educação e depois cede a palavra."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I forgot to bring my lunch today.",
+   "why": "O presidente apresentou o próximo item da pauta e disse que o Tom tinha uma pergunta; a resposta natural é Tom pedir a palavra. Falar do almoço não acompanha a reunião."
+  },
+  "examples": {}
+ },
+ {
+  "n": 239,
+  "listen": {
+   "index": 7,
+   "fact": "A mostra esgotou, mesmo com pouco dinheiro e voluntários",
+   "distractor": "A mostra foi cancelada por falta de dinheiro",
+   "question": "O que aconteceu com a exposição da candidata?"
+  },
+  "change": {
+   "source": 1,
+   "old": "six",
+   "new": "twelve",
+   "topic": "O tamanho da equipe que a candidata liderou"
+  },
+  "grammar": {
+   "quote": "Walk me through how you chose the objects for it.",
+   "variant": "Explain step by step how you chose the objects for it.",
+   "gap": "Could you elaborate ___ the budget?",
+   "right": "on",
+   "wrong": "at",
+   "rule": "Elaborate on something significa dar mais detalhes sobre um assunto. A preposição usada é on: Could you elaborate on…? é uma pergunta de sondagem comum em entrevistas.",
+   "before": "Could you elaborate on your last project?",
+   "after": "Could you elaborate on your next project?",
+   "task": "Escreva duas perguntas abertas de entrevista para um candidato, uma com Could you elaborate on… e outra com Walk me through…",
+   "sample": "Could you elaborate on how you handled that deadline? Walk me through the first step you took.",
+   "change": "Reescreva “Tell me about your last job” de forma mais aberta com Walk me through."
+  },
+  "story": "Gloria Mendes chaired the hiring panel for a new curator at a history museum in Denver. After two weeks of reading résumés, the committee had a short list of three candidates, and the last interview of the day would decide who got the job. Everyone had a scoring sheet, and the questions were competency-based, so that each candidate was judged on the same skills.\n\nThe first candidate answered everything perfectly and scored the highest on paper. Gloria felt uneasy, though. His answers sounded rehearsed, and every follow-up question received a polished speech rather than a real example. When she asked him to walk her through a mistake, he said he could not think of one.\n\nThe second candidate, Mia, was less smooth, but her answers were honest. She admitted that her first exhibition had nearly failed because she had underestimated the budget. Then she explained, step by step, how she had saved it by recruiting volunteers. During the reference check, her former manager described her as stubborn and generous, which matched what the panel had seen.\n\nAfter debating for an hour, the panel was split. Gloria argued that the scoring sheet measured preparation, not judgment. Eventually the others agreed to give more weight to the probing questions. Mia received the offer on Friday. Gloria knew it was a risk, but she thought the museum needed someone who could talk about failure without fear.",
+  "words": "résumé = currículo · rehearsed = ensaiado · stubborn = teimoso",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "A banca escolhe a candidata mais honesta em vez da que pontuou mais alto no papel.",
+    "wrong": "A banca escolhe o candidato com a maior pontuação sem discutir.",
+    "why": "Gloria argumenta que a ficha mede preparo e não julgamento, e a banca dá mais peso às perguntas de sondagem."
+   },
+   {
+    "q": "Por que Gloria desconfiou do primeiro candidato?",
+    "right": "Porque as respostas pareciam ensaiadas e ele não soube citar um erro.",
+    "wrong": "Porque ele chegou atrasado e não trouxe o currículo.",
+    "why": "O texto diz que as respostas soavam rehearsed e que ele could not think of a mistake."
+   },
+   {
+    "q": "O que a decisão final revela sobre os valores de Gloria?",
+    "right": "Que ela valoriza candidatos capazes de falar de falhas com franqueza.",
+    "wrong": "Que ela prefere candidatos que nunca erram.",
+    "why": "Ela acha que o museu precisa de alguém que fale de fracasso sem medo, mesmo que a escolha seja um risco."
+   }
+  ],
+  "mission": {
+   "mission": "Você vai entrevistar uma pessoa para uma vaga e quer ir além das respostas prontas. Escreva três perguntas abertas ou de sondagem e uma frase para pedir mais detalhes. Escreva 4 ou 5 frases.",
+   "hint": "Use Could you elaborate on…? e Walk me through…, e peça um exemplo concreto, não uma opinião geral.",
+   "model": "Thank you for coming. Could you elaborate on the project you mentioned in your résumé? Walk me through the biggest problem you faced and how you solved it. What would you do differently today? I’d also like an example of a time when your team disagreed with you.",
+   "surprise": "The candidate says she would rather not discuss her last manager. How would you continue the interview?",
+   "adapt": "Respeite a posição da candidata e redirecione a pergunta para uma situação específica, sem pressioná-la.",
+   "reply": "That’s fine, we can skip the manager. Could you walk me through a project where you worked with a difficult teammate? I’m interested in what you learned, not in the names.",
+   "live": "Com o professor, simule uma entrevista curta usando duas perguntas abertas e uma pergunta de acompanhamento."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I think it’s going to rain after lunch.",
+   "why": "A banca pediu que ela detalhasse seu último projeto de exposição. Falar da chuva não responde ao pedido."
+  },
+  "examples": {}
+ },
+ {
+  "n": 240,
+  "listen": {
+   "index": 5,
+   "fact": "O piloto reduziu os vazamentos em trinta por cento, mas só em um bairro",
+   "distractor": "O piloto eliminou todos os vazamentos da cidade",
+   "question": "Qual foi o resultado do teste-piloto?"
+  },
+  "change": {
+   "source": 1,
+   "old": "water",
+   "new": "energy",
+   "topic": "O que o sensor monitora"
+  },
+  "grammar": {
+   "quote": "It's a trade-off between price and battery life",
+   "variant": "We had to choose between price and battery life",
+   "gap": "Our pilot ___ that leaks fell by thirty percent.",
+   "right": "found",
+   "wrong": "founded",
+   "rule": "The study found that… introduz um resultado de pesquisa. O verbo é find/found. Founded é de found (fundar) e significa criar uma empresa ou instituição.",
+   "before": "One key factor was our cohort.",
+   "after": "One key factor was our budget.",
+   "task": "Escreva duas frases avaliando uma ideia de negócio, uma com a vantagem (The upside is…) e outra com a desvantagem (On the downside…).",
+   "sample": "The upside is that the app saves time. On the downside, it needs a stable internet connection.",
+   "change": "Reescreva “We found that leaks fell by thirty percent” com Our pilot found that."
+  },
+  "story": "On demo day at a city incubator, Hector Salgado sat on the jury and had to choose the winning team. Five teams would give a lightning round of five minutes each, and the prize money was twenty thousand dollars, enough to turn a minimum viable product into a real company. Hector had judged similar contests, but this year the decision was harder than usual.\n\nThe team called AquaLoop gave a beautiful pitch deck, full of animations and a confident speech. Their sensor was elegant, yet when Hector asked for the pilot data, the presenter changed the subject. The second team, a pair of engineers from the same incubator cohort, had a plain presentation, and their slides were almost ugly. Nevertheless, they had tested their sensor in a real neighborhood and found that leaks fell by thirty percent. The upside was clear: a cheap device could save thousands of gallons. On the downside, the battery lasted only a week.\n\nThe jury argued for an hour. One judge worried that a plain presentation would not impress investors. Hector replied that investors also read results, not just slides. Eventually the jury gave the grand prize to the engineers and named AquaLoop as runner-up, with a smaller seed funding offer.\n\nAfter the announcement, the AquaLoop founder approached Hector, disappointed but curious. Hector invited her to return next year with real data. In his view, a good pitch could win a room, but only evidence could win a market.",
+  "words": "pitch = apresentação de venda · jury = júri · investor = investidor",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "O júri prefere a equipe com resultados reais à equipe com a melhor apresentação.",
+    "wrong": "O júri escolhe a equipe com a apresentação mais bonita para atrair investidores.",
+    "why": "Os engenheiros ganham porque tinham dados de um piloto real, enquanto AquaLoop evitou falar dos dados."
+   },
+   {
+    "q": "Que desvantagem do sensor dos engenheiros é mencionada?",
+    "right": "A bateria dura apenas uma semana.",
+    "wrong": "O sensor só funciona em um país.",
+    "why": "O texto diz que on the downside, the battery lasted only a week."
+   },
+   {
+    "q": "O que o convite final de Hector sugere?",
+    "right": "Que ele acredita que AquaLoop pode melhorar se trouxer evidências.",
+    "wrong": "Que ele acha que AquaLoop não tem futuro.",
+    "why": "Hector convida a fundadora a voltar com dados reais, o que mostra que ele vê potencial nela."
+   }
+  ],
+  "mission": {
+   "mission": "Você é jurado de um concurso de ideias e precisa explicar por que escolheu uma equipe e não outra. Compare as duas opções, resuma o que cada uma apresentou e justifique sua decisão. Escreva 4 ou 5 frases.",
+   "hint": "Use The upside is…, On the downside…, The study found that… e uma frase de resumo com In a nutshell…",
+   "model": "I chose Team B for two reasons. The upside of Team A is a beautiful pitch, but on the downside, they showed no test results. Team B’s pilot found that waste dropped by twenty percent, which is a concrete result. In a nutshell, I trust evidence more than polish. I also trust that Team A can improve if they test their idea.",
+   "surprise": "But investors usually invest in confident presenters. Aren’t you ignoring the market?",
+   "adapt": "Reconheça o argumento sobre os investidores e explique por que, mesmo assim, seus critérios continuam fortes.",
+   "reply": "That’s a fair point, and a good presentation matters. However, confidence can be learned in a few weeks, while real results take months to produce. I think a strong team with data can improve its pitch more easily than a polished team can invent data.",
+   "live": "Com o professor, faça uma rodada relâmpago: apresente uma ideia, receba uma pergunta de sondagem e resuma em uma frase."
+  },
+  "turn": {
+   "index": 6,
+   "offTopic": "I need to buy a new pair of running shoes.",
+   "why": "Ele pediu para terminar o raciocínio e prometeu discutir tudo à noite; a resposta natural é acrescentar um fator-chave. Falar de tênis de corrida muda de assunto."
+  },
+  "examples": {}
+ }
+]

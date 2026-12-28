@@ -1,0 +1,362 @@
+[
+ {
+  "n": 151,
+  "listen": {"index": 3, "fact": "A taxa de evasão subiu seis por cento", "distractor": "A taxa de evasão caiu seis por cento", "question": "O que aconteceu com a taxa de evasão depois que os cursos online mudaram?"},
+  "change": {"source": 3, "old": "six", "new": "twelve", "topic": "A porcentagem em que a taxa de evasão mudou"},
+  "grammar": {
+   "quote": "I'll circle back to you on Friday.",
+   "variant": "I'll get back to you on Friday.",
+   "gap": "We don't have the budget yet, so let's park that and ___ back on Friday.",
+   "right": "circle",
+   "wrong": "walk",
+   "rule": "Circle back é uma expressão de reunião: significa voltar a um assunto mais tarde. Com walk back, a frase passaria a falar de caminhar, e não de retomar o tema. Por isso, usamos circle back to someone.",
+   "before": "Let's move on to the next item.",
+   "after": "Let's move on to the last item.",
+   "task": "Você preside uma reunião online e o primeiro assunto já foi discutido. Escreva uma frase para passar ao próximo item e outra para deixar um tema para depois.",
+   "sample": "Let's move on to the next item, which is the budget. We can park the schedule and circle back on Thursday.",
+   "change": "Reescreva a frase usando let's park that no lugar de I'll circle back: I'll circle back to you on Friday."
+  },
+  "story": "Marta Silva coordinates the e-learning courses at a small language school, and every Monday she leads an online meeting with her team. This week, however, her internet connection kept failing. Her colleagues kept asking, \"Can you hear me?\", and the video froze so often that she finally turned it off and kept only the audio.\n\nThe main item was the dropout rate. Since the school had made its courses self-paced, many students had stopped logging in after the third week. Daniel, the youngest teacher, suggested adding a chat box to every lesson and sending a short feedback form after each unit. Marta liked the idea, but she was worried about the extra work. In addition, someone had to take attendance for the live classes, which nobody enjoyed doing.\n\nMarta had a dilemma. If she tried to solve everything on the spot, the meeting would last all afternoon. Nevertheless, if she ignored the problem, more students would quit. In the end she said, \"Let's park the attendance issue and circle back to it on Friday.\" She asked Daniel to test the feedback form with one class first.\n\nTwo weeks later, the dropout rate had fallen by four percent. As a result, Marta bought a better router and promised herself never to chair a meeting from a coffee shop again.",
+  "words": "dropout rate = taxa de evasão · self-paced = no próprio ritmo · feedback form = formulário de avaliação · circle back = voltar ao assunto depois",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma coordenadora enfrenta problemas técnicos e decide como tratar a evasão dos alunos.", "wrong": "Uma coordenadora cancela os cursos online porque a internet é ruim.", "why": "Marta lida com a conexão instável, discute a taxa de evasão e organiza as tarefas em etapas, sem cancelar nada."},
+   {"q": "O que Daniel sugeriu para reduzir a evasão?", "right": "Incluir uma caixa de bate-papo e um formulário de avaliação nas aulas.", "wrong": "Voltar a cursos com horários fixos e chamada diária.", "why": "O texto diz que ele propôs um chat box em cada aula e um feedback form depois de cada unidade."},
+   {"q": "O que a decisão de Marta de deixar a chamada para sexta mostra?", "right": "Que ela prefere resolver os problemas por etapas, e não tudo de uma vez.", "wrong": "Que ela considera a chamada um assunto sem importância.", "why": "Ela diz que resolver tudo na hora tomaria a tarde toda, então adia só o tema da chamada e testa o formulário primeiro."}
+  ],
+  "mission": {
+   "mission": "Sua equipe quer transformar todos os cursos em cursos no próprio ritmo, mas você teme que a evasão aumente. Dê sua opinião em 4 ou 5 frases, compare as duas opções e proponha um passo seguinte.",
+   "hint": "Use Let's move on to..., Let's park that e I'll circle back, e cite a taxa de evasão ou o formulário de avaliação.",
+   "model": "I understand why self-paced courses are attractive, but the dropout rate worries me. Students who study alone often lose motivation after a few weeks. On the other hand, live classes are expensive. Let's test one self-paced course with a chat box first, and I'll circle back with the numbers next month.",
+   "surprise": "But the school can't afford a pilot, and the director wants an answer by tomorrow. What would you do?",
+   "adapt": "Aceite a restrição e proponha uma solução mais barata, mantendo a sua preocupação com a evasão.",
+   "reply": "In that case, let's start with only one group and use a simple feedback form instead of new software. That costs almost nothing, and we can circle back to the dropout rate in a month.",
+   "live": "Com o professor, simule uma reunião online: peça confirmação de áudio, passe ao próximo item e deixe um tema para depois."
+  },
+  "turn": {"index": 1, "offTopic": "The syllabus is already on the shared drive, thanks.", "why": "Ele disse que o vídeo trava. A resposta natural é desligar a câmera e passar ao próximo item; falar do programa no drive não responde ao problema."},
+  "examples": {}
+ },
+ {
+  "n": 152,
+  "listen": {"index": 2, "fact": "Uma consulta sobre a coleção de um fotojornalista de 1984", "distractor": "Uma reclamação sobre uma multa por atraso na devolução", "question": "Por que a pessoa está ligando para a biblioteca?"},
+  "change": {"source": 2, "old": "1984", "new": "1994", "topic": "O ano da coleção do fotojornalista"},
+  "grammar": {
+   "quote": "Could you put me through to the reference librarian who handles requests?",
+   "variant": "Could you connect me to the reference librarian who handles requests?",
+   "gap": "I'm sorry, but I need the manager. Could you put me ___ to her office?",
+   "right": "through",
+   "wrong": "across",
+   "rule": "Put someone through é a expressão formal para transferir uma ligação. Put me across não tem esse sentido ao telefone.",
+   "before": "May I speak to someone in the reference department?",
+   "after": "May I speak to someone in the finance department?",
+   "task": "Você liga para um arquivo público. Escreva uma frase formal dizendo por que está ligando e peça para ser transferido.",
+   "sample": "Good afternoon. I'm calling regarding a request for a scanned copy of a document. Could you put me through to the archivist, please?",
+   "change": "Reescreva a frase de modo mais formal, começando com I would like to: I'm calling regarding an inquiry."
+  },
+  "story": "Helena Costa was finishing her doctoral thesis on street photography when she found a problem. A famous photojournalist had left behind a box of handwritten notes, but only the index of the collection was online. The digitization of the archive had not started yet, so the notes could not be downloaded. Helena needed just twelve pages, and her deadline was only three weeks away.\n\nShe decided to call the archive instead of writing an email, because emails to that office often took days. A receptionist answered and asked what the call was about. Helena explained that she was calling regarding an inquiry and asked to speak to the archivist. Unfortunately, the line went dead halfway through the conversation. She had been cut off.\n\nHelena felt discouraged, but she called again. This time the archivist, Mr. Reyes, listened carefully. He told her that the pages could be sent as a scanned copy, although a small fee was charged for each request. In spite of her limited budget, Helena asked whether a fee waiver was possible for students. He said it was, as long as she filled in the request form and attached a letter from her university.\n\nThat evening she completed the form. A week later, the scanned pages arrived, and two of them changed the whole argument of her thesis.",
+  "words": "digitization = digitalização · scanned copy = cópia digitalizada · fee waiver = isenção de taxa · request form = formulário de solicitação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma doutoranda consegue acesso a documentos de um arquivo depois de fazer um pedido formal por telefone.", "wrong": "Uma doutoranda desiste da tese porque o arquivo está fechado.", "why": "Helena liga, é interrompida, liga de novo e acaba recebendo as páginas, que mudam o argumento da tese."},
+   {"q": "O que o arquivista exigiu para conceder a isenção de taxa?", "right": "Que ela preenchesse o formulário e anexasse uma carta da universidade.", "wrong": "Que ela viajasse até o arquivo para pagar pessoalmente.", "why": "O texto diz que a isenção era possível desde que ela preenchesse o request form e anexasse uma carta da universidade."},
+   {"q": "Por que Helena ligou em vez de escrever um e-mail?", "right": "Porque o prazo era curto e os e-mails do arquivo costumavam demorar dias.", "wrong": "Porque o arquivo só aceitava pedidos por telefone.", "why": "Ela tinha só três semanas e sabia que respostas por e-mail levavam dias; não há regra que proíba e-mails."}
+  ],
+  "mission": {
+   "mission": "Você precisa de uma cópia digitalizada de um documento raro, mas a taxa é alta. Ligue para a biblioteca e peça acesso, explique sua situação e negocie uma alternativa em 4 ou 5 frases.",
+   "hint": "Comece com May I speak to..., use I'm calling regarding..., Could you put me through... e mencione a isenção de taxa.",
+   "model": "Good morning. I'm calling regarding an inquiry about a handwritten letter from your collection. I only need two pages as a scanned copy. Unfortunately, the fee is high for a student, so could you tell me whether a fee waiver is available? If not, I'd be happy to come in person.",
+   "surprise": "I'm afraid the waiver is only for staff members, and visitors need an appointment two weeks in advance. How would you like to proceed?",
+   "adapt": "Aceite parte da restrição e proponha outra solução, como reduzir o número de páginas ou pedir uma exceção.",
+   "reply": "I understand. In that case, could I request just one page now, which should cost very little? Meanwhile, I'll book an appointment, and I'd appreciate it if you could put me through to the person who handles exceptions.",
+   "live": "Com o professor, faça uma ligação formal: peça para falar com alguém, explique o motivo e peça para ser transferido."
+  },
+  "turn": {"index": 5, "offTopic": "The archive is always very cold in the winter.", "why": "Ela ofereceu uma cópia digitalizada com uma pequena taxa. Falar da temperatura do arquivo não responde à oferta."},
+  "examples": {"be cut off": ["We were cut off in the middle of the call.", "A ligação caiu no meio da conversa."]}
+ },
+ {
+  "n": 153,
+  "listen": {"index": 2, "fact": "O colega está convencido de que o algoritmo vai mudar a forma de trabalhar", "distractor": "O colega acha que o algoritmo não vai mudar nada", "question": "O que o colega pensa sobre o novo assistente?"},
+  "change": {"source": 1, "old": "two", "new": "ten", "topic": "Quanto tempo a tarefa levava antes"},
+  "grammar": {
+   "quote": "I'm convinced the algorithm is bound to change how we work.",
+   "variant": "I'm sure the algorithm will definitely change how we work.",
+   "gap": "It's highly ___ that everyone will want to retrain.",
+   "right": "unlikely",
+   "wrong": "improbably",
+   "rule": "Depois de it's highly vem um adjetivo: it's highly unlikely that... Improbably é advérbio e não se encaixa nessa estrutura.",
+   "before": "The workflow is likely to improve.",
+   "after": "The workflow is unlikely to improve.",
+   "task": "Preveja o efeito de uma nova tecnologia no seu trabalho ou estudo, usando uma expressão de certeza e outra de baixa probabilidade.",
+   "sample": "I'm convinced the new software is bound to save us time. However, it's highly unlikely that it will replace every person on the team.",
+   "change": "Reescreva a frase usando is bound to no lugar de is likely to: The workflow is likely to improve."
+  },
+  "story": "Daniel Moreira manages a small logistics company, and last spring he agreed to a pilot project with a new software assistant. The program used machine learning to sort invoices and plan delivery routes. During the first month, it saved the team about eleven hours a week, so Daniel was convinced that the productivity gain was real.\n\nHowever, not everyone shared his enthusiasm. Sofia, who had processed invoices for twelve years, feared deskilling. \"If the machine does everything, what will be left for me?\" she asked. Daniel understood her worry. In fact, he knew that some of his employees were highly unlikely to enjoy a complete change of routine. At the same time, the company had to keep pace with competitors, who were already using similar tools.\n\nDaniel faced a difficult decision. He could buy the software for the whole company and risk job loss, or he could cancel it and fall behind. After thinking about it carefully, he chose a middle path. He offered to retrain anyone who wanted to learn how to supervise the system, and he promised that nobody would be fired because of it.\n\nSix months later, human error in the invoices had dropped sharply. Sofia, now the team's expert on the software, admitted that the technology was bound to stay. Nevertheless, she insisted that people, not machines, must decide when to override it.",
+  "words": "productivity gain = ganho de produtividade · deskilling = perda de qualificação · keep pace with = acompanhar o ritmo de · retrain = requalificar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um gerente adota uma nova tecnologia e tenta proteger seus funcionários com requalificação.", "wrong": "Um gerente demite a equipe para economizar com o software.", "why": "Daniel testa o programa, oferece requalificação e promete que ninguém será demitido por causa dele."},
+   {"q": "Do que Sofia tinha medo?", "right": "De perder qualificação, caso a máquina fizesse todo o trabalho.", "wrong": "De o software ser caro demais para a empresa.", "why": "Ela pergunta o que sobraria para ela se a máquina fizesse tudo, o que expressa o medo de deskilling."},
+   {"q": "O que a atitude final de Sofia sugere?", "right": "Que ela aceitou a tecnologia, mas quer manter o controle humano.", "wrong": "Que ela continua achando que o software deve ser cancelado.", "why": "Ela se torna especialista no sistema e admite que a tecnologia vai ficar, mas defende que pessoas decidam quando ignorá-la."}
+  ],
+  "mission": {
+   "mission": "Seu chefe quer substituir parte da equipe por um assistente automático. Dê sua opinião em 4 ou 5 frases: compare vantagens e riscos e proponha um plano.",
+   "hint": "Use is bound to, is likely to e highly unlikely, e fale do ganho de produtividade, do erro humano ou da requalificação.",
+   "model": "I'm convinced the assistant is bound to save time, and human error is likely to drop. However, it's highly unlikely that it can handle every unusual case. I would keep the team and retrain them to supervise the system. That way, we get the productivity gain without the job loss.",
+   "surprise": "But retraining is expensive, and the board says the pilot project must show results in two months. Can you still defend your plan?",
+   "adapt": "Defenda o plano com uma versão mais barata ou mais curta, ainda usando expressões de probabilidade.",
+   "reply": "Yes, I think so. We could retrain only two people first, and they are likely to teach the others. In two months, the results are bound to show whether the plan works.",
+   "live": "Com o professor, preveja três mudanças que a inteligência artificial pode trazer para o mercado de trabalho, usando graus de certeza diferentes."
+  },
+  "turn": {"index": 3, "offTopic": "My lunch break starts at noon on Thursdays.", "why": "Ele disse que é improvável que todos queiram se requalificar. Falar do horário do almoço não responde a essa preocupação."},
+  "examples": {}
+ },
+ {
+  "n": 154,
+  "listen": {"index": 1, "fact": "Ele usou a regra de três: mais rápido, mais barato e mais justo", "distractor": "Ele terminou a palestra com uma longa piada", "question": "Como Noah construiu o final da palestra?"},
+  "change": {"source": 1, "old": "faster", "new": "safer", "topic": "Uma das três qualidades citadas no final"},
+  "grammar": {
+   "quote": "A good question makes people think, and repetition makes them remember.",
+   "variant": "A good question helps people think, and repetition helps them remember.",
+   "gap": "A good question makes people think, and repetition makes them ___.",
+   "right": "remember",
+   "wrong": "to remember",
+   "rule": "Depois de make + pessoa, usamos o verbo no infinitivo sem to: makes them remember. A forma com to seria usada depois de verbos como want ou ask.",
+   "before": "A good question makes people think.",
+   "after": "A good question helps people think.",
+   "task": "Convença um colega a participar de um evento usando três itens em sequência e uma pergunta retórica no final.",
+   "sample": "It's free, it's close, and it's fun. So why would you stay home when you could learn something new?",
+   "change": "Reescreva a frase usando uma pergunta retórica: Nobody needs a middleman."
+  },
+  "story": "Leo Martins was twenty-four when he bought his first token during a wave of excitement about digital money. A friend had shown him a video about blockchain, and the promise sounded wonderful: every transaction was transparent, fast, and cheap. Within a month Leo had also built a small mining rig in his garage. The fans were so loud that his neighbors began to complain.\n\nAt first, the price rose steadily, and Leo felt like a genius. Then a group of traders on a popular forum started repeating that the market would double again before summer. Leo hesitated. On the one hand, he did not want to miss the opportunity. On the other hand, a professor had warned him that hype often hides risk. Who could be sure that the prices would not collapse overnight?\n\nOne Friday, the value dropped by thirty percent in a few hours. Leo panicked, but he remembered his professor's advice and decided to cash out half of his savings before things got worse. The next week, the price fell even further. As a result, he lost far less than most of his friends.\n\nToday Leo gives short talks at his university. He always ends the same way: \"It can be exciting, it can be profitable, and it can be dangerous. So, are you ready to take the risk?\"",
+  "words": "token = token, ficha digital · mining rig = equipamento de mineração · cash out = sacar, converter em dinheiro · hype = badalação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um jovem investidor aprende a ser cauteloso diante da badalação em torno de moedas digitais.", "wrong": "Um jovem investidor fica rico seguindo os conselhos de um fórum.", "why": "Leo ouve o fórum, mas segue o conselho do professor, saca metade da economia e perde pouco quando o preço cai."},
+   {"q": "Por que os vizinhos de Leo reclamaram?", "right": "Porque o equipamento de mineração fazia muito barulho.", "wrong": "Porque ele usava o jardim para guardar fios e baterias.", "why": "O texto diz que os ventiladores do mining rig eram tão barulhentos que os vizinhos começaram a reclamar."},
+   {"q": "Por que Leo termina suas palestras com uma lista de três itens e uma pergunta?", "right": "Porque quer que o público lembre do risco e pense antes de investir.", "wrong": "Porque pretende convencer todos a comprar tokens.", "why": "A lista de três e a pergunta retórica reforçam o alerta: pode ser emocionante e lucrativo, mas também perigoso."}
+  ],
+  "mission": {
+   "mission": "Seus amigos querem investir todas as economias em uma moeda digital. Convença-os a pensar melhor, em 4 ou 5 frases, usando uma lista de três itens e uma pergunta retórica.",
+   "hint": "Use a regra de três (por exemplo, rápido, barato e arriscado), uma pergunta retórica e repita uma palavra-chave para dar força ao argumento.",
+   "model": "It's exciting, it's fast, and it's risky. Prices can rise quickly, but they can fall even faster. Who wants to lose their savings because of hype? Please invest only what you can afford to lose, and ask questions before you cash out or buy more.",
+   "surprise": "My cousin made a lot of money last year, though. Isn't that proof that it works?",
+   "adapt": "Reconheça o argumento e responda com outro exemplo ou uma pergunta retórica.",
+   "reply": "Your cousin was lucky, but luck is not a plan. For every winner there are many people who lose, lose, and lose again. Wouldn't you rather be careful than sorry?",
+   "live": "Com o professor, faça um mini-discurso de 30 segundos sobre um tema que você defende, com três itens, uma pergunta retórica e uma repetição."
+  },
+  "turn": {"index": 4, "offTopic": "Yes, the coffee at the break was excellent.", "why": "Ele disse que algumas pessoas acharam a badalação forte demais. Falar do café não responde a essa crítica."},
+  "examples": {}
+ },
+ {
+  "n": 155,
+  "listen": {"index": 4, "fact": "Parece que só os servidores novos foram testados", "distractor": "Parece que todos os servidores foram testados, inclusive o antigo", "question": "O que o colega acha que aconteceu no teste de invasão?"},
+  "change": {"source": 1, "old": "phishing", "new": "spyware", "topic": "O tipo de ataque que o colega suspeita"},
+  "grammar": {
+   "quote": "It seems to me they only tested the new servers, not the old one with the backdoor.",
+   "variant": "To my mind, they only tested the new servers, not the old one with the backdoor.",
+   "gap": "I'm inclined ___ think it was phishing, because the email looked so real.",
+   "right": "to",
+   "wrong": "that",
+   "rule": "I'm inclined to é seguido do verbo no infinitivo: I'm inclined to think. Com that, seria necessária outra estrutura, como I'm of the opinion that.",
+   "before": "To my mind, the spyware had been on his laptop for weeks.",
+   "after": "To my mind, the spyware had been on his laptop for months.",
+   "task": "Dê uma opinião cautelosa sobre a causa de um problema (de computador, de trabalho ou de casa) usando I'm inclined to think ou it seems to me.",
+   "sample": "It seems to me the problem started after the last update. I'm inclined to think we should check the old settings first.",
+   "change": "Reescreva a frase com I'm inclined to think em vez de It seems to me: It seems to me they only tested the new servers."
+  },
+  "story": "Priya Nair had worked on the security team of a regional bank for three years, and she thought she had seen everything. Then, on a quiet Tuesday morning, an alert appeared on her screen: someone was copying customer files from an old server. Within minutes, a message arrived. The attacker demanded a ransom and threatened to publish private data.\n\nPriya's manager wanted to shut down the whole network immediately, but Priya hesitated. If they locked down every system at once, thousands of customers would be unable to use their cards. On the other hand, if they waited, more information could leak. She said, \"I'm inclined to think we should isolate only the old server first.\" Her manager frowned, yet he agreed.\n\nWhile the team worked, Priya studied the logs. It seemed to her that the attackers had entered through a backdoor that nobody had noticed. The bank had run a penetration test in the spring, but it had only covered the new servers. Fortunately, the encryption of the customer database had not been broken, so the stolen files were mostly useless.\n\nBy the evening, the bank had decided to notify every customer and refuse to pay the ransom. As a result, the story reached the news, but trust in the bank barely changed. Priya went home exhausted, nevertheless convinced that a boring checklist would have prevented the whole crisis.",
+  "words": "ransom = resgate · lock down = trancar, proteger totalmente · backdoor = porta dos fundos · penetration test = teste de invasão",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma analista de segurança lida com um ataque a um banco tomando decisões cautelosas.", "wrong": "Uma analista de segurança paga o resgate para proteger os clientes.", "why": "Priya propõe isolar só o servidor antigo, e o banco acaba se recusando a pagar o resgate."},
+   {"q": "Como os atacantes entraram no sistema?", "right": "Por uma porta dos fundos em um servidor antigo que não tinha sido testado.", "wrong": "Por uma falha na criptografia do banco de dados de clientes.", "why": "O texto diz que a criptografia não foi quebrada e que a invasão ocorreu por um backdoor em um servidor fora do teste de invasão."},
+   {"q": "O que o final do texto sugere sobre Priya?", "right": "Que ela acredita que uma verificação básica poderia ter evitado o problema.", "wrong": "Que ela acha que o ataque foi impossível de prevenir.", "why": "Ela vai para casa convencida de que uma lista de verificação simples teria evitado a crise."}
+  ],
+  "mission": {
+   "mission": "Seu chefe quer culpar um funcionário pelo ataque ao banco. Dê uma opinião cautelosa em 4 ou 5 frases, explique a causa provável e sugira o que fazer em seguida.",
+   "hint": "Use I'm inclined to think, to my mind ou it seems to me, e mencione o teste de invasão, a porta dos fundos ou a equipe de segurança.",
+   "model": "I'm inclined to think we shouldn't blame one person yet. It seems to me the real problem was an old server that nobody tested. To my mind, the security team needs time to check the logs. Let's lock down the old system first and notify the customers today.",
+   "surprise": "The employee did click on a strange link, though. Doesn't that prove it was his fault?",
+   "adapt": "Reconheça o fato novo, mas mantenha uma opinião cautelosa, sem acusar de forma definitiva.",
+   "reply": "That may well have helped the attackers, but I'm inclined to think the backdoor was the bigger issue. It seems to me anyone could have made the same mistake. We should train everyone, not punish one person.",
+   "live": "Com o professor, discuta a causa provável de um problema do dia a dia usando três formas diferentes de opinião cautelosa."
+  },
+  "turn": {"index": 5, "offTopic": "I think the cafeteria should open earlier on Mondays.", "why": "Ele disse que vai pedir à equipe de segurança que tranque as contas. A resposta natural é falar dos clientes; mudar para a cafeteria foge do assunto."},
+  "examples": {}
+ },
+ {
+  "n": 156,
+  "listen": {"index": 1, "fact": "Pousou o drone com cuidado atrás do celeiro ao nascer do sol", "distractor": "Pousou o drone rapidamente perto da casa ao meio-dia", "question": "Como e onde a pessoa pousou o drone?"},
+  "change": {"source": 3, "old": "pasture", "new": "river", "topic": "O lugar sobre o qual o drone pairou"},
+  "grammar": {
+   "quote": "I landed it carefully behind the barn at sunrise.",
+   "variant": "I carefully landed it behind the barn at sunrise.",
+   "gap": "The drone hovered ___ above the pasture all morning.",
+   "right": "calmly",
+   "wrong": "calm",
+   "rule": "Para descrever como uma ação acontece, usamos advérbio de modo: hovered calmly. Calm é adjetivo e descreveria o substantivo, não o verbo. A ordem comum é modo, lugar e tempo.",
+   "before": "I landed it carefully behind the barn at sunrise.",
+   "after": "I landed it carefully behind the barn at noon.",
+   "task": "Descreva uma ação sua de hoje com modo, lugar e tempo, nessa ordem.",
+   "sample": "I parked the car slowly in front of the school at eight o'clock.",
+   "change": "Reescreva a frase na ordem modo, lugar e tempo: I landed it at sunrise behind the barn carefully."
+  },
+  "story": "Hannah Brooks runs a cattle ranch in Texas, and for years she checked her fences on horseback. Last summer, her nephew gave her a small quadcopter, and she laughed at it. \"I'm not a computer person,\" she said. Nevertheless, after one morning of practice, she was flying it smoothly over the first pasture.\n\nThe drone gave her a bird's-eye view of the ranch. In less than an hour, it covered fifty acres and showed her a broken gate that she had missed for weeks. Hannah set a geofence on the tablet so that the drone could not leave the property, and she saved each flight path for the next day. However, she soon discovered a problem: the battery life was short, and in strong wind the drone used much more power.\n\nOne windy morning, the wind speed reached thirty miles per hour. Hannah had a dilemma. The cows needed water, and the creek had been low for days, but flying in that wind was risky. She waited quietly in the truck for two hours. When the wind finally dropped, she flew the drone carefully over the creek and found the problem: a fallen tree blocked the water.\n\nBecause she had waited, the drone landed safely, and the cattle had water by noon. Hannah still loves horses, but she admits that the machine has already paid for itself.",
+  "words": "quadcopter = quadricóptero · bird's-eye view = vista aérea · geofence = cerca virtual · wind speed = velocidade do vento",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma pecuarista começa a usar um drone e aprende a tomar decisões seguras sobre quando voar.", "wrong": "Uma pecuarista perde o drone por causa do vento forte.", "why": "Hannah espera o vento diminuir, voa com cuidado, encontra o problema do riacho e o drone pousa em segurança."},
+   {"q": "O que o drone encontrou no riacho?", "right": "Uma árvore caída bloqueando a água.", "wrong": "Uma vaca doente perto da margem.", "why": "O texto diz que ela encontrou o problema: uma árvore caída que bloqueava a água."},
+   {"q": "O que a atitude de Hannah no dia de vento forte revela?", "right": "Que ela prefere esperar a correr riscos desnecessários.", "wrong": "Que ela ignora os riscos para resolver tudo rápido.", "why": "Apesar da urgência, ela espera duas horas na caminhonete até o vento diminuir, e isso evita um acidente."}
+  ],
+  "mission": {
+   "mission": "Você quer convencer um vizinho a usar um drone na plantação dele. Explique em 4 ou 5 frases como o drone ajuda e quando é melhor não voar, cuidando da ordem modo, lugar e tempo.",
+   "hint": "Use advérbios de modo, lugar e tempo na ordem certa, por exemplo carefully, over the field, every morning, e cite a bateria ou a velocidade do vento.",
+   "model": "A drone can fly slowly over your field every morning and show you problems early. It gives you a bird's-eye view of every acre. However, you should never fly it in strong wind. The battery life is short, so land it carefully near your barn before it runs out.",
+   "surprise": "That sounds nice, but the drone is expensive, and I'm not good with technology. Why shouldn't I just keep walking the fields?",
+   "adapt": "Responda ao receio dele com uma vantagem prática e uma sugestão de como começar.",
+   "reply": "Walking is fine, but it takes hours, and you can't see everything. Start by borrowing a drone for one week and practice quietly in the yard. You'll probably save time within a month.",
+   "live": "Com o professor, descreva três ações do seu dia com advérbio de modo, lugar e tempo na ordem correta."
+  },
+  "turn": {"index": 2, "offTopic": "I'm planning to repaint the barn next spring.", "why": "Ele perguntou se o vento não estava forte demais. Falar da pintura do celeiro não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 157,
+  "listen": {"index": 3, "fact": "Algumas pessoas disseram que a parede nunca daria frutos", "distractor": "Todos os vizinhos apoiaram o jardim desde o início", "question": "O que algumas pessoas diziam sobre o jardim?"},
+  "change": {"source": 1, "old": "year", "new": "week", "topic": "Há quanto tempo o jardim existe"},
+  "grammar": {
+   "quote": "At first, nobody believed in it, but the idea took root.",
+   "variant": "At first, nobody believed in it, but the idea grew strong.",
+   "gap": "A few people tried to sow ___, saying the wall would never bear fruit.",
+   "right": "doubt",
+   "wrong": "fruit",
+   "rule": "Sow doubt é um idiom que significa espalhar dúvida em alguém, como se plantasse sementes. Sow fruit não existe, porque o fruto vem depois da semente (bear fruit).",
+   "before": "Your idea will have taken root by next spring.",
+   "after": "Your idea will have taken root by next summer.",
+   "task": "Conte como uma ideia sua ou de alguém começou pequena e deu certo, usando plant the seeds, take root ou bear fruit.",
+   "sample": "My sister planted the seeds of a book club three years ago. The idea took root, and now it has more than forty members.",
+   "change": "Reescreva a frase usando bear fruit: The idea was successful in the end."
+  },
+  "story": "When Grace Lin moved to a small apartment in Brooklyn, she missed the garden her grandmother used to have. The only free space was the roof of the building, a flat gray surface covered with old chairs. One evening, she decided to plant the seeds of a vertical garden there.\n\nShe started with a seed packet, a few raised planters, and a long wooden frame against the wall. Her neighbor Mr. Klein watched her work and shook his head. \"Nothing will grow up here,\" he said. \"The wind will destroy everything.\" His words sowed doubt, and for a few days Grace almost agreed with him.\n\nThen she found a real problem. After a heavy storm, water stayed in the planters because the drainage was poor, and the first seedlings began to wither. Grace felt discouraged, but she researched the problem, drilled new holes, and added small stones at the bottom. In May the first blossom appeared, and soon the roof was full of tomatoes, herbs, and flowers.\n\nBy August, several neighbors asked for advice, and even Mr. Klein brought a bucket of compost. Grace smiled. She believed you reap what you sow, and her small idea had taken root. Nevertheless, she admitted that the garden bore fruit only because she refused to give up.",
+  "words": "raised planter = jardineira elevada · drainage = drenagem · wither = murchar · blossom = flor, florescer · seed packet = pacote de sementes",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma mulher cria um jardim em um terraço e supera dúvidas e dificuldades.", "wrong": "Uma mulher abandona o jardim depois de uma tempestade.", "why": "Grace enfrenta a crítica do vizinho e a drenagem ruim, e no fim o jardim prospera e inspira outras pessoas."},
+   {"q": "Qual foi o problema que fez as mudas murcharem?", "right": "A drenagem era ruim e a água ficou parada nas jardineiras.", "wrong": "O vento forte quebrou a estrutura de madeira.", "why": "O texto diz que, depois da tempestade, a água ficou nas jardineiras porque a drenagem era fraca."},
+   {"q": "O que o gesto final do Sr. Klein sugere?", "right": "Que ele mudou de opinião e passou a apoiar o jardim.", "wrong": "Que ele continua achando que o jardim vai fracassar.", "why": "Ele trouxe um balde de adubo, o que mostra que deixou de duvidar do projeto."}
+  ],
+  "mission": {
+   "mission": "Um colega acha que uma horta comunitária no seu bairro nunca vai funcionar. Responda em 4 ou 5 frases, usando pelo menos dois idioms de plantas, e proponha um primeiro passo.",
+   "hint": "Use plant the seeds, take root, sow doubt ou bear fruit, e fale de algo concreto, como sementes, drenagem ou vasos.",
+   "model": "I know you doubt the idea, but please don't sow doubt before we start. Let's plant the seeds with a small garden and a few raised planters. If the idea takes root, it will bear fruit within a few months. We can fix problems like drainage as they appear.",
+   "surprise": "But who will water the plants in the summer? Most people will lose interest in a month.",
+   "adapt": "Reconheça a dúvida e proponha uma solução prática para o cuidado das plantas.",
+   "reply": "That's a fair question. We could make a simple schedule so that each family waters the garden one day a week. Once people see the first blossom, I'm sure the idea will take root.",
+   "live": "Com o professor, conte uma história real ou inventada em que uma pequena ideia deu certo, usando três idioms de plantas."
+  },
+  "turn": {"index": 6, "offTopic": "I need to renew my driver's license this week.", "why": "Ele disse que gostaria de começar uma horta comunitária. A resposta natural é aconselhar como começar; falar da carteira de motorista foge do assunto."},
+  "examples": {}
+ },
+ {
+  "n": 158,
+  "listen": {"index": 3, "fact": "A colheita grande que eles tinham planejado foi prejudicada", "distractor": "A colheita foi maior do que o esperado", "question": "Por que o falante está decepcionado?"},
+  "change": {"source": 1, "old": "sleep", "new": "nap", "topic": "O tipo de descanso que ele teve"},
+  "grammar": {
+   "quote": "A heavy downpour in a bee suit isn't fun.",
+   "variant": "Heavy rain in a bee suit isn't fun.",
+   "gap": "I'll make you some ___ tea; you need to keep going.",
+   "right": "strong",
+   "wrong": "powerful",
+   "rule": "Em inglês, certas combinações soam naturais: strong tea, heavy rain, deep sleep, bitter disappointment. Powerful tea, embora faça sentido em português, não é a colocação usada.",
+   "before": "I'm sorry. I'll make you some strong tea.",
+   "after": "I'm sorry. I'll make you some hot tea.",
+   "task": "Escreva duas frases com colocações naturais de adjetivo + substantivo para descrever um dia difícil.",
+   "sample": "There was a heavy downpour all afternoon, and the game was canceled. It was a bitter disappointment for the whole team.",
+   "change": "Reescreva a frase trocando o adjetivo por uma colocação natural: We had strong rain yesterday."
+  },
+  "story": "Wei Chen has kept bees on a small hillside in Vermont for ten years, and he knows that patience matters more than anything else. His apiary has twelve hives, and each colony is busy as a bee from sunrise to sunset. Every August he puts on his protective suit, lights the smoker, and picks up his hive tool to check the brood and the honey frames.\n\nThis year, however, a heavy downpour hit the area for three days in a row. The rain washed pollen from the flowers, and the bees could not fly out to look for food. When Wei finally opened the first hive, he found fewer larvae than usual. It was a bitter disappointment, because he had promised honey to several restaurants.\n\nHe had a decision to make. He could take the honey anyway and risk starving the colonies in winter, or he could harvest less and keep the bees healthy. His wife, who brought him strong tea, said, \"The bees come first.\" He agreed. Instead of taking forty pounds, he collected only fifteen and left the rest for the colonies.\n\nIn spite of the lost income, Wei slept a deep sleep that night. By October, the hives were full again, and the next summer's harvest was the best he had ever had. As a result, the restaurants kept buying from him.",
+  "words": "apiary = apiário · colony = colônia · protective suit = roupa de proteção · hive tool = espátula de apicultor · larva = larva",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um apicultor escolhe colher menos mel para proteger suas colônias depois de uma temporada difícil.", "wrong": "Um apicultor vende todo o mel e fecha o apiário.", "why": "Wei colhe só quinze libras e deixa o resto para as abelhas, o que garante uma colheita melhor no ano seguinte."},
+   {"q": "Por que as abelhas não conseguiram buscar alimento?", "right": "Porque uma chuva forte durou três dias e lavou o pólen das flores.", "wrong": "Porque uma doença atingiu todas as colmeias do apiário.", "why": "O texto diz que um temporal de três dias lavou o pólen e impediu as abelhas de sair."},
+   {"q": "O que a decisão de Wei revela sobre ele?", "right": "Que ele pensa no longo prazo, mesmo perdendo renda agora.", "wrong": "Que ele só se preocupa com o lucro imediato.", "why": "Mesmo com a perda de renda, ele deixa mel para as colônias passarem o inverno, e isso rende frutos no verão seguinte."}
+  ],
+  "mission": {
+   "mission": "Um cliente quer comprar todo o mel do seu apiário, mas a colheita foi pequena. Explique a situação e negocie em 4 ou 5 frases, usando colocações naturais de adjetivo + substantivo.",
+   "hint": "Use heavy rain, strong wind, deep disappointment ou outra colocação natural, e explique por que você não pode vender tudo.",
+   "model": "I'm sorry, but we had a heavy downpour for three days, and the colony could not collect enough pollen. It's a bitter disappointment for us too. I can sell you only half of the honey now, but I promise a bigger delivery next season. The bees must keep enough food for winter.",
+   "surprise": "But my restaurant needs the whole order for a big event on Saturday. Is there really nothing you can do?",
+   "adapt": "Ofereça uma alternativa, como uma entrega menor, um produto diferente (por exemplo, própolis) ou uma data nova.",
+   "reply": "I understand how important the event is. I could give you ten extra jars of honey if you accept a smaller order next month. If not, I could also offer propolis, which is a strong natural product.",
+   "live": "Com o professor, descreva um dia de chuva ou de decepção com pelo menos quatro colocações naturais de adjetivo + substantivo."
+  },
+  "turn": {"index": 4, "offTopic": "The bakery downtown sells excellent rye bread.", "why": "Ele disse que vai preparar um chá forte para o amigo. A resposta natural é agradecer e falar da colmeia; falar de padaria foge do assunto."},
+  "examples": {}
+ },
+ {
+  "n": 159,
+  "listen": {"index": 2, "fact": "O falante nunca provou um vinho com tão pouca acidez", "distractor": "O falante achou o vinho ácido demais", "question": "O que o falante diz sobre o vinho?"},
+  "change": {"source": 0, "old": "cellar", "new": "kitchen", "topic": "O lugar de que o aroma faz lembrar"},
+  "grammar": {
+   "quote": "Neither have I.",
+   "variant": "I haven't either.",
+   "gap": "I love the aroma of this red. — ___ do I.",
+   "right": "So",
+   "wrong": "Neither",
+   "rule": "Para concordar com uma frase afirmativa, usamos so + auxiliar + sujeito: So do I. Neither é usado para concordar com uma frase negativa.",
+   "before": "I love this red. So do I.",
+   "after": "I love this red. So does he.",
+   "task": "Escreva um pequeno diálogo de quatro falas em que duas pessoas concordam usando so e neither.",
+   "sample": "I love this wine. So do I. I can't stand loud music. Neither can I.",
+   "change": "Reescreva a resposta usando neither: I don't like sweet wine. I don't like it either."
+  },
+  "story": "Ben and Julia had spent the whole afternoon at a small winery in California, and now they were standing in front of a long wooden table. A sommelier named Clara poured a deep red wine into each glass and asked them to swirl it gently. \"First, smell the aroma,\" she said. \"Then taste it slowly and notice the palate.\"\n\nBen closed his eyes. \"I love the smell of oak,\" he said. \"So do I,\" Julia answered. The wine was full-bodied and had very low acidity, and neither of them had ever tasted anything like it. Clara explained that the wine had rested for two years in an oak barrel before it was bottled.\n\nAt the end of the tasting, Clara placed a bottle on the table. It was beautiful, but it cost four hundred dollars. Julia wanted to buy it as a souvenir, while Ben thought it was far too expensive. \"I can't afford it, and neither can you,\" he whispered. Julia hesitated. In spite of the price, she remembered how happy they had been that afternoon.\n\nIn the end, they decided to buy a cheaper bottle from the same winery and a small decanter. At home, a month later, they poured the wine and laughed. \"Nobody is a sommelier at first,\" Ben said, \"but I'd say we learned something.\" Julia agreed. \"So would I.\"",
+  "words": "sommelier = sommelier · swirl = girar a taça · aroma = aroma · palate = paladar · full-bodied = encorpado · acidity = acidez · decanter = decantador",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um casal vive uma degustação e decide por uma compra mais razoável.", "wrong": "Um casal discute e vai embora da vinícola sem comprar nada.", "why": "Eles gostam da experiência, mas escolhem uma garrafa mais barata e um decantador, em vez do vinho caro."},
+   {"q": "Quanto custava a garrafa que Julia queria comprar?", "right": "Quatrocentos dólares.", "wrong": "Quarenta dólares.", "why": "O texto diz que a garrafa era linda, mas custava quatrocentos dólares, e por isso Ben achou cara demais."},
+   {"q": "O que a frase final de Julia (So would I) sugere?", "right": "Que ela também acha que aprenderam algo com a experiência.", "wrong": "Que ela se arrepende de ter comprado a garrafa mais barata.", "why": "Ben diz que aprenderam alguma coisa, e Julia concorda com so would I, o que confirma que ela partilha da opinião."}
+  ],
+  "mission": {
+   "mission": "Você está em uma degustação com um amigo e vocês precisam decidir se compram uma garrafa cara. Dialogue em 4 ou 5 frases, concordando e discordando com so, neither e nor.",
+   "hint": "Use So do I, Neither can I e Nor have we, e descreva o aroma, o paladar ou a acidez do vinho.",
+   "model": "I love the aroma of this red. So do I. It's full-bodied, and the acidity is low. I can't afford the big bottle, though. Neither can I, so let's buy a smaller one and ask the sommelier for a decanter.",
+   "surprise": "But this is the best wine we've ever tasted, and we may never come back here. Aren't you tempted?",
+   "adapt": "Reconheça a tentação e mantenha a sua decisão, usando so ou neither para concordar com algo que o amigo disser.",
+   "reply": "I'm tempted, but I haven't saved enough, and neither has my brother. So let's buy the smaller bottle, and we'll come back next year for the big one.",
+   "live": "Com o professor, pratique cinco trocas de concordância com so e neither sobre gostos e hábitos."
+  },
+  "turn": {"index": 3, "offTopic": "My train leaves at eight o'clock tomorrow.", "why": "Ele sugeriu pedir um decantador à sommelier. A resposta natural é concordar e explicar para que serve; falar do trem não responde."},
+  "examples": {}
+ },
+ {
+  "n": 160,
+  "listen": {"index": 3, "fact": "Ela acha altamente improvável que a coalizão consiga verba este ano", "distractor": "Ela acha que a coalizão vai conseguir verba com facilidade", "question": "O que a colega pensa sobre a coalizão?"},
+  "change": {"source": 5, "old": "red", "new": "white", "topic": "O tipo de vinho que a sommelier mostrou"},
+  "grammar": {
+   "quote": "I'm inclined to think the mentorship program will move the needle most.",
+   "variant": "To my mind, the mentorship program will move the needle most.",
+   "gap": "I loved the closing dinner. — So ___ I.",
+   "right": "did",
+   "wrong": "do",
+   "rule": "O auxiliar de so precisa concordar com o tempo da frase original: loved está no passado, então usamos So did I. So do I só serve para o presente.",
+   "before": "They're highly unlikely to get funding.",
+   "after": "They're highly likely to get funding.",
+   "task": "Escreva duas frases sobre um evento recente: uma com opinião cautelosa e outra com probabilidade (bound to, likely, unlikely).",
+   "sample": "I'm inclined to think the workshop was the best part. It's bound to help us in our jobs.",
+   "change": "Reescreva a frase com so ou neither: Ben loved the demo, and I loved it too."
+  },
+  "story": "Omar Haddad was nervous when he arrived at the youth summit in Chicago. He was only nineteen, and the other delegates seemed older and more confident. During the first roundtable, he barely spoke, but a girl named Lia asked him a direct question: \"What would you change in your city?\" Omar surprised himself by answering with a clear plan about public transportation.\n\nOver the next two days, he attended a mentorship session and met members of a youth council from another state. Some of them belonged to a coalition that was working on advocacy for cleaner buses. \"I'm inclined to think that this will really move the needle,\" Omar told them. A student from Denver disagreed. \"It's highly unlikely that the city will give us funding this year,\" she said.\n\nOn the last evening, the organizers invited everyone to a dinner. Omar had a dilemma: he was supposed to write a formal email to thank the sponsors, but he also wanted to talk to his new friends. In the end, he stayed for an hour, then went to his room and wrote the message carefully.\n\nWhen he returned home, his best takeaway was simple. Good ideas need people who speak up, and he had learned to do that. As a result, he started a small youth group at his school the following month.",
+  "words": "roundtable = mesa-redonda · mentorship = mentoria · youth council = conselho jovem · move the needle = gerar mudança real · coalition = coalizão · advocacy = defesa de causas · takeaway = lição principal",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um jovem ganha confiança em uma cúpula e decide agir na própria escola.", "wrong": "Um jovem desiste de participar de projetos depois de uma discussão.", "why": "Omar começa tímido, apresenta um plano, aprende com os outros e, depois, cria um grupo de jovens na escola."},
+   {"q": "O que a estudante de Denver disse sobre o financiamento?", "right": "Que era altamente improvável que a cidade desse verba naquele ano.", "wrong": "Que a cidade já tinha prometido a verba para a coalizão.", "why": "Ela afirma que é highly unlikely que a cidade dê financiamento este ano."},
+   {"q": "Por que Omar saiu do jantar depois de uma hora?", "right": "Porque precisava escrever um e-mail formal de agradecimento.", "wrong": "Porque não gostou das pessoas que conheceu.", "why": "O texto diz que ele devia agradecer os patrocinadores com um e-mail formal e que queria fazê-lo com cuidado."}
+  ],
+  "mission": {
+   "mission": "Você voltou de um evento e precisa resumir o que aprendeu para um colega. Em 4 ou 5 frases, dê uma opinião cautelosa, uma previsão e uma concordância com so ou neither.",
+   "hint": "Misture I'm inclined to think, bound to ou highly unlikely, so did I ou neither have I, e use conectores como however e as a result.",
+   "model": "I'm inclined to think the mentorship session was the most useful part. It's bound to help me with my future projects. I didn't expect to like the roundtable, but I did. So did my friend, although neither of us enjoyed the long speeches. As a result, I'll write a formal email to thank the organizers.",
+   "surprise": "But the organizers say the event is highly unlikely to happen again next year because of costs. Does that change your plan?",
+   "adapt": "Adapte o plano à restrição e mantenha o agradecimento, usando pelo menos uma expressão de probabilidade.",
+   "reply": "That's a pity, but it doesn't change my plan. I'll still thank them, and I'm inclined to think we can organize a smaller event ourselves. It may well attract the same people.",
+   "live": "Com o professor, resuma um evento ou uma aula recente usando probabilidade, opinião cautelosa e concordância com so e neither."
+  },
+  "turn": {"index": 6, "offTopic": "I can't find my charger anywhere.", "why": "Ela comentou que Ben gostou mais da demonstração do quadricóptero. A resposta natural é comentar sobre Ben e passar ao e-mail; falar do carregador foge do assunto."},
+  "examples": {}
+ }
+]
