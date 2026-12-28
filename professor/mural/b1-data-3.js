@@ -3231,5 +3231,3298 @@
       "Ele perguntou se ela tinha comprado um guia de conversação. Falar do número de malas não responde à pergunta."
     ],
     "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Se ele esperar até janeiro, será tarde demais",
+      "Se ele esperar até janeiro, ainda dará tempo",
+      "O que a colega avisa sobre esperar até janeiro?"
+    ],
+    "change": [
+      "1",
+      "fever",
+      "headache",
+      "O que Tom costuma ter depois da vacina"
+    ],
+    "grammar": [
+      "If you wait until January, it will be too late.",
+      "Wait until January, and it will be too late.",
+      "If you wait until January, it ___ be too late.",
+      "will",
+      "would",
+      "Na condicional de aviso, usamos if + presente simples e will + verbo na outra parte: If you wait, it will be too late. Would pertence a situações imaginárias, não a avisos reais.",
+      "If you wait until January, it will be too late.",
+      "If you wait until March, it will be too late.",
+      "Escreva um aviso para um colega usando if + presente e will, sobre gripe ou vacina.",
+      "If you don’t wash your hands, you will spread germs, and your sister will catch your cold.",
+      "Reescreva “If you run a fever, rest.” acrescentando uma consequência com will: If you run a fever, ..."
+    ],
+    "story": "Daniela teaches third grade, and every October her school offers a free flu shot. This year she almost skipped it. “If I get the shot, I usually run a fever for a day,” she told the nurse, “and I can’t miss class.” The nurse looked at her calmly. “If you get sick, half of your students will catch it,” she said. “The flu is very contagious.”\n\nDaniela thought about last winter. Many children stayed home, and she caught a cold as well. Although she cleaned her desk every morning and kept a bottle of sanitizer next to the door, the germs always won. Her grandfather lives with her, and his immune system is weak, so he needs a booster every year. If she brought the flu home, he would be in danger.\n\nFinally, she rolled up her sleeve. The shot hurt a little, and her arm was sore that night, but she had no fever at all. The next week, when a boy sneezed in class, Daniela stayed calm. “If you feel sick, tell me right away,” she said, “and I will call your parents.” For once, she felt proud, because she had protected everyone she loved.",
+    "words": "contagious = contagioso · booster = dose de reforço · sanitizer = álcool em gel",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Daniela hesita, mas decide tomar a vacina para proteger os alunos e a família.",
+        "Daniela toma a vacina sem pensar e depois se arrepende dos efeitos.",
+        "Ela quase não tomou a vacina por medo da febre, mas pensou nos alunos e no avô e acabou decidindo tomá-la."
+      ],
+      [
+        "Por que o avô de Daniela precisa de uma dose de reforço todo ano?",
+        "Porque o sistema imunológico dele é fraco.",
+        "Porque ele trabalha na escola com as crianças.",
+        "O texto diz que o avô mora com ela e que his immune system is weak, por isso o reforço anual."
+      ],
+      [
+        "O que o final do texto sugere sobre Daniela?",
+        "Que ela ficou mais tranquila e confiante depois de se vacinar.",
+        "Que ela continua com medo de adoecer e evita os alunos.",
+        "Quando um aluno espirra, ela fica calma e se sente orgulhosa por ter protegido quem ama."
+      ]
+    ],
+    "mission": [
+      "Um colega do escritório não quer tomar a vacina da gripe. Convença-o com 3 ou 4 frases, dando pelo menos um aviso e um conselho.",
+      "Use if + presente na primeira parte e will na segunda. Termine com um motivo pessoal.",
+      "If you get the flu shot, you will probably feel a little tired, but you won’t miss a week of work. If you wait too long, it will be too late, and you could spread germs to your family. I think you should go today because it is free.",
+      "I heard the shot can make you sick. If I feel bad tomorrow, will the company let me stay home?",
+      "Responda à preocupação dele e proponha uma solução, como falar com o chefe antes de ir.",
+      "If you feel bad, you will probably need to rest for a day. I will talk to our boss today, so you can take the shot on Friday afternoon.",
+      "Com o professor, simule uma conversa em que você dá dois conselhos e um aviso sobre a vacina usando if e will."
+    ],
+    "turn": [
+      4,
+      "Yes, I bought lunch at the café near the office.",
+      "A colega avisou que, se ele esperar até janeiro, será tarde demais. Falar do almoço não responde ao aviso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Ele só começa um remédio se a pressão continuar alta na semana que vem",
+      "Ele começa o remédio hoje mesmo",
+      "O que o médico diz sobre começar um remédio?"
+    ],
+    "change": [
+      "6",
+      "twenty",
+      "thirty",
+      "O valor da coparticipação"
+    ],
+    "grammar": [
+      "You can, provided that you take it with food and follow the label.",
+      "You can, but only if you take it with food and follow the label.",
+      "You can take it, ___ you eat something first.",
+      "provided that",
+      "unless",
+      "Provided that e as long as indicam uma condição que precisa ser cumprida (= somente se). Unless significa “a menos que” e nega a condição: You can’t go unless you finish. Aqui a ideia é positiva, então unless não funciona.",
+      "Yes, as long as you bring the referral.",
+      "Yes, as long as you bring the card.",
+      "Escreva uma frase com unless, provided that ou as long as dizendo uma condição para um tratamento ou consulta.",
+      "The insurance will pay for the x-ray as long as your doctor gives you a referral.",
+      "Reescreva “Unless it stays high next week, I won’t start any medication.” usando if no lugar de unless."
+    ],
+    "story": "Lucas drives a delivery truck, and he had never worried about his health. Last month, during a routine checkup, his doctor said that his blood pressure was too high. “Your blood test looks fine,” she explained, “but unless you change your habits, this could become a chronic problem.”\n\nLucas was surprised. He ate fast food at least four times a week and slept very little. The doctor did not give him medicine right away. “You can wait,” she said, “provided that you walk thirty minutes a day and eat less salt. I will check your pressure again in a month.” She also gave him a referral for an x-ray, because his shoulder hurt after long drives. His health insurance would cover it, as long as he went to a clinic in the network, and the copay was only fifteen dollars.\n\nAt first, Lucas thought the advice was boring. Then he started to walk in the park after work, and his sister joined him on Saturdays. When he returned to the doctor, his blood pressure was lower. She smiled and said, “If you keep this up, we won’t need pills at all.” Lucas laughed. For the first time in years, he felt like the boss of his own body.",
+    "words": "chronic = crônico · referral = encaminhamento · copay = coparticipação",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Lucas melhora a pressão ao mudar hábitos, sem precisar começar um remédio.",
+        "Lucas começa a tomar vários remédios para controlar a pressão.",
+        "A médica deixou claro que ele podia esperar, desde que andasse e comesse menos sal. Na volta, a pressão estava menor."
+      ],
+      [
+        "Em que condição o plano de saúde cobriria o raio-X?",
+        "Se ele fosse a uma clínica da rede do plano.",
+        "Se ele pagasse o valor total antes da consulta.",
+        "O texto diz que o plano cobriria o exame as long as ele fosse a uma clínica da rede, e a coparticipação era pequena."
+      ],
+      [
+        "O que a última frase sugere sobre Lucas?",
+        "Que ele passou a se sentir responsável pela própria saúde.",
+        "Que ele quer deixar o emprego de motorista.",
+        "Ao dizer que se sentia “o chefe do próprio corpo”, o texto mostra que ele assumiu o controle dos hábitos."
+      ]
+    ],
+    "mission": [
+      "Você precisa de um raio-X, mas seu plano exige um encaminhamento. Explique a situação a um amigo e diga o que vai fazer, em 3 ou 4 frases.",
+      "Use as long as ou provided that para a condição do plano e unless para um risco. Termine dizendo o que fará.",
+      "My insurance will pay for the x-ray as long as I bring a referral from my doctor. Unless I call her today, I won’t get it before the weekend. I think I will book an appointment now, provided that she has time tomorrow.",
+      "The doctor is on vacation until next week, but another doctor can see you today. Do you want to change the appointment?",
+      "Aceite a mudança, mas pergunte se o plano cobre o segundo médico e se há alguma condição.",
+      "Yes, that works for me, as long as my insurance covers the visit. Unless there is an extra fee, I will take the appointment today.",
+      "Com o professor, simule uma consulta em que o médico dá duas condições usando unless, provided that e as long as."
+    ],
+    "turn": [
+      3,
+      "Yes, the x-ray room is on the third floor.",
+      "O paciente perguntou se pode continuar tomando ibuprofeno. Dizer onde fica a sala de raio-X não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Caminhar depois do almoço ajuda a queimar energia",
+      "Dormir depois do almoço ajuda a queimar energia",
+      "O que a colega recomenda fazer depois do almoço?"
+    ],
+    "change": [
+      "6",
+      "two",
+      "three",
+      "Quantas xícaras de café por dia"
+    ],
+    "grammar": [
+      "Tomorrow I’ll bring a salad in time for lunch.",
+      "Tomorrow I’ll bring a salad before lunch starts.",
+      "I ran to the station and got there ___ time to catch the train.",
+      "in",
+      "on",
+      "On time = na hora marcada, sem atrasar (The meeting started on time). In time = a tempo de fazer algo, geralmente seguido de for ou to (in time for lunch, in time to catch the train). At times = às vezes; for the time being = por enquanto.",
+      "Tomorrow I’ll bring a salad in time for lunch.",
+      "Tomorrow I’ll bring a sandwich in time for lunch.",
+      "Escreva uma frase com uma expressão com time (on time, in time, at times ou for the time being) sobre sua rotina de refeições.",
+      "For the time being, I eat lunch at noon, and I try to arrive on time because my break is short.",
+      "Reescreva “Eat normal meals on time” usando in time for: Eat lunch ... lunch."
+    ],
+    "story": "Bruno is a taxi driver in Chicago, and he used to eat whatever he found between rides. After a rough year, he decided to go on a diet. At first, he cut all carbs, but at times he felt so tired that he almost fell asleep at the wheel. His sister Paula, who is a nutritionist, told him to stop. “For the time being, forget extreme rules,” she said. “Eat a balanced diet, and eat on time.”\n\nBruno started to plan his meals the night before. He packed rice, beans, and chicken, and he stopped buying processed snacks at gas stations. He also drank more water, because good hydration kept him awake better than caffeine. At times he missed pizza, but he promised himself one slice on Sundays.\n\nOne rainy afternoon, a passenger asked him for a fast ride to the airport. Bruno was hungry, and he had no lunch with him. He drove quickly, got the man there in time for his flight, and then ate a small salad he had left in the glove box. Two months later, he had lost eight pounds. “I did not gain weight, and I did not starve,” he told Paula proudly. “I just ate sensible food on time.”",
+    "words": "balanced diet = dieta equilibrada · hydration = hidratação · processed = industrializado",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Bruno aprende que uma alimentação equilibrada e regular funciona melhor que regras extremas.",
+        "Bruno desiste da dieta porque cortar carboidratos é impossível.",
+        "Depois do conselho da irmã, ele deixa as regras extremas e passa a planejar refeições equilibradas, com bons resultados."
+      ],
+      [
+        "O que Bruno fez quando ficou com fome durante a corrida ao aeroporto?",
+        "Levou o passageiro a tempo e depois comeu uma salada pequena.",
+        "Parou o táxi para comprar um lanche industrializado.",
+        "O texto diz que ele chegou in time for his flight e só depois comeu a salada que guardava no porta-luvas."
+      ],
+      [
+        "O que podemos concluir sobre a nova atitude de Bruno?",
+        "Que ele aceita pequenos prazeres, como uma fatia de pizza por semana.",
+        "Que ele proibiu qualquer comida de que gosta.",
+        "Ele se permite uma fatia aos domingos, o que mostra equilíbrio em vez de proibição total."
+      ]
+    ],
+    "mission": [
+      "Um amigo está fazendo uma dieta radical e vive cansado. Dê a ele 3 ou 4 frases de conselho, usando pelo menos duas expressões com time.",
+      "Use on time para refeições regulares, for the time being para uma regra temporária e at times para algo que acontece às vezes.",
+      "For the time being, stop cutting all carbs, because you look tired. Try to eat lunch on time, and bring a snack in time for your afternoon meeting. At times we all want pizza, so one slice on Sunday is fine.",
+      "But if I eat bread again, I’m afraid I’ll gain weight. What can I do if I’m out with friends?",
+      "Dê uma resposta prática sobre comer fora, com uma regra simples e temporária.",
+      "For the time being, choose a small portion and walk after dinner. If you eat on time during the week, you can relax a bit at times with friends.",
+      "Com o professor, descreva sua rotina de refeições usando on time, in time for, at times e for the time being."
+    ],
+    "turn": [
+      3,
+      "Yes, the bus to the airport leaves at six.",
+      "Ele disse que tem medo de engordar se comer pão de novo. Falar do ônibus do aeroporto não responde a esse medo."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "6",
+      "Ela queria que ele não pedisse fast food à noite",
+      "Ela queria que ele não bebesse café à noite",
+      "O que ela gostaria que ele não fizesse?"
+    ],
+    "change": [
+      "1",
+      "six",
+      "four",
+      "A contagem de passos de Noah"
+    ],
+    "grammar": [
+      "I wish you would stop worrying about steps.",
+      "Please stop worrying about steps.",
+      "I wish you ___ stop checking your phone at dinner.",
+      "would",
+      "will",
+      "Usamos wish + would + verbo para reclamar de um hábito irritante de outra pessoa ou de algo que não muda: I wish you would stop. Com will depois de wish a frase fica errada.",
+      "I wish you would stop worrying about steps.",
+      "I wish you would stop counting steps.",
+      "Escreva uma queixa educada sobre um hábito de alguém, usando I wish you would ou I wish you wouldn’t.",
+      "I wish you wouldn’t look at your tracker during dinner, because I would like to talk to you.",
+      "Transforme o pedido “Please stop checking your wearable.” em uma queixa com I wish you would."
+    ],
+    "story": "Carla shares an apartment with her friend Dana, and Dana loves her new wearable. At first, Carla thought it was fun. The tracker showed Dana’s step count, her heart rate, and even how well she slept. But after two weeks, the device started to take over their lives.\n\nOne night, at two in the morning, Carla woke up because Dana was walking around the living room. “I need three hundred more steps,” Dana whispered. Carla sighed. “I wish you would stop doing that at night,” she said. “And I wish the app wouldn’t send you so many alerts.” In the kitchen, she also noticed that Dana had stopped eating dinner. She counted calories on her phone and refused anything sugary, but on weekends she would overeat fast food and then complain about heartburn.\n\nCarla did not want to start a fight, so she suggested a plan. For one weekend, Dana would leave the tracker in a drawer, and they would cook together. Dana agreed, although she looked nervous. On Sunday, after a long walk in the park, she laughed and said that she felt better without the numbers. “You were right,” she admitted. “I wish I had listened to you earlier.”",
+    "words": "wearable = dispositivo vestível · step count = contagem de passos · heartburn = azia",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Carla ajuda a amiga a perceber que o monitor estava atrapalhando a rotina.",
+        "Carla compra um monitor igual ao de Dana e passa a contar passos também.",
+        "Carla reclama dos hábitos de Dana e propõe um fim de semana sem o dispositivo, que acaba funcionando."
+      ],
+      [
+        "O que acontecia aos fins de semana com a alimentação de Dana?",
+        "Ela comia fast food demais e depois reclamava de azia.",
+        "Ela cozinhava refeições saudáveis para toda a semana.",
+        "O texto diz que, nos fins de semana, Dana would overeat fast food e depois se queixava de heartburn."
+      ],
+      [
+        "O que a frase final de Dana mostra?",
+        "Que ela reconhece que deveria ter ouvido Carla antes.",
+        "Que ela ainda acha que o monitor é indispensável.",
+        "Ao dizer “I wish I had listened to you earlier”, Dana admite o erro e valoriza a opinião da amiga."
+      ]
+    ],
+    "mission": [
+      "Um colega de apartamento usa o celular o tempo todo durante as refeições. Escreva 3 ou 4 frases para reclamar com educação e propor uma solução.",
+      "Use I wish you would / wouldn’t para a queixa e termine sugerindo uma regra para as refeições.",
+      "I wish you would put your phone away during dinner. I wish you wouldn’t check the app every five minutes, because we hardly talk anymore. How about a rule: no screens at the table, and we can both enjoy the food.",
+      "But my boss sometimes sends urgent messages at night. What if I miss one?",
+      "Aceite a preocupação e mude a regra: permita checar o celular uma vez durante o jantar.",
+      "I understand. I wish your boss wouldn’t write so late, but you can check your phone once during dinner. After that, please leave it in the living room.",
+      "Com o professor, faça duas queixas com I wish you would e duas com I wish you wouldn’t sobre hábitos do dia a dia."
+    ],
+    "turn": [
+      5,
+      "No, the movie starts at eight tonight.",
+      "Noah perguntou se ele come demais quando está estressado. Falar do horário do filme não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Cortinas escuras e um horário fixo para dormir",
+      "Café forte e um horário livre para dormir",
+      "O que a colega sugere para Kenji dormir melhor?"
+    ],
+    "change": [
+      "1",
+      "eight",
+      "nine",
+      "Quantas horas Kenji costumava dormir"
+    ],
+    "grammar": [
+      "I used to sleep eight hours, but now I barely sleep five.",
+      "I slept eight hours every night in the past, but now I barely sleep five.",
+      "I’m not ___ to working at night yet.",
+      "used",
+      "use",
+      "Used to + verbo = hábito do passado (I used to sleep eight hours). Be used to + -ing = estar acostumado (I’m not used to working at night). Get used to + -ing = ir se acostumando. Em be used to, o verbo be vem antes de used.",
+      "I used to sleep eight hours, but now I barely sleep five.",
+      "I used to sleep nine hours, but now I barely sleep five.",
+      "Escreva uma frase contrastando um hábito antigo seu (used to) com algo a que você ainda não está acostumado (be used to).",
+      "I used to wake up at six, but now I work late, so I’m not used to getting up early.",
+      "Reescreva “You’ll get used to it” trocando it por working nights, usando o verbo -ing."
+    ],
+    "story": "Femi used to work in a bank, from nine to five, and he slept like a baby. Then he took a job as a night nurse at a hospital, and everything changed. After his first week of shift work, he felt groggy all day. His body clock simply did not understand the new routine.\n\nHe was not used to sleeping when the sun was up. Children played outside, trucks passed in the street, and he was a light sleeper, so every sound woke him up. His wife, Ada, noticed that he was restless and sleep deprived. “You need a sleep schedule,” she said. “And you should buy dark curtains.”\n\nFemi did not like the idea at first. He wanted to keep the old routine on his days off, but Ada reminded him that this would confuse his body even more. He bought heavy curtains, turned off his phone, and went to bed at nine every morning, even on Sundays. After three weeks, something changed. He felt well-rested, and he even began to enjoy the quiet hospital at night. “I’m getting used to this,” he told a coworker. “I still miss my old life at the bank, but I think I made the right choice.”",
+    "words": "shift work = trabalho por turnos · body clock = relógio biológico · light sleeper = pessoa de sono leve",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Femi enfrenta dificuldades com o sono no novo emprego, mas se adapta aos poucos.",
+        "Femi volta ao emprego no banco porque não consegue dormir.",
+        "Ele sofre na primeira semana, mas com cortinas escuras e horário fixo passa a descansar melhor e diz que está se acostumando."
+      ],
+      [
+        "Por que Femi acordava com tanta facilidade durante o dia?",
+        "Porque ele tinha sono leve e havia barulho na rua.",
+        "Porque ele tomava café antes de dormir.",
+        "O texto explica que crianças brincavam e caminhões passavam, e que ele era a light sleeper."
+      ],
+      [
+        "O que o fim do texto sugere sobre a decisão de Femi?",
+        "Que ele sente falta do banco, mas acredita que o novo emprego foi uma boa escolha.",
+        "Que ele se arrependeu totalmente de trocar de emprego.",
+        "Ele diz que ainda sente falta da vida antiga, mas acha que fez a escolha certa, o que mostra aceitação."
+      ]
+    ],
+    "mission": [
+      "Você mudou de rotina (novo emprego, escola ou cidade). Conte a um amigo o que costumava fazer, a que ainda não está acostumado e o que está fazendo para se adaptar, em 3 ou 4 frases.",
+      "Use used to para o passado, be used to + -ing para o presente e get used to para a adaptação.",
+      "I used to wake up at seven and walk to work. Now I live in a bigger city, and I’m not used to taking the subway every day. I’m getting used to it slowly, and I think I’ll like it soon.",
+      "Would you go back to your old life if your old boss called you tomorrow?",
+      "Responda com um ponto de vista diferente, explicando o que mudou na sua opinião.",
+      "I’m not sure. I used to love my old routine, but now I’m used to having more time for my family, so I would think twice.",
+      "Com o professor, conte duas coisas que você costumava fazer e duas a que está se acostumando."
+    ],
+    "turn": [
+      5,
+      "Yes, I painted my kitchen last weekend.",
+      "Kenji falou do medo de ficar grogue com o remédio para dormir. Contar que pintou a cozinha não responde a essa preocupação."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Cinquenta flexões sem pausa",
+      "Cinco flexões sem pausa",
+      "Quantas flexões ele fez na semana passada?"
+    ],
+    "change": [
+      "6",
+      "Sunday",
+      "Friday",
+      "O dia em que vão pular corda"
+    ],
+    "grammar": [
+      "I hardly ever stretch at home",
+      "I almost never stretch at home",
+      "He hardly ever ___ late to class.",
+      "arrives",
+      "doesn’t arrive",
+      "Hardly ever já tem sentido negativo (= quase nunca), então o verbo fica no afirmativo: He hardly ever arrives late. Quite e fairly suavizam adjetivos: quite tired (bem cansado), fairly easy (razoavelmente fácil).",
+      "I hardly ever stretch at home.",
+      "I hardly ever stretch at night.",
+      "Escreva uma frase com hardly ever sobre um exercício que você quase nunca faz e outra com quite ou fairly sobre como se sente.",
+      "I hardly ever lift weights, but I walk quite often, and I feel fairly strong.",
+      "Reescreva “I never stretch at home” usando hardly ever."
+    ],
+    "story": "Gustavo is sixty-two years old, and he had a quiet life after retirement. He drank coffee, read the news, and hardly ever left the house before noon. Then his doctor said that his flexibility was poor, and that he needed to move more. “You’re quite young for this,” she added. “Try a pilates class.”\n\nGustavo laughed, but he went. On his first day, he was the only man in the room, and the instructor asked everyone to touch their toes. He could not even reach his knees. The class felt long, and he left fairly tired but also curious. Next to him, a woman named Beth, who looked in good shape and loved to lift weights, smiled and said, “It gets easier.”\n\nHe kept going twice a week. After a month, Gustavo could stretch much better, and he even tried push-ups at home, five at a time. One Saturday, Beth invited him to try jump rope at the park. He dropped it a dozen times, and they both laughed. “I hardly ever felt this alive,” he told her. “Why didn’t I start earlier?” Beth just handed him the rope again. “Don’t think. Jump.”",
+    "words": "flexibility = flexibilidade · lift weights = levantar pesos · jump rope = pular corda",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Gustavo supera a timidez e descobre que é bom se exercitar depois dos sessenta.",
+        "Gustavo desiste do pilates porque o grupo só tem mulheres.",
+        "Ele estranha a primeira aula, mas continua indo, melhora e passa a gostar de se exercitar."
+      ],
+      [
+        "Por que a médica sugeriu o pilates?",
+        "Porque a flexibilidade dele era ruim e ele precisava se mexer mais.",
+        "Porque ele queria emagrecer rápido para uma viagem.",
+        "O texto diz que a médica notou que a flexibilidade dele era poor e que ele precisava se mover mais."
+      ],
+      [
+        "O que a última fala de Beth sugere?",
+        "Que ele deve parar de pensar demais e simplesmente tentar.",
+        "Que ele já pula corda melhor que ela.",
+        "Beth entrega a corda de novo e diz “Don’t think. Jump”, incentivando-o a não desistir depois de errar."
+      ]
+    ],
+    "mission": [
+      "Seu amigo quer começar a se exercitar, mas quase nunca faz atividade física. Dê 3 ou 4 frases de incentivo, com uma opinião e um plano para a semana.",
+      "Use hardly ever para o hábito dele, quite ou fairly para descrever o exercício e termine com um plano concreto.",
+      "You hardly ever exercise, but pilates is fairly easy for beginners. The class is quite short, and the instructor is friendly. Let’s go together on Tuesday and Thursday, and then we can have coffee.",
+      "I tried it once and felt quite embarrassed. What if everyone is better than me?",
+      "Mude o ponto de vista dele: mostre que todos começam do zero e proponha uma aula de teste.",
+      "Everyone starts from zero, and most people are fairly nervous on the first day. Let’s try a free class on Saturday, and if you hate it, we will stop.",
+      "Com o professor, descreva seus hábitos de exercício usando hardly ever, quite e fairly."
+    ],
+    "turn": [
+      3,
+      "Yes, my sister lives near the beach.",
+      "Ela perguntou se ele ainda levanta pesos aos sábados. Falar da irmã na praia não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Se o queijo é com pouca gordura",
+      "Se o queijo é italiano",
+      "O que ele pergunta sobre o queijo?"
+    ],
+    "change": [
+      "1",
+      "five",
+      "three",
+      "Em quantas marmitas ela vai dividir a comida"
+    ],
+    "grammar": [
+      "you cooked a lot of chicken",
+      "you cooked plenty of chicken",
+      "We have plenty of vegetables, but only ___ cheese.",
+      "a bit of",
+      "a few",
+      "Queijo é incontável, então usamos a bit of (um pouco de) ou a lot of / plenty of (muito). A few vai com substantivos contáveis: a few boxes. Plenty of é positivo e quer dizer mais do que o suficiente.",
+      "Wow, Mia, you cooked a lot of chicken.",
+      "Wow, Mia, you cooked a lot of rice.",
+      "Escreva uma frase sobre o que você tem em casa para comer, usando a bit of, a lot of e plenty of.",
+      "We have plenty of vegetables, a lot of rice, and a bit of cheese for the weekend.",
+      "Reescreva “I have a lot of rice.” trocando a lot of por a bit of e ajustando o sentido."
+    ],
+    "story": "Noor is a university student who is lactose intolerant, and she cannot eat gluten either. For years, she ate the same boring salad every day because she was afraid of getting sick. Then her roommate, Sam, introduced her to meal prep.\n\nOn Sunday afternoon, they put on music and cooked together. Noor made a pot of rice, roasted a lot of vegetables, and baked chicken with just a bit of oil. “Healthy eating does not have to be sad,” Sam said. “You just need a plan.” They divided everything into six boxes, with plenty of color in each one. They also found low-fat yogurt without lactose, and Noor was thrilled. Sam, who loves sweets, allowed himself a bit of chocolate, since everything is fine in moderation.\n\nThe next week was easier than ever. Noor did not have to binge on snacks after class, and she saved money. On Friday, she invited friends for dinner and cooked a low-carb pasta dish with plenty of fresh herbs. Everyone asked for the recipe. “It’s just a Sunday habit,” she said, smiling. “But it changed how I eat.”",
+    "words": "meal prep = preparar refeições da semana · low-fat = com pouca gordura · in moderation = com moderação",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Preparar as refeições no domingo ajuda Noor a comer melhor apesar das restrições.",
+        "Noor desiste de cozinhar e passa a pedir comida pronta toda semana.",
+        "Com a ajuda de Sam, ela planeja as refeições, come melhor, gasta menos e ainda recebe elogios dos amigos."
+      ],
+      [
+        "Quais restrições alimentares Noor tem?",
+        "Ela não pode comer lactose nem glúten.",
+        "Ela não pode comer carne nem peixe.",
+        "O texto começa dizendo que Noor é lactose intolerant e que não pode comer glúten."
+      ],
+      [
+        "O que a frase final de Noor sugere?",
+        "Que um hábito simples pode mudar a relação com a comida.",
+        "Que ela prefere cozinhar sozinha, sem ajuda de ninguém.",
+        "Ela diz que é só um hábito de domingo, mas que mudou como ela come, valorizando a rotina."
+      ]
+    ],
+    "mission": [
+      "Você vai fazer marmitas para a semana. Conte a um amigo o que vai cozinhar e quanto de cada coisa vai usar, em 3 ou 4 frases.",
+      "Use a lot of para o ingrediente principal, plenty of para os legumes e a bit of para algo usado em pequena quantidade.",
+      "I’m going to cook a lot of chicken and rice for five boxes. I will add plenty of vegetables, because I want to eat healthy. I only need a bit of oil, so the meals will be light.",
+      "My cousin is coming on Wednesday, and he is vegetarian. Can you change the plan?",
+      "Adapte o plano: troque o frango por outra fonte de proteína e diga quanto vai usar.",
+      "Sure. I’ll cook a lot of beans for him, and I’ll add plenty of vegetables. We can also use a bit of cheese if he likes it.",
+      "Com o professor, descreva o que há na sua geladeira usando a bit of, a lot of e plenty of."
+    ],
+    "turn": [
+      4,
+      "Yes, the train to Boston was delayed.",
+      "Ele perguntou se ela usa queijo com pouca gordura. Falar do atraso do trem não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "A tosse pode piorar se ele se resfriar",
+      "A tosse já passou completamente",
+      "O que Omar diz sobre a tosse?"
+    ],
+    "change": [
+      "6",
+      "two",
+      "three",
+      "Quantas semanas ela esperou antes de treinar"
+    ],
+    "grammar": [
+      "When I got over my flu, I waited two weeks.",
+      "When I recovered from my flu, I waited two weeks.",
+      "She came ___ with the flu last week.",
+      "down",
+      "up",
+      "Come down with = ficar doente (come down with the flu). Get over = se recuperar de (get over a cold). Work out = fazer exercício. Come up with significa “ter uma ideia”, e por isso não serve aqui.",
+      "I can’t work out yet, and I miss the gym.",
+      "I can’t work out yet, and I miss the pool.",
+      "Escreva uma frase contando que você ou alguém ficou doente e se recuperou, usando come down with e get over.",
+      "Last winter I came down with the flu, and it took me ten days to get over it.",
+      "Reescreva “I can’t exercise yet” usando o phrasal verb work out."
+    ],
+    "story": "Chen is a chef, and he hates to stay home. Last January, he came down with the flu after a very busy week at the restaurant. He had picked up a bug from a customer, and within a day it wiped him out. His fever was high, and he could not keep down even a cup of tea.\n\nHis neighbor, Lia, brought him soup and told him to sleep it off. “Don’t go to work,” she said. “If you go back too early, your cough will flare up again.” Chen did not like to hear that, but he listened. After three days, the medicine kicked in, and he started to perk up. His fever eased off, and he finally ate some rice.\n\nBy the end of the second week, Chen was on the mend. He wanted to work out at the gym, but Lia said, “Don’t rush. When I got over my flu, I waited two weeks.” Chen was bored, but he rested for another few days. When he went back to the kitchen, he felt strong again. “Next time,” he told his team, “I will take care of myself before the flu takes care of me.”",
+    "words": "pick up a bug = pegar um vírus · wipe out = acabar com · on the mend = em recuperação",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Chen adoece, segue os conselhos da vizinha e só volta ao trabalho quando está recuperado.",
+        "Chen ignora a vizinha e volta ao restaurante no mesmo dia.",
+        "O texto mostra que ele ouviu Lia, descansou por mais de uma semana e só retornou à cozinha quando se sentiu forte."
+      ],
+      [
+        "Por que Lia aconselhou Chen a não voltar ao trabalho cedo demais?",
+        "Porque a tosse poderia piorar de novo.",
+        "Porque o restaurante estava fechado para obras.",
+        "Lia avisa que, se ele voltar cedo, a tosse vai flare up, ou seja, piorar de repente."
+      ],
+      [
+        "O que a última frase de Chen sugere?",
+        "Que ele aprendeu a cuidar da saúde antes de ficar doente.",
+        "Que ele pretende abrir mão da carreira de chef.",
+        "Ele diz que da próxima vez vai cuidar de si antes da gripe, mostrando que aprendeu com a experiência."
+      ]
+    ],
+    "mission": [
+      "Você ficou doente na semana passada. Conte a um amigo o que aconteceu, como se sente agora e quando pretende voltar às suas atividades, em 3 ou 4 frases.",
+      "Use come down with para começar a doença, get over para a recuperação e work out ou outro phrasal verb para a volta às atividades.",
+      "I came down with the flu last Monday, and it wiped me out. I’m still getting over it, but I’m on the mend now. I can’t work out yet, so I will wait another week before going back to the gym.",
+      "My doctor said I can go back to work tomorrow, but I still cough a lot. Should I wait one more day?",
+      "Mude sua opinião: aconselhe-o a esperar mais um dia e explique por quê.",
+      "I think you should wait one more day. If you go back too early, your cough could flare up again, and you will need more time to get over it.",
+      "Com o professor, conte uma doença que você teve usando come down with, get over e sleep it off."
+    ],
+    "turn": [
+      2,
+      "Yes, I’m flying to Denver on Tuesday.",
+      "Ele perguntou se Omar já consegue comer comida de verdade. Falar da viagem a Denver não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Na segunda-feira",
+      "Na sexta-feira",
+      "Quando Rosa começa o trabalho novo?"
+    ],
+    "change": [
+      "3",
+      "five",
+      "four",
+      "Quantas horas Rosa costuma dormir"
+    ],
+    "grammar": [
+      "Let me take your temperature, and then we’ll talk.",
+      "I’ll check your temperature first, and then we’ll talk.",
+      "Please ___ the pills after dinner.",
+      "take",
+      "make",
+      "Em saúde, usamos take com remédio, temperatura e cochilo (take medicine, take your temperature, take a nap). Make combina com time, a recovery e decisões. Have vai com sintomas e consultas: have a headache, have a checkup.",
+      "Let me take your temperature, and then we’ll talk.",
+      "Let me take your blood pressure, and then we’ll talk.",
+      "Escreva uma frase sobre uma consulta ou sobre sua rotina de saúde usando have, take ou make.",
+      "I have a checkup every year, and I always make time to take a short walk afterward.",
+      "Reescreva “My head hurts” usando a colocação have a headache."
+    ],
+    "story": "Mr. Alvarez is sixty years old, and he has a habit that worries his family: he never goes to the doctor. For years, he had a headache almost every afternoon and ignored it. “It’s just stress,” he used to say. Finally, his daughter Elisa told him to have a checkup, and she drove him there herself.\n\nThe doctor took his temperature and his blood pressure, and then she asked many questions. Mr. Alvarez admitted that he slept only five hours and that he could not make time for rest. The doctor frowned. “I want you to take a nap after lunch,” she said, “and I’ll write a prescription for a stronger medicine. You can fill it today.” Mr. Alvarez was not convinced. “Is it serious? Maybe I should get a second opinion,” he said. The doctor nodded. “Of course. But please take medicine as prescribed until then.”\n\nA week later, his headaches were milder, and he felt less tired. He went for a second opinion anyway, and the other doctor agreed with the first. Elisa smiled. “You see, Dad? It was worth taking the time.” Mr. Alvarez laughed. Now he has a checkup every year, and he never forgets his afternoon nap.",
+    "words": "have a checkup = fazer um check-up · fill a prescription = comprar um remédio com receita · get a second opinion = pedir uma segunda opinião",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "O senhor Alvarez finalmente vai ao médico e percebe que cuidar da saúde vale a pena.",
+        "O senhor Alvarez descobre uma doença grave e precisa ser internado.",
+        "A consulta mostra apenas dores de cabeça e falta de descanso, e o final destaca que ele passa a fazer check-ups todos os anos."
+      ],
+      [
+        "O que o médico pediu que ele fizesse depois do almoço?",
+        "Tirar um cochilo curto.",
+        "Caminhar uma hora no parque.",
+        "A médica pede que ele take a nap after lunch, além de tomar o remédio da receita."
+      ],
+      [
+        "O que podemos concluir sobre o senhor Alvarez no final do texto?",
+        "Que ele passou a levar a saúde mais a sério.",
+        "Que ele deixou de confiar nos médicos.",
+        "Mesmo pedindo uma segunda opinião, ele viu que ela concordava com a primeira e hoje faz check-up anual."
+      ]
+    ],
+    "mission": [
+      "Você acabou de voltar de uma consulta. Conte a um amigo o que o médico fez, o que recomendou e o que você pretende fazer, em 3 ou 4 frases.",
+      "Use take para temperatura e remédio, have para um sintoma e make para tempo ou recuperação.",
+      "The doctor took my temperature and listened to my chest. I had a headache all week, so she wrote a prescription, and I will fill it today. She also said I need to make time to rest, because a good nap can help a lot.",
+      "Do you want me to go with you to the pharmacy, or do you prefer to take the medicine tomorrow?",
+      "Aceite a ajuda e explique quando vai tomar o primeiro remédio e quando volta ao médico.",
+      "Yes, please come with me. I will fill the prescription now and take the first pill tonight. Then I’ll make another appointment for next week.",
+      "Com o professor, simule uma consulta usando have a checkup, take your temperature, make time e fill a prescription."
+    ],
+    "turn": [
+      2,
+      "Yes, I parked my car outside the clinic.",
+      "A médica perguntou se Rosa dorme o suficiente. Falar do carro estacionado não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Comece com pouco tempo e vá no seu ritmo",
+      "Comece com o dia inteiro em pé",
+      "Qual é o conselho de Elena sobre usar a mesa em pé?"
+    ],
+    "change": [
+      "7",
+      "tomorrow",
+      "Friday",
+      "Quando ele vai caminhar com ela"
+    ],
+    "grammar": [
+      "If you ask the manager, she’ll probably say yes.",
+      "Ask the manager, and she’ll probably say yes.",
+      "I wish my office ___ buy a standing desk.",
+      "would",
+      "will",
+      "Neste bloco, if + presente leva will (If you ask, she’ll say yes); wish + would reclama de algo que não muda; used to fala do passado. Depois de wish usamos would, não will.",
+      "I used to have terrible back pain, so my boss agreed.",
+      "I used to have terrible neck pain, so my boss agreed.",
+      "Escreva duas frases sobre um hábito de saúde: uma com used to e outra com if + presente e will.",
+      "I used to sit all day, but now I stand for an hour. If I walk at lunch, I will feel better.",
+      "Reescreva “I have back pain” no passado com used to."
+    ],
+    "story": "Paulo works in a call center, and he has a desk job that keeps him in the same chair for eight hours. At first, he did not think about his posture. But after a year, his lower back started to hurt, and he could barely sit up straight. “I used to run every weekend,” he told his sister. “Now I’m too sedentary.”\n\nPaulo asked his manager for a standing desk, but she said the budget was tight. “I wish we had money for that,” she said. “If I find a way, I will let you know.” Paulo did not wait. He took a few minutes every hour to stand and stretch, and he started to get some fresh air during lunch, walking around the block. His coworkers laughed at first, but soon three of them joined him.\n\nTwo months later, the manager called Paulo into her office. “The company will buy standing desks for the whole team,” she said, “but we should pace ourselves. Don’t overdo it on the first day.” Paulo grinned. His back pain was almost gone, and he had learned something about self-care: if you wait for someone else to solve the problem, you will wait a long time.",
+    "words": "desk job = trabalho de escritório · standing desk = mesa para trabalhar em pé · sit up straight = sentar com a coluna reta",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Paulo cuida da saúde por conta própria e acaba inspirando uma mudança no escritório.",
+        "Paulo pede demissão porque a empresa não compra uma mesa em pé.",
+        "Ele não esperou a empresa: passou a se alongar e a caminhar, os colegas o imitaram e a gerente acabou comprando as mesas."
+      ],
+      [
+        "O que Paulo começou a fazer durante o almoço?",
+        "Tomar um ar fresco caminhando em volta do quarteirão.",
+        "Dormir na sala de reunião para descansar.",
+        "O texto diz que ele passou a get some fresh air, andando pelo quarteirão, e depois três colegas se juntaram."
+      ],
+      [
+        "O que a última frase do texto sugere?",
+        "Que quem espera os outros resolverem o problema demora a melhorar.",
+        "Que a empresa sempre resolve tudo sozinha.",
+        "A conclusão mostra que a iniciativa pessoal de Paulo foi o que realmente mudou a situação."
+      ]
+    ],
+    "mission": [
+      "Seu escritório não tem boas condições para quem trabalha sentado. Escreva 3 ou 4 frases propondo uma mudança ao gerente, com um desejo, uma condição e um hábito do passado.",
+      "Use I wish we would, if + presente + will e used to para contar o que mudou na sua saúde.",
+      "I used to feel fine, but now my lower back hurts after a long day. I wish the company would buy standing desks for the team. If we try them for a month, I think we will feel better and work more.",
+      "We cannot buy desks for everyone this year. What is one smaller change we could make instead?",
+      "Mude o plano: proponha uma alternativa mais barata e explique por que ela ajuda.",
+      "If we cannot buy desks, we could take a short break every hour. Plenty of people would stretch and get some fresh air, and it costs nothing.",
+      "Com o professor, conte como era sua rotina de saúde antes e o que você gostaria que mudasse, usando used to, wish e if."
+    ],
+    "turn": [
+      4,
+      "I bought it last week at a store downtown.",
+      "Ele perguntou por quanto tempo ela fica em pé. Dizer onde comprou a mesa não responde à pergunta."
+    ],
+    "examples": {
+      "get some fresh air": [
+        "After lunch, I always walk outside to get some fresh air.",
+        "Depois do almoço, eu sempre saio para caminhar e tomar um ar fresco."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "4",
+      "Uma testemunha disse que algo explodiu",
+      "Uma testemunha disse que ninguém ouviu nada",
+      "O que a testemunha disse sobre o incêndio?"
+    ],
+    "change": [
+      "2",
+      "two",
+      "four",
+      "A hora até a qual a fumaça cobriu a rua"
+    ],
+    "grammar": [
+      "The old furniture factory was destroyed last night.",
+      "A fire destroyed the old furniture factory last night.",
+      "Three houses ___ destroyed in the fire last year.",
+      "were",
+      "was",
+      "Na voz passiva, o verbo to be concorda com o sujeito que sofre a ação: The factory was destroyed, Three houses were destroyed. Em notícias, o foco está no que aconteceu, não em quem fez.",
+      "The factory was destroyed last night.",
+      "The factory was destroyed last week.",
+      "Escreva uma frase de notícia na voz passiva sobre algo que foi destruído ou danificado em um incêndio.",
+      "A small restaurant was badly damaged in a fire early this morning.",
+      "Reescreva “A fire destroyed the old factory” na voz passiva, começando por The old factory."
+    ],
+    "story": "Luis was asleep when the smoke alarm in his building began to ring. He ran to the window and saw thick smoke rising over the harbor. A fire engine was already speeding down his street, and then a second one followed it. Luis, a reporter for a local website, grabbed his phone and ran outside.\n\nThe old warehouse near the fire station had caught fire, and nobody knew how it could catch fire so fast. An eyewitness told Luis that something had exploded just after midnight. “Everything was lit up orange,” she said. Firefighters worked for hours, but the building was too old, and it would burn down before sunrise.\n\nLuis wrote the first report at five in the morning: “The warehouse was destroyed last night. Nobody was hurt, and the cause is being investigated.” He wanted to add more, but he had no proof, and he knew a wrong guess could hurt someone. Later that day, the police said the cause was a broken heater. Luis felt proud that his story had been careful, even though other websites had published rumors hours earlier.",
+    "words": "smoke alarm = detector de fumaça · eyewitness = testemunha ocular · cause = causa",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um repórter cobre um incêndio e escreve a notícia com cuidado, sem inventar a causa.",
+        "Um repórter apaga um incêndio sozinho e depois é elogiado pelos bombeiros.",
+        "Luis acorda com o alarme, vai ao local e escreve que a causa ainda está sendo investigada."
+      ],
+      [
+        "O que a testemunha contou a Luis?",
+        "Que algo explodiu logo depois da meia-noite.",
+        "Que o incêndio começou de manhã, perto do porto.",
+        "O texto diz que a testemunha falou de uma explosão just after midnight."
+      ],
+      [
+        "Por que Luis não escreveu uma causa na primeira notícia?",
+        "Porque não tinha provas e sabia que um palpite errado poderia prejudicar alguém.",
+        "Porque a polícia proibiu os repórteres de falar com testemunhas.",
+        "Luis diz que não tinha prova e que uma suposição errada poderia machucar alguém."
+      ]
+    ],
+    "mission": [
+      "Você viu um incêndio pequeno perto da sua casa. Conte a um amigo o que aconteceu, o que foi danificado e o que ainda não se sabe. Escreva 3 ou 4 frases.",
+      "Use a voz passiva (was damaged, was called, is being investigated) e diga uma coisa que ainda não é certa.",
+      "A small bakery caught fire last night. The fire engines were called at ten, and nobody was hurt. The kitchen was badly damaged, but the cause is still being investigated.",
+      "My brother says the owner started it on purpose. Do you think that’s true?",
+      "Discorde com educação: diga que ainda não há provas e que é melhor esperar a investigação.",
+      "I don’t think we should say that. Nothing has been proved yet, so let’s wait until the police explain the cause.",
+      "Com o professor, leia uma manchete de notícia e reescreva-a em duas frases usando a voz passiva."
+    ],
+    "turn": [
+      3,
+      "Yes, I’m free at one o’clock, but I have to buy lunch first.",
+      "Ele perguntou se alguém se feriu. Falar de horário livre e de almoço não responde à pergunta."
+    ],
+    "examples": {
+      "burn down": [
+        "The old theater could burn down if nobody fixes the wiring.",
+        "O velho teatro pode queimar por completo se ninguém consertar a fiação."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "2",
+      "Os operários dizem que as plantas estavam erradas",
+      "Os operários dizem que o tempo atrasou a obra",
+      "O que os operários afirmam sobre a ponte?"
+    ],
+    "change": [
+      "6",
+      "tomorrow",
+      "today",
+      "Quando ele vai fazer a declaração"
+    ],
+    "grammar": [
+      "According to the spokeswoman, the weather caused all the problems.",
+      "The spokeswoman says the weather caused all the problems.",
+      "According ___ the report, the bridge will open in June.",
+      "to",
+      "with",
+      "According to introduz a fonte de uma informação: According to the spokeswoman, … Depois de claim, deny e admit, usamos o fato que a pessoa afirma, nega ou confessa: The workers claim the plans were wrong.",
+      "The workers claim the plans were wrong.",
+      "The workers deny the plans were wrong.",
+      "Escreva uma frase contando o que uma pessoa ou um jornal afirma, usando claim, deny ou admit.",
+      "The company claims the new phone is cheaper, but a few reviewers admit it is not.",
+      "Reescreva “The spokeswoman says the weather caused the problems” começando por According to."
+    ],
+    "story": "Helen, a reporter, was holding a press release from the city hall when her phone rang. It was her editor. “The bridge is late again,” he said. “Find out why.”\n\nThe press release was short. According to the spokeswoman, the delay was caused by bad weather. However, Helen had already talked to two workers. They claimed the plans were wrong from the beginning, and one of them said the manager had known about it for months. In public, the mayor said everything was under control, but in private, a city employee told Helen that people were afraid to speak.\n\nHelen called the spokeswoman and asked her to make a statement. The woman admitted that the plans had been changed twice, although she denied that anyone had hidden the problem. Helen wrote both versions carefully and used words like “claim” and “alleged,” because she could not prove everything.\n\nThe story appeared the next morning. By noon, the mayor’s approval rating had dropped, and he agreed to come clean. Helen knew her job was not to take sides. It was to show what each person said and let readers decide.",
+    "words": "spokeswoman = porta-voz (mulher) · claim = afirmar · come clean = confessar · approval rating = índice de aprovação",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma repórter compara versões diferentes sobre o atraso de uma ponte e as publica com cuidado.",
+        "Uma repórter decide que o prefeito é culpado e escreve isso como fato.",
+        "Helen escreve as duas versões e usa palavras como claim e alleged porque não pode provar tudo."
+      ],
+      [
+        "O que a porta-voz admitiu quando Helen ligou?",
+        "Que as plantas tinham sido mudadas duas vezes.",
+        "Que o prefeito tinha escondido o problema de propósito.",
+        "Ela admitiu as mudanças nas plantas, mas negou que alguém tivesse escondido o problema."
+      ],
+      [
+        "O que se pode concluir sobre o trabalho de Helen?",
+        "Que ela acredita que um repórter deve mostrar o que cada lado diz, sem tomar partido.",
+        "Que ela acredita que o repórter deve proteger a imagem do prefeito.",
+        "No fim, Helen diz que o trabalho dela é mostrar o que cada pessoa disse e deixar os leitores decidirem."
+      ]
+    ],
+    "mission": [
+      "Um colega e o chefe dele contam versões diferentes sobre um atraso no trabalho. Explique a um amigo o que cada um afirma, sem dizer quem está certo. Escreva 3 ou 4 frases.",
+      "Use according to, claim, say ou deny para mostrar de quem é cada informação.",
+      "According to my boss, the project is late because of a computer problem. My coworker claims nobody tested the system on time. I don’t know who is right, so I’m going to ask for the emails.",
+      "My boss just sent a message saying your coworker is lying. Will you tell the team?",
+      "Diga que prefere esperar e verificar os fatos antes de repetir isso para outras pessoas.",
+      "No, I won’t tell anyone yet. He denies it, and I only know what he claims, so I’d rather check the facts first.",
+      "Com o professor, conte uma notícia curta usando according to, claim e deny, sem dizer qual versão é verdadeira."
+    ],
+    "turn": [
+      2,
+      "I’m going to the beach this weekend, so I’ll buy sunscreen.",
+      "Ele disse que não acredita na versão do tempo e citou os operários. Falar de praia e protetor solar não continua o assunto."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Só uma em cada três empresas tentou",
+      "Quase todas as empresas tentaram",
+      "Quantas empresas tentaram a semana de quatro dias?"
+    ],
+    "change": [
+      "7",
+      "Thursday",
+      "Friday",
+      "O dia do almoço com a Rosa"
+    ],
+    "grammar": [
+      "Most people think it’s great, but my boss doesn’t.",
+      "A lot of people think it’s great, but my boss doesn’t.",
+      "___ of the employees voted yes, and the other half voted no.",
+      "Half",
+      "Halves",
+      "Para quantificar opiniões, usamos half of, a quarter of, one in three, most people e a few. Depois de half of, o verbo concorda com o substantivo que vem em seguida: Half of the employees are happy.",
+      "Most people think it’s great.",
+      "Many people think it’s great.",
+      "Escreva uma frase dizendo o que a maioria, uma parte ou poucas pessoas pensam sobre um assunto.",
+      "Roughly half of my friends like working from home, but a few of them miss the office.",
+      "Reescreva “A few managers believe customers will complain” trocando A few por Most."
+    ],
+    "story": "Rosa’s company tried a four-day week for six months, and the results were interesting. At the beginning, the office was polarized. Half of the employees were thrilled about the extra day off, and a quarter of them were worried about finishing their work in less time. Her manager, Mr. Klein, was one of the worried ones.\n\nIn the short-term, the change was a little stressful. Rosa had to cancel meetings and learn to write shorter emails. Most people thought the first month was the hardest. Roughly one in three clients complained that nobody answered their calls on Fridays, so the company made a simple rule: someone always checks the phone until noon.\n\nAfter six months, Rosa asked everyone to fill in a survey. The answers were a mixed bag. A few people said they felt more tired, but most people felt healthier and more creative. In the long-term, the company saved money on electricity and lost fewer workers. Mr. Klein, to Rosa’s surprise, admitted that he had changed his mind. “I thought it would never work,” he said, “but I was wrong.” The four-day week stayed.",
+    "words": "polarized = dividido · a mixed bag = um resultado misto · roughly = aproximadamente",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma empresa testou a semana de quatro dias e, apesar das dúvidas, decidiu mantê-la.",
+        "Uma empresa testou a semana de quatro dias e a cancelou depois do primeiro mês.",
+        "O texto termina dizendo que, depois de seis meses, a semana de quatro dias ficou (stayed)."
+      ],
+      [
+        "O que a empresa fez para resolver a reclamação dos clientes?",
+        "Criou uma regra para alguém atender o telefone até o meio-dia nas sextas.",
+        "Voltou a trabalhar cinco dias por semana no mês seguinte.",
+        "Cerca de um em cada três clientes reclamou, e a empresa criou a regra de alguém checar o telefone até o meio-dia."
+      ],
+      [
+        "O que o final do texto sugere sobre o Sr. Klein?",
+        "Que ele é capaz de reconhecer um erro e mudar de opinião.",
+        "Que ele continua achando que a mudança foi um erro.",
+        "Ele admite que mudou de ideia e diz: “I was wrong”."
+      ]
+    ],
+    "mission": [
+      "Sua turma de inglês vai decidir se terá aula aos sábados. Conte a um amigo o que a maioria pensa, o que uma parte pensa e dê sua opinião com um motivo. Escreva 3 ou 4 frases.",
+      "Use most people, half of, a few ou one in three e termine com a sua opinião e um because.",
+      "Roughly half of the students want classes on Saturday, and a few think it’s too much. Most people say they’re busy during the week. Personally, I prefer Saturday because I’m too tired after work.",
+      "The teacher says only one in three students answered the survey. Do you still think the result is reliable?",
+      "Reconheça que poucas respostas deixam o resultado incerto e sugira uma nova pesquisa.",
+      "Not completely. If only one in three students answered, the result may be a mixed bag, so I’d ask everyone again.",
+      "Com o professor, faça uma mini pesquisa com três perguntas e conte o resultado usando half of, a few e most people."
+    ],
+    "turn": [
+      2,
+      "I think the poll was done last Monday, in the afternoon.",
+      "Ele perguntou por que o chefe não gosta da ideia. Falar da data da pesquisa não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Alguns comentários são engraçados e inteligentes",
+      "Todos os comentários são tristes e longos",
+      "O que a amiga acha de alguns comentários?"
+    ],
+    "change": [
+      "0",
+      "two",
+      "three",
+      "Quantas horas ela passou lendo notícias ruins"
+    ],
+    "grammar": [
+      "I’m not so sure about that.",
+      "I don’t completely agree with that.",
+      "I couldn’t agree ___; that’s exactly what I think.",
+      "more",
+      "much",
+      "I couldn’t agree more significa concordo totalmente. Para discordar com suavidade, use I’m not so sure ou I see your point, but… Para ceder, you have a point.",
+      "I couldn’t agree more.",
+      "I couldn’t agree less.",
+      "Escreva uma frase concordando ou discordando de uma opinião sobre redes sociais, de forma educada.",
+      "I’m not so sure about that, but you have a point about the comment section.",
+      "Reescreva “I disagree with that” de um modo mais suave, começando por I’m not."
+    ],
+    "story": "Bianca used to doomscroll every night before bed. She read bad news, angry posts and every comment section she could find. Then she felt tired and sad, but she still could not stop.\n\nOne day at lunch, her friend Marco listened to her and said, “I think you’re letting clickbait run your mood.” Bianca was surprised. “You hit the nail on the head,” she answered. “Come to think of it, I never feel better after reading those pages.” Marco added, “To be fair, I used to do the same thing.”\n\nBianca was a little naive at first. She believed that a famous website must be credible, but Marco showed her an example. A very biased site had published a shocking story with no proof at all. “I’m not so sure we should trust any of this,” he said. Bianca agreed.\n\nThat night, she deleted two apps and read one long article instead. It was calm, careful and balanced. The next day, she told Marco, “You have a point about the news. Let’s check our sources together.” They both laughed, and Bianca felt lighter for the first time in months.",
+    "words": "doomscroll = ler notícias ruins sem parar · biased = parcial · credible = confiável · naive = ingênuo",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma jovem percebe que ler notícias ruins sem parar a faz mal e muda seus hábitos.",
+        "Uma jovem descobre que todas as notícias on-line são verdadeiras e confiáveis.",
+        "Bianca sente cansaço e tristeza, conversa com Marco e passa a escolher fontes melhores."
+      ],
+      [
+        "O que Marco mostrou a Bianca?",
+        "Um site parcial que publicou uma história chocante sem provas.",
+        "Um aplicativo novo que mostra só notícias felizes.",
+        "Marco mostra um exemplo de site biased que publicou uma história sem nenhuma prova."
+      ],
+      [
+        "O que o final do texto sugere sobre Bianca?",
+        "Que ela aceitou a opinião do amigo e começou a verificar suas fontes.",
+        "Que ela ficou irritada com o amigo e parou de falar com ele.",
+        "Ela admite que ele tem razão (“You have a point”) e propõe checar as fontes juntos."
+      ]
+    ],
+    "mission": [
+      "Um amigo diz que todo conteúdo de redes sociais é perda de tempo. Concorde em parte, discorde em parte e explique por quê. Escreva 3 ou 4 frases.",
+      "Use I couldn’t agree more ou you have a point para concordar, e I’m not so sure para discordar com educação.",
+      "I couldn’t agree more about clickbait; it makes me angry. However, I’m not so sure that everything online is a waste of time. Some videos teach me new things, and to be fair, I have learned a lot of English that way.",
+      "But you spend three hours a day on your phone. Isn’t that a bit naive?",
+      "Reconheça que ele tem razão sobre o tempo de tela e diga o que pretende mudar.",
+      "You have a point. Three hours is too much, so from now on I’ll set a limit of one hour at night.",
+      "Com o professor, dê sua opinião sobre um tema e use duas expressões para concordar e duas para discordar com educação."
+    ],
+    "turn": [
+      2,
+      "Yes, please send me the pizza menu from that new place.",
+      "Ela disse que os comentários são cheios de gente brava e a amiga reagiu com uma opinião. Falar do cardápio de pizza muda de assunto."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Na opinião dele, o filme foi uma perda de tempo",
+      "Na opinião dele, o filme foi o melhor do ano",
+      "O que ele achou do remake?"
+    ],
+    "change": [
+      "7",
+      "Saturday",
+      "Sunday",
+      "O dia em que o filme original passa"
+    ],
+    "grammar": [
+      "In my opinion, it was a complete waste of time.",
+      "I’d say it was a complete waste of time.",
+      "I think the ending ___ a little too long, but I’m not sure.",
+      "was",
+      "were",
+      "Para dar uma opinião forte, use in my opinion ou absolutely. Para suavizar, use I’d say, it seems to me, I think ou it sounds like. Depois desses começos, o verbo continua concordando com o sujeito da frase.",
+      "I think I’ll wait for the reviews.",
+      "I think I’ll wait for the tickets.",
+      "Escreva duas frases sobre um filme: uma opinião forte e uma opinião mais suave.",
+      "In my opinion, the acting was excellent. I’d say the story is a little slow, though.",
+      "Reescreva “It was a complete waste of time” de forma mais suave, começando por It seems to me."
+    ],
+    "story": "Paulo writes film reviews for a small podcast, and last week he watched the remake of a famous blockbuster from 1998. He had loved the original as a teenager, so he arrived at the theater with high hopes. Unfortunately, the film was a flop.\n\nIn his review, Paulo wrote, “In my opinion, it was a waste of time.” His co-host, Ana, read it and frowned. “That sounds like a very strong thing to say,” she said. “The acting was clearly good, and a lot of people loved it.” Paulo thought about it. “You’re right,” he said. “I’d say the actors did a great job, but it seems to me the story is weak.”\n\nThey recorded the episode together. Ana was absolutely sure the film deserved a second chance, but Paulo only agreed to watch it again if she bought the popcorn. Many listeners wrote to the podcast with their own opinions. Some defended the remake, and others agreed with Paulo. One of them said, “I like when you explain why you feel that way, instead of only saying the movie is bad.” Paulo smiled, because that was exactly what he wanted to learn to do.",
+    "words": "remake = refilmagem · blockbuster = grande sucesso de bilheteria · flop = fracasso · waste of time = perda de tempo",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um crítico aprende a suavizar e justificar sua opinião sobre um filme.",
+        "Um crítico decide nunca mais escrever sobre filmes depois de um fracasso.",
+        "Paulo ouve Ana, troca a frase forte por uma mais equilibrada e aprende a explicar suas razões."
+      ],
+      [
+        "O que Paulo e Ana concordaram sobre o filme?",
+        "Que a atuação foi boa, mas a história é fraca.",
+        "Que a atuação foi péssima, mas a história é ótima.",
+        "Paulo diz que os atores foram bem e que, na opinião dele, a história é fraca."
+      ],
+      [
+        "O que o comentário do ouvinte sugere?",
+        "Que ele valoriza quando o crítico explica o motivo da sua opinião.",
+        "Que ele prefere críticas curtas, sem nenhuma explicação.",
+        "O ouvinte diz que gosta quando Paulo explica por que se sente assim, em vez de só dizer que o filme é ruim."
+      ]
+    ],
+    "mission": [
+      "Você viu um filme com um amigo, e vocês têm opiniões diferentes. Dê sua opinião com uma expressão forte e outra suave, e explique por quê. Escreva 3 ou 4 frases.",
+      "Use in my opinion para a opinião forte e I’d say ou it seems to me para a mais suave.",
+      "In my opinion, the film was too long. I’d say the first hour was good, but it seems to me the ending was weak. That’s why I probably won’t watch it again.",
+      "My sister is a big fan of this film. She’ll be upset if she reads your review. Can you rewrite it?",
+      "Reescreva a opinião de forma mais gentil, ainda explicando o que não funcionou.",
+      "Sure. I’d say the film has a great cast, but it seems to me the story could be shorter and more exciting.",
+      "Com o professor, dê sua opinião sobre um filme ou série usando in my opinion e I’d say."
+    ],
+    "turn": [
+      2,
+      "I’m going to the supermarket now; do you need anything?",
+      "Ele disse que o crítico do rádio adorou a atuação. Perguntar sobre o supermercado não reage ao que foi dito."
+    ],
+    "examples": {
+      "sound like": [
+        "That sounds like a great idea, so let’s do it.",
+        "Isso parece uma ótima ideia, então vamos fazer."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "4",
+      "O trajeto dele leva quarenta minutos",
+      "O trajeto dele leva quatro minutos",
+      "Quanto tempo leva o trajeto dele?"
+    ],
+    "change": [
+      "3",
+      "thousands",
+      "hundreds",
+      "Quantas horas uma faixa de ônibus poderia economizar"
+    ],
+    "grammar": [
+      "On the one hand, it sounds wonderful, especially for people with low salaries.",
+      "It sounds wonderful, especially for people with low salaries, but there is a problem.",
+      "On the one hand, the plan is cheap; ___ the other hand, it is slow.",
+      "on",
+      "in",
+      "Para comparar dois lados de uma questão, use on the one hand… on the other hand…: On the one hand, it’s cheap; on the other hand, it’s slow. A segunda parte mostra o contraste.",
+      "On the one hand, I’d use it daily.",
+      "On the one hand, I’d use it weekly.",
+      "Escreva uma frase comparando dois lados de uma questão, como mudar de casa ou de emprego.",
+      "On the one hand, working from home saves time; on the other hand, I miss my coworkers.",
+      "Una “It is cheap” e “It is slow” em uma frase com On the one hand… on the other hand…."
+    ],
+    "story": "Last Sunday, Camila read an editorial about free public transport in her city. The writer argued that buses should cost nothing, and Camila liked the idea immediately. Her commute takes an hour, and the buses are usually late.\n\nHowever, her uncle Davi disagreed. “On the one hand, it sounds wonderful,” he said at dinner. “On the other hand, who pays? Every taxpayer, and prices in other areas could go up.” Camila had not thought about that. She told him that the city council could start with a bus lane to make trips faster. “That’s a good upside,” Davi admitted, “but it won’t be cheap either.”\n\nThey kept talking until the dishes were cold. Camila decided to write her own opinion for the paper. She wrote that she would go along with the plan as long as the council published the real costs. Her uncle called it a balanced letter, which made her proud.\n\nThe next week, the council announced a small test. One bus line would be free for three months, and then everyone could vote. Camila was happy, but she also knew that a good decision would take time and more careful numbers.",
+    "words": "editorial = editorial · taxpayer = contribuinte · bus lane = faixa de ônibus · go along with = aceitar, concordar com",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma jovem discute os dois lados do transporte gratuito e escreve sua própria opinião.",
+        "Uma jovem decide que o transporte gratuito é uma péssima ideia e abandona o assunto.",
+        "Camila conversa com o tio, entende os dois lados e escreve uma carta equilibrada."
+      ],
+      [
+        "Qual foi a preocupação do tio Davi?",
+        "Quem pagaria o transporte e se os preços em outras áreas subiriam.",
+        "Se os ônibus gratuitos seriam mais rápidos que os carros.",
+        "Ele pergunta quem paga e diz que os preços em outras áreas poderiam subir."
+      ],
+      [
+        "Em que condição Camila aceitaria o plano?",
+        "Se a câmara municipal publicasse os custos reais.",
+        "Se todos os ônibus passassem a funcionar de madrugada.",
+        "Ela escreve que aceitaria o plano contanto que a câmara divulgasse os custos reais."
+      ]
+    ],
+    "mission": [
+      "Sua cidade pode fechar uma rua para carros nos fins de semana. Mostre os dois lados da ideia a um amigo e diga o que você decidiria. Escreva 3 ou 4 frases.",
+      "Use on the one hand… on the other hand… e termine com uma decisão e um motivo.",
+      "On the one hand, a street without cars would be quieter and safer. On the other hand, some stores could lose customers. I would go along with the plan for a few months, because we can test it before deciding.",
+      "The city council says the test will cost a lot of money. Would you still vote yes?",
+      "Mude ou mantenha sua posição, mas mostre que considerou o custo.",
+      "I would still vote yes, as long as the council shows the real costs. Otherwise, I’d change my mind.",
+      "Com o professor, compare dois lados de uma decisão (morar longe ou perto do trabalho) usando on the one hand e on the other hand."
+    ],
+    "turn": [
+      3,
+      "My cousin has a new car, and it’s very fast.",
+      "Ele disse que gostaria de uma faixa de ônibus por causa do trajeto de quarenta minutos. Falar do carro novo do primo foge do assunto."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Cada um pagou uma entrada de sessenta dólares",
+      "Cada um pagou uma entrada de dezesseis dólares",
+      "Quanto cada pessoa pagou de entrada?"
+    ],
+    "change": [
+      "7",
+      "six",
+      "seven",
+      "A hora do encontro na casa dela"
+    ],
+    "grammar": [
+      "They have to; otherwise, thousands of people will complain online all week.",
+      "If they don’t, thousands of people will complain online all week.",
+      "Check the weather alert; ___, you could get stuck in traffic.",
+      "otherwise",
+      "as a result",
+      "Otherwise avisa o que acontece se algo não for feito: Leave now; otherwise, you’ll be late. As a result e consequently mostram a consequência de algo que já aconteceu.",
+      "As a result, the food truck is giving free coffee.",
+      "Because of this, the food truck is giving free coffee.",
+      "Escreva uma frase com otherwise avisando o que acontece se alguém não fizer algo.",
+      "We should leave before noon; otherwise, we’ll miss the opening of the festival.",
+      "Reescreva “There was a storm, and the festival was canceled” com As a result."
+    ],
+    "story": "Tomás owns a food truck, and the Maple Park festival was supposed to be his biggest weekend of the year. He had bought extra tomatoes, extra bread and two hundred paper cups. Early on Saturday morning, his phone beeped with a weather alert: a storm warning for the whole afternoon.\n\nBy ten, the organizers canceled the event. The field was already washed out, and the ticket holders were not happy. Some of them had paid a sixty-dollar entrance fee. “They have to give the money back,” Tomás said. “Otherwise, people will never trust the festival again.” He was stuck in traffic downtown because of a road closure, so he took a diversion and thought about what to do with all that food.\n\nAs a result, he made a quick decision. Instead of throwing everything away, he parked in front of a small shelter and handed out free sandwiches. A neighbor posted a photo online, and within an hour, people started arriving from all over the neighborhood. Some brought umbrellas, and others brought music.\n\nTomás lost his big weekend, but he gained something more valuable: new friends and a story that people would repeat for years.",
+    "words": "storm warning = alerta de tempestade · washed out = alagado · entrance fee = taxa de entrada · diversion = desvio",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um dono de food truck perde o festival por causa da chuva e transforma o problema em uma boa ação.",
+        "Um dono de food truck cancela o festival porque quer mais clientes.",
+        "Depois do cancelamento, Tomás distribui sanduíches grátis em um abrigo e ganha novos amigos."
+      ],
+      [
+        "Por que Tomás pegou um desvio?",
+        "Porque estava preso no trânsito por causa de uma interdição no centro.",
+        "Porque a polícia pediu que ele saísse do estacionamento do parque.",
+        "O texto diz que ele estava preso no trânsito por causa de uma interdição (road closure)."
+      ],
+      [
+        "O que se pode concluir sobre o caráter de Tomás?",
+        "Que ele reage a um prejuízo com criatividade e generosidade.",
+        "Que ele só pensa em dinheiro e não se importa com os outros.",
+        "Em vez de jogar a comida fora, ele a doa, e isso atrai outras pessoas para ajudar."
+      ]
+    ],
+    "mission": [
+      "Um piquenique do seu grupo foi cancelado por causa da chuva. Explique o motivo, avise o que vai acontecer se ninguém agir e proponha um plano B. Escreva 3 ou 4 frases.",
+      "Use as a result para a consequência e otherwise para o aviso, e termine com uma proposta.",
+      "There was a storm warning this morning, so the picnic was canceled. As a result, the park is closed until Monday. We should tell everyone today; otherwise, people will drive there for nothing. Let’s meet at my house at five instead.",
+      "Half of the group can’t come on a different day. What should we do now?",
+      "Proponha duas opções e escolha uma, explicando por quê.",
+      "We could ask the other half to bring food, or we could move to next Saturday. I’d choose Saturday, otherwise the cooking won’t be fun.",
+      "Com o professor, conte um plano cancelado usando as a result e consequently, e um aviso com otherwise."
+    ],
+    "turn": [
+      3,
+      "I always carry an umbrella, and it’s a blue one.",
+      "Ele concordou que o campo está alagado e que a tempestade vai piorar. Falar de um guarda-chuva azul não continua a conversa."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Ela agora paga o serviço de streaming",
+      "Ela ainda usa o teste grátis",
+      "O que ela faz depois que o teste grátis terminou?"
+    ],
+    "change": [
+      "7",
+      "Friday",
+      "Saturday",
+      "O dia de assistir ao último episódio juntos"
+    ],
+    "grammar": [
+      "You watched the finale last night, didn’t you?",
+      "Did you watch the finale last night?",
+      "The ending was great, ___ it?",
+      "wasn’t",
+      "didn’t",
+      "A question tag repete o auxiliar da frase principal, com o sentido oposto: It was great, wasn’t it? You watched it, didn’t you? Em afirmativas, a tag é negativa. Use-a para confirmar uma informação e manter a conversa.",
+      "It was great, wasn’t it?",
+      "It was great, isn’t it?",
+      "Escreva uma frase com question tag para confirmar o que um amigo achou de uma série.",
+      "You liked the last episode, didn’t you?",
+      "Transforme “You saw the finale” em uma pergunta com question tag, começando por You."
+    ],
+    "story": "Elisa never wanted to watch the mystery series that everybody talked about. “Nearly everyone I know is hooked on it,” she told her brother, “but I’m sure it’s overrated.” Hardly anyone in her family could talk about anything else, so she finally signed up for the free trial of the streaming service.\n\nThe first episode was slow, and she almost gave up. Her brother asked, “You hated it, didn’t you?” She nodded, but she kept watching. By episode four, the storyline got interesting, and by episode six, Elisa was hooked. She stayed awake until two in the morning and had to be careful not to read spoilers.\n\nWhen the free trial ended, she paid for the service without thinking twice. Then she looked for her friend Jorge, who had already watched the finale. “It was underrated, wasn’t it?” she said. Jorge smiled and said, “You said the same thing about every good series, didn’t you?” Elisa laughed.\n\nOn Friday night, the whole family sat together to watch the last episode. Nobody spoke for an hour. When it ended, Elisa said quietly, “Now I have to wait a whole year for the next season.”",
+    "words": "hooked on = viciado em · free trial = teste grátis · storyline = enredo · finale = final",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma mulher que não queria assistir a uma série acaba viciada nela.",
+        "Uma mulher que adorava uma série decide parar de assisti-la no meio.",
+        "Elisa começa desconfiada, mas depois do episódio quatro o enredo a prende."
+      ],
+      [
+        "O que Elisa fez quando o teste grátis terminou?",
+        "Pagou pelo serviço de streaming sem pensar duas vezes.",
+        "Cancelou o serviço e baixou os episódios de outro site.",
+        "O texto diz que ela pagou pelo serviço sem pensar duas vezes."
+      ],
+      [
+        "O que o final do texto sugere sobre Elisa?",
+        "Que ela gostou tanto da série que já está ansiosa pela próxima temporada.",
+        "Que ela achou a série cansativa e não quer ver mais nenhum episódio.",
+        "No final, ela diz que agora precisa esperar um ano inteiro pela próxima temporada."
+      ]
+    ],
+    "mission": [
+      "Você começou uma série recomendada por um amigo. Conte a ele o que achou e use pelo menos duas question tags para confirmar o que ele pensa. Escreva 3 ou 4 frases.",
+      "Use frases como It was great, wasn’t it? e You liked it, didn’t you?, e reaja com Really? ao que ele responder.",
+      "I finished the first season, and it was great, wasn’t it? You liked the ending, didn’t you? Honestly, the storyline surprised me. Now I’m hooked on it, so I’ll start the second season tonight.",
+      "Actually, I didn’t like the second season at all. Would you still watch it?",
+      "Reaja com interesse, pergunte por que ele não gostou e diga se mantém o plano.",
+      "Really? That’s surprising. What didn’t you like about it? I’ll probably watch it anyway, but maybe I’ll stop if it gets slow.",
+      "Com o professor, converse sobre uma série e use três question tags diferentes e uma reação como Really?."
+    ],
+    "turn": [
+      2,
+      "I’m going to the dentist on Wednesday, in the morning.",
+      "Ela pediu para não ouvir o final ainda. Falar do dentista não responde ao que foi dito."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "O primeiro rascunho levou quase dois anos",
+      "O primeiro rascunho levou quase dois meses",
+      "Quanto tempo levou o primeiro rascunho dela?"
+    ],
+    "change": [
+      "7",
+      "nine",
+      "ten",
+      "A hora da sessão de autógrafos"
+    ],
+    "grammar": [
+      "Can you tell me what changed before your debut came out?",
+      "What changed before your debut came out?",
+      "Could you tell me ___ you started writing?",
+      "when",
+      "when did",
+      "Em perguntas indiretas, a ordem volta a ser a de uma frase afirmativa, sem do/does/did: Could you tell me when you started? E não: when did you started. Com sim ou não, use if ou whether: I wonder if you ever felt like quitting.",
+      "Could you tell me how you started?",
+      "Could you tell me why you started?",
+      "Escreva uma pergunta indireta e educada para alguém que você acabou de conhecer.",
+      "Could you tell me where you learned to cook so well?",
+      "Transforme “Where did you grow up?” em uma pergunta indireta, começando por Could you tell me."
+    ],
+    "story": "Dani had just published her debut novel, and a radio station invited her to a live show. She was nervous. She had told many stories to herself, but she had never answered questions in front of a thousand listeners.\n\nThe host asked how she started writing. Dani explained that her first draft was a short story about a lighthouse, and it took almost two years to finish. She said she had writer’s block so often that she wanted to quit three times. “Could you tell me what made you continue?” a listener asked, calling in from Denver. Dani smiled. “I wonder myself sometimes,” she said. “A friend read it and told me I had to send it to a publisher.”\n\nThe call-in section lasted an hour. Teenagers asked polite questions, and older readers wondered if the characters were based on real people. After the show, Dani went to a book signing at a small bookstore. The line was long, and a girl asked her to sign a notebook instead of a book.\n\nOn the way home, her phone buzzed. The publisher said the novel was already bestselling in two cities. Dani laughed and thought, “All those drafts were worth it.”",
+    "words": "debut = estreia · first draft = primeiro rascunho · writer’s block = bloqueio criativo · bestselling = mais vendido",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma autora estreante conta sua trajetória em um programa de rádio e vê seu livro fazer sucesso.",
+        "Uma autora desiste de publicar seu livro depois de uma entrevista difícil.",
+        "Dani fala sobre os desafios, faz uma sessão de autógrafos e descobre que o livro já é um sucesso de vendas."
+      ],
+      [
+        "O que ajudou Dani a continuar escrevendo?",
+        "Uma amiga leu o texto e disse que ela devia enviá-lo a uma editora.",
+        "Um ouvinte de Denver ofereceu dinheiro para ela terminar o livro.",
+        "Dani diz que uma amiga leu o livro e a incentivou a mandá-lo para uma editora."
+      ],
+      [
+        "O que se pode concluir do final do texto?",
+        "Que Dani sente que valeu a pena enfrentar todos os rascunhos e o bloqueio.",
+        "Que Dani se arrepende de ter participado do programa de rádio.",
+        "Ela ri e pensa que todos os rascunhos valeram a pena."
+      ]
+    ],
+    "mission": [
+      "Você vai entrevistar uma pessoa que conhece uma profissão interessante. Escreva três perguntas educadas e indiretas para começar a conversa. Escreva 3 ou 4 frases.",
+      "Use Could you tell me…?, I wonder if… ou Can you tell me…? e lembre-se de não inverter a ordem depois da palavra interrogativa.",
+      "Could you tell me how you chose this job? I wonder if you ever felt like quitting. Can you tell me what a normal day looks like for you?",
+      "That’s a lot of questions! Which one is the most important for you?",
+      "Escolha uma pergunta e explique por que ela é a mais importante para você.",
+      "I think the first one is the most important, because I’m curious about how you made the decision. Could you tell me more about it?",
+      "Com o professor, simule uma entrevista curta com três perguntas indiretas e uma resposta para cada uma."
+    ],
+    "turn": [
+      2,
+      "Please turn off the radio; the music is too loud.",
+      "Ela perguntou se a autora quis desistir, e a pergunta mostra interesse. Pedir para desligar o rádio ignora a pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Ele encontrou um erro de impressão",
+      "Ele encontrou um erro de gramática",
+      "O que Noah encontrou na matéria?"
+    ],
+    "change": [
+      "7",
+      "promise",
+      "swear",
+      "O que ele faz ao falar da versão final"
+    ],
+    "grammar": [
+      "Noah, could you tell me whether the bridge story is finished?",
+      "Noah, is the bridge story finished?",
+      "Noah’s story was delayed; ___, the paper went to press late.",
+      "as a result",
+      "otherwise",
+      "Revisão do bloco: a voz passiva (was delayed), reporting (claim, deny), linking (as a result, otherwise) e perguntas indiretas (Could you tell me whether…?). As a result mostra a consequência, e otherwise avisa o que acontecerá se algo não for feito.",
+      "It was a long night, wasn’t it?",
+      "It was a long night, isn’t it?",
+      "Escreva uma frase de redação de jornal usando a voz passiva e uma palavra de ligação, como as a result.",
+      "The story was finished late; as a result, the paper went to press at midnight.",
+      "Reescreva “Is the story finished?” como uma pergunta indireta e educada, começando por Could you tell me."
+    ],
+    "story": "Noah had been working in the newsroom since six in the evening. He was on deadline, and the bridge story still had no byline. His editor, Carmen, walked over and asked him, “Could you tell me whether the story is ready?” Noah said it was almost done, but he found a misprint in the headline. “We can’t retract a mistake after the paper goes to press,” Carmen said. “Otherwise, it will appear on page one with your name on it.”\n\nNoah checked the dates again. According to the city hall, the bridge would open in June, but the workers claimed it would take until fall. He called both sides and wrote down what each person said. Meanwhile, the roof was leaky, and a bucket on the floor made a steady sound that nobody could ignore. “It’s a long night, isn’t it?” he sighed.\n\nAt half past ten, he sent the final version to Carmen. She read it aloud, and the whole team listened. The article was calm and clear. As a result, the late edition went to press on time, and the print run was larger than usual because readers wanted to know the truth. Noah slept an hour on the sofa and went home smiling.",
+    "words": "newsroom = redação · misprint = erro de impressão · byline = assinatura da matéria · on deadline = com prazo apertado",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um repórter revisa com cuidado uma matéria na noite de fechamento do jornal.",
+        "Um repórter perde o prazo e o jornal não é publicado.",
+        "Noah confere as datas, corrige o erro e envia a versão final antes do fechamento."
+      ],
+      [
+        "Por que a editora insistiu em conferir tudo?",
+        "Porque um erro não pode ser retirado depois que o jornal vai para a gráfica.",
+        "Porque o prefeito pediu para ver a matéria antes de todo mundo.",
+        "Ela explica que não se pode retirar um erro depois que o jornal vai para a gráfica."
+      ],
+      [
+        "O que o fato de a edição ser maior que o normal sugere?",
+        "Que os leitores estavam interessados na história sobre a ponte.",
+        "Que a editora cobrou mais pelo jornal naquela noite.",
+        "A tiragem foi maior porque os leitores queriam saber a verdade."
+      ]
+    ],
+    "mission": [
+      "Você é editor de uma redação e Noah acabou de entregar uma matéria com um erro. Explique o que aconteceu, o que vai acontecer se ninguém corrigir e peça uma solução. Escreva 3 ou 4 frases.",
+      "Combine uma pergunta indireta com Could you tell me…?, uma frase com otherwise e uma com as a result.",
+      "Could you tell me whether you checked the dates? A misprint was found in the headline. We need to fix it now; otherwise, it will go to press with a mistake. As a result, I’d like you to read it aloud once more.",
+      "I’m sorry, but my computer broke, and the file was lost. What do we do now?",
+      "Mude o plano: diga como recuperar o arquivo e ainda cumprir o prazo.",
+      "Don’t worry. Could you tell me if there is a copy on the other computer? If not, we’ll rewrite it quickly, and I’ll help you.",
+      "Com o professor, simule uma noite de fechamento usando uma pergunta indireta, uma frase na passiva e uma com otherwise."
+    ],
+    "turn": [
+      5,
+      "Please remember to buy milk on your way home.",
+      "Ele comentou que a noite é longa e que o telhado pinga. Pedir leite não reage ao comentário."
+    ],
+    "examples": {
+      "go to press": [
+        "The paper goes to press at eleven, so we have one hour left.",
+        "O jornal vai para a gráfica às onze, então temos uma hora."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "1",
+      "Ela estuda desde as quatro da tarde",
+      "Ela estuda desde as seis da tarde",
+      "Desde que horas a Lia está estudando?"
+    ],
+    "change": [
+      "1",
+      "midterm",
+      "quiz",
+      "O tipo de prova de amanhã"
+    ],
+    "grammar": [
+      "I had been studying for Friday, so I got a shock this afternoon.",
+      "I was preparing for Friday for days, so I got a shock this afternoon.",
+      "When the teacher moved the exam, Lia ___ for three days.",
+      "had been studying",
+      "has been studying",
+      "Past perfect contínuo (had been + -ing) mostra uma ação que vinha acontecendo por um tempo antes de outro momento do passado: Lia had been studying for three days when the exam was moved. Has been studying ligaria a ação ao presente.",
+      "I had been studying since four.",
+      "I had been studying since five.",
+      "Escreva uma frase dizendo há quanto tempo você vinha fazendo algo quando uma surpresa aconteceu.",
+      "I had been cooking for two hours when my guests called to cancel.",
+      "Reescreva “I was studying for Friday for days” com had been + -ing."
+    ],
+    "story": "Diego had been living in the dormitory for only two months when his first midterm arrived. On Wednesday night, he opened his notes and realized he had been reading the wrong chapters for a week. The professor had changed the schedule, and Diego had missed the announcement because he never checked the course portal.\n\nHe decided to cram for the exam all night. First, he skimmed the printout of the lecture slides to find the key topics. Then he underlined the dates and names in yellow. Although he wanted to stay focused, his roommate Hugo kept playing music, and Diego had been trying to ignore it for an hour when he finally lost his patience.\n\nHugo felt bad. He turned off the speaker, made a pot of strong tea, and offered to quiz Diego with a worksheet from last year. They worked until two in the morning. When Diego walked into the exam room, he was tired, but he remembered most of the answers. He did not get a perfect score, yet he passed. Since then, he checks the portal every morning, and Hugo always asks what he has been studying.",
+    "words": "cram for = estudar às pressas para · skim = ler por cima · stay focused = manter a concentração",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Diego descobre tarde que a prova mudou e estuda a noite toda com a ajuda do colega.",
+        "Diego decide faltar à prova porque o colega fez barulho a noite toda.",
+        "O texto mostra o susto, a noite de estudo e a ajuda do Hugo, que acaba levando Diego a passar na prova."
+      ],
+      [
+        "Por que Diego estava estudando os capítulos errados?",
+        "Porque perdeu o aviso de mudança do cronograma no portal.",
+        "Porque o professor não deu nenhum aviso sobre a prova.",
+        "O professor mudou o cronograma, mas Diego não viu o aviso porque nunca olhava o portal do curso."
+      ],
+      [
+        "O que se pode concluir sobre Diego depois da prova?",
+        "Que ele aprendeu a conferir o portal todos os dias.",
+        "Que ele passou a estudar apenas na véspera de cada prova.",
+        "O texto diz que, desde então, ele olha o portal toda manhã, ou seja, mudou o hábito que causou o problema."
+      ]
+    ],
+    "mission": [
+      "Você acabou de fazer uma prova depois de uma noite difícil. Conte a um amigo há quanto tempo você vinha estudando, o que o atrapalhou e como terminou. Escreva 3 ou 4 frases.",
+      "Use had been + -ing para a ação longa e o passado simples para o que interrompeu.",
+      "I had been studying for four hours when my neighbor started a loud party. I couldn’t stay focused, so I went to the library and finished my notes there. The exam was hard, but I think I did well because I had been practicing the worksheet all week.",
+      "The library closes at ten tonight. Do you still want to study for the next exam there, or should we change our plan?",
+      "Proponha outro lugar para estudar e explique por quê, usando uma razão concreta.",
+      "Let’s study at my place instead. It’s quiet after eight, and we can use the printout I already have.",
+      "Com o professor, conte uma noite de estudo usando duas frases com had been + -ing."
+    ],
+    "turn": [
+      2,
+      "I always eat dinner at the cafeteria on Thursdays.",
+      "A amiga está surpresa porque achava que a prova era na sexta. Falar de jantar no refeitório não responde ao susto dela."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Ele tinha feito dois simulados",
+      "Ele tinha feito cinco simulados",
+      "O que o Omar tinha feito antes da prova?"
+    ],
+    "change": [
+      "3",
+      "short",
+      "detailed",
+      "O tipo de resposta que o Omar escreveu"
+    ],
+    "grammar": [
+      "I had read the rubric, so I wrote short answers.",
+      "I read the rubric first, so I wrote short answers.",
+      "By the time the resit started, Omar ___ two mock exams.",
+      "had taken",
+      "has taken",
+      "Past perfect (had + particípio) mostra o que aconteceu antes de outro ponto do passado: By the time the resit started, he had taken two mock exams. Has taken pertence ao presente e não combina com By the time ... started.",
+      "I had read the rubric.",
+      "I had read the criteria.",
+      "Escreva uma frase dizendo o que você já tinha feito antes de um evento importante.",
+      "Before the interview began, I had practiced my answers twice with my sister.",
+      "Reescreva “I read the rubric first, so I wrote short answers” usando had read."
+    ],
+    "story": "Mina failed her chemistry exam in June, and she was embarrassed. Her transcript showed a low grade for the first time, and she knew she had to take the resit in August if she wanted to keep her scholarship.\n\nThis time, she made a plan. She had never taken a mock exam before, so she asked her tutor for old tests. Every Saturday she sat at the kitchen table, set a timer, and answered the questions as if it were the real thing. Afterward, she compared her work with the rubric to see where she had lost points. She noticed that she had spent too long on easy questions and had run out of time on the last page.\n\nOn the day of the resit, the invigilator reminded everyone to watch the clock. Mina smiled because she had practiced exactly that. She wrote clear answers with one good example each, and she finished ten minutes early.\n\nWhen the grading was posted, she had earned a distinction. Her mother hugged her, and Mina said the correction had taught her more than the first exam ever had.",
+    "words": "resit = refazer a prova · mock exam = simulado · rubric = critérios de nota",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Depois de reprovar, Mina se prepara melhor com simulados e vai muito bem na prova de recuperação.",
+        "Mina desiste de química depois de reprovar e muda de curso.",
+        "O texto mostra o plano de estudo com simulados e o resultado final, uma menção honrosa."
+      ],
+      [
+        "O que Mina descobriu ao comparar seu trabalho com a rubrica?",
+        "Que gastava tempo demais nas questões fáceis e ficava sem tempo no final.",
+        "Que escrevia respostas curtas demais e perdia pontos por isso.",
+        "O texto diz que ela passava muito tempo nas questões fáceis e acabava sem tempo na última página."
+      ],
+      [
+        "O que o final do texto sugere sobre a atitude de Mina?",
+        "Que ela aprendeu mais com o erro e com a correção do que com o primeiro exame.",
+        "Que ela acha que provas de recuperação são injustas com os alunos.",
+        "Mina diz que a correção a ensinou mais do que a primeira prova, o que mostra que ela valorizou o erro como aprendizado."
+      ]
+    ],
+    "mission": [
+      "Você vai fazer uma prova de recuperação amanhã. Conte a um colega o que você já tinha feito antes e o que aprendeu com o primeiro resultado. Escreva 3 ou 4 frases.",
+      "Use had + particípio para o que veio antes e explique o que mudou no seu jeito de estudar.",
+      "Before the first exam, I hadn’t practiced with any mock tests, and that was a mistake. This time I had finished three of them by Friday, and I had read the rubric twice. I feel calmer now, so I think I’ll do better.",
+      "The invigilator just told us that the resit is starting an hour earlier tomorrow. Can you still make it?",
+      "Diga que consegue, mas explique o que vai mudar na sua rotina para chegar a tempo.",
+      "Yes, I can make it, but I’ll have to wake up at six and skip my morning review. I’ll study the mock exam tonight instead.",
+      "Com o professor, conte o que você tinha feito antes de um evento importante, usando três frases com had + particípio."
+    ],
+    "turn": [
+      2,
+      "I think the cafeteria opens at noon on weekends.",
+      "Ela perguntou se o fiscal falou sobre o tempo da prova. Falar do horário do refeitório não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "O homem é presidente da associação de ex-alunos",
+      "O homem é diretor da faculdade",
+      "Quem era o homem que falou depois do diretor?"
+    ],
+    "change": [
+      "3",
+      "jobs",
+      "classes",
+      "O que a Priya fez o ano todo"
+    ],
+    "grammar": [
+      "It’s the first time I’ve worn a gown!",
+      "I’ve never worn a gown before!",
+      "It’s the first time my parents ___ to this university.",
+      "have come",
+      "came",
+      "Depois de It’s the first time, usamos o present perfect: It’s the first time I’ve worn a gown. Para o passado, trocamos por It was the first time + past perfect. O passado simples (came) não segue essa estrutura.",
+      "It’s the first time I’ve worn a gown.",
+      "It’s the first time I’ve worn a suit.",
+      "Escreva uma frase com It’s the first time + present perfect sobre algo que você faz pela primeira vez.",
+      "It’s the first time I’ve traveled alone, and I’m a little nervous.",
+      "Reescreva “I’ve never worn a gown before” começando com It’s the first time."
+    ],
+    "story": "On the morning of her commencement, Priya woke up before her alarm. She stood in front of the mirror in her black gown and could not stop smiling. She was the first person in her family to earn a bachelor’s degree, and her grandmother had flown in from Mumbai to see it.\n\n“It’s the first time I’ve been so nervous and so happy at once,” she told her roommate. Four years earlier, she had arrived as an undergraduate who barely spoke in class. Now she was graduating with honors, and the dean was going to read her name in front of thousands of people.\n\nAfter the ceremony, the president of the alumni association approached her. He had read her thesis, and he wanted to offer her a job at his company. Priya was surprised, because she had also been admitted to a masters program. “It’s the first time I’ve had two good options,” she laughed.\n\nThat night, at dinner, her grandmother said that a good qualification opens many doors, but it is the person who walks through them. Priya decided to accept the job first and apply for the masters later.",
+    "words": "commencement = cerimônia de formatura · alumni = ex-alunos · honors = distinção, honras",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "No dia da formatura, Priya recebe uma proposta de emprego e escolhe o caminho a seguir.",
+        "Priya desiste da formatura porque está nervosa demais para subir ao palco.",
+        "O texto mostra a formatura, a oferta de trabalho do presidente dos ex-alunos e a decisão de Priya."
+      ],
+      [
+        "Por que a formatura é especial para a família de Priya?",
+        "Porque ela é a primeira da família a conseguir um diploma de bacharel.",
+        "Porque a avó dela também se formou na mesma universidade.",
+        "O texto diz que Priya é a primeira pessoa da família a obter um bachelor’s degree, e a avó viajou para vê-la."
+      ],
+      [
+        "O que a decisão final de Priya sugere?",
+        "Que ela quer começar a trabalhar e deixar o mestrado para depois.",
+        "Que ela vai recusar o emprego porque prefere estudar mais.",
+        "Ela decide aceitar o emprego primeiro e se candidatar ao mestrado mais tarde, o que mostra que adia o estudo, mas não o abandona."
+      ]
+    ],
+    "mission": [
+      "Você viveu um momento importante pela primeira vez, como uma formatura, uma viagem ou um novo emprego. Conte o que sentiu e o que vai fazer depois. Escreva 3 ou 4 frases.",
+      "Use It’s the first time + present perfect para o momento e will ou going to para o plano.",
+      "It’s the first time I’ve started a new job in another city, and I feel nervous. I’ve met my team, and they’re very kind, so I think I’ll feel at home soon. Next week, I’m going to look for an apartment closer to the office.",
+      "A friend just called with a better offer, but you would have to answer today. What do you do?",
+      "Explique se você aceita ou recusa a oferta e dê uma razão para a decisão.",
+      "I’ll thank him, but I’ll say no. It’s the first time I’ve found a job I like, and I want to give it a real chance.",
+      "Com o professor, conte duas coisas que você faz pela primeira vez usando It’s the first time + present perfect."
+    ],
+    "turn": [
+      4,
+      "I think the weather will be warm all week.",
+      "Ela perguntou quem era o homem que falou depois do diretor. Falar do clima não responde a essa pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Ele não pode usar o celular durante o teste",
+      "Ele não pode usar o dicionário durante o teste",
+      "O que o Kenji não pode fazer durante o teste?"
+    ],
+    "change": [
+      "7",
+      "kitchen",
+      "garden",
+      "O lugar onde eles vão praticar"
+    ],
+    "grammar": [
+      "I managed to finish my homework early today.",
+      "I was able to finish my homework early today.",
+      "At first Kenji couldn’t understand the jokes, but he ___ explain his ideas.",
+      "managed to",
+      "could to",
+      "Manage to indica que você conseguiu fazer algo difícil numa situação específica. Depois de can e could não usamos to: could explain, mas managed to explain, was able to explain.",
+      "I’m not allowed to use my phone.",
+      "I’m not allowed to use my notes.",
+      "Escreva uma frase com manage to ou be allowed to sobre algo que você conseguiu ou não tem permissão de fazer.",
+      "I managed to order lunch in English, but I’m not allowed to speak Portuguese at the language school.",
+      "Reescreva “I managed to finish my homework early” usando was able to."
+    ],
+    "story": "Kenji arrived in Boston for a three-month homestay with the Parker family. His English was good on paper, but his first dinner was a disaster. Mr. Parker asked about his hobbies, and Kenji understood only half of the question. He smiled and said, “Yes, thank you,” and everyone laughed kindly.\n\nThe next morning, Mrs. Parker explained the house rules. Kenji was allowed to use the kitchen, but he wasn’t allowed to bring friends home after ten. She also told him about her own experience: when she studied in Spain, she had felt lost for weeks because of the total immersion. “You’ll be able to follow a conversation soon,” she promised. “Just keep talking, and don’t worry about your pronunciation.”\n\nKenji took her advice. He wrote new phrases in a notebook and learned to rephrase when people didn’t understand him. By the end of the second month, he managed to tell a long story at dinner, and nobody had to repeat anything. His fluency was not perfect, but his host family clapped anyway.\n\nBefore he left, he passed his proficiency test with a good score and cooked them a Japanese dinner as a thank-you.",
+    "words": "homestay = hospedagem em casa de família · immersion = imersão · pronunciation = pronúncia · rephrase = reformular",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Kenji enfrenta dificuldades no começo do intercâmbio, mas melhora muito com a ajuda da família.",
+        "Kenji volta para o Japão no primeiro mês porque não gosta da comida da família.",
+        "O texto mostra o jantar difícil, os conselhos da Sra. Parker e o progresso de Kenji até o teste final."
+      ],
+      [
+        "O que Kenji não tinha permissão de fazer na casa?",
+        "Trazer amigos para casa depois das dez da noite.",
+        "Usar a cozinha para preparar suas refeições.",
+        "A regra diz que ele podia usar a cozinha, mas não podia levar amigos depois das dez."
+      ],
+      [
+        "Por que a Sra. Parker contou sua experiência na Espanha?",
+        "Para tranquilizar Kenji, mostrando que sentir-se perdido no começo é normal.",
+        "Para dizer que Kenji deveria ter estudado espanhol antes de viajar.",
+        "Ela mesma se sentiu perdida por semanas na imersão, e usa isso para encorajá-lo a continuar falando."
+      ]
+    ],
+    "mission": [
+      "Você está num intercâmbio. Conte a um amigo o que você já consegue fazer em inglês, o que ainda é difícil e o que não tem permissão de fazer na casa. Escreva 3 ou 4 frases.",
+      "Use managed to para uma conquista, be able to para uma habilidade e be allowed to para uma regra.",
+      "Last week I managed to order food by myself, and now I’m able to follow most conversations at dinner. Phone calls are still hard for me, so I practice every night. I’m not allowed to use the computer after ten, but that helps me sleep.",
+      "Mrs. Parker says her friends are visiting tonight, and she needs you to explain a Japanese dish to them in English. Are you able to do it?",
+      "Aceite o convite, mas diga uma dificuldade e como pretende resolvê-la.",
+      "Yes, I’m able to try. I might forget some words, so I’ll rephrase if I get stuck, and I’ll bring my notebook.",
+      "Com o professor, diga uma coisa que você conseguiu fazer, uma que consegue fazer e uma que não tem permissão de fazer."
+    ],
+    "turn": [
+      2,
+      "Yes, I think the bus stop is near the library.",
+      "Ele perguntou se o teste de proficiência continua marcado para o mês que vem. Falar do ponto de ônibus não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Ela não estava na lista de finalistas",
+      "Ela ficou em primeiro na lista",
+      "O que a Lia descobriu no e-mail?"
+    ],
+    "change": [
+      "5",
+      "January",
+      "March",
+      "O mês em que ela terminou o módulo"
+    ],
+    "grammar": [
+      "You should update your CV so as to show the new elective module.",
+      "You should update your CV in order to show the new elective module.",
+      "She wrote to the committee ___ she could ask about the decision.",
+      "so that",
+      "so as",
+      "So that vem seguido de uma oração completa (so that she could ask). In order to e so as to vêm seguidos de verbo no infinitivo: in order to ask, so as to ask. So as sozinho, com sujeito e verbo, não funciona.",
+      "I read the guidelines in order to find a mistake.",
+      "I read the guidelines in order to find the deadline.",
+      "Escreva uma frase explicando para que você faz algo, usando in order to, so as to ou so that.",
+      "I updated my CV so that the committee could see my new skills.",
+      "Reescreva “I called the office in order to ask a question” com so that."
+    ],
+    "story": "Rafaela had worked for months on her application for a research fellowship in Chicago. She had rewritten her CV four times, and she had asked two professors for references. When the email finally arrived, she held her breath, but the message was short: she had not made the shortlist.\n\nAt first she wanted to give up. Her friend Noah, however, told her to read the guidelines again. In the last paragraph, she noticed that the committee offered a call to every rejected candidate so that people could learn from their mistakes. Rafaela hesitated, because she thought the call would be embarrassing, but she booked it anyway.\n\nIn the call, a member of the committee explained that her research plan was strong but that she lacked one prerequisite: a statistics module. “Take it as an elective, and apply next year,” he said. Rafaela wrote everything down in order to avoid forgetting a single detail.\n\nThat evening, she registered for the module online. She was still disappointed, yet she felt calmer. The rejection had not been a closed door after all, but a map that showed what to fix. She even sent a thank-you note to the committee so as to leave a good impression for next time.",
+    "words": "fellowship = bolsa de pesquisa · shortlist = lista de finalistas · guidelines = diretrizes · prerequisite = pré-requisito",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Rafaela transforma uma recusa em um plano para melhorar e se candidatar de novo.",
+        "Rafaela desiste da bolsa porque achou o processo seletivo injusto.",
+        "O texto mostra que, depois da recusa, ela liga para o comitê, descobre o que faltava e se inscreve no módulo."
+      ],
+      [
+        "O que faltava na candidatura de Rafaela?",
+        "Um pré-requisito: um módulo de estatística.",
+        "Uma terceira carta de recomendação de um professor.",
+        "O membro do comitê disse que o plano de pesquisa era forte, mas faltava um módulo de estatística."
+      ],
+      [
+        "O que se pode inferir da atitude de Rafaela no final?",
+        "Que ela vê a recusa como uma orientação útil e não como um fim.",
+        "Que ela ainda está com raiva do comitê e não quer mais contato.",
+        "Ela se sente mais calma, compara a recusa a um mapa e até agradece ao comitê para causar boa impressão."
+      ]
+    ],
+    "mission": [
+      "Você recebeu uma recusa de uma bolsa ou de uma vaga. Explique a um amigo o que vai fazer em seguida e para quê. Escreva 3 ou 4 frases.",
+      "Use in order to, so as to e so that para explicar o propósito de cada passo do seu plano.",
+      "I’m going to call the committee in order to ask what I can improve. Then I’ll take an extra course so that my CV looks stronger next year. I’m disappointed, but I want to try again.",
+      "The committee says the call is optional and only five people can join. Do you still want a place, even if it means rearranging your schedule?",
+      "Diga que quer a vaga e explique o que muda na sua agenda para conseguir participar.",
+      "Yes, please save me a place. I’ll move my work meeting to the afternoon so that I can join the call at ten.",
+      "Com o professor, explique três planos seus usando in order to, so as to e so that, uma vez cada."
+    ],
+    "turn": [
+      4,
+      "I think the committee’s office is on the second floor.",
+      "O amigo sugeriu que ela atualizasse o currículo. Falar de onde fica o escritório não responde a essa sugestão."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Um menino levou suspensão",
+      "Um menino mudou de escola",
+      "O que ele ouviu sobre a escola?"
+    ],
+    "change": [
+      "4",
+      "longer",
+      "shorter",
+      "Como é o recreio na primeira escola"
+    ],
+    "grammar": [
+      "Small? On the contrary, I thought the classrooms felt warm and safe.",
+      "No, I disagree. I thought the classrooms felt warm and safe.",
+      "The first school is large, ___ the second one is small and quiet.",
+      "whereas",
+      "on the contrary",
+      "Whereas e while ligam duas ideias contrastantes dentro da mesma frase: The first school is large, whereas the second is small. On the contrary rejeita o que alguém acabou de dizer e vem numa frase separada: Is it big? On the contrary, it’s tiny.",
+      "The kindergarten is cozy, while the elementary classes seem crowded.",
+      "The kindergarten is cozy, while the elementary classes seem noisy.",
+      "Escreva uma frase comparando duas escolas, dois bairros ou dois lugares com whereas ou while.",
+      "My old school was strict about homework, whereas my new school gives students more freedom.",
+      "Reescreva “The kindergarten is cozy, while the elementary classes seem crowded” com whereas."
+    ],
+    "story": "Marcos and Elena were looking for a school for their son Lucas, who was turning six. They had visited two places in one week, and now they were arguing at the kitchen table.\n\nThe first school was big and modern, with a large auditorium and a long recess. The headmaster had shown them the science room, and he talked proudly about the school’s results. The second school, on the other hand, was small and old, but each class had only twelve children, and the teachers knew every name. Marcos loved the first school, while Elena preferred the second one.\n\n“Big schools are impersonal,” Elena said. “On the contrary,” Marcos answered, “they have more activities.” Then she mentioned something she had heard from another mother: bullying was a problem at the first school, and one boy had received a suspension last term. Marcos was surprised, because the headmaster had said nothing about it.\n\nThey decided not to choose yet. Instead, they booked a second meeting and prepared a list of questions about safety and class size. They also asked Lucas to draw his ideal school. He drew a small building with a huge playground, and his parents laughed, because the picture said more than their long discussion.",
+    "words": "headmaster = diretor da escola · recess = recreio · bullying = bullying · suspension = suspensão",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Os pais comparam duas escolas, discordam e decidem buscar mais informações antes de escolher.",
+        "Os pais escolhem a primeira escola logo, porque o diretor a recomendou.",
+        "O texto mostra o debate dos dois, a dúvida sobre o bullying e a decisão de marcar uma segunda reunião."
+      ],
+      [
+        "O que preocupou Elena na primeira escola?",
+        "A informação de que havia bullying e que um menino tinha sido suspenso.",
+        "O fato de o auditório ser pequeno demais para as apresentações.",
+        "Elena ouviu de outra mãe que havia bullying e uma suspensão, algo que o diretor não mencionou."
+      ],
+      [
+        "O que o desenho de Lucas sugere?",
+        "Que ele se sente mais à vontade em um ambiente pequeno com bastante espaço para brincar.",
+        "Que ele quer estudar numa escola maior e mais moderna.",
+        "Ele desenhou um prédio pequeno com um pátio enorme, o que combina mais com a segunda escola."
+      ]
+    ],
+    "mission": [
+      "Você está comparando duas escolas, dois cursos ou dois bairros para um amigo. Dê sua opinião e justifique a escolha. Escreva 3 ou 4 frases.",
+      "Use whereas ou while para comparar e on the contrary para rebater uma ideia do seu amigo.",
+      "The first course is cheaper, whereas the second one has more practice classes. You said the second course is too long, but on the contrary, I think the extra time will help you learn better. In my opinion, you should choose the second one.",
+      "The first course just offered you a big discount, but only if you sign up today. Does that change your opinion?",
+      "Responda se o desconto muda sua opinião e justifique, contrastando preço e qualidade.",
+      "The discount is nice, but it doesn’t change my mind. The first course is cheaper now, whereas the second will save you time later.",
+      "Com o professor, compare dois lugares que você conhece usando whereas, while e on the contrary."
+    ],
+    "turn": [
+      3,
+      "I always eat lunch at noon in the cafeteria.",
+      "Ele disse que o jardim de infância é aconchegante, mas as turmas do fundamental parecem lotadas. Falar do almoço não continua essa comparação."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "A escola quer mais horas de trabalho de campo",
+      "A escola quer mais horas de aula teórica",
+      "O que a escola técnica exige antes de aprovar a certificação?"
+    ],
+    "change": [
+      "7",
+      "Monday",
+      "Tuesday",
+      "O dia da nova prova"
+    ],
+    "grammar": [
+      "I think I passed, but the last question was impossible.",
+      "I think I did well, but the last question was impossible.",
+      "He studied every night, so he ___ the exam on his first try.",
+      "passed",
+      "made",
+      "Com provas, os verbos mais naturais são take (fazer a prova), pass (passar), fail (reprovar) e revise (revisar a matéria). Make an exam não é natural em inglês para esse sentido, e a pessoa passa uma prova com pass.",
+      "I think I passed the exam.",
+      "I think I failed the exam.",
+      "Escreva uma frase sobre uma prova ou curso usando take, pass, fail ou revise.",
+      "I took the driving test last week, and I passed on my second try.",
+      "Reescreva “I think I did well on the exam” usando passed."
+    ],
+    "story": "Sam was nineteen when he started a vocational course in electrical work. His father was an electrician, and Sam wanted to become one too, but school had never been easy for him. His literacy and numeracy were weak, and he had already failed one test the year before.\n\nThe course had two parts. In the classroom, he studied safety rules and practiced coursework on a laptop. In the afternoons, he went to a placement with a local company. His supervisor, Mr. Carter, was strict, though fair. He made Sam repeat each wiring task until it was perfect, and he insisted that he revise his notes every evening.\n\nThe hardest moment came in spring. Sam took the numeracy exam, and the last question made him panic. He thought he had failed. He walked home slowly, but his teacher called him that night. Sam had passed, with only two points to spare.\n\nThe school then told him that the accreditation needed more hours of fieldwork. Sam was tired, but he was proud. Mr. Carter told him that the best electricians he knew had failed at least one exam. “What matters,” he said, “is that you keep revising and taking the next test.”",
+    "words": "vocational = técnico, profissionalizante · coursework = trabalhos do curso · placement = estágio · fieldwork = trabalho de campo",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Sam supera dificuldades nos estudos e avança no curso técnico com a ajuda do estágio.",
+        "Sam abandona o curso técnico porque reprovou numa prova de matemática.",
+        "O texto mostra o pânico na prova, mas ele passa e continua o curso com apoio do supervisor."
+      ],
+      [
+        "O que acontece com Sam depois do exame de matemática?",
+        "O professor liga e diz que ele passou por pouco.",
+        "Ele recebe o resultado pelo correio e descobre que foi reprovado.",
+        "O professor ligou naquela noite e avisou que Sam tinha passado com só dois pontos de folga."
+      ],
+      [
+        "O que a frase final do Sr. Carter sugere?",
+        "Que errar numa prova é normal e o importante é continuar estudando.",
+        "Que bons eletricistas nunca precisam fazer provas difíceis.",
+        "Ele diz que os melhores eletricistas já reprovaram pelo menos uma vez e que o essencial é continuar revisando e fazendo a prova seguinte."
+      ]
+    ],
+    "mission": [
+      "Você fez uma prova ou um curso difícil. Conte a um amigo como se preparou, como foi o dia e o que espera do resultado. Escreva 3 ou 4 frases.",
+      "Use revise, take, pass ou fail nos tempos certos e termine com sua expectativa.",
+      "I revised for two weeks, and I took the exam this morning. Some questions were hard, so I’m not sure I passed. If I fail, I’ll take it again next month, and I’ll revise more carefully.",
+      "Your teacher says that, if you fail, you’ll have to repeat the whole course instead of only one exam. Does that change your plan?",
+      "Diga como esse risco muda sua forma de estudar nos próximos dias.",
+      "That’s worrying, so I’ll revise even more. I’ll ask my classmates for notes, and I’ll take a mock test before the final result.",
+      "Com o professor, fale de uma prova que você fez usando take, pass, fail e revise."
+    ],
+    "turn": [
+      2,
+      "I’m going to buy a new laptop on Saturday.",
+      "Ela perguntou se ele revisou as anotações da aula de reforço. Falar de comprar um laptop não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Ela pode passar lá no sábado e falar com a professora",
+      "Ela precisa ligar na segunda e falar com o diretor",
+      "O que ela pode fazer no sábado?"
+    ],
+    "change": [
+      "7",
+      "photo",
+      "passport",
+      "O que ela precisa entregar além do formulário"
+    ],
+    "grammar": [
+      "Yes, I did, and I looked up some words on my phone.",
+      "Yes, I did, and I searched for some words on my phone.",
+      "Before class, please ___ your form at the front desk.",
+      "hand it in",
+      "hand in it",
+      "Alguns phrasal verbs separáveis aceitam o objeto no meio: hand in the form, hand the form in. Quando o objeto é um pronome (it, them), ele precisa ficar no meio: hand it in. Hand in it está errado.",
+      "I signed up yesterday.",
+      "I signed up today.",
+      "Escreva uma frase com um phrasal verb de estudo, como look up, hand in ou sign up for.",
+      "I looked up the new words and handed in my homework on time.",
+      "Reescreva “I looked up some words” trocando some words por them."
+    ],
+    "story": "Camila had wanted to study Spanish for years, but something always got in the way. This fall, she finally decided to sign up for an evening course near her office. The website had a portal where she could enroll, but she wanted to ask a few questions first, so she dropped in on a Saturday morning.\n\nThe teacher, Ms. Reyes, welcomed her with a leaflet about the schedule. “Come on Tuesdays and Thursdays at seven,” she said. “You’ll need to hand in a form and a photo on the first night.” She also gave Camila a booklet with sample exercises. “Read through it at home and look up any words you don’t know. Then you can brush up on the basics before we start.”\n\nCamila took the booklet and read it twice. Some pages were harder than she expected, because she had studied Spanish in school fifteen years earlier. She enquired about a webinar for beginners, and Ms. Reyes said it would be held the following week.\n\nOn the first night, Camila arrived early, handed in her form, and sat at the front. She was nervous, but the teacher began with a simple game, and everyone laughed. By the end of the class, she had made two new friends.",
+    "words": "sign up for = inscrever-se em · drop in = passar lá, aparecer · read through = ler do início ao fim · brush up on = reciclar, revisar",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Camila se informa, se inscreve num curso noturno de espanhol e começa as aulas.",
+        "Camila desiste do curso de espanhol porque o livreto era difícil demais.",
+        "O texto mostra a visita à escola, a leitura do livreto e a primeira noite de aula, em que ela se sente à vontade."
+      ],
+      [
+        "O que Camila precisa entregar na primeira noite?",
+        "Um formulário e uma foto.",
+        "Um livreto e um comprovante de pagamento.",
+        "A professora disse que ela devia entregar o formulário e uma foto na primeira noite."
+      ],
+      [
+        "O que a atitude de Camila ao chegar mais cedo sugere?",
+        "Que ela está motivada e quer causar boa impressão.",
+        "Que ela estava com medo de perder a aula e ser reprovada.",
+        "Ela chegou cedo, entregou o formulário e sentou na frente, comportamentos de quem quer aprender e se esforça."
+      ]
+    ],
+    "mission": [
+      "Você quer se inscrever num curso. Explique a um amigo o que fez, o que precisa entregar e como vai se preparar. Escreva 3 ou 4 frases.",
+      "Use sign up for, hand in, look up ou brush up on e fale também do que ainda vai fazer.",
+      "I signed up for a photography course last week. On Monday, I have to hand in a form, and I’ll bring a photo, too. Before the first class, I’ll read through the booklet and look up the words I don’t know, so I can brush up on the basics.",
+      "The school just called to say the first class moved to Wednesday, and you must hand in the form online. Can you do it today?",
+      "Diga que sim ou que não e explique o que vai fazer para resolver o prazo.",
+      "Yes, I can do it tonight. I’ll fill out the form, hand it in online, and send you a message when I’m done.",
+      "Com o professor, use três phrasal verbs de estudo para contar como você se inscreveu em algo."
+    ],
+    "turn": [
+      2,
+      "I usually take the train to work in the morning.",
+      "Ela perguntou se a amiga leu o livreto do início ao fim. Falar do trem para o trabalho não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Ele falou com um professor, uma orientadora e um entrevistador",
+      "Ele falou com um diretor, uma orientadora e um veterano",
+      "Com quem ele conversou na feira de carreiras?"
+    ],
+    "change": [
+      "5",
+      "veteran",
+      "manager",
+      "Quem ajudou o colaborador"
+    ],
+    "grammar": [
+      "She said -er, -or, and -ist name people, like actor or scientist.",
+      "She said that endings like -er, -or, and -ist describe people, like actor or scientist.",
+      "Someone who writes novels is a ___.",
+      "novelist",
+      "novelor",
+      "Sufixos como -er (teacher), -or (actor) e -ist (scientist) formam nomes de pessoas a partir de verbos ou substantivos. Cada palavra tem seu sufixo e é preciso aprendê-lo: novelist existe, novelor não.",
+      "She is a lecturer at the university.",
+      "She is a counselor at the university.",
+      "Escreva uma frase com duas profissões que usem os sufixos -er, -or ou -ist.",
+      "My sister is a dentist, and my cousin is a lecturer at a small college.",
+      "Reescreva “She teaches at the university” usando a palavra lecturer."
+    ],
+    "story": "Bruno was a third-year student who had never been to a career fair. He walked into the large hall holding a folder of CVs, and he felt like a rookie among hundreds of confident people in suits.\n\nHe started at the booth of a software company, where an interviewer asked him why he wanted to work there. Bruno gave a short, nervous answer. Then he met a counselor from the career office, who showed him how to describe his skills better. “Don’t say you are a ‘good worker,’” she said. “Say you are a problem-solver, a team player, or a designer. Name the person you want to be.”\n\nNext, he talked to a veteran engineer who had worked at the same company for twenty years. The man told him that a novice should not worry about being perfect, because everyone begins somewhere. A lecturer from his own university even recognized him from class and said he was a promising student.\n\nBy the end of the day, Bruno had collected five business cards and booked a practice interview. On the bus ride home, he realized he had stopped feeling like an outsider. He had been a bookworm his whole life, but he had also found his voice.",
+    "words": "interviewer = entrevistador · counselor = orientador · novice = novato · veteran = veterano",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Bruno vai a uma feira de carreiras com receio, mas sai com mais confiança e contatos.",
+        "Bruno percebe que não gosta de nenhuma área e decide abandonar a faculdade.",
+        "O texto mostra o nervosismo inicial, os conselhos recebidos e o final em que ele se sente mais seguro."
+      ],
+      [
+        "O que a orientadora aconselhou Bruno a fazer?",
+        "Descrever-se com palavras que nomeiem o tipo de profissional que ele quer ser.",
+        "Dizer que ele é um bom trabalhador, sem entrar em detalhes.",
+        "Ela disse para não usar a expressão genérica good worker e sim nomes como problem-solver ou designer."
+      ],
+      [
+        "O que se pode inferir do último parágrafo?",
+        "Que Bruno se sente mais confiante e menos deslocado do que no início do dia.",
+        "Que Bruno ficou desanimado porque ninguém quis conversar com ele.",
+        "Ele conversou com várias pessoas, ganhou cartões e marcou uma entrevista de treino, o que mostra que ganhou segurança."
+      ]
+    ],
+    "mission": [
+      "Você foi a uma feira de carreiras ou evento profissional. Conte a um amigo com quem falou, o que aprendeu e o que vai fazer depois. Escreva 3 ou 4 frases.",
+      "Use nomes de pessoas com -er, -or ou -ist e termine com seu próximo passo.",
+      "I talked to a recruiter, a designer, and a lecturer from my university. The designer told me that a portfolio is more important than good grades. I’m going to update mine this week, and then I’ll book a practice interview.",
+      "One of the recruiters just emailed you and asked for your CV by tonight. Are you ready, or do you need more time?",
+      "Diga o que você precisa fazer hoje à noite para enviar o currículo a tempo.",
+      "I’m almost ready. I need to add my last project and ask my counselor to read it, then I’ll send it before nine.",
+      "Com o professor, descreva três pessoas conhecidas usando nomes de profissões com -er, -or e -ist."
+    ],
+    "turn": [
+      0,
+      "I’m planning to buy a new jacket this weekend.",
+      "Ele perguntou com quem a amiga conversou na feira de carreiras. Falar de comprar uma jaqueta não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "6",
+      "Ele vai levar café para ajudar o Noah a se concentrar",
+      "Ele vai levar pizza para ajudar o Noah a relaxar",
+      "O que o amigo promete levar?"
+    ],
+    "change": [
+      "6",
+      "coffee",
+      "snacks",
+      "O que o amigo vai levar"
+    ],
+    "grammar": [
+      "Almost. Having done the introduction, I just need the discussion and the slides.",
+      "Almost. After I did the introduction, I just need the discussion and the slides.",
+      "___ the bibliography, Noah only needed the discussion.",
+      "Having finished",
+      "Have finishing",
+      "Having + particípio mostra que uma ação foi concluída antes de outra: Having finished the bibliography, he started the discussion. A forma Have finishing não existe em inglês.",
+      "I had been writing since nine.",
+      "I had been writing since eight.",
+      "Escreva uma frase com Having + particípio contando o que você fez antes de começar outra tarefa.",
+      "Having read the instructions twice, I started the exercise.",
+      "Reescreva “After I did the introduction, I started the discussion” com Having done."
+    ],
+    "story": "Noah had been writing his dissertation for eight months when he found a problem. On Sunday night, while checking his bibliography, he noticed that a quotation from an old article had no citation. His professor was famous for her strict rules about plagiarism, and Noah felt a cold wave of panic.\n\nHe managed to find the source after an hour of searching the library website. Having found it, he put the quotation in a footnote and rewrote the sentence in his own words, so that nobody could accuse him of copying. Then he read the guidelines again, in order to be sure he had not made another mistake. He had not, but he was exhausted.\n\nThe next morning, he told his friend Lia everything. She laughed, but she also understood: she had once handed in a paper without a bibliography. “Whereas I lost a whole weekend,” she said, “you only lost a night.” She offered to help him with the introduction and the discussion, and she promised to bring coffee so that he could stay focused.\n\nThey worked until midnight. When Noah finally sent the file to his professor, he felt tired but proud. The dissertation was not perfect, but it was honest and complete.",
+    "words": "dissertation = tese · plagiarism = plágio · citation = citação de fonte · footnote = nota de rodapé",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Noah resolve um problema de citação na tese e termina o trabalho com a ajuda de uma amiga.",
+        "Noah desiste da tese depois de ser acusado de plágio pela professora.",
+        "O texto mostra que ele corrigiu a citação por conta própria e concluiu a tese com ajuda da Lia, sem nenhuma acusação formal."
+      ],
+      [
+        "Como Noah resolveu o problema da citação?",
+        "Encontrou a fonte, pôs a citação em nota de rodapé e reescreveu a frase.",
+        "Apagou o trecho inteiro do trabalho e escreveu uma nova introdução.",
+        "O texto diz que ele achou a fonte, colocou a citação numa nota de rodapé e reescreveu a frase com suas palavras."
+      ],
+      [
+        "O que a fala da Lia sobre o fim de semana perdido sugere?",
+        "Que ela já cometeu um erro parecido e perdeu mais tempo que Noah.",
+        "Que ela acha que Noah exagerou e não precisava ter se preocupado.",
+        "Lia conta que já entregou um trabalho sem bibliografia e perdeu um fim de semana, então entende a situação do amigo."
+      ]
+    ],
+    "mission": [
+      "Você terminou um trabalho importante depois de resolver um problema de última hora. Conte a um amigo o que aconteceu, como você resolveu e o que ainda falta. Escreva 3 ou 4 frases.",
+      "Misture had been + -ing, managed to, Having + particípio e uma expressão de propósito.",
+      "I had been working on my report for a week when I found a mistake in the numbers. I managed to fix it, and having done that, I only need to finish the introduction. I’ll ask a colleague to read it so that I don’t miss any errors.",
+      "Your boss just moved the deadline to tomorrow morning. Can you still deliver the report?",
+      "Mude seu plano de trabalho para a noite e diga o que você vai priorizar.",
+      "I think so, but I’ll have to skip the extra charts. Having fixed the main numbers, I’ll spend tonight on the summary.",
+      "Com o professor, conte uma tarefa difícil usando had been + -ing, manage to, Having + particípio e so that."
+    ],
+    "turn": [
+      4,
+      "I’m going to visit my cousin in Denver next month.",
+      "Ela perguntou se ele terminou a bibliografia. Falar da visita ao primo não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "O sistema de irrigação ajuda com a água, mas não impede as pragas",
+      "O sistema de irrigação resolveu o problema das pragas",
+      "O que Rosa disse sobre o sistema de irrigação?"
+    ],
+    "change": [
+      "5",
+      "seven",
+      "eight",
+      "O horário da reunião"
+    ],
+    "grammar": [
+      "I thought the new irrigation system would solve that problem.",
+      "I thought the new irrigation system was going to solve that problem.",
+      "Last spring, I thought the garden ___ be ready by May.",
+      "would",
+      "will",
+      "Para falar do futuro visto a partir do passado, use would ou was/were going to: I thought it would work, I was going to plant. Will volta a aparecer só quando falamos do presente ou do futuro real.",
+      "I was going to call a meeting tonight.",
+      "I was going to call a meeting tomorrow.",
+      "Escreva uma frase contando um plano seu que não saiu como esperado, usando was going to e would.",
+      "I was going to repaint my room last weekend, but I thought the paint would dry faster, so I ran out of time.",
+      "Reescreva “I was going to plant the seedlings” usando I thought I would."
+    ],
+    "story": "Diego had been planning the rooftop garden of his apartment building for months. He was going to plant tomatoes and lettuce in April, and he thought the new irrigation system would do most of the work. He even collected rainwater in two barrels, so nobody could say the project was wasteful.\n\nThen the seedlings arrived, and everything changed. Within a week, tiny pests were eating the first sprouts, and the irrigation system, although it worked well, could do nothing about them. Diego felt discouraged. He had told his neighbors that the yield would be huge, and now he was afraid to face them.\n\nOn Sunday, an older neighbor named Mrs. Alves knocked on his door with a watering can and a bag of crushed garlic. “My grandmother used this against pests,” she said. “Unless you try it, you won’t know.” They sprayed the leaves together, and Diego invited the others to help every weekend. By June, the garden was small but healthy. Diego learned that a good plan matters less than people who are willing to share the work.",
+    "words": "pest = praga · sprout = broto · yield = colheita · watering can = regador",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um plano de horta no telhado dá errado por causa de pragas, mas os vizinhos ajudam a salvá-lo.",
+        "Uma horta no telhado funciona perfeitamente desde o primeiro dia, sem nenhuma ajuda.",
+        "O texto mostra o plano de Diego, o problema das pragas e a ajuda de Mrs. Alves e dos vizinhos."
+      ],
+      [
+        "Por que o sistema de irrigação não resolveu o problema de Diego?",
+        "Porque ele cuidava da água, mas não impedia as pragas de comerem os brotos.",
+        "Porque ele quebrou na primeira semana, antes de as mudas chegarem.",
+        "O texto diz que o sistema funcionava bem, mas “could do nothing” contra as pragas."
+      ],
+      [
+        "O que se pode concluir sobre Diego no final?",
+        "Que ele passou a valorizar a ajuda dos vizinhos mais do que um plano perfeito.",
+        "Que ele desistiu da horta e vendeu o apartamento.",
+        "Ele convida os vizinhos a ajudar todo fim de semana e diz que as pessoas importam mais que o plano."
+      ]
+    ],
+    "mission": [
+      "Um projeto seu não saiu como o esperado. Conte a um amigo o que você ia fazer, o que achava que aconteceria e como resolveu o problema. Escreva 3 ou 4 frases.",
+      "Use was going to para o plano, would para o que você esperava e termine com a solução.",
+      "I was going to start a small herb garden on my balcony. I thought the plants would grow quickly, but the sun was too strong. Now I put them near the window, so they are growing better.",
+      "Your neighbor says the balcony herbs are attracting insects, and she asks you to move them. What will you do?",
+      "Peça desculpas e proponha uma solução prática, explicando por quê.",
+      "I’m sorry about that. I’ll move the plants inside this weekend, because I don’t want any problems with you.",
+      "Com o professor, conte um plano que mudou, usando duas frases com was going to e duas com would."
+    ],
+    "turn": [
+      4,
+      "I bought a new watering can at the market yesterday.",
+      "A fala sugere pedir ajuda aos vizinhos. Falar de um regador comprado ontem não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "A prefeitura terá construído uma estrada mais segura até 2035",
+      "A prefeitura terá fechado a estrada da praia até 2030",
+      "O que a prefeitura promete sobre a estrada da praia?"
+    ],
+    "change": [
+      "7",
+      "sixty",
+      "forty",
+      "A porcentagem de energia das turbinas"
+    ],
+    "grammar": [
+      "By 2040 it will have shrunk by almost a third, which worries me.",
+      "By 2040 it will be almost a third smaller, which worries me.",
+      "By 2040, the reservoir ___ shrunk by a third.",
+      "will have",
+      "had",
+      "Use will have + particípio para algo que estará concluído até certo momento do futuro (By 2040 it will have shrunk). Use will be + -ing para algo que estará em andamento nesse momento (farmers will be asking for water).",
+      "The council will have built a safer road by 2035.",
+      "The council will have built a safer road by 2030.",
+      "Escreva uma previsão sua para daqui a vinte anos usando will have + particípio.",
+      "By 2045, my city will have planted a million trees, and people will be riding bikes to work.",
+      "Reescreva “Farmers ask the city for water” como previsão, usando will be asking."
+    ],
+    "story": "Hana grew up on a farm near a large reservoir, and every summer she watched the water line move a little farther from the dock. One evening, she read a report that said the reservoir would have shrunk by a third by 2040. Her father only shrugged. “We have survived heatwaves before,” he said.\n\nBut Hana decided to do the math. She asked herself what the farm would look like in twenty years. By then, her father would be retired, and she would be running the land alone. If the reservoir kept shrinking, she would be asking the city for water every August, and the erosion on the hills might have ruined half of the fields.\n\nSo Hana made a plan. She called a company that builds small wind turbines and a neighbor who knew about drip systems. “By the end of next year, I will have installed both,” she told her father. He laughed at first, but then he asked for the report. Hana smiled. She could not change the weather, but she could be ready for it.",
+    "words": "reservoir = reservatório · heatwave = onda de calor · erosion = erosão · turbine = turbina",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Hana usa uma previsão sobre o reservatório para se preparar para o futuro da fazenda.",
+        "Hana convence o pai a vender a fazenda antes que o reservatório seque.",
+        "O texto mostra a previsão, as preocupações de Hana e o plano de instalar turbinas e irrigação por gotejamento."
+      ],
+      [
+        "Como o pai de Hana reagiu à previsão no início?",
+        "Ele deu de ombros e disse que já tinham sobrevivido a ondas de calor.",
+        "Ele ficou assustado e ligou para a prefeitura.",
+        "O texto diz que ele “only shrugged” e lembrou que já tinham enfrentado ondas de calor."
+      ],
+      [
+        "O que o final do texto sugere?",
+        "Que o pai de Hana começou a levar o relatório a sério.",
+        "Que o pai de Hana se recusou a ouvir qualquer plano.",
+        "Depois de rir, ele pede o relatório, o que mostra que mudou de ideia."
+      ]
+    ],
+    "mission": [
+      "Faça uma previsão para a sua cidade daqui a vinte anos. Diga o que estará acontecendo e o que já terá mudado. Escreva 3 ou 4 frases.",
+      "Use will be + -ing para o que estará em andamento e will have + particípio para o que estará concluído.",
+      "By 2045, my city will have built many new bike lanes. People will be using electric buses every day. I think the air will be cleaner, but the summers will be hotter.",
+      "A reporter asks you: “Will the city have solved the water problem by then?” What do you say?",
+      "Responda com cautela, dando uma opinião e uma condição.",
+      "I hope so, but it depends on the council. If people keep saving water, the city will probably have solved it by 2045.",
+      "Com o professor, faça duas previsões com will be -ing e duas com will have + particípio."
+    ],
+    "turn": [
+      6,
+      "I usually swim at that beach every July.",
+      "A pergunta é sobre as turbinas produzirem energia suficiente. Falar de nadar na praia não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Quem for de ônibus não paga nada, e o ônibus deve ser mais rápido",
+      "Quem for de ônibus vai pagar oito dólares",
+      "O que a amiga disse sobre ir de ônibus?"
+    ],
+    "change": [
+      "2",
+      "eight",
+      "twelve",
+      "O valor da cobrança"
+    ],
+    "grammar": [
+      "I’m bound to pay about eight dollars.",
+      "I’ll definitely pay about eight dollars.",
+      "The new bus line is ___ to reduce the traffic.",
+      "likely",
+      "probably",
+      "Be likely to indica probabilidade (It’s likely to start in January). Be bound to indica quase certeza (I’m bound to pay). Probably não se usa depois de be: diga probably + verbo, ou be likely to.",
+      "The plan is bound to reduce the gridlock.",
+      "The plan is bound to reduce the congestion.",
+      "Escreva uma frase sobre algo que provavelmente vai acontecer no seu bairro e outra sobre algo que certamente vai acontecer.",
+      "The new market is likely to open in June, and it’s bound to be crowded on the first day.",
+      "Reescreva “I will probably be late” usando be likely to."
+    ],
+    "story": "Omar owns a small bakery downtown, and when he heard about the congestion charge, he was worried. “Customers are bound to stop coming,” he told his wife. “Nobody wants to pay eight dollars just to buy bread.” The mayor said the charge was likely to start in January, so he had only a few weeks to decide what to do.\n\nHis wife, Sara, suggested a different approach. “Maybe the charge will help us,” she said. “The streets are overcrowded, and the buses are always stuck in the gridlock. If traffic gets better, more people are likely to walk here.” Omar was not convinced, but he agreed to wait and see.\n\nIn February, he noticed something unexpected. The sidewalk was full of people on foot, and the footpath by the bridge looked busy every morning. Sales were slightly lower at first, although they were growing each week. Omar even put two small tables outside, because customers wanted to stay and eat. He still disliked the charge, but he had to admit that his street felt calmer. “I was bound to be wrong about something,” he told Sara with a smile.",
+    "words": "congestion charge = pedágio urbano · gridlock = trânsito parado · overcrowded = superlotado · footpath = calçada",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Omar teme perder clientes com o pedágio urbano, mas descobre que a rua ficou mais movimentada a pé.",
+        "Omar fecha a padaria porque o pedágio custa caro demais.",
+        "O texto mostra o medo inicial e depois o aumento de pedestres e a decisão de colocar mesas na calçada."
+      ],
+      [
+        "Que argumento Sara usa para convencer Omar?",
+        "Com menos trânsito, mais pessoas devem ir andando até a padaria.",
+        "Com o pedágio, os clientes vão pagar mais pelo pão.",
+        "Sara diz que, se o trânsito melhorar, mais pessoas are likely to walk there."
+      ],
+      [
+        "O que a última frase de Omar sugere?",
+        "Que ele reconhece que estava errado sobre o efeito do pedágio.",
+        "Que ele continua certo de que o pedágio vai arruinar a padaria.",
+        "Ao dizer que estava bound to be wrong about something, ele admite o erro com bom humor."
+      ]
+    ],
+    "mission": [
+      "Seu bairro vai ter uma mudança (uma obra, uma nova regra ou um evento). Diga o que provavelmente acontecerá e o que certamente acontecerá. Escreva 3 ou 4 frases.",
+      "Use be likely to para o que é provável e be bound to para o que é quase certo.",
+      "The city is going to close my street on Saturdays. It’s likely to start next month, and the neighbors are bound to complain about parking. I think the change is likely to help the shops in the long run.",
+      "A shop owner says: “If the street is closed, I’m bound to lose customers.” Do you agree?",
+      "Discorde com educação e dê um argumento a favor da mudança.",
+      "I understand, but more people are likely to walk here if the street is quiet. You might even sell more.",
+      "Com o professor, faça duas previsões com be likely to e duas com be bound to."
+    ],
+    "turn": [
+      4,
+      "I paid for my parking ticket yesterday.",
+      "A fala responde que os ônibus estão lotados e que não vai achar lugar. Falar de um ticket de estacionamento não se liga a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Se não chover no fim de semana, haverá água quatro horas por dia",
+      "A água vai faltar o dia inteiro, mesmo que chova",
+      "O que Tom disse sobre o racionamento?"
+    ],
+    "change": [
+      "1",
+      "four",
+      "six",
+      "As horas de água por dia"
+    ],
+    "grammar": [
+      "Unless it rains this weekend, we’ll have water four hours a day.",
+      "If it doesn’t rain this weekend, we’ll have water four hours a day.",
+      "___ we fix the leak, we’ll waste water all summer.",
+      "Unless",
+      "If",
+      "Unless significa if not: Unless we fix the leak = If we don’t fix the leak. Even if mostra que a situação não muda mesmo com a condição: Even if it rains, the lake won’t recover.",
+      "Unless it rains, we’ll have water four hours a day.",
+      "Unless it rains, we’ll have water two hours a day.",
+      "Escreva duas frases sobre economizar água: uma com unless e outra com even if.",
+      "Unless we use less water, the tank will be empty by July. Even if it rains tomorrow, we still have to be careful.",
+      "Reescreva “If we don’t save water, we’ll run out” usando unless."
+    ],
+    "story": "When the city announced water rationing, Mei’s building went quiet. Everyone knew the lake was low, and the news said that, unless it rained soon, the taps would be dry for twenty hours a day. Mei lived on the fourth floor with her little brother, and she was determined to keep the apartment running.\n\nShe started with the basics. First, she checked every tap and found a small leakage under the bathroom sink. Then she put two buckets in the shower to collect water for the plants. Her neighbor, Mr. Duarte, laughed at her. “Even if you save every drop, the city will not recover,” he said. Mei did not argue, but she kept going.\n\nTwo weeks later, Mr. Duarte knocked on her door. His own stockpile of bottled water had run out, and he had never noticed the leaks in his kitchen. Mei showed him how to fix the pipe, and she gave him a bucket. “Unless we all do this,” she said, “the building will use up its supply by August.” He nodded. That evening, the entire floor met in the hallway to share ideas.",
+    "words": "rationing = racionamento · leakage = vazamento · stockpile = estoque · use up = gastar tudo",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Mei age para economizar água durante o racionamento e acaba mobilizando os vizinhos.",
+        "Mei se muda do prédio porque a água acabou de vez.",
+        "O texto mostra Mei consertando vazamentos, juntando água e depois ajudando Mr. Duarte e o andar inteiro."
+      ],
+      [
+        "O que Mei encontrou ao conferir as torneiras?",
+        "Um pequeno vazamento embaixo da pia do banheiro.",
+        "Um cano quebrado na cozinha do vizinho.",
+        "O vazamento que Mei achou estava no banheiro dela; o da cozinha era de Mr. Duarte."
+      ],
+      [
+        "Por que Mr. Duarte mudou de atitude?",
+        "Porque a água engarrafada dele acabou e ele não sabia dos vazamentos.",
+        "Porque a prefeitura multou o prédio inteiro.",
+        "O texto diz que o estoque acabou e que ele nunca tinha notado os vazamentos da cozinha."
+      ]
+    ],
+    "mission": [
+      "Seu bairro enfrenta falta de água ou de energia. Explique ao vizinho o que fazer e o que não adianta mudar. Escreva 3 ou 4 frases.",
+      "Use unless para uma condição e even if para algo que continua verdadeiro de qualquer jeito.",
+      "Unless we save water, the tank will be empty by August. Even if it rains next week, we still have to fix the leaks. Let’s check every tap tonight and write down what we find.",
+      "Your neighbor says: “Even if I save water, the others won’t, so why should I?” What will you answer?",
+      "Responda com um argumento que a convença e proponha uma ação em grupo.",
+      "I understand, but unless a few people start, nobody will. Even if it feels small, let’s ask the whole building to help.",
+      "Com o professor, faça duas frases com unless e duas com even if sobre um problema do seu dia a dia."
+    ],
+    "turn": [
+      2,
+      "I fixed the kitchen sink yesterday afternoon.",
+      "A fala diz que, mesmo que chova, o lago não vai se recuperar. Falar da pia da cozinha não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Ninguém se feriu gravemente, mas a rodovia precisa ser consertada",
+      "Várias pessoas se feriram gravemente na rodovia",
+      "O que Sam disse sobre as pessoas e a rodovia?"
+    ],
+    "change": [
+      "7",
+      "Saturday",
+      "Sunday",
+      "O dia em que o voluntário vai replantar"
+    ],
+    "grammar": [
+      "The evacuation should have been announced earlier, because the wind changed fast.",
+      "They should have announced the evacuation earlier, because the wind changed fast.",
+      "The dry trees should have ___ removed before the summer.",
+      "been",
+      "be",
+      "Para criticar algo que não foi feito no passado, use should have been + particípio: The road should have been repaired. Compare com a ativa: They should have repaired the road.",
+      "The evacuation should have been announced earlier.",
+      "The evacuation should have been ordered earlier.",
+      "Escreva uma frase criticando algo que deveria ter sido feito antes na sua cidade, usando should have been.",
+      "The bridge should have been repaired before the rainy season, and more workers could have been hired.",
+      "Reescreva “They should have fixed the road” na passiva, usando should have been."
+    ],
+    "story": "On the night of the wildfire, Tomás was at his grandmother’s house on the edge of the hills. The wind changed around nine, and within an hour the smoke was so thick that nobody could see the road. A loud siren finally warned the village, but it was already late.\n\nLuckily, everyone got out safely. The next morning, Tomás stood with his neighbors and looked at the black hills. “The dry trees should have been removed in spring,” an old farmer said. “And the evacuation could have been organized earlier.” Tomás agreed, but he also felt angry that nobody had listened before. Years of logging had thinned the canopy, and the fire had spread quickly.\n\nA week later, a group of volunteers arrived with hundreds of small trees. Tomás joined them, even though he had never planted anything in his life. He worked all day with a shovel, and by evening his hands hurt. Still, he looked at the first row of seedlings and felt hopeful. “It should have been done years ago,” he thought, “but at least it’s being done now.”",
+    "words": "evacuation = evacuação · logging = extração de madeira · canopy = copa das árvores · replant = replantar",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Depois de um incêndio, Tomás percebe o que faltou fazer e decide ajudar a replantar.",
+        "Tomás se muda da vila porque ninguém ajudou depois do incêndio.",
+        "O texto mostra as críticas dos vizinhos e depois a participação de Tomás no replantio."
+      ],
+      [
+        "O que o fazendeiro disse que deveria ter sido feito antes?",
+        "As árvores secas deveriam ter sido removidas na primavera.",
+        "A rodovia deveria ter sido fechada no verão.",
+        "Ele disse que “the dry trees should have been removed in spring”."
+      ],
+      [
+        "O que a frase final de Tomás sugere?",
+        "Que ele acha tarde, mas ainda vale a pena agir agora.",
+        "Que ele acha que o replantio não serve para nada.",
+        "Ele diz que devia ter sido feito há anos, mas que pelo menos agora está sendo feito."
+      ]
+    ],
+    "mission": [
+      "Algo deu errado na sua cidade por falta de preparo. Critique o que deveria ter sido feito e diga o que pode ser feito agora. Escreva 3 ou 4 frases.",
+      "Use should have been + particípio para as críticas e could be/should be para o que ainda dá para fazer.",
+      "The streets should have been cleaned before the rain. More drains could have been installed last year. Now the city should repair them quickly, and volunteers can help clean the neighborhood.",
+      "A city official says: “We didn’t have enough money.” How do you respond?",
+      "Reconheça o problema, mas defenda que havia outra prioridade possível.",
+      "I understand, but the money could have been spent on prevention. A small part of the budget should have been used for drains.",
+      "Com o professor, faça duas críticas com should have been e duas com could have been."
+    ],
+    "turn": [
+      6,
+      "No, the highway is open again since Monday.",
+      "A pergunta é se mais bombeiros poderiam ter contido o fogo. Dizer que a rodovia reabriu não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Ela vai transformar a jaqueta em uma sacola de compras",
+      "Ela vai jogar a jaqueta fora no sábado",
+      "O que a amiga pretende fazer com a jaqueta?"
+    ],
+    "change": [
+      "5",
+      "cotton",
+      "wool",
+      "O tipo de camiseta que ela vai comprar"
+    ],
+    "grammar": [
+      "I’ll upcycle it into a shopping bag with my sewing machine.",
+      "I’ll upcycle it into a bag for shopping with my sewing machine.",
+      "The waste ___ comes every Tuesday morning.",
+      "collector",
+      "collect",
+      "Em um substantivo composto, o primeiro termo funciona como adjetivo e fica no singular: shopping bag, waste collector, dining-room chair. O segundo termo é o núcleo da expressão. Hifens aparecem em muitos compostos: sofa-bed.",
+      "I need a shopping bag for the market.",
+      "I need a shopping cart for the market.",
+      "Escreva duas frases usando substantivos compostos sobre coisas da sua casa ou do seu bairro.",
+      "My dining-room chair is broken, so I’ll take it to the pickup day. Next, I’ll buy a new shopping bag at the secondhand shop.",
+      "Reescreva “a chair for the dining room” usando um substantivo composto com hífen."
+    ],
+    "story": "On bulky pickup day, Lucas stood on the sidewalk and looked at the pile of furniture in front of his building. His old sofa-bed was there, and so was a broken dining-room chair that his mother had always loved. He felt a little guilty, because most of the pile would end up in the incinerator.\n\nThen a neighbor named Priscila walked past with a bag over her shoulder. “Is that a shopping bag?” Lucas asked. She laughed and said she had sewn it from an old polyester jacket. “I upcycle everything,” she explained. “Disposable products make me sad.” Lucas had never thought about reusing things, but her bag looked sturdy and unusual.\n\nWhile the waste collector was loading the sofa-bed, Lucas made a decision. He took the chair back inside, and the next weekend he painted it bright yellow. His mother cried when she saw it, but she was smiling. Now the chair stands in his kitchen, and Lucas buys secondhand clothes whenever he can. “It’s only a chair,” he tells his friends, “but it’s not trash anymore.”",
+    "words": "bulky = volumoso · upcycle = reaproveitar com valor novo · disposable = descartável · secondhand = de segunda mão",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Lucas descobre o reaproveitamento de objetos e salva uma cadeira que ia para o lixo.",
+        "Lucas descarta todos os móveis antigos e compra móveis novos.",
+        "O texto mostra Lucas voltando atrás, pintando a cadeira e passando a comprar coisas de segunda mão."
+      ],
+      [
+        "Como Priscila fez a sacola de compras?",
+        "Ela costurou a sacola com uma velha jaqueta de poliéster.",
+        "Ela comprou a sacola em uma loja de segunda mão.",
+        "Priscila diz que costurou a sacola a partir de uma jaqueta de poliéster."
+      ],
+      [
+        "Por que a mãe de Lucas chorou?",
+        "Porque ficou emocionada ao ver a cadeira que ela amava salva e pintada.",
+        "Porque ficou triste por Lucas ter jogado a cadeira fora.",
+        "O texto diz que ela chorou, mas estava sorrindo; Lucas não jogou a cadeira fora."
+      ]
+    ],
+    "mission": [
+      "Você tem um objeto velho em casa. Explique ao seu amigo o que vai fazer com ele e por quê. Escreva 3 ou 4 frases usando substantivos compostos.",
+      "Use compostos como shopping bag, dining-room table ou waste collector e dê uma justificativa.",
+      "I have an old dining-room table, and I don’t want to throw it away. I’ll paint it and use it as a desk in my bedroom. It’s cheaper than buying a new one, and it’s better for the environment.",
+      "Your friend says: “It’s too old. Nobody will want that table.” What will you do?",
+      "Defenda sua ideia com um motivo e proponha um plano B.",
+      "Maybe, but I like it. If I can’t use it, I’ll offer it at a secondhand shop or give it to a neighbor.",
+      "Com o professor, descreva três objetos da sua casa usando substantivos compostos."
+    ],
+    "turn": [
+      4,
+      "My sofa-bed is too big for the truck.",
+      "A fala responde sobre o microplástico do poliéster. Dizer que o sofá-cama é grande demais para o caminhão muda de assunto."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Por causa do calor, as vacas produziram uns quinze por cento menos leite",
+      "Por causa do calor, as vacas produziram o dobro de leite",
+      "Por que as vendas de leite de Ben caíram?"
+    ],
+    "change": [
+      "1",
+      "fifteen",
+      "twenty",
+      "A queda na produção de leite"
+    ],
+    "grammar": [
+      "Owing to the heat, the cows produced about fifteen percent less milk.",
+      "Because of the heat, the cows produced about fifteen percent less milk.",
+      "The cows are healthier as a ___ of the new feed.",
+      "result",
+      "reason",
+      "Owing to e due to são seguidas de substantivo e indicam causa (due to the heat). As a result of também vem com substantivo e liga a causa à consequência. Because exige uma oração: because it was hot.",
+      "Due to those rules, we must change the livestock feed.",
+      "Due to those rules, we must change the livestock farm.",
+      "Escreva uma frase com owing to ou due to e outra com as a result of, sobre algo que mudou na sua vida.",
+      "Due to the rain, we stayed home all weekend. As a result of the storm, the power went out for two hours.",
+      "Reescreva “Because it was hot, milk sales dropped” usando owing to."
+    ],
+    "story": "Beatriz runs a small dairy farm that her family has owned for three generations. Last summer, owing to the heat, her cows gave much less milk, and several customers asked for refunds. She felt that she was failing a family tradition.\n\nThen the government announced new rules about methane, and Beatriz was worried again. “We must change the livestock feed due to these rules,” she told her husband. “How will we afford it?” A local agronomist visited and showed her a special feed made with seaweed. It was expensive, but it reduced the methane and kept the cows cooler.\n\nAfter two months, the results surprised everyone. As a result of the new feed, the cows were healthier, and milk production went up by ten percent. Beatriz also began to share what she had learned with other farmers on a weekly video call. “It’s our duty to protect the land,” she says now, “because the next generation will inherit it.” Last month, a grocery chain called her. They wanted to buy her milk, and they were willing to pay extra for sustainable products.",
+    "words": "dairy = laticínio, de leite · livestock = gado · methane = metano · duty = dever",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Beatriz enfrenta o calor e as novas regras mudando a ração e acaba melhorando a fazenda.",
+        "Beatriz fecha a fazenda por causa das novas regras sobre metano.",
+        "O texto mostra a queda de produção, a mudança na ração e os bons resultados depois disso."
+      ],
+      [
+        "Por que a produção de leite caiu no verão passado?",
+        "Por causa do calor, que fez as vacas darem menos leite.",
+        "Por causa de uma doença que atingiu o rebanho.",
+        "O texto começa com “owing to the heat, her cows gave much less milk”."
+      ],
+      [
+        "O que o final do texto sugere?",
+        "Que práticas mais sustentáveis podem trazer oportunidades de negócio.",
+        "Que as novas regras só trouxeram prejuízo para a fazenda.",
+        "Uma rede de supermercados passou a querer comprar o leite e pagar mais por produtos sustentáveis."
+      ]
+    ],
+    "mission": [
+      "Conte a um amigo uma situação em que o clima ou uma regra nova mudou algo na sua rotina, explicando as causas e as consequências. Escreva 3 ou 4 frases.",
+      "Use owing to ou due to para a causa e as a result of para a consequência.",
+      "Due to the heavy rain, my bus was an hour late. As a result of the delay, I missed my first class. Owing to this problem, I’ll leave home earlier on rainy days.",
+      "Your teacher says: “Being late is your responsibility.” How do you respond?",
+      "Reconheça a responsabilidade, mas explique que a causa estava fora do seu controle.",
+      "You’re right, and I’m sorry. Owing to the storm, there was nothing I could do, but I’ll plan better next time.",
+      "Com o professor, dê duas causas com owing to ou due to e duas consequências com as a result of."
+    ],
+    "turn": [
+      2,
+      "I sold three cows to a neighbor last year.",
+      "A fala menciona novas regras sobre metano. Falar da venda de vacas a um vizinho não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Energia mais barata, uns duzentos empregos e um subsídio do estado",
+      "Energia mais cara e uma multa para o governador",
+      "Que vantagens do projeto Tom citou?"
+    ],
+    "change": [
+      "3",
+      "jobs",
+      "houses",
+      "O que o projeto vai criar"
+    ],
+    "grammar": [
+      "I’m still making a list of pros and cons.",
+      "I’m still listing the advantages and disadvantages.",
+      "One advantage of the plan is cheaper power; one ___ is the noise.",
+      "disadvantage",
+      "disadvantages",
+      "Pros and cons e advantages and disadvantages são pares para listar os dois lados de uma decisão. Com one, use o singular: one advantage, one disadvantage, one drawback.",
+      "The biggest drawback is the noise near the villages.",
+      "The biggest drawback is the cost near the villages.",
+      "Escreva duas frases sobre um projeto da sua cidade: uma vantagem e uma desvantagem, e depois sua opinião.",
+      "One advantage of the new park is that it’s free. One disadvantage is the traffic. Overall, I think it’s worth it.",
+      "Reescreva “The good things and the bad things” usando pros and cons."
+    ],
+    "story": "Gabriel had never cared much about politics, but this year was different. His town was going to vote in a referendum about a new wind farm, and the whole community was divided. At dinner, his father said the turbines would ruin the landscape. His sister Laura said they would bring cheaper power and new jobs.\n\nSo Gabriel did something unusual: he made a list. On one side, he wrote the advantages: lower energy bills, two hundred jobs, and a big subsidy from the state. On the other side, he wrote the disadvantages. The biggest drawback was the noise near the villages, and he also worried about the birds. He talked to neighbors, read the local news, and even visited a wind farm in the next town.\n\nThere, an engineer showed him how the turbines worked and explained how the noise could be reduced. Gabriel went home and read his list again. “It’s not perfect,” he told his father, “but I think the pros are stronger than the cons.” His father said nothing, but on Sunday he asked to see the list. That was enough for Gabriel. He voted yes, although he knew many people would disagree.",
+    "words": "referendum = referendo · subsidy = subsídio · drawback = ponto negativo · divided = dividido",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Gabriel faz uma lista de prós e contras antes de decidir seu voto no referendo.",
+        "Gabriel vota sem pensar porque a irmã o convenceu.",
+        "O texto mostra a pesquisa, a lista e a conclusão de que os prós são mais fortes."
+      ],
+      [
+        "Qual é o maior ponto negativo que Gabriel encontrou?",
+        "O barulho perto dos vilarejos.",
+        "O alto custo da energia para as famílias.",
+        "O texto diz que o maior drawback era o noise perto dos vilarejos."
+      ],
+      [
+        "O que se pode concluir sobre o pai de Gabriel no final?",
+        "Que ele começou a considerar outras opiniões, mesmo sem dizer isso.",
+        "Que ele continuou se recusando a olhar a lista.",
+        "Ele pede para ver a lista, o que mostra interesse em rever a sua posição."
+      ]
+    ],
+    "mission": [
+      "Sua escola ou seu bairro vai decidir sobre um projeto (um parque, uma ciclovia, uma regra nova). Liste vantagens e desvantagens e dê a sua opinião com justificativa. Escreva 3 ou 4 frases.",
+      "Use advantages e disadvantages (ou pros and cons) e termine com uma opinião justificada.",
+      "The city wants to build a new bike lane. One advantage is that it’s safer for cyclists. One disadvantage is that there will be fewer parking spaces. Overall, I support the plan, because it will reduce the traffic.",
+      "A shop owner says: “I’ll lose customers because of the parking.” What do you say?",
+      "Reconheça o ponto negativo e proponha uma solução que ajude os dois lados.",
+      "That’s a fair concern. Maybe the city can add a short parking area near the shops, so we can keep the pros and reduce the cons.",
+      "Com o professor, liste três prós e três contras de um projeto e dê sua opinião."
+    ],
+    "turn": [
+      4,
+      "I voted in the school election last year.",
+      "A fala diz que o governador apoia o plano e que alguns parlamentares querem alterá-lo. Falar de uma eleição escolar não se liga a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "O próximo dia de voluntariado é domingo às nove",
+      "O próximo dia de voluntariado é sábado às nove",
+      "Quando será o próximo dia de voluntariado?"
+    ],
+    "change": [
+      "3",
+      "monkeys",
+      "parrots",
+      "Os animais resgatados"
+    ],
+    "grammar": [
+      "It’s run by a nonprofit, and fundraising pays for almost everything.",
+      "A nonprofit runs it, and fundraising pays for almost everything.",
+      "The monkeys spent years ___ captivity before they were rescued.",
+      "in",
+      "on",
+      "Use in captivity, in the wild, in danger: expressões fixas com in. Na voz passiva, to be run by indica quem administra algo: The sanctuary is run by a nonprofit.",
+      "They keep a beehive near the vegetable garden.",
+      "They keep a beehive near the vegetable farm.",
+      "Escreva 3 frases completas sobre um lugar da natureza que você visitou ou gostaria de visitar.",
+      "I visited a small nature park last year. It is run by volunteers, and they protect the birds. I want to go back and help.",
+      "Reescreva “A nonprofit runs the sanctuary” na voz passiva."
+    ],
+    "story": "Kenji had never been to a wildlife sanctuary, so he was nervous on his first volunteer day. The place was run by a nonprofit, and fundraising paid for almost everything: food, medicine, and the repair of the cages. At the entrance, a guide named Ms. Tavares handed him gloves and a bucket.\n\nHis first job was to clean the area where the rescued monkeys lived. Ms. Tavares told him that these animals had spent years in captivity before officers found them. Kenji felt sad, but she explained that the sanctuary gave them space to climb and rest. Later, he helped remove invasive plants near the beehive, because bees and other pollinators were struggling there.\n\nBy the end of the day, Kenji’s arms ached, and he was covered in dirt. Still, he felt proud. “Will you come back?” asked Ms. Tavares. “Of course,” he said. “I’ll bring my sister next time, and maybe she’ll help with fundraising too.” On the way home, he realized that he had not checked his phone once, and he smiled.",
+    "words": "sanctuary = santuário · captivity = cativeiro · pollinator = polinizador · fundraising = arrecadação de fundos",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Kenji faz seu primeiro dia de voluntariado em um santuário e decide voltar.",
+        "Kenji visita um santuário, mas não gosta e decide não voltar.",
+        "O texto mostra um dia de trabalho cansativo, mas gratificante, e a promessa de voltar com a irmã."
+      ],
+      [
+        "Quem paga a maior parte das despesas do santuário?",
+        "A arrecadação de fundos da entidade sem fins lucrativos.",
+        "O governo da cidade, por meio de impostos.",
+        "O texto diz que a nonprofit administra o local e que fundraising pagava quase tudo."
+      ],
+      [
+        "O que a última frase sugere sobre Kenji?",
+        "Que ele ficou tão envolvido no trabalho que nem pensou no celular.",
+        "Que ele estava com o celular quebrado.",
+        "Ele percebe que não olhou o celular nenhuma vez, o que mostra que estava concentrado."
+      ]
+    ],
+    "mission": [
+      "Você visitou um lugar da natureza (parque, reserva, jardim). Conte a um amigo o que viu, o que aprendeu e se recomenda a visita. Escreva 3 ou 4 frases completas.",
+      "Use o passado para a visita, vocabulário do tema (sanctuary, invasive, migrate) e dê uma opinião no final.",
+      "Last Sunday, I visited a wildlife sanctuary near my city. The guide explained that many birds migrate there every winter. I learned how invasive plants hurt the local animals, so I recommend the visit.",
+      "Your friend says: “I don’t like walking in nature. Is there anything for me?” What will you say?",
+      "Sugira uma atividade no mesmo lugar que combine com quem não gosta de caminhar.",
+      "Yes, there is a small visitor center with videos and a café. You can also help with fundraising, which doesn’t need any walking.",
+      "Com o professor, descreva uma visita a um lugar natural em quatro frases completas."
+    ],
+    "turn": [
+      6,
+      "I bought a ticket to the zoo yesterday.",
+      "A pergunta é se plantas invasoras são um problema no santuário. Falar de um ingresso de zoológico não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Umas trezentas pessoas, mais do que esperavam",
+      "Umas trinta pessoas, menos do que esperavam",
+      "Quantas pessoas foram ao comício, segundo Lia?"
+    ],
+    "change": [
+      "1",
+      "three",
+      "four",
+      "O número de pessoas no comício"
+    ],
+    "grammar": [
+      "We stand for clean water, and in the long run, more people will join us.",
+      "We support clean water, and over time, more people will join us.",
+      "I thought the rally ___ be small, but it was huge.",
+      "would",
+      "will",
+      "Esta revisão junta o futuro no passado (I thought it would be small), unless e even if, expressões de causa (owing to) e opinião (as far as I know, in the long run).",
+      "As far as I know, about three hundred people came.",
+      "As far as I know, about three hundred students came.",
+      "Escreva 3 frases sobre um evento recente, usando was going to ou would, uma causa (due to) e uma opinião.",
+      "I was going to stay home, but my friend asked me to join the rally. Due to the good weather, many people came. In the long run, I think events like this help.",
+      "Reescreva “If we don’t act, nothing will change” usando unless."
+    ],
+    "story": "Lia was nervous before the rally by the river. She was going to speak first, and she had only fifty people on her list. As far as she knew, most of the youth club from the high school would not come, because exams were that week. “It will be a small rally,” she told her friend Pedro. “But at least we will raise awareness.”\n\nOn Saturday morning, Lia arrived early and saw a surprising scene. Owing to a post that went viral, hundreds of teenagers were walking toward the riverbank with homemade signs. They started to chant before the speeches began, and a local shop even gave them free paint. Lia’s hands were shaking, but she stepped on the small platform.\n\n“We stand for clean water,” she said into the microphone. “Unless we act now, this river will not be safe for our children.” The crowd cheered. Later, a reporter asked whether the rally would change anything. Lia thought for a moment. “Even if it doesn’t change things tomorrow,” she answered, “in the long run, more people will join us.”",
+    "words": "rally = comício · chant = entoar · raise awareness = conscientizar · in the long run = a longo prazo",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Lia esperava um comício pequeno, mas muitos jovens aparecem e reforçam a causa do rio.",
+        "O comício é cancelado porque quase ninguém aparece.",
+        "O texto mostra que Lia esperava pouca gente e que centenas de adolescentes chegaram."
+      ],
+      [
+        "Por que Lia achava que o comício seria pequeno?",
+        "Porque os alunos tinham provas naquela semana.",
+        "Porque a prefeitura não deu autorização.",
+        "O texto diz que a maioria do grupo de jovens provavelmente não viria por causa das provas."
+      ],
+      [
+        "O que a resposta final de Lia sugere sobre ela?",
+        "Que ela é otimista e pensa na mudança a longo prazo.",
+        "Que ela está decepcionada e quer desistir da campanha.",
+        "Ela diz que, mesmo sem mudança imediata, mais pessoas vão se juntar a eles com o tempo."
+      ]
+    ],
+    "mission": [
+      "Você ajudou a organizar um evento (um comício, uma feira, um mutirão). Conte o que esperava, o que aconteceu e o que pensa que mudará no futuro. Escreva 3 ou 4 frases.",
+      "Use was going to ou would para o que esperava, uma causa (owing to) e uma opinião (in the long run).",
+      "I was going to organize a small cleanup in my street. Owing to a post on social media, forty neighbors came. I think, in the long run, our street will be cleaner and more united.",
+      "A neighbor says: “Unless you do this every month, nothing will change.” How do you respond?",
+      "Concorde em parte e proponha um plano de continuidade.",
+      "You’re right, and I’ll try. Even if we can’t do it every month, we can meet every two months and ask the city for help.",
+      "Com o professor, conte um evento usando uma frase com cada ponto: was going to, unless, owing to e uma opinião."
+    ],
+    "turn": [
+      4,
+      "The river is very cold in the winter.",
+      "A fala pergunta se ninguém pagou pelos cartazes. Falar do frio do rio no inverno não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Ele também tem ciúme porque o outro é descontraído e engraçado em festas",
+      "Ele também tem ciúme porque o outro ganha mais dinheiro",
+      "Por que o segundo irmão diz que também tem ciúme?"
+    ],
+    "change": [
+      "2",
+      "parties",
+      "meetings",
+      "Onde o irmão é descontraído e engraçado"
+    ],
+    "grammar": [
+      "But I’m fond of you, and I’m proud of you.",
+      "But I really like you, and I feel proud when I think about you.",
+      "Kenji is jealous ___ his brother’s friends.",
+      "of",
+      "with",
+      "Muitos adjetivos de emoção pedem uma preposição fixa. Com jealous, envious, fond e proud usamos of: jealous of you, fond of her, proud of them. Não dizemos jealous with nem fond with.",
+      "I’m fond of my brother.",
+      "I’m proud of my brother.",
+      "Escreva uma frase com jealous of ou fond of sobre alguém da sua família.",
+      "I’m a little jealous of my cousin because she travels a lot, but I’m also fond of her.",
+      "Reescreva “I feel proud when I think about you” usando proud of."
+    ],
+    "story": "Every Sunday, the Tanaka family has a barbecue in the backyard, and every Sunday Rafael watches his younger brother Leo with a knot in his stomach. Leo is funny and popular, and everybody seems to adore him. Rafael is quietly envious of him, although he would never say it out loud. The rivalry between them started years ago, when Leo was possessive about the grill and Rafael was possessive about their grandfather’s attention.\n\nThis afternoon, Leo told a long joke, and the whole family laughed. Rafael became sulky and began to grumble about the burnt meat. His sister Aiko noticed and sat next to him. “You’re jealous of Leo, aren’t you?” she asked gently. Rafael wanted to deny it, but he felt insecure, so he told the truth.\n\nAiko was not surprised. She said that Leo was jealous of Rafael, too, because Rafael had a good job and a calm confidence. “You two are fond of each other,” she said, “but you never say it.” Later, Rafael walked to the grill and told Leo that he was proud of him. Leo hugged him, and for the first time in years, the brothers were affectionate in front of everybody.",
+    "words": "envious = com inveja · possessive = possessivo · grumble = resmungar",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Dois irmãos descobrem que sentem ciúme um do outro e começam a se aproximar.",
+        "Dois irmãos brigam no churrasco e decidem não se ver mais aos domingos.",
+        "Aiko revela que Leo também tem ciúme, e no final Rafael diz que tem orgulho do irmão e eles se abraçam."
+      ],
+      [
+        "Por que Rafael ficou emburrado durante o churrasco?",
+        "Porque Leo contou uma piada e todos riram, o que despertou seu ciúme.",
+        "Porque Leo queimou a carne e a família reclamou dele.",
+        "Rafael reclamou da carne queimada, mas o motivo real foi a piada de Leo e a atenção que ele recebeu."
+      ],
+      [
+        "O que a atitude final de Rafael sugere?",
+        "Que dizer o que sente ajudou a diminuir a rivalidade.",
+        "Que ele ainda tem ciúme, mas prefere fingir que não tem.",
+        "Ele conta a Leo que tem orgulho dele, e o abraço mostra que a rivalidade perdeu força depois da conversa."
+      ]
+    ],
+    "mission": [
+      "Você sente um pouco de ciúme de alguém próximo, mas também gosta muito dessa pessoa. Conte isso a um amigo em 3 ou 4 frases.",
+      "Use jealous of para o ciúme, fond of ou proud of para o carinho, e explique o motivo com because.",
+      "I’m a little jealous of my cousin Bia because she travels all the time. However, I’m very fond of her, and I’m proud of her new job. I think I just need to stop comparing myself to other people.",
+      "Have you told her how you feel? She told me last week that she’s jealous of you, too.",
+      "Diga que não sabia, que está surpreso e que vai convidá-la para jantar neste fim de semana.",
+      "Really? I had no idea. I’m surprised, but I’m happy to hear that. I’ll invite her to dinner this weekend, and we’ll talk.",
+      "Com o professor, fale de duas pessoas: uma de quem você tem um pouco de ciúme e outra de quem você tem orgulho."
+    ],
+    "turn": [
+      1,
+      "Yes, the barbecue starts at noon on Saturday.",
+      "Ele confessou que sente inveja e não gosta disso. Falar do horário do churrasco não responde a essa confissão."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Ela odeia ficar uma hora na fila",
+      "Ela odeia o preço do restaurante",
+      "O que ela odeia no restaurante tailandês?"
+    ],
+    "change": [
+      "3",
+      "ten",
+      "eleven",
+      "A hora em que ela quer estar em casa"
+    ],
+    "grammar": [
+      "I prefer cuddling on the couch with a movie and tea.",
+      "I prefer to cuddle on the couch with a movie and tea.",
+      "I hate ___ in line for an hour.",
+      "standing",
+      "stand",
+      "Depois de love, hate, like e prefer podemos usar o verbo com -ing (I hate standing) ou com to (I prefer to stay). Não usamos o verbo no infinitivo sem to: I hate stand está errado.",
+      "I dislike cooking on Fridays.",
+      "I enjoy cooking on Fridays.",
+      "Escreva uma frase dizendo o que você prefere fazer numa sexta à noite, com prefer + -ing ou to.",
+      "On Friday nights, I prefer to stay home and watch a movie, because I’m always tired after work.",
+      "Reescreva “I prefer cuddling on the couch” usando prefer to."
+    ],
+    "story": "Carla and Dan have a rule: Friday is date night. But last week they could not agree. Carla wanted to eat out, because she had cooked all week and did not feel like washing dishes. Dan, her husband, only wanted to stay home.\n\n“I dread waiting for a table,” he said. “And I dislike shouting over loud music.” Carla sighed. She loved trying new restaurants, but she also understood him. He worked long hours, and by Friday he was exhausted.\n\nDan thought for a moment. He did not want to disappoint his spouse, so he suggested a plan. They would book a table for six o’clock, before the crowd arrived, and be home by eight. Then they could cuddle on the couch and watch an old movie. Carla smiled. She admitted that she loved to snuggle under a blanket with him, too.\n\nThe dinner was quick and delicious, and the restaurant was almost empty. At home, Dan made popcorn without being asked. Carla realized that a good date night does not need to be perfect. It only needs a little compromise from both people.",
+    "words": "dread = temer/ter pavor de · cuddle = ficar agarradinho · spouse = cônjuge",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um casal resolve a divergência sobre a sexta à noite combinando as duas ideias.",
+        "Um casal decide parar de sair às sextas porque nunca concorda.",
+        "Eles reservam um jantar cedo e depois ficam em casa com um filme, então os dois cedem um pouco."
+      ],
+      [
+        "Por que Dan não gostava de sair para jantar?",
+        "Porque ele odeia esperar por mesa e acha o barulho alto.",
+        "Porque ele não gosta de comida tailandesa.",
+        "Dan diz que tem pavor de esperar por uma mesa e não gosta de gritar para ser ouvido com a música alta."
+      ],
+      [
+        "O que o final do texto sugere sobre o casal?",
+        "Que pequenos acordos tornam a noite melhor para os dois.",
+        "Que Carla perdeu e fez tudo do jeito de Dan.",
+        "Carla percebe que um bom encontro só precisa de um pouco de compromisso dos dois, e ambos conseguem o que queriam."
+      ]
+    ],
+    "mission": [
+      "Seu amigo quer sair, mas você prefere ficar em casa. Explique o que você gosta e o que não gosta de fazer na sexta à noite e proponha um acordo. Escreva 3 ou 4 frases.",
+      "Use hate/dislike + -ing, prefer + to ou -ing, e termine com uma proposta usando We could.",
+      "I love going out with you, but I hate waiting in line on Fridays. I prefer to stay home and cook something simple. We could go out for dinner on Saturday, and tonight we could watch a movie at my place.",
+      "Saturday is bad for me because I have to work late. What about Sunday lunch?",
+      "Aceite o almoço de domingo, diga que prefere um lugar sem fila e pergunte onde ele quer comer.",
+      "Sunday lunch is fine with me. I prefer to eat early to avoid the crowd, so let’s meet at noon. Where do you feel like going?",
+      "Com o professor, diga duas coisas que você ama fazer, duas que odeia e uma que prefere em vez de outra."
+    ],
+    "turn": [
+      2,
+      "Yes, I love the blue dress you bought yesterday.",
+      "Ela sugeriu reservar uma mesa para as sete. Falar de um vestido não responde a essa sugestão."
+    ],
+    "examples": {
+      "eat out": [
+        "We eat out every Friday because nobody wants to cook.",
+        "Nós comemos fora toda sexta porque ninguém quer cozinhar."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "3",
+      "Rosa vai com ela contar aos pais amanhã de manhã",
+      "Rosa vai contar aos pais sozinha amanhã à noite",
+      "O que Rosa oferece à amiga?"
+    ],
+    "change": [
+      "6",
+      "Monday",
+      "Thursday",
+      "O dia em que elas vão começar"
+    ],
+    "grammar": [
+      "We’ve always been there for each other, haven’t we?",
+      "We’ve always been there for one another, haven’t we?",
+      "We always help ___ when things get hard.",
+      "each other",
+      "ourselves each",
+      "Each other e one another expressam uma ação recíproca entre duas ou mais pessoas: We help each other significa que eu ajudo você e você me ajuda. Each other é mais comum entre duas pessoas e one another entre várias.",
+      "We understand each other.",
+      "We recommend each other.",
+      "Escreva uma frase dizendo como você e um amigo se ajudam, usando each other ou one another.",
+      "My best friend and I always call each other when we have a bad day, and we never judge one another.",
+      "Reescreva “Rosa helps Ana, and Ana helps Rosa” usando each other."
+    ],
+    "story": "When the magazine closed, Bianca and Tati lost their jobs on the same day. They sat in a café with tears in their eyes, and neither of them knew what to say. Then Tati whispered, “I will always be there for you.” Bianca smiled. They had been friends for ten years, and they could confide in each other about anything.\n\nThe next weeks were hard. Bianca was afraid of money problems, so she called Tati every night. Tati was very considerate. She never complained, and she always tried to reassure her. “We can lean on each other,” she said. “Nobody else understands this like we do.” They decided to bond with other freelancers, too, and they joined an online group.\n\nOne Monday, they started a small design studio at Tati’s kitchen table. Their first client found them because a friend recommended them. Bianca laughed. She said that many people had promised to stand by her, but only Tati really did. Now the two friends help one another every day, and they share every job they hear about.",
+    "words": "tears = lágrimas · considerate = atencioso · lean on = apoiar-se em",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Duas amigas demitidas se apoiam e abrem juntas um pequeno negócio.",
+        "Duas amigas demitidas brigam e cada uma procura emprego sozinha.",
+        "Elas se apoiam desde o dia da demissão e começam um estúdio de design na cozinha de Tati."
+      ],
+      [
+        "O que Tati fazia nas semanas difíceis?",
+        "Ela ouvia Bianca, tentava tranquilizá-la e nunca reclamava.",
+        "Ela dava dinheiro a Bianca todo mês.",
+        "O texto diz que Tati era atenciosa, nunca reclamava e tentava tranquilizar a amiga."
+      ],
+      [
+        "O que o final do texto sugere sobre a amizade delas?",
+        "Que o apoio mútuo foi mais importante do que a ajuda de outras pessoas.",
+        "Que elas só ficaram amigas depois de abrir o estúdio.",
+        "Bianca diz que muita gente prometeu apoiá-la, mas só Tati realmente fez isso. Elas já eram amigas havia dez anos."
+      ]
+    ],
+    "mission": [
+      "Um amigo próximo perdeu o emprego e está desanimado. Escreva a ele uma mensagem de apoio de 3 ou 4 frases.",
+      "Diga que vocês sempre estiveram lá um para o outro, ofereça ajuda concreta e use each other ou one another.",
+      "I’m sorry about your job, Leo. We’ve always been there for each other, so please lean on me. I can help you update your CV tonight, and we can send it to some people I know.",
+      "Thanks, but I’m embarrassed to tell my family. What if they think I failed?",
+      "Tranquilize-o, diga que perder um emprego não é fracasso e ofereça-se para estar com ele quando contar.",
+      "You didn’t fail. Companies close, and it happens to many people. I’ll go with you when you tell them, if you want me to.",
+      "Com o professor, conte uma situação em que você e um amigo se ajudaram, usando each other."
+    ],
+    "turn": [
+      0,
+      "No, I’ll take the bus to work on Monday.",
+      "Rosa disse que não queria ficar sozinha. Falar do ônibus para o trabalho não responde a esse pedido."
+    ],
+    "examples": {
+      "be there for": [
+        "Thank you for being there for me last year.",
+        "Obrigada por estar ao meu lado no ano passado."
+      ],
+      "bond with": [
+        "It takes time to bond with new coworkers.",
+        "Leva tempo para criar laços com colegas novos."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "1",
+      "Ele cozinhou macarrão sozinho ontem",
+      "Ele pediu uma pizza ontem à noite",
+      "O que Omar fez ontem?"
+    ],
+    "change": [
+      "7",
+      "noon",
+      "seven",
+      "A hora do almoço de domingo"
+    ],
+    "grammar": [
+      "But I fixed the sink myself, and I felt so proud!",
+      "But I fixed the sink by myself, and I felt so proud!",
+      "Hugo painted the walls ___.",
+      "himself",
+      "herself",
+      "Os pronomes reflexivos (myself, himself, herself) concordam com o sujeito. Eles enfatizam que a pessoa fez a ação sem ajuda: I did it myself. By myself também significa sozinho, sem companhia.",
+      "She cooked dinner herself.",
+      "She cooked lunch herself.",
+      "Escreva uma frase sobre algo que você fez sozinho ou com as próprias mãos, usando myself ou by myself.",
+      "Last month I painted my bedroom by myself, and I was very proud of the result.",
+      "Reescreva “I fixed the sink myself” usando by myself."
+    ],
+    "story": "Hugo moved into his first apartment in Curitiba at twenty-three. “I’m on my own now,” he told his mother proudly. She laughed and promised not to nag him about laundry. For the first week, Hugo felt self-confident. He assembled the bed by himself, and he even managed to fix a loose shelf.\n\nBut in the second week, the silence began to feel lonesome. He enjoyed some solitude after work, yet dinner alone was strange. One night he tried to bottle up his stress and said nothing to anyone. His sister called and noticed it right away. “You sound tired,” she said. “Why don’t you let off steam with a run?”\n\nHugo went to the park and ran for forty minutes. Afterward, he cooked pasta himself and invited his neighbor Lúcia for dinner. She brought dessert, and they talked for hours. Hugo understood that living alone does not mean being alone all the time. He could solve most problems by himself, but he could also ask for help when he needed it.",
+    "words": "nag = pegar no pé · bottle up = guardar para si · let off steam = descarregar a tensão",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Hugo aprende que morar sozinho é possível, mas que pedir ajuda e ter companhia também é importante.",
+        "Hugo desiste do apartamento novo e volta a morar com a mãe.",
+        "Ele se sente solitário na segunda semana, mas aprende a descarregar a tensão e convida uma vizinha para jantar."
+      ],
+      [
+        "O que Hugo fez para se sentir melhor?",
+        "Correu no parque e convidou uma vizinha para jantar.",
+        "Ligou para a mãe e pediu que ela fosse morar com ele.",
+        "Depois da sugestão da irmã, ele correu quarenta minutos e jantou com Lúcia."
+      ],
+      [
+        "O que o texto sugere sobre a primeira semana de Hugo?",
+        "Que ele estava animado e confiante, mas ainda não tinha sentido a solidão.",
+        "Que ele já se sentia triste e quis desistir no primeiro dia.",
+        "Na primeira semana ele se sentia confiante e resolvia tudo sozinho. A solidão só aparece na segunda semana."
+      ]
+    ],
+    "mission": [
+      "Conte a um amigo uma coisa que você fez sozinho e como se sentiu. Escreva 3 ou 4 frases.",
+      "Use myself ou by myself, diga o que foi difícil e termine contando como você se sentiu depois.",
+      "Last weekend I assembled a bookshelf by myself. It was difficult because the instructions were confusing, but I managed to finish it. I felt really proud, and next time I want to build a table myself.",
+      "That’s impressive! Could you help me with my desk on Saturday? I can’t do it on my own.",
+      "Aceite ajudar, mas diga que só pode à tarde e peça que ele compre as ferramentas.",
+      "Sure, I’d be happy to help. I can only come in the afternoon, though. Please buy the tools, and I’ll bring my own screwdriver.",
+      "Com o professor, descreva três coisas que você sabe fazer sozinho e uma que ainda precisa de ajuda."
+    ],
+    "turn": [
+      4,
+      "Yes, my sister lives in a small house near the beach.",
+      "Ele perguntou se o irmão se sente sozinho no apartamento. Falar da casa da irmã perto da praia não responde à pergunta."
+    ],
+    "examples": {
+      "bottle up": [
+        "Don’t bottle up your feelings. Talk to someone.",
+        "Não guarde seus sentimentos só para você. Converse com alguém."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "2",
+      "Ele estava com frio na barriga antes de entrar",
+      "Ele estava com muita fome antes de entrar",
+      "Como ele se sentia antes de entrar no restaurante?"
+    ],
+    "change": [
+      "6",
+      "Friday",
+      "Sunday",
+      "O dia do segundo jantar"
+    ],
+    "grammar": [
+      "I had butterflies in my stomach before I walked in.",
+      "I was very nervous before I walked in.",
+      "We really ___ it off from the first minute.",
+      "hit",
+      "took",
+      "Hit it off é uma expressão fixa: duas pessoas hit it off quando se dão bem logo de cara. Ter butterflies in your stomach é sentir frio na barriga. Expressões idiomáticas não mudam o verbo: não dizemos take it off nesse sentido.",
+      "We hit it off right away.",
+      "We hit it off last night.",
+      "Escreva duas frases sobre um primeiro encontro, real ou inventado, usando uma expressão como hit it off ou butterflies.",
+      "We met at a friend’s party, and we hit it off immediately. I had butterflies in my stomach when he asked for my number.",
+      "Reescreva “I was very nervous” usando butterflies."
+    ],
+    "story": "Teresa had sworn she would never go on another blind date. Her last one had talked about his car for two hours. But her cousin Paula insisted, and on Friday night, Teresa walked into a small Italian restaurant with butterflies in her stomach.\n\nJonas was already at the table, reading the menu with a nervous smile. They started with small talk about the weather, but within ten minutes they began to hit it off. They both loved old movies, and they both hated pineapple on pizza. When the waiter brought the wrong dish, Jonas made a joke, and it became their first inside joke.\n\nBy the end of dinner, Teresa was not head over heels, and she did not believe in love at first sight. Still, she wanted to see him again. Jonas suggested a double date with Paula and her husband the following weekend. Teresa agreed, although she was a little nervous. On the way home, she texted her cousin: “Okay, you were right. Thank you.” Paula answered with five happy faces and a very long message.",
+    "words": "blind date = encontro às cegas · inside joke = piada interna · double date = encontro de casais",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Teresa não queria ir a um encontro às cegas, mas acabou gostando de Jonas.",
+        "Teresa foi a um encontro às cegas e logo percebeu que não tinha nada em comum com Jonas.",
+        "Ela chegou nervosa, mas descobriu gostos em comum com Jonas e quis encontrá-lo de novo."
+      ],
+      [
+        "O que se tornou a primeira piada interna deles?",
+        "A piada que Jonas fez quando o garçom trouxe o prato errado.",
+        "A conversa sobre o carro do encontro anterior de Teresa.",
+        "O texto diz que Jonas fez uma piada quando veio o prato errado, e isso virou a primeira piada interna."
+      ],
+      [
+        "O que o final do texto sugere sobre Teresa?",
+        "Que ela está disposta a dar uma chance a Jonas sem pressa.",
+        "Que ela já está apaixonada e quer se casar com ele.",
+        "Ela não estava muito apaixonada nem acreditava em amor à primeira vista, mas queria vê-lo de novo e aceitou o encontro de casais."
+      ]
+    ],
+    "mission": [
+      "Conte a um amigo como foi um encontro ou um primeiro contato com alguém novo, real ou inventado. Escreva 3 ou 4 frases.",
+      "Use uma expressão como butterflies ou hit it off, diga o que vocês tinham em comum e se vão se ver de novo.",
+      "I had butterflies in my stomach before I met Daniel, but we hit it off right away. We both love hiking, and he made me laugh a lot. I think we’ll see each other again next weekend.",
+      "Daniel texted me. He wants to invite his sister and her boyfriend. Is a double date okay?",
+      "Diga que não tem problema, mas que você prefere um lugar tranquilo, e pergunte qual é o dia.",
+      "That’s fine with me. I prefer a quiet place, so let’s avoid the busy restaurants downtown. What day are you thinking about?",
+      "Com o professor, conte uma situação em que você ficou nervoso antes de conhecer alguém."
+    ],
+    "turn": [
+      6,
+      "The pizza here is too expensive for me.",
+      "Ele convidou a moça para jantar de novo na sexta. Reclamar do preço da pizza não responde ao convite."
+    ],
+    "examples": {
+      "have a crush": [
+        "She has a crush on her classmate, but she is too shy to tell him.",
+        "Ela tem uma queda pelo colega de classe, mas é tímida demais para contar."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "1",
+      "O namorado agora mora em Chicago",
+      "O namorado agora mora em Boston",
+      "Onde Mark mora agora?"
+    ],
+    "change": [
+      "6",
+      "March",
+      "June",
+      "O mês da visita"
+    ],
+    "grammar": [
+      "Why don’t you tell me how you feel about the distance?",
+      "You could tell me how you feel about the distance.",
+      "Why don’t you ___ him this weekend?",
+      "call",
+      "calling",
+      "Para dar um conselho delicado usamos Why don’t you + verbo simples ou You could + verbo simples. Depois dessas estruturas, o verbo fica na forma base: Why don’t you call him? You could visit her. Não usamos -ing nem to.",
+      "You could visit him in March.",
+      "You could visit him in June.",
+      "Escreva um conselho delicado para um amigo que está cansado do trabalho, usando Why don’t you ou You could.",
+      "Why don’t you take a few days off? You could also talk to your boss about working fewer hours.",
+      "Reescreva “You should call him” de forma mais delicada, usando You could."
+    ],
+    "story": "Lucas is the kind of person who says exactly what he thinks. His friends call him blunt, and sometimes it gets him in trouble. One evening, his younger sister Ana came to his apartment with a big decision: a university in Berlin had offered her a place, and she had one week to answer.\n\n“Just go,” Lucas almost said. But he stopped. Ana looked impatient and scared at the same time, and he knew she needed something different. He decided to be tactful. “Why don’t you write down the good and bad things?” he asked. “You could also talk to Mom before you decide.” Ana nodded. She said that she could not make sense of her feelings, because every hour she changed her mind.\n\nLucas told her not to hurry. “Sleep on it,” he said. The next morning, she called him with a clear voice. She wanted to go. Lucas was proud of her. “I’ll miss you,” he said, “but I’ll visit you in the spring.” Ana laughed and told him that, for once, his advice had been gentle.",
+    "words": "blunt = direto demais · tactful = delicado · sleep on it = pensar com calma até amanhã",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um irmão direto aprende a aconselhar a irmã com delicadeza.",
+        "Um irmão convence a irmã a recusar a vaga na universidade.",
+        "Lucas usa sugestões delicadas e deixa Ana decidir sozinha. No final ela escolhe ir."
+      ],
+      [
+        "Que conselho Lucas deu a Ana?",
+        "Anotar os pontos bons e ruins e conversar com a mãe.",
+        "Aceitar a vaga imediatamente, sem pensar muito.",
+        "Ele diz Why don’t you write down the good and bad things e You could also talk to Mom."
+      ],
+      [
+        "O que a última frase do texto sugere?",
+        "Que Ana percebeu que Lucas, dessa vez, foi menos brusco do que de costume.",
+        "Que Ana ficou chateada porque Lucas não disse o que realmente pensava.",
+        "Ana ri e diz que, pela primeira vez, o conselho do irmão foi gentil, mostrando que ele mudou de postura."
+      ]
+    ],
+    "mission": [
+      "Uma amiga está cansada do trabalho e pensa em pedir demissão. Dê a ela um conselho delicado em 3 ou 4 frases.",
+      "Comece mostrando que você entende, use Why don’t you e You could, e sugira esperar antes de decidir.",
+      "I understand that you’re tired, Marina. Why don’t you take a week off before you decide? You could also talk to your boss about changing your schedule. Sleep on it, and call me if you want to talk.",
+      "I already talked to my boss, and he said no. Now I feel even worse.",
+      "Mude o conselho: sugira procurar outras vagas à noite e pergunte se ela quer ajuda com o currículo.",
+      "I’m sorry to hear that. Why don’t you look for other jobs in the evenings? You could send your résumé to a few companies, and I can help you update it.",
+      "Com o professor, dê dois conselhos delicados para alguém que está estressado com os estudos."
+    ],
+    "turn": [
+      2,
+      "Yes, I bought a train ticket to Boston yesterday.",
+      "Ela convidou Elena a contar o que sente sobre a distância. Falar de uma passagem de trem para Boston não responde ao convite."
+    ],
+    "examples": {
+      "drive me crazy": [
+        "His loud music drives me crazy at night.",
+        "A música alta dele me deixa maluca à noite."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "2",
+      "Ele pede desculpas por ter gritado com ela",
+      "Ele pede desculpas por ter chegado atrasado",
+      "Pelo que Noah pede desculpas?"
+    ],
+    "change": [
+      "7",
+      "lunch",
+      "coffee",
+      "O que eles vão fazer ao meio-dia"
+    ],
+    "grammar": [
+      "It won’t happen again, I promise.",
+      "I promise that I won’t do it again.",
+      "I apologize ___ yelling at you.",
+      "for",
+      "of",
+      "Apologize pede a preposição for antes do motivo: I apologize for yelling at you, I apologize for being late. Para prometer que não vai se repetir, use It won’t happen again.",
+      "I apologize for yelling at you.",
+      "I apologize for being late.",
+      "Escreva um pedido de desculpas curto por algo que você fez e prometa que não vai se repetir.",
+      "I apologize for interrupting you in the meeting. It was rude, and it won’t happen again.",
+      "Reescreva “Sorry I was late” de forma mais formal, usando I apologize for."
+    ],
+    "story": "Coach Martins had coached the youth team for fifteen years, and he almost never raised his voice. But after a bad loss last Saturday, he began to yell at Davi, the goalkeeper, in front of everyone. The other boys looked at their shoes, and Davi gave him a long glare before he walked away.\n\nThat night, the coach could not sleep. “I was out of line,” he told his wife. “I tend to lose my temper when I’m tired, and I was thoughtless.” She answered that he needed to own up to it. “I know,” he said. “I have to swallow my pride and apologize.”\n\nOn Monday, he asked Davi to stay after practice. “I apologize for yelling at you,” he said. “The mistake was not only yours, and I take the blame for the whole game. I went too far, and it won’t happen again.” Davi was quiet for a moment, then shook his hand. “Thanks, Coach. I’ll try to be better, too.” The next Saturday, the team won two to nothing, and Coach Martins smiled for the first time in weeks.",
+    "words": "glare = olhar furioso · own up = assumir o erro · take the blame = assumir a culpa",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um técnico percebe que errou ao gritar com um jogador e pede desculpas.",
+        "Um técnico pune o goleiro e o time vence na semana seguinte.",
+        "O técnico se arrepende de ter gritado com Davi e pede desculpas na segunda-feira."
+      ],
+      [
+        "Por que o técnico disse que assumia a culpa?",
+        "Porque o erro do jogo não foi só de Davi e ele havia exagerado na reação.",
+        "Porque ele havia escalado o time errado.",
+        "Ele diz que o erro não foi apenas de Davi e que went too far ao gritar com ele."
+      ],
+      [
+        "O que se pode concluir sobre a reação de Davi?",
+        "Que ele aceitou o pedido de desculpas e quis melhorar também.",
+        "Que ele continuou irritado e saiu do time.",
+        "Davi fica em silêncio, aperta a mão do técnico e diz que também vai tentar melhorar."
+      ]
+    ],
+    "mission": [
+      "Você respondeu mal a um colega durante uma reunião. Escreva a ele um pedido de desculpas de 3 ou 4 frases.",
+      "Use I apologize for, reconheça o erro, explique brevemente o motivo e prometa que não vai se repetir.",
+      "I apologize for the way I spoke to you in the meeting. I was stressed, but that’s no excuse, and I was out of line. It won’t happen again, and I’d like to buy you coffee tomorrow.",
+      "Thanks for saying that. But I’m still upset, and I need a few days to cool off.",
+      "Aceite a decisão, diga que entende e deixe claro que ela pode procurar você quando quiser.",
+      "I understand. Take all the time you need. If you want to talk, I’m here, and I’ll give you space until then.",
+      "Com o professor, simule um pedido de desculpas por um atraso e responda aceitando ou não as desculpas."
+    ],
+    "turn": [
+      3,
+      "Yes, I’ll send the report on Thursday morning.",
+      "Ela disse que ele a envergonhou na frente de todos. Prometer enviar o relatório na quinta não responde a essa queixa."
+    ],
+    "examples": {
+      "go too far": [
+        "The joke was funny, but he went too far.",
+        "A piada foi engraçada, mas ele foi longe demais."
+      ],
+      "own up": [
+        "If you break something, you should own up to it.",
+        "Se você quebrar alguma coisa, deve assumir o erro."
+      ],
+      "swallow my pride": [
+        "I had to swallow my pride and ask for help.",
+        "Tive que engolir meu orgulho e pedir ajuda."
+      ],
+      "yell at": [
+        "Please don’t yell at the children.",
+        "Por favor, não grite com as crianças."
+      ],
+      "get on my nerves": [
+        "His constant complaining gets on my nerves.",
+        "As reclamações constantes dele me irritam."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "1",
+      "O avô tinha noventa anos",
+      "O avô tinha oitenta anos",
+      "Que idade tinha o avô de Tom?"
+    ],
+    "change": [
+      "3",
+      "river",
+      "lake",
+      "Onde Tom pescava com o avô"
+    ],
+    "grammar": [
+      "I’m so sorry to hear that.",
+      "I was so sorry to hear that.",
+      "I’m sorry ___ hear that.",
+      "to",
+      "for",
+      "Para reagir a uma má notícia dizemos I’m sorry to hear that. A estrutura é sorry + to + verbo. Já sorry for your loss usa for porque vem seguido de um substantivo, não de um verbo.",
+      "I’m sorry to hear that.",
+      "I’m glad to hear that.",
+      "Escreva duas frases para consolar um colega que perdeu um parente próximo.",
+      "I’m so sorry for your loss. If you need a shoulder to cry on, I’m here for you.",
+      "Reescreva “I’m sorry to hear that” para reagir a uma boa notícia, usando glad."
+    ],
+    "story": "Nobody expected Mr. Silva to pass away so suddenly. He had been the janitor at the office for twenty years, and everyone loved him. When Carol heard the news on Tuesday morning, she did not know what to do. She had never comforted anyone after a death, and she was afraid of saying something wrong.\n\nHis daughter Rita, who also worked at the office, came in on Wednesday with red eyes. Carol walked over slowly. “I’m so sorry for your loss,” she said quietly. “If you need a shoulder to cry on, I’m here.” Rita started to cry, and Carol hugged her. They sat in the break room for an hour. Carol listened and did not give advice. When Rita said that she felt guilty for being so busy lately, Carol told her to look on the bright side: her father had known how much she loved him.\n\nAt the end of the day, Carol wrote Rita a short card. “Keep your chin up, and hang in there,” it said. “We’ll have lunch together every day this week.” Rita called her that night to say that the words, and the company, were a real consolation.",
+    "words": "janitor = zelador · shoulder to cry on = ombro amigo · consolation = consolo",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma colega aprende a consolar alguém que perdeu o pai, apenas ouvindo e estando presente.",
+        "Uma colega tenta distrair Rita com um passeio para que ela esqueça a perda.",
+        "Carol ouve Rita, não dá conselhos demais e escreve um cartão. O apoio dela é um consolo para Rita."
+      ],
+      [
+        "Por que Carol estava com medo no início?",
+        "Porque nunca tinha consolado alguém depois de uma morte e temia dizer algo errado.",
+        "Porque não conhecia o Sr. Silva e não sabia quem era Rita.",
+        "O texto diz que ela nunca tinha consolado ninguém depois de uma morte. Além disso, todos no escritório gostavam do Sr. Silva."
+      ],
+      [
+        "O que o cartão sugere sobre a amizade entre as duas?",
+        "Que Carol quer continuar ao lado de Rita nos próximos dias.",
+        "Que Carol só quer que Rita volte logo ao trabalho.",
+        "Carol promete almoçar com Rita todos os dias naquela semana, o que mostra que pretende acompanhá-la."
+      ]
+    ],
+    "mission": [
+      "Um colega acabou de perder uma pessoa próxima. Escreva a ele uma mensagem de apoio de 3 ou 4 frases.",
+      "Comece com I’m so sorry to hear that ou sorry for your loss, ofereça ajuda concreta e evite dar conselhos demais.",
+      "I’m so sorry to hear about your aunt, Pedro. I know how close you were. If you need a shoulder to cry on, I’m here for you. Hang in there, and let me know if I can cover your shift on Friday.",
+      "Thank you. I have to travel tomorrow, and I’m worried about my project at work.",
+      "Diga que não se preocupe, ofereça-se para cuidar do projeto e pergunte o que precisa ser feito.",
+      "Please don’t worry about the project. I’ll take care of it while you’re away. Just send me the files tonight and tell me what’s urgent.",
+      "Com o professor, pratique três frases para consolar alguém e uma para oferecer ajuda."
+    ],
+    "turn": [
+      4,
+      "I need to buy a new phone charger today.",
+      "Ela pediu a Tom que visse o lado bom, lembrando das boas lembranças. Falar de um carregador de celular não tem relação com isso."
+    ],
+    "examples": {
+      "pass away": [
+        "My grandmother passed away last spring, and we still miss her.",
+        "Minha avó faleceu na primavera passada, e ainda sentimos saudade dela."
+      ],
+      "cheer someone up": [
+        "I bought some flowers to cheer my sister up.",
+        "Comprei flores para animar minha irmã."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "2",
+      "A briga foi por causa de uma casa",
+      "A briga foi por causa de um carro",
+      "Por que as irmãs brigaram?"
+    ],
+    "change": [
+      "7",
+      "four",
+      "five",
+      "A hora do café no sábado"
+    ],
+    "grammar": [
+      "We always used to get along so well, remember?",
+      "We always got along so well, remember?",
+      "We used to ___ along really well.",
+      "get",
+      "go",
+      "Get along (with someone) significa se dar bem. Fall out é brigar e se afastar, e make up é fazer as pazes. Phrasal verbs têm combinações fixas: get along, não go along, nesse sentido.",
+      "We fell out over money.",
+      "We fell out over a house.",
+      "Escreva duas frases sobre uma briga que terminou bem, usando fall out e make up.",
+      "My brother and I fell out last year because of a stupid joke. We made up at dinner, and now we get along better than before.",
+      "Reescreva “We had a fight” usando fall out."
+    ],
+    "story": "Rui and Tiago were cousins who grew up like brothers, but when their grandfather left them a small bakery, everything changed. They began to bicker about prices, recipes, and even the color of the walls. After three months, the small arguments became a real feud, and they fell out completely.\n\nFor a year, they gave each other the silent treatment. At family parties, they sat at opposite tables, and the bad blood between them made everybody uncomfortable. Their grandmother was very sad. “Your grandfather wanted you to make peace,” she said, but neither of them listened.\n\nThen the bakery almost closed because of a broken oven. Rui needed help, and he finally called Tiago. They talked for two hours. It was not easy, but both of them wanted to bury the hatchet. They apologized, and they agreed to cool off before making any future decision. On Sunday, they fixed the oven together, and their grandmother cried with joy. Months later, they began to reconcile in a deeper way, and they got along better than ever.",
+    "words": "bicker = discutir por bobagens · feud = rixa · bury the hatchet = enterrar o machado de guerra",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Dois primos brigam por causa de uma padaria herdada e acabam fazendo as pazes.",
+        "Dois primos vendem a padaria e deixam de se falar para sempre.",
+        "A briga dura um ano, mas um problema na padaria faz Rui ligar para Tiago e eles se reconciliam."
+      ],
+      [
+        "O que levou Rui a ligar para Tiago?",
+        "O forno quebrado, que quase fez a padaria fechar.",
+        "Um pedido da avó na festa de família.",
+        "O texto diz que o forno quebrou, a padaria quase fechou e Rui precisou de ajuda."
+      ],
+      [
+        "O que o texto sugere sobre a avó dos primos?",
+        "Que ela sofria com a briga e queria ver os netos juntos.",
+        "Que ela era a culpada pela briga por causa da herança.",
+        "Ela estava muito triste, pediu que fizessem as pazes e chorou de alegria quando eles consertaram o forno juntos."
+      ]
+    ],
+    "mission": [
+      "Você brigou com um amigo ou parente e quer fazer as pazes. Escreva uma mensagem a essa pessoa em 3 ou 4 frases.",
+      "Mencione a briga com fall out, diga que se arrepende e proponha um encontro para fazer as pazes.",
+      "Hi, Carlos. I hate that we fell out over something so small. I’m sorry I gave you the silent treatment. We used to get along so well, so can we make up over coffee on Saturday?",
+      "I’m glad you wrote. But I’m still hurt, and I can’t meet on Saturday.",
+      "Mostre que entende, proponha outro dia e diga que ele pode escolher o lugar.",
+      "I understand, and I’m not in a hurry. How about Tuesday evening? You can choose the place, and I’ll be there.",
+      "Com o professor, conte uma briga que você já teve e como vocês fizeram as pazes."
+    ],
+    "turn": [
+      2,
+      "My new phone has a very good camera.",
+      "Mia disse que odeia ter brigado por causa de uma casa. Falar da câmera de um celular não responde a esse sentimento."
+    ],
+    "examples": {
+      "squabble": [
+        "The kids squabble about everything in the car.",
+        "As crianças brigam por tudo dentro do carro."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "2",
+      "Ela tinha carinho pelo apartamento velho deles",
+      "Ela tinha ciúme do apartamento novo dele",
+      "Do que ela sentia carinho?"
+    ],
+    "change": [
+      "4",
+      "March",
+      "June",
+      "O mês da visita"
+    ],
+    "grammar": [
+      "Why don’t you visit us in March?",
+      "You could visit us in March.",
+      "We haven’t seen ___ in ten years.",
+      "each other",
+      "ourselves",
+      "Nesta revisão: jealous of / fond of (adjetivo + of), by myself (sozinho), each other (ação recíproca), Why don’t you (conselho) e I apologize for (desculpa). Ourselves seria reflexivo, não recíproco: We haven’t seen each other.",
+      "I live by myself now.",
+      "I lived by myself then.",
+      "Escreva 3 frases sobre um reencontro, usando fond of, each other e I apologize for.",
+      "I’m very fond of my old friend Ana. We haven’t seen each other for years. I apologize for not calling you more often.",
+      "Reescreva “You could visit us” usando Why don’t you."
+    ],
+    "story": "Camila was the maid of honor at the wedding of her bestie, Julia, and she had been nervous for weeks. She had to give a speech, and she had not seen many of the guests in years. At the reception, a long-lost friend named Ben walked up to her. They had shared an apartment ten years ago, and they had not talked since a big fight.\n\n“I apologize for what I said back then,” Ben told her. Camila shook her head. “I was jealous of your new job, so I was unfair, too.” They laughed and felt a wave of nostalgia. Ben was the best man, and he had cried during the vows. Camila teased him about it, and he admitted that he was a sentimental person.\n\nLater, the newlyweds danced, and everyone clapped. Ben invited Camila to dance, and she said yes, even though she was terrible at it. “Why don’t we visit Julia in the spring?” Ben asked. “We could have a blast together.” Camila smiled. She had arrived by herself, but she was leaving with an old friend again.",
+    "words": "bestie = melhor amiga · long-lost = perdido há muito tempo · vows = votos de casamento",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Dois amigos que brigaram há anos se reencontram num casamento e se reconciliam.",
+        "Dois amigos se conhecem pela primeira vez num casamento e decidem se mudar juntos.",
+        "Ben e Camila dividiram apartamento há dez anos, brigaram e se reencontram na festa, onde pedem desculpas."
+      ],
+      [
+        "Por que Camila estava nervosa antes da festa?",
+        "Porque ia fazer um discurso e não via muitos convidados havia anos.",
+        "Porque tinha medo de dançar na frente de todos.",
+        "O texto diz que ela era a madrinha, teria de fazer um discurso e não via muitos convidados havia anos."
+      ],
+      [
+        "O que o final do texto sugere?",
+        "Que o reencontro recuperou a amizade e que eles pretendem se ver de novo.",
+        "Que Camila ainda está com raiva de Ben e foi embora cedo.",
+        "Ben sugere visitar Julia na primavera e Camila sorri, deixando a festa com um velho amigo de volta."
+      ]
+    ],
+    "mission": [
+      "Você reencontra um amigo que não via há muito tempo. Escreva o que diria a ele em 3 ou 4 frases, pedindo desculpa por algo e fazendo um convite.",
+      "Use each other, I apologize for, fond of ou jealous of e termine com Why don’t you ou You could.",
+      "We haven’t seen each other in years, and I’m so happy to see you. I apologize for not calling you more often. I’m still fond of our old school days. Why don’t you come to my house next month?",
+      "I’d love to, but I’ll be traveling next month. Could we meet in the summer?",
+      "Aceite a mudança, sugira um mês e diga que vai preparar o almoço.",
+      "Summer is fine with me. How about July? You could stay for the whole weekend, and I’ll cook lunch myself.",
+      "Com o professor, simule um reencontro usando duas expressões deste bloco: ciúme, carinho, desculpas ou conselho."
+    ],
+    "turn": [
+      3,
+      "Yes, the cake was delicious and very sweet.",
+      "Ele disse que mora sozinho e sente falta do barulho. Falar do bolo não tem relação com o que ele contou."
+    ],
+    "examples": {
+      "crack up": [
+        "The comedian made the whole audience crack up.",
+        "O comediante fez toda a plateia cair na gargalhada."
+      ],
+      "laugh it off": [
+        "She tried to laugh it off, but she was clearly upset.",
+        "Ela tentou levar na brincadeira, mas estava claramente chateada."
+      ]
+    }
   }
 ].forEach(function (x, i) { a[s + i] = x; }); })();
