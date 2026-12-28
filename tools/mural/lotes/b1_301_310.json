@@ -1,0 +1,362 @@
+[
+ {
+  "n": 301,
+  "listen": {"index": 3, "fact": "A caixa de som está na caixa desde o Natal", "distractor": "A caixa de som está na caixa desde o aniversário", "question": "Desde quando a caixa de som inteligente está guardada na caixa?"},
+  "change": {"source": 4, "old": "Monday", "new": "Friday", "topic": "Desde quando o amigo usa a fechadura de impressão digital"},
+  "grammar": {
+   "quote": "I’ve already installed the camera, but I haven’t tried the voice assistant yet.",
+   "variant": "I installed the camera already, but I still haven’t tried the voice assistant.",
+   "gap": "She has lived in this apartment ___ 2019.",
+   "right": "since",
+   "wrong": "for",
+   "rule": "Since marca o ponto de partida (since 2019, since Monday, since Christmas). For marca a duração (for three weeks, for two months). Already aparece em frases afirmativas e yet em negativas e perguntas, geralmente no fim.",
+   "before": "I’ve used it for three weeks.",
+   "after": "I’ve used it for four weeks.",
+   "task": "Escreva uma frase no present perfect dizendo há quanto tempo você usa um aparelho (celular, fone, relógio) e usando for ou since.",
+   "sample": "I’ve used my wireless earbuds since last summer, and they haven’t broken yet.",
+   "change": "Reescreva “My smart speaker has been in the box since Christmas” usando for e um período de tempo em vez de since."
+  },
+  "story": "Tomás is seventy-one, and he has lived in the same apartment in Recife for thirty years. Last month his daughter Carla gave him a smart speaker, and she promised to turn his old apartment into a smart home. Tomás has been suspicious ever since. He has never trusted gadgets, and he hasn’t learned a single voice command yet.\n\nCarla has already installed a security camera at the front door, and she has set up the voice assistant on his phone. “You have had the speaker for two weeks, Dad, and you still treat it like a stranger,” she said. Tomás laughed. He said the machine had been in its box since the day she arrived, which was not quite true.\n\nLast Sunday, he forgot where he had put his pills. Without thinking, he said, “Hey, speaker, remind me about my medicine.” It answered in a calm voice and helped him keep track of every dose. Tomás was amazed. He has used that voice command every morning since then, and he has even asked the speaker to play old samba records. Carla says he hasn’t stopped talking to it for a week.",
+  "words": "suspicious = desconfiado · dose = dose, quantidade de remédio · amazed = surpreso, maravilhado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Tomás desconfiava da tecnologia, mas passou a gostar da caixa de som inteligente depois de usá-la.", "wrong": "Tomás gostou da caixa de som desde o primeiro dia e já controla toda a casa por voz.", "why": "No começo ele nunca confiou em aparelhos e nem tinha usado um comando de voz; só depois de esquecer os remédios é que passou a usar a caixa todo dia."},
+   {"q": "O que a Carla já fez no apartamento do pai?", "right": "Instalou uma câmera de segurança na porta e configurou o assistente de voz no celular dele.", "wrong": "Instalou um carregador sem fio e uma fechadura de impressão digital.", "why": "O texto diz que ela “has already installed a security camera at the front door” e configurou o assistente de voz no celular."},
+   {"q": "O que o final do texto sugere sobre o Tomás?", "right": "Que ele agora fala com a caixa de som com frequência, apesar de ter começado desconfiado.", "wrong": "Que ele continua sem usar a caixa de som e a guarda na embalagem.", "why": "Carla diz que ele não parou de falar com a caixa por uma semana e que ele até pediu para tocar discos de samba."}
+  ],
+  "mission": {
+   "mission": "Um amigo pergunta se você já transformou sua casa em uma casa inteligente. Conte o que você já fez, o que ainda não fez e há quanto tempo usa algum aparelho. Escreva 3 ou 4 frases.",
+   "hint": "Use already e yet, e conte há quanto tempo usa algo com for ou since.",
+   "model": "I’ve already bought a smart speaker, and I’ve used it for two weeks. I haven’t installed a security camera yet, but I’m going to do it this month. Since I started using voice commands, I forget my shopping list much less.",
+   "surprise": "My speaker has stopped working since yesterday, and the shop won’t give me a refund. Should I send it back or try to fix it myself?",
+   "adapt": "Dê uma opinião com justificativa: devolver o aparelho ou tentar consertar, usando since ou for em pelo menos uma frase.",
+   "reply": "I think you should try the helpdesk first, because the speaker has only worked for two days. If it still doesn’t work, send it back.",
+   "live": "Com o professor, conte o que você já fez nesta semana e o que ainda não fez, usando already e yet."
+  },
+  "turn": {"index": 2, "offTopic": "I’m going to the gym after work today.", "why": "Ele conta que usa o aparelho há três semanas e que entende todos os comandos de voz. Falar de academia não continua a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 302,
+  "listen": {"index": 5, "fact": "A estação só tinha duas barrinhas de sinal", "distractor": "A estação tinha sinal muito forte", "question": "O que Priya disse sobre a estação?"},
+  "change": {"source": 1, "old": "train", "new": "bus", "topic": "O transporte que Priya queria pegar quando o celular caiu"},
+  "grammar": {
+   "quote": "Had you already backed up your photos before it broke?",
+   "variant": "Did you back up your photos before it broke?",
+   "gap": "When I got to the station, the train ___ already left.",
+   "right": "had",
+   "wrong": "has",
+   "rule": "O past perfect (had + particípio) mostra uma ação que aconteceu antes de outra ação no passado. Em When I got to the station, the train had already left, primeiro o trem saiu, depois eu cheguei. Has + particípio é present perfect e não combina com um fato passado.",
+   "before": "I had already eaten when she called.",
+   "after": "I had already left when she called.",
+   "task": "Escreva uma frase contando algo que já tinha acontecido antes de outro fato, usando had já + particípio e when.",
+   "sample": "When I arrived at the office, my boss had already started the meeting.",
+   "change": "Reescreva “I dropped my phone while I was running for the train” começando com While I was running for the train."
+  },
+  "story": "Marcos was running late for a job interview in São Paulo when his phone slipped out of his hand. He had been checking the map while he walked, and he did not see the step in front of him. When he picked it up, the phone had a cracked screen, and it was showing a low battery warning too. His power bank was at home, because he had forgotten it that morning.\n\nAt the subway station, he tried to call the company, but he got a dropped call twice. The station only had two signal bars. He had not saved the address, so he had to ask a stranger for help. It turns out the building was only five minutes away, and he arrived with two minutes to spare.\n\nThe interviewer was a patient woman named Helena. She noticed his phone and smiled. “We all have bad days,” she said. After the interview, Marcos found a repair shop near the office. The technician said the repair would take three days, but he offered a simple workaround: a cheap flip phone for the weekend. Marcos was happy to accept it. He got the job a week later, and he still keeps the flip phone in his drawer as a lucky charm.",
+  "words": "slipped = escorregou · to spare = de sobra · lucky charm = amuleto da sorte",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Marcos teve um acidente com o celular a caminho de uma entrevista, mas conseguiu chegar a tempo e foi contratado.", "wrong": "Marcos perdeu a entrevista porque o celular quebrou e não conseguiu chegar ao prédio.", "why": "Mesmo com tela rachada e sinal fraco, ele pediu ajuda, chegou com dois minutos de sobra e conseguiu o emprego uma semana depois."},
+   {"q": "Por que Marcos precisou pedir ajuda a um desconhecido?", "right": "Porque não tinha salvado o endereço e o celular estava quebrado e sem sinal.", "wrong": "Porque a bateria portátil estava na mochila, mas ele não sabia usá-la.", "why": "O texto diz que ele “had not saved the address” e que a ligação caiu duas vezes; a bateria portátil tinha ficado em casa."},
+   {"q": "O que o final do texto sugere sobre o episódio?", "right": "Que, mesmo depois do problema, Marcos guarda uma boa lembrança do celular de flip.", "wrong": "Que Marcos ficou com raiva da assistência técnica por ter demorado três dias.", "why": "Ele guarda o celular de flip como amuleto da sorte; a assistência técnica apenas ofereceu uma solução provisória."}
+  ],
+  "mission": {
+   "mission": "Conte a um amigo o dia em que algo deu errado com seu celular ou outro aparelho. Diga o que estava fazendo, o que aconteceu e o que você já tinha feito antes. Escreva 3 ou 4 frases.",
+   "hint": "Use while + passado contínuo, o passado simples para o fato principal e had + particípio para o que aconteceu antes.",
+   "model": "I was walking to work when my phone fell into a puddle. I had already saved my photos, so I didn’t lose anything important. It turns out the repair shop was closed, so I used my old phone for two days.",
+   "surprise": "The technician says the screen can’t be fixed, and a new phone will cost four hundred dollars. Will you buy it today?",
+   "adapt": "Mude de ideia: diga que prefere esperar ou escolher outro aparelho, e explique o motivo.",
+   "reply": "I’d rather wait until next month, because I had planned to save money for a trip. For now, my old phone is a good workaround.",
+   "live": "Com o professor, conte uma história curta usando um verbo no passado contínuo e outro no past perfect."
+  },
+  "turn": {"index": 1, "offTopic": "The train to Boston leaves at nine tomorrow.", "why": "Ela explica que o celular escorregou e a tela rachou. Falar do horário de outro trem não responde ao que foi dito."},
+  "examples": {}
+ },
+ {
+  "n": 303,
+  "listen": {"index": 4, "fact": "A internet da casa do avô é quase discada", "distractor": "A internet da casa do avô é muito rápida", "question": "Como é a internet na casa do avô?"},
+  "change": {"source": 3, "old": "size", "new": "color", "topic": "O que o avô pode mudar na tela do e-reader"},
+  "grammar": {
+   "quote": "It’s not nearly as heavy as his paper books.",
+   "variant": "His paper books are much heavier than an e-reader.",
+   "gap": "The new e-reader is as ___ as a paperback.",
+   "right": "light",
+   "wrong": "lighter",
+   "rule": "Em as … as, o adjetivo fica na forma simples: as light as, as fast as. Not nearly as … as significa “nem de longe tão … quanto”: His line isn’t nearly as fast. A forma lighter é do comparativo com than.",
+   "before": "This book is as heavy as that one.",
+   "after": "This book is as thick as that one.",
+   "task": "Escreva uma frase comparando dois aparelhos que você conhece, usando not nearly as … as.",
+   "sample": "My old phone is not nearly as fast as my new one, but it’s as cheap as a pair of shoes.",
+   "change": "Reescreva “An e-reader is lighter than a paper book” usando not nearly as … as."
+  },
+  "story": "Inês wanted to give her grandfather Walter a special gift for his eightieth birthday. Walter was old-fashioned. He still kept his photos on a floppy disk, and he thought a hard drive was a strange kind of luxury. His village had an internet connection that was almost dial-up, so the download speed was not nearly as fast as in the city.\n\nAt the store, a salesman showed her an e-reader. “It is as light as a magazine, and it is very user-friendly,” he said. Inês was not sure. A real book was not nearly as complicated as a screen, and Walter loved the smell of paper. But the salesman explained that the print could be as big as he wanted, and an audiobook was as easy as pressing play.\n\nShe bought the e-reader anyway and loaded three e-books at home, because the village connection was too slow. On his birthday, Walter frowned at the gadget and said it looked obsolete before he had even touched it. Then he found the large print. An hour later, he was still reading his favorite detective story, and he had completely forgotten the cake. “Next year,” he said, “bring me a bigger one.”",
+  "words": "frowned = franziu a testa · luxury = luxo · loaded = carregou, colocou",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Inês deu um e-reader a um avô desconfiado da tecnologia, e ele acabou gostando.", "wrong": "Inês desistiu do presente porque o avô nunca aceitaria um aparelho eletrônico.", "why": "Walter reclamou no início, mas depois descobriu a letra grande e passou uma hora lendo o livro favorito."},
+   {"q": "Por que Inês carregou os livros em casa?", "right": "Porque a internet da vila era lenta demais para baixar os arquivos.", "wrong": "Porque o vendedor disse que o e-reader não podia se conectar na vila.", "why": "O texto diz que a conexão da vila era quase discada e que a velocidade de download não era nem de longe tão rápida quanto a da cidade."},
+   {"q": "O que a última frase do avô sugere?", "right": "Que ele gostou tanto do e-reader que quer um com a tela maior.", "wrong": "Que ele achou o e-reader tão pequeno que pretende devolvê-lo.", "why": "Ele pede um “bigger one” no ano seguinte, o que mostra que gostou, ainda que de forma bem-humorada."}
+  ],
+  "mission": {
+   "mission": "Você vai dar um aparelho de presente a alguém da família. Compare duas opções (preço, tamanho, facilidade) e diga qual você escolheria. Escreva 3 ou 4 frases.",
+   "hint": "Use as … as e not nearly as … as para comparar e termine com a sua escolha e o motivo.",
+   "model": "The tablet is not nearly as cheap as the e-reader, but it is as user-friendly as a phone. The e-reader is as light as a magazine, and its battery lasts longer. I think I’ll choose the e-reader, because my aunt only wants to read.",
+   "surprise": "My aunt says she doesn’t like screens at all. She prefers audiobooks, and she has a very old radio. What would you buy now?",
+   "adapt": "Mude de ideia: sugira um presente diferente que combine com o gosto dela.",
+   "reply": "In that case, I’d buy a small speaker for audiobooks. It’s as easy to use as a radio, and it isn’t nearly as expensive as a tablet.",
+   "live": "Com o professor, compare dois serviços ou aparelhos que você usa, usando as … as e not nearly as … as."
+  },
+  "turn": {"index": 4, "offTopic": "I think the party starts at six on Saturday.", "why": "Ele pergunta sobre a velocidade de download na casa do avô. Falar do horário da festa não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 304,
+  "listen": {"index": 6, "fact": "Mia deve anotar a senha", "distractor": "Mia deve trocar o roteador", "question": "O que o amigo lembra a Mia de fazer no final?"},
+  "change": {"source": 5, "old": "tonight", "new": "tomorrow", "topic": "Quando Mia vai copiar as configurações"},
+  "grammar": {
+   "quote": "Make sure the cable is in, and don’t forget to restart the modem.",
+   "variant": "Check that the cable is in, and remember to restart the modem.",
+   "gap": "Don’t forget ___ the cable before you start.",
+   "right": "to plug in",
+   "wrong": "plugging in",
+   "rule": "Depois de don’t forget (no sentido de “lembrar de fazer”), usamos to + verbo: Don’t forget to restart the modem. Make sure + frase serve para pedir que alguém confira algo: Make sure the cable is in. First, then e after that organizam os passos.",
+   "before": "First, switch on the router.",
+   "after": "First, switch off the router.",
+   "task": "Escreva duas instruções para ensinar alguém a usar um aparelho, usando first e don’t forget to.",
+   "sample": "First, switch on the printer. Then make sure the paper is in, and don’t forget to close the cover.",
+   "change": "Reescreva “Restart the modem” como um lembrete começando por Don’t forget to."
+  },
+  "story": "Last Saturday, Ms. Okafor called her nephew Daniel because her internet was not working. She had bought a new wi-fi router, but the box had only a short user guide with tiny letters. Daniel went to her house with a flash drive and a lot of patience.\n\n“First, switch on the router and wait for the green light,” he told her. “Then make sure the cable is plugged into the wall. And don’t forget to scan the qr code on the side with your phone.” Ms. Okafor followed every step slowly. At the end, the signal was strong, but her laptop still had a slow connection. Daniel decided to troubleshoot it. “As far as I can tell, the old data plan is the real problem,” he said, “because it only allows a few gigabytes a month.”\n\nThey called the company and changed the plan. Daniel saved the new settings on the flash drive and plugged the usb into her laptop, just in case. Before he left, he wrote the password on a sticker and put it on the router. “Don’t forget to keep a copy somewhere safe,” he said. Ms. Okafor laughed. She had already lost three stickers that week.",
+  "words": "patience = paciência · sticker = adesivo · gigabytes = gigabytes",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Daniel ajuda a tia a instalar o roteador e resolver a conexão lenta passo a passo.", "wrong": "Daniel compra um roteador novo porque o manual da tia estava incompleto.", "why": "Ele seguiu as instruções, descobriu que o plano de dados era o problema e salvou as configurações no pen drive."},
+   {"q": "Qual era o verdadeiro problema da conexão lenta?", "right": "O plano de dados antigo permitia poucos gigabytes por mês.", "wrong": "O cabo estava mal encaixado na parede.", "why": "Depois de ligar o roteador e conferir o cabo, o sinal estava forte; foi o plano antigo que Daniel apontou como causa."},
+   {"q": "O que o final do texto sugere sobre a Ms. Okafor?", "right": "Que ela costuma perder papéis com senhas e precisa de uma cópia segura.", "wrong": "Que ela aprendeu tudo sobre o roteador e não precisará mais de ajuda.", "why": "Ela já tinha perdido três adesivos naquela semana, por isso Daniel pede para guardar uma cópia em lugar seguro."}
+  ],
+  "mission": {
+   "mission": "Um amigo vai instalar um aparelho em casa (roteador, impressora ou câmera). Explique o passo a passo por mensagem de áudio. Escreva 3 ou 4 frases.",
+   "hint": "Use first, then, make sure e don’t forget to, e diga o que fazer se der problema.",
+   "model": "First, switch on the printer and wait for the green light. Then make sure the paper is in the tray, and don’t forget to connect it to the wi-fi. If it doesn’t print, read the user guide or call me.",
+   "surprise": "I followed everything, but the light is red. Is it broken, or did I forget something?",
+   "adapt": "Mude de plano: peça que ele confira outra coisa e depois reinicie o aparelho, e diga o que fazer se ainda não funcionar.",
+   "reply": "Make sure the cable is in the wall, and don’t forget to restart the printer. If it’s still red, we’ll troubleshoot it together tomorrow.",
+   "live": "Com o professor, dê instruções de cinco passos para usar um aparelho, usando first, then e don’t forget to."
+  },
+  "turn": {"index": 3, "offTopic": "I usually take the bus to work in the morning.", "why": "Mia disse que fez o que foi pedido e que o sinal está forte. Responder sobre o ônibus não continua a conversa sobre o roteador."},
+  "examples": {}
+ },
+ {
+  "n": 305,
+  "listen": {"index": 3, "fact": "Tudo é pago antes de a entrega chegar", "distractor": "Tudo é pago na porta, em dinheiro", "question": "Quando a Elena paga o pedido?"},
+  "change": {"source": 5, "old": "faster", "new": "cheaper", "topic": "Por que ela prefere o autoatendimento na loja"},
+  "grammar": {
+   "quote": "They’re left at the door, and a photo is sent to my phone.",
+   "variant": "They leave them at the door, and the company sends a photo to my phone.",
+   "gap": "The packages ___ delivered every morning.",
+   "right": "are",
+   "wrong": "is",
+   "rule": "Na voz passiva usamos be + particípio, e o verbo to be concorda com o sujeito: The packages are delivered, the receipt is sent. No passado: was/were delivered. No futuro: will be updated.",
+   "before": "The receipt is sent by email.",
+   "after": "The receipt is sent by text.",
+   "task": "Escreva uma frase na voz passiva explicando como algo funciona no seu dia a dia, como entregas, pagamentos ou pedidos.",
+   "sample": "My orders are packed in the morning, and they are delivered by scooter in the afternoon.",
+   "change": "Reescreva “The company sends a photo” na voz passiva, começando por A photo."
+  },
+  "story": "Rita runs a small bakery in Porto, and last year she decided to try a delivery app. At first she was nervous. Her customers had always paid in cash, and the bread was baked only in the morning. But the app was easy to use, and online shopping was becoming popular even for food.\n\nNow the process is simple. The orders are received on a tablet in the kitchen, and the bread is packed in paper bags. Every bag is checked twice before it is given to the courier. The couriers ride electric scooters, and their routes are shown by the gps on their phones. When the order arrives, a photo is sent to the customer, and the payment is contactless, so nobody needs cash.\n\nLast week, a customer complained that his bread was delivered an hour late. Rita looked at the navigation records and discovered that the courier had been sent to the wrong street. The mistake will be fixed next month, because a new address checker will be added to the app. “Technology is not perfect,” she said, “but my sales have grown, and my customers are happy.”",
+  "words": "courier = entregador · complained = reclamou · address checker = verificador de endereço",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Rita adotou um app de entrega na padaria e o processo funciona bem, apesar de alguns erros.", "wrong": "Rita parou de usar o app porque os clientes preferiam pagar em dinheiro.", "why": "O texto mostra o processo (pedido, embalagem, entrega e pagamento sem contato) e termina com vendas maiores e clientes satisfeitos."},
+   {"q": "Por que o pedido do cliente chegou atrasado?", "right": "Porque o entregador foi enviado para a rua errada.", "wrong": "Porque o pão foi assado depois do horário.", "why": "Rita olhou os registros de navegação e descobriu que o courier “had been sent to the wrong street”."},
+   {"q": "O que o final do texto sugere sobre a atitude de Rita?", "right": "Que ela aceita que a tecnologia não é perfeita e prefere corrigir os erros.", "wrong": "Que ela acha que a tecnologia atrapalha mais do que ajuda.", "why": "Ela diz que a tecnologia não é perfeita, mas que as vendas cresceram, e já planeja um verificador de endereço."}
+  ],
+  "mission": {
+   "mission": "Explique a um turista como funciona um serviço da sua cidade (entrega, transporte por aplicativo ou autoatendimento). Escreva 3 ou 4 frases na voz passiva.",
+   "hint": "Use is/are + particípio para o que acontece sempre e will be + particípio para o que vai acontecer.",
+   "model": "Here, orders are made in the app, and they are paid before the delivery arrives. The food is packed in the kitchen, and it’s delivered by scooter. A receipt will be sent by email when the order arrives.",
+   "surprise": "The app says my order was delivered, but nothing is at my door. What should I do now?",
+   "adapt": "Dê uma solução em duas etapas, usando a voz passiva ao menos uma vez.",
+   "reply": "First, check the photo that was sent to your phone. If the package was left at another door, the company will be called and the order will be sent again.",
+   "live": "Com o professor, descreva um processo que você conhece (de uma loja, app ou escola), usando is made, are sent e will be updated."
+  },
+  "turn": {"index": 1, "offTopic": "I’m planning to visit my cousin in Chicago next week.", "why": "Ela explica que os pacotes ficam na porta e que uma foto é enviada ao celular. Falar de uma viagem não responde ao assunto da entrega."},
+  "examples": {}
+ },
+ {
+  "n": 306,
+  "listen": {"index": 4, "fact": "A central de ajuda costuma responder em dez minutos", "distractor": "A central de ajuda costuma responder em uma hora", "question": "Em quanto tempo a central de ajuda costuma atender?"},
+  "change": {"source": 2, "old": "cable", "new": "router", "topic": "O que Kenji poderia usar no lugar do wi-fi"},
+  "grammar": {
+   "quote": "The problem is that the wi-fi in my home office is terrible today.",
+   "variant": "The wi-fi in my home office is terrible today, and that’s what’s wrong.",
+   "gap": "The problem is ___ the screen is frozen.",
+   "right": "that",
+   "wrong": "what",
+   "rule": "Depois de The problem is usamos that + frase completa para explicar o problema: The problem is that the screen is frozen. What if + sujeito + verbo no presente sugere uma saída: What if you use a cable instead?",
+   "before": "What if you use a cable?",
+   "after": "What if you use a router?",
+   "task": "Escreva duas frases: uma explicando um problema com The problem is that e outra sugerindo uma saída com What if.",
+   "sample": "The problem is that my laptop is very slow. What if I restart it before the meeting?",
+   "change": "Reescreva “You should call tech support” como uma sugestão com What if you."
+  },
+  "story": "Valentina had a big presentation on Tuesday morning. She worked from her home office, and about twenty clients were waiting in the video conference. Everything went well until she started screen sharing. The slides were buffering, her voice was laggy, and then her laptop became completely unresponsive.\n\n“The problem is that my wi-fi is too slow today,” she said, embarrassed. Her boss, Mr. Brandt, suggested, “What if you call tech support? The helpdesk can fix almost anything.” Valentina did not want to lose the clients, so she called from her phone while the others waited.\n\nThe technician asked for remote access to her computer. Valentina hesitated. She thought about the pros and cons for a moment: the pro was a quick solution, but the con was that a stranger would see her files. In the end she accepted, because the presentation was too important. Ten minutes later, the laptop was working again, and she finished the meeting with a smile. Afterward she bought a long cable, so she would never depend on wi-fi again. “What if the cable breaks?” her boss joked. “Then I’ll move to the office,” she said.",
+  "words": "embarrassed = constrangida · hesitated = hesitou · to depend on = depender de",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Valentina resolve um problema técnico durante uma apresentação importante com a ajuda do suporte.", "wrong": "Valentina cancela a apresentação porque o notebook quebrou de vez.", "why": "Ela pediu ajuda ao suporte técnico, aceitou o acesso remoto e terminou a reunião com um sorriso."},
+   {"q": "Por que Valentina hesitou em aceitar o acesso remoto?", "right": "Porque um desconhecido poderia ver os arquivos dela.", "wrong": "Porque o técnico queria cobrar uma taxa alta.", "why": "Ela pensou nos prós e contras: a solução seria rápida, mas a privacidade dos arquivos estava em risco."},
+   {"q": "O que a piada final do chefe sugere?", "right": "Que, mesmo com a solução, ainda pode haver outro problema, como um cabo que quebra.", "wrong": "Que ele acha que Valentina deveria voltar a usar apenas o wi-fi.", "why": "Ele pergunta “What if the cable breaks?”, brincando que nenhuma solução é perfeita; ela responde com humor que irá para o escritório."}
+  ],
+  "mission": {
+   "mission": "Seu colega travou durante uma videoconferência. Explique o problema e sugira duas saídas, comentando um ponto bom e um ruim de cada uma. Escreva 3 ou 4 frases.",
+   "hint": "Use The problem is that e What if, e fale dos prós e contras.",
+   "model": "The problem is that your connection is too slow today. What if you use a cable instead? The pro is that it’s more stable, but the con is that you can’t move around the house.",
+   "surprise": "I tried the cable, but now the microphone is unresponsive. The meeting starts in five minutes!",
+   "adapt": "Mude de estratégia: sugira usar o celular ou ligar para o suporte técnico, e justifique.",
+   "reply": "What if you join from your phone? It’s not ideal, but the problem is that we have only five minutes, so tech support might take too long.",
+   "live": "Com o professor, descreva um problema que você teve com tecnologia e proponha duas soluções com What if."
+  },
+  "turn": {"index": 2, "offTopic": "I would love to visit that museum next summer.", "why": "Ele sugere usar um cabo no lugar do wi-fi. Falar de um museu não responde à sugestão."},
+  "examples": {}
+ },
+ {
+  "n": 307,
+  "listen": {"index": 6, "fact": "Não aceitar cookies em todo site só para economizar tempo", "distractor": "Aceitar cookies em todo site para economizar tempo", "question": "Que conselho o amigo dá sobre os cookies?"},
+  "change": {"source": 5, "old": "laptop", "new": "phone", "topic": "O aparelho cujos arquivos ele decidiu criptografar"},
+  "grammar": {
+   "quote": "I’m worried about identity theft because someone could open accounts in my name.",
+   "variant": "I worry about identity theft, since someone might open accounts in my name.",
+   "gap": "I’m worried ___ identity theft.",
+   "right": "about",
+   "wrong": "with",
+   "rule": "Em inglês, worried combina com about: I’m worried about my data. Could expressa uma possibilidade: someone could open accounts in my name. Because explica o motivo da preocupação.",
+   "before": "My password is very weak.",
+   "after": "My password is very strong.",
+   "task": "Escreva uma frase dizendo o que você faz para proteger seus dados na internet, usando um dos termos do vocabulário.",
+   "sample": "I use two-factor protection on my email, and I never accept cookies without reading the terms.",
+   "change": "Reescreva “I changed my weak password” dizendo que você mudou sua senha antes do ataque, usando because."
+  },
+  "story": "On Monday morning, Gustavo received an email from his bank. The message said there had been a data breach, and some personal data might have been stolen. His first reaction was panic. Then he remembered that scammers often send fake emails, so he did not click the link. He called the bank directly instead.\n\nThe employee confirmed that the attack was real. It was a cyberattack on a company that worked with the bank, and about two million customers were affected. “Don’t keep a weak password, and please turn on two-factor protection,” she said. Gustavo felt a little ashamed, because his password was the name of his dog and the year he was born.\n\nThat evening, he spent two hours fixing his accounts. He created strong passwords, checked his privacy settings, and decided to encrypt the files on his laptop. He also wondered how many times he had clicked accept cookies without reading the terms and conditions. The idea of identity theft scared him, but he felt better afterward. “It is better to lose an evening than to lose my savings,” he told his sister, who promised to do the same.",
+  "words": "scammers = golpistas · ashamed = envergonhado · savings = economias",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Gustavo recebe um alerta do banco e passa a proteger melhor suas contas.", "wrong": "Gustavo perde dinheiro porque clicou no link de um e-mail falso.", "why": "Ele não clicou no link, ligou para o banco e passou a noite reforçando senhas, configurações de privacidade e arquivos."},
+   {"q": "Por que Gustavo ficou envergonhado?", "right": "Porque sua senha era o nome do cachorro e o ano de nascimento dele.", "wrong": "Porque ele tinha clicado no link do e-mail falso.", "why": "A funcionária pediu para evitar senhas fracas, e o texto revela que a dele era fácil de adivinhar."},
+   {"q": "O que o final do texto sugere sobre a atitude dele?", "right": "Que ele prefere gastar tempo com segurança a arriscar suas economias.", "wrong": "Que ele acha exagero se preocupar com ataques cibernéticos.", "why": "Ele diz que é melhor perder uma noite do que perder suas economias e convence a irmã a fazer o mesmo."}
+  ],
+  "mission": {
+   "mission": "Um amigo recebeu uma notícia de vazamento de dados. Dê conselhos de segurança e diga o que você mesmo faz. Escreva 3 ou 4 frases.",
+   "hint": "Use palavras como weak password, two-factor e privacy settings, e dê um motivo para cada conselho.",
+   "model": "You should change your weak password today, because someone could open accounts in your name. I also use two-factor protection, and I check my privacy settings every month. Don’t accept cookies on every site, since they track what you do.",
+   "surprise": "The bank says my data was in the breach, but my password was strong. Do I still need to change it?",
+   "adapt": "Mude o conselho: explique por que, mesmo com senha forte, vale trocar e ativar mais uma proteção.",
+   "reply": "Yes, I’d change it anyway, because the attackers may have your password. And turn on two-factor protection, so nobody can log in without your phone.",
+   "live": "Com o professor, converse sobre uma medida de segurança que você usa e outra que pretende adotar."
+  },
+  "turn": {"index": 4, "offTopic": "I usually buy my groceries on Saturday morning.", "why": "Ele comenta que um ataque cibernético pode afetar milhões de pessoas. Falar de compras no mercado não continua a conversa."},
+  "examples": {}
+ },
+ {
+  "n": 308,
+  "listen": {"index": 4, "fact": "Ela deve optar por sair da newsletter", "distractor": "Ela deve assinar a newsletter", "question": "O que o amigo recomenda sobre a newsletter semanal?"},
+  "change": {"source": 6, "old": "week", "new": "month", "topic": "Com que frequência limpar o histórico"},
+  "grammar": {
+   "quote": "First, you should back up your files to cloud storage.",
+   "variant": "First, you should make a backup of your files in cloud storage.",
+   "gap": "I need to ___ the printer before I can use it.",
+   "right": "set up",
+   "wrong": "set out",
+   "rule": "Set up significa configurar ou instalar; back up, fazer cópia de segurança; log in, entrar em uma conta; opt out, optar por sair. Em phrasal verbs, a partícula muda o significado: set up não é o mesmo que set out.",
+   "before": "Please log in to your account.",
+   "after": "Please sign in to your account.",
+   "task": "Escreva uma frase usando log in, set up ou back up para contar o que você faz ao usar um computador novo.",
+   "sample": "First, I log in to my account, and then I set up my email and back up my photos.",
+   "change": "Reescreva “You should back up your files” como uma pergunta começando por Should I."
+  },
+  "story": "Teodoro bought a new laptop last weekend, and his daughter Bia came over to help him get started. First, she showed him how to log in with his email address. Then they had to set up the printer, which took twenty minutes because the cable was too short.\n\n“Now you should back up your files to cloud storage,” Bia said. Teodoro frowned. He did not trust the cloud, but she explained that his documents would be safe even if the laptop broke. While he was typing the password, a window appeared with a pop-up ad about a free vacation. “Close that,” she said quickly. “And when a website asks you to subscribe to a newsletter, you should opt out unless you really want it. Otherwise, your spam folder will be full of junk mail.”\n\nTeodoro took notes in a small notebook. Before she left, Bia showed him how to clear history in the browser, because his old browsing history was full of embarrassing searches about cats. “Do it every week,” she said. He agreed, but he did not tell her that he had already searched for “how to opt in again.” He still wanted the cat newsletter.",
+  "words": "frowned = franziu a testa · embarrassing = constrangedor · unless = a menos que",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Bia ajuda o pai a configurar o notebook novo e a evitar problemas comuns na internet.", "wrong": "Bia compra um notebook novo para o pai porque o antigo foi roubado.", "why": "O texto mostra a conta, a impressora, o backup, a newsletter, o anúncio pop-up e o histórico, todos passos da configuração."},
+   {"q": "Por que Teodoro franziu a testa quando Bia falou da nuvem?", "right": "Porque ele não confiava na nuvem, mas ela explicou que os documentos ficariam seguros.", "wrong": "Porque ele achou o armazenamento na nuvem caro demais.", "why": "O texto diz que ele não confiava na nuvem, e Bia respondeu que os arquivos estariam seguros mesmo se o notebook quebrasse."},
+   {"q": "O que o final do texto sugere sobre o Teodoro?", "right": "Que ele secretamente gosta da newsletter de gatos e quer voltar a assiná-la.", "wrong": "Que ele não entendeu nada do que a filha ensinou.", "why": "Ele pesquisou como optar por participar de novo, porque ainda queria a newsletter sobre gatos."}
+  ],
+  "mission": {
+   "mission": "Ajude um amigo a configurar um computador ou celular novo. Explique o que fazer primeiro e o que evitar. Escreva 3 ou 4 frases.",
+   "hint": "Use phrasal verbs como log in, set up e back up, e inclua um conselho sobre spam ou histórico.",
+   "model": "First, log in to your account and set up your email. Then back up your photos to cloud storage, so you don’t lose them. If a site asks you to subscribe, you should opt out, or you’ll get too much junk mail.",
+   "surprise": "I can’t log in because I forgot my password, and I haven’t backed up anything yet. What should I do?",
+   "adapt": "Mude o plano: primeiro recupere o acesso e só depois organize os arquivos, explicando a ordem.",
+   "reply": "First, reset your password with your email. After you log in, back up your files right away, and then set up the printer.",
+   "live": "Com o professor, descreva três passos para configurar um aparelho novo, usando phrasal verbs de tecnologia."
+  },
+  "turn": {"index": 2, "offTopic": "Yes, the new cafe on Pine Street opens at eight.", "why": "Ele sugere fazer backup na nuvem. Falar de um café novo não continua a conversa sobre o computador."},
+  "examples": {}
+ },
+ {
+  "n": 309,
+  "listen": {"index": 3, "fact": "O painel solar provavelmente será barato para toda casa", "distractor": "O painel solar nunca será barato para ninguém", "question": "O que Kenji acha dos painéis solares?"},
+  "change": {"source": 1, "old": "buses", "new": "trains", "topic": "O veículo autônomo que levará as pessoas ao trabalho"},
+  "grammar": {
+   "quote": "A flying car may be too expensive for most families.",
+   "variant": "Maybe a flying car will be too expensive for most families.",
+   "gap": "I’m not sure yet, but I ___ buy a flying car someday.",
+   "right": "might",
+   "wrong": "will definitely",
+   "rule": "May e might expressam possibilidade, algo que talvez aconteça: It might rain. Will probably expressa uma previsão com boa chance, mas sem certeza total. Will definitely mostra certeza e não combina com “I’m not sure”.",
+   "before": "It will probably be cheap.",
+   "after": "It will probably be expensive.",
+   "task": "Escreva uma previsão sobre sua cidade ou sobre a tecnologia daqui a vinte anos, usando might, may ou will probably.",
+   "sample": "In twenty years, most cars will probably be electric, and some cities may have self-driving buses.",
+   "change": "Reescreva “Solar panels will be cheaper” usando might para mostrar que você não tem certeza."
+  },
+  "story": "Mr. Okoye teaches science at a high school in Lagos, and every year he asks his students the same question: what will our city look like in 2050? This year, the answers were very creative. Chidi said that self-driving buses will probably replace taxis, because computers make fewer mistakes than tired drivers. Amara thought a flying car might be possible, but she doubted that ordinary families would be able to afford one.\n\nThen Tunde, the quiet boy at the back, stood up. “Our city may have a wind turbine on every hill and a solar panel on every roof,” he said. “Then electricity will probably be much cheaper.” The class applauded. Another student mentioned telemedicine, because the village clinics are far from the hospital. “A doctor may talk to patients by hologram,” she said.\n\nMr. Okoye listened carefully and wrote everything on the board. At the end, he said, “Nobody knows exactly what will happen. Artificial intelligence might solve problems we cannot imagine, and it might create new ones.” He gave them a final task: to write a letter to themselves and open it in 2050. Tunde was the first to finish. He wrote, “I hope the future is as high-tech as I imagined, and I hope I will still ride my old bike.”",
+  "words": "to doubt = duvidar · to afford = ter dinheiro para comprar · applauded = aplaudiu",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Alunos imaginam como será a cidade em 2050 e fazem previsões sobre tecnologia.", "wrong": "Alunos debatem por que a tecnologia deve ser proibida nas escolas.", "why": "O professor pede previsões e cada aluno fala de ônibus autônomos, carros voadores, energia e telemedicina."},
+   {"q": "Por que Amara duvidou do carro voador?", "right": "Porque achava que famílias comuns não teriam dinheiro para comprar um.", "wrong": "Porque achava que os carros voadores seriam muito lentos.", "why": "O texto diz que ela duvidava de que famílias comuns pudessem pagar por um carro voador."},
+   {"q": "O que o fim do texto sugere sobre o Tunde?", "right": "Que ele espera um futuro avançado, mas ainda quer manter hábitos simples, como andar de bicicleta.", "wrong": "Que ele acha que a tecnologia vai acabar com tudo de que gosta.", "why": "Ele espera um futuro muito high-tech, mas pede para ainda andar na bicicleta velha, o que mostra o apego a coisas simples."}
+  ],
+  "mission": {
+   "mission": "Um amigo pergunta como será a vida na sua cidade em 2050. Faça duas ou três previsões e diga o que é certo e o que é só possível. Escreva 3 ou 4 frases.",
+   "hint": "Use will probably para o que é mais provável e may ou might para o que é só uma possibilidade.",
+   "model": "In 2050, most buses will probably be self-driving, and solar panels will be on many roofs. A flying car might exist, but I don’t think families will be able to afford one. Doctors may use telemedicine much more than today.",
+   "surprise": "My grandmother says that technology will take away all the jobs. Do you agree with her?",
+   "adapt": "Mude de ponto de vista: concorde em parte e diga quais empregos podem desaparecer e quais podem surgir.",
+   "reply": "I partly agree. Some jobs may disappear, but new jobs in robotics and artificial intelligence will probably appear.",
+   "live": "Com o professor, faça três previsões sobre sua vida daqui a dez anos, usando may, might e will probably."
+  },
+  "turn": {"index": 1, "offTopic": "My sister lives in Canada, and she works at a bank.", "why": "Ele diz que ônibus autônomos vão levar as pessoas ao trabalho. Falar da irmã no Canadá não responde à previsão."},
+  "examples": {}
+ },
+ {
+  "n": 310,
+  "listen": {"index": 5, "fact": "Vão conferir cada resposta antes de enviar", "distractor": "Vão enviar as respostas sem conferir", "question": "O que farão com as respostas do chatbot?"},
+  "change": {"source": 6, "old": "January", "new": "March", "topic": "Desde quando ela usa a pulseira de atividade"},
+  "grammar": {
+   "quote": "Is the automation as easy to use as the old system?",
+   "variant": "Is the old system easier to use than the automation?",
+   "gap": "I’ve tested the chatbot ___ two weeks.",
+   "right": "for",
+   "wrong": "since",
+   "rule": "Revisão: for indica duração (for two weeks) e since indica o início (since January) no present perfect. Para comparar, usamos as … as (igualdade) ou o comparativo com than. Para processos, usamos a voz passiva (is checked, will be sent), e might e will probably para previsões.",
+   "before": "The algorithm works much better now.",
+   "after": "The algorithm works much faster now.",
+   "task": "Escreva uma frase de revisão comparando uma tecnologia nova com uma antiga, usando as … as ou not nearly as … as.",
+   "sample": "My new phone is not nearly as slow as my old one, and it’s as light as a notebook.",
+   "change": "Reescreva “Every answer is checked before it is sent” no futuro, usando will be."
+  },
+  "story": "Every June, the neighborhood tech fair takes place in the old community center. This year, Lia, a young developer, brought a chatbot that she has been building for two years. A small crowd gathered around her table, and a teenager asked the first question in a loud voice. “Is your chatbot as smart as a real person?”\n\n“Not nearly as smart,” Lia said, laughing, “but the algorithm is much better than last year.” She explained that every answer is checked before it is sent, because misinformation spreads fast online. Her neighbor Hugo, who sells fitness trackers, said that automation might replace many boring jobs in the future. “It probably will,” Lia answered, “but people will still be needed to make decisions.”\n\nLater, a drone flew over the crowd and filmed everyone. Children were running after it, and nobody noticed that the battery was almost empty. It landed softly on the grass, and the audience applauded. A boy with a wearable device on his wrist proudly showed his step counter. “I have walked ten thousand steps since breakfast,” he said, “and I haven’t touched my gaming console once!” Lia smiled. That evening, she sold three licenses of her chatbot and wrote in her notebook: “Next year, make it faster.”",
+  "words": "crowd = multidão, grupo de pessoas · to replace = substituir · licenses = licenças",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Na feira de tecnologia do bairro, Lia apresenta seu chatbot e conversa sobre o futuro da tecnologia.", "wrong": "Lia abandona o projeto do chatbot porque ninguém se interessou na feira.", "why": "Ela respondeu às perguntas, vendeu três licenças e já planejava melhorar a velocidade no ano seguinte."},
+   {"q": "Por que Lia confere cada resposta do chatbot antes de enviar?", "right": "Porque a desinformação se espalha rápido na internet.", "wrong": "Porque o algoritmo ainda não consegue responder em inglês.", "why": "Lia explica que checam cada resposta justamente porque a misinformation spreads fast online."},
+   {"q": "O que a frase final do caderno de Lia sugere?", "right": "Que ela está satisfeita, mas quer melhorar a velocidade do chatbot.", "wrong": "Que ela pretende parar de participar da feira.", "why": "Ela escreve “Next year, make it faster”, o que mostra que pretende continuar e aprimorar o projeto."}
+  ],
+  "mission": {
+   "mission": "Você visitou uma feira de tecnologia. Conte a um amigo o que viu, compare dois aparelhos e diga o que acha que vai acontecer no futuro. Escreva 3 ou 4 frases.",
+   "hint": "Misture present perfect (for/since), um comparativo com as … as, uma frase na voz passiva e uma previsão com might ou will probably.",
+   "model": "I’ve been at the fair since ten, and I’ve already tried a new drone. It’s not nearly as heavy as the old one, and the videos are sent to your phone right away. In the future, drones will probably deliver packages, but some people might not like the noise.",
+   "surprise": "The organizers say the drone show was canceled because of the wind. Will you come back tomorrow?",
+   "adapt": "Mude o plano: diga se volta amanhã ou não, e justifique com uma previsão.",
+   "reply": "I’ll probably come back tomorrow, because the weather might be better. I’ve wanted to see the show for two years.",
+   "live": "Com o professor, faça um resumo do bloco de tecnologia usando um present perfect, um passivo e uma comparação."
+  },
+  "turn": {"index": 3, "offTopic": "I’m taking the early train to the airport tomorrow.", "why": "Ela diz que o sistema novo é mais fácil e rápido. Falar de uma viagem ao aeroporto não continua a conversa sobre desinformação."},
+  "examples": {}
+ }
+]
