@@ -64,3 +64,11 @@ Como os campos são usados no player (`professor/mural/a1.js`):
 - Missões com um pouco mais de autonomia (2 a 3 frases, pedir/explicar/negociar); `surprise` deve exigir adaptar a resposta com uma informação nova.
 - `change.old` deve ser uma palavra de conteúdo da fala (substantivo, adjetivo, número, lugar), nunca parte de outra palavra (cuidado com “Brazil”/“Brazilian”).
 - Para A1 301–350 valem as mesmas regras das aulas 1–300 (leitura de 90 a 130 palavras).
+
+## Lotes do B1 (arquivo `tools/mural/lotes/b1_N_M.json`)
+- Mesmo formato dos outros níveis; base em `professor/mural/data/B1.json`.
+- Leitura (`story`): 150 a 230 palavras em 3 ou 4 parágrafos (separados por \n\n), com personagem, conflito/decisão e consequência; use as estruturas da aula (present perfect, condicionais, discurso indireto, voz passiva, modais de dedução etc.).
+- Inglês americano natural de nível B1 (pode usar conectores como although, however, as long as, unless), sem registro C1.
+- Missões com mais autonomia: 3 a 4 frases, dar opinião com justificativa, resolver um problema com mais de uma etapa; `surprise` deve forçar uma mudança de plano ou de ponto de vista.
+- `gap`: só uma opção correta e natural; evite distratores absurdos, prefira confusões reais de aprendizes (tempo verbal, preposição, ordem).
+- Diálogos-base podem ter pequenas falhas: não use frases suspeitas em `quote`, `fact` ou `change`.
