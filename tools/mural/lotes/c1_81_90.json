@@ -1,0 +1,362 @@
+[
+ {
+  "n": 81,
+  "listen": {"index": 5, "fact": "O rangido sinistro veio da escada à meia-noite", "distractor": "O rangido sinistro veio da cozinha ao amanhecer", "question": "De onde e quando veio o rangido que deu arrepios?"},
+  "change": {"source": 5, "old": "stairs", "new": "window", "topic": "O lugar de onde vem o rangido"},
+  "grammar": {
+   "quote": "Whilst everyone slept, the heroine walked the halls",
+   "variant": "While everyone slept, the heroine walked the halls.",
+   "gap": "___ the storm raged outside, Clara sat quietly by the hearth.",
+   "right": "Whilst",
+   "wrong": "Despite",
+   "rule": "Whilst é a forma literária de while e introduz uma oração com sujeito e verbo: Whilst the storm raged. Despite pede um substantivo ou -ing, não uma oração completa.",
+   "before": "The old floor began to creak.",
+   "after": "The old floor began to crack.",
+   "task": "Escreva uma frase literária usando whilst e um detalhe sinistro, como um rangido ou uma sombra.",
+   "sample": "Whilst the candles flickered, an ominous creak echoed from the stairs.",
+   "change": "Reescreva com whilst: While the family slept, the wind rattled the windows."
+  },
+  "story": "Eleanor Marsh arrived at Blackthorn Hall in late October, hired to catalog a library that the family had not opened in forty years. The housekeeper, Mrs. Quill, led her down a corridor lit by a single candelabra and warned that the old house had its moods. Eleanor smiled politely. She did not believe in moods, only in damp wood and poor wiring.\n\nThat confidence lasted until midnight. Whilst the rest of the household slept, she sat alone beside the hearth, sorting letters, when an ominous creak drifted down from the staircase. Nobody was nigh, and yet the sound came again, slow and deliberate, as though someone were testing each step. Amid the shadows, her hands trembled. Had she been less stubborn, she would have retreated to her room at once.\n\nInstead she climbed the stairs and found nothing except a loose board and a draft from a cracked window. Relieved, she nevertheless noticed a small brass key wedged beneath the board. It fit a drawer in the library desk, where she discovered letters naming the owner's late brother as the true heir. Eleanor hesitated. Reporting them might cost her the job, yet burying them would betray everything her profession stood for.\n\nBy morning she had decided. She placed the letters on the owner's breakfast tray with a short, careful note. The old man read them twice, said nothing, and then asked her, quietly, to stay on through the winter.",
+  "words": "hearth = lareira · candelabra = candelabro · ominous = sinistro · nigh = próximo (arcaico)",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma catalogadora descobre cartas numa casa antiga e decide entregá-las ao dono.", "wrong": "Uma catalogadora foge de uma casa assombrada depois de ouvir um barulho.", "why": "O barulho tem causa banal; o centro da história é a descoberta das cartas e a decisão de Eleanor de entregá-las."},
+   {"q": "O que explicava o barulho na escada?", "right": "Uma tábua solta e uma corrente de ar vinda de uma janela rachada.", "wrong": "Alguém que andava pela casa testando cada degrau.", "why": "O texto diz que ela achou apenas uma tábua solta e uma corrente de ar; a impressão de passos era só isso."},
+   {"q": "O que a decisão final de Eleanor sugere sobre ela?", "right": "Que ela valoriza a honestidade profissional mais do que a segurança do emprego.", "wrong": "Que ela queria vingar o irmão do dono da casa.", "why": "Ela pesa o risco de perder o emprego contra trair sua profissão e escolhe entregar as cartas com um bilhete cuidadoso."}
+  ],
+  "mission": {
+   "mission": "Você é Eleanor e precisa explicar ao dono da casa, por escrito, por que entregou as cartas em vez de escondê-las. Escreva de 4 a 6 frases em tom formal, com pelo menos um termo literário como whilst ou amid.",
+   "hint": "Comece pelo que você encontrou, depois pese as duas opções e termine com o pedido respeitoso.",
+   "model": "Whilst cataloging the library, I found letters that I believe concern your family's inheritance. I considered keeping them private, yet that would have betrayed my profession. Amid such uncertainty, honesty seemed the only responsible course. I therefore place them in your hands, and I would be grateful if you would read them before anyone else does. Should you prefer that I leave, I will understand.",
+   "surprise": "The owner replies: \"Why should I trust a stranger who read my family's private letters?\"",
+   "adapt": "Responda com firmeza e sem arrogância, explicando que a leitura fazia parte do trabalho de catalogar e que você ofereceu as cartas em vez de usá-las.",
+   "reply": "I understand your concern. I read only enough to identify the letters, and I chose to hand them over rather than keep them. Had I wished to harm your family, I would have said nothing.",
+   "live": "Com o professor, descreva uma cena de romance gótico em 4 frases usando whilst, amid e ominous."
+  },
+  "turn": {"index": 6, "offTopic": "I think the bookstore closes early on Fridays.", "why": "Ele perguntou se foi o candelabro ou o espelho que caiu. Falar do horário da livraria não responde à dúvida."},
+  "examples": {}
+ },
+ {
+  "n": 82,
+  "listen": {"index": 5, "fact": "O primo Tom é o inventariante", "distractor": "O primo Tom é o testador", "question": "Que papel tem o primo Tom no testamento?"},
+  "change": {"source": 1, "old": "house", "new": "garage", "topic": "O bem citado na cláusula"},
+  "grammar": {
+   "quote": "refers back to something already named",
+   "variant": "It points to something that was mentioned earlier.",
+   "gap": "The house shall ___ to her sister after probate.",
+   "right": "pass",
+   "wrong": "passes",
+   "rule": "Depois de shall usamos o verbo na forma base, sem -s: shall pass. Shall passes está incorreto mesmo com sujeito na terceira pessoa.",
+   "before": "The aforementioned property belongs to her.",
+   "after": "The aforementioned property belongs to him.",
+   "task": "Escreva uma cláusula formal com shall e aforementioned, dizendo que um carro passa a um sobrinho.",
+   "sample": "The aforementioned car shall pass to my nephew, Daniel.",
+   "change": "Reescreva de forma formal: The house I mentioned will go to my sister."
+  },
+  "story": "When Rosa Delgado's uncle died, she expected grief, not paperwork. Yet within a week she was sitting in a lawyer's office, listening to a will written in language so stiff that even the lawyer seemed to apologize for it. The testator had bequeathed his house on Pine Street to Rosa and her sister, and he had named their cousin Tom as executor.\n\nEverything seemed settled until a codicil appeared. Added only months before his death, it stated that the aforementioned house would pass to Rosa alone, provided that she let her sister keep the contents of the garage. Rosa was stunned. Her sister, Inés, had cared for their uncle through his final illness, and the deed that once seemed so simple now felt unfair.\n\nTom, who had never handled anything more complicated than a parking ticket, urged her to accept. \"It is what he wanted,\" he said. Rosa was not convinced. Had her uncle died intestate, the law would have split the house equally, and she suspected that result was closer to his conscience than a hastily signed page.\n\nAfter two sleepless nights, Rosa asked the lawyer whether she could decline part of her inheritance. He confirmed that a beneficiary may, in fact, disclaim a share, and that probate would continue regardless. She called Inés that evening. \"We'll split it,\" she said, \"just as he would have wished, if he had spoken plainly for once.\"",
+  "words": "testator = testador · executor = inventariante · codicil = codicilo · intestate = sem testamento",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Rosa questiona uma cláusula injusta do testamento e decide dividir a herança com a irmã.", "wrong": "Rosa processa o primo Tom por ter alterado o testamento do tio.", "why": "O texto mostra Rosa incomodada com o codicilo e resolvendo dividir a casa, sem acusar Tom de nada."},
+   {"q": "O que o codicilo determinava?", "right": "Que a casa passaria só a Rosa, e a irmã ficaria com o que havia na garagem.", "wrong": "Que a casa seria vendida e o dinheiro, dividido entre os três primos.", "why": "O codicilo dá a casa a Rosa, com a condição de que a irmã fique com o conteúdo da garagem."},
+   {"q": "Por que Rosa suspeita que o codicilo não refletia a consciência do tio?", "right": "Porque foi assinado às pressas e a divisão igual parecia mais justa.", "wrong": "Porque o advogado admitiu que o documento era falso.", "why": "Rosa diz apenas suspeitar: o papel foi assinado às pressas e a divisão igual, prevista se ele não tivesse testamento, parecia mais próxima do que ele queria."}
+  ],
+  "mission": {
+   "mission": "Você é o advogado e precisa explicar a Rosa, em 4 a 6 frases, o que significa a palavra shall no testamento e o que ela pode fazer com o codicilo. Use um tom formal e claro.",
+   "hint": "Explique shall como ordem, diga o que é um beneficiário e mencione que ela pode recusar uma parte.",
+   "model": "In a will, the word shall is an order, not a request, so the house must pass exactly as the document states. However, a beneficiary may disclaim a share of an inheritance if she wishes. You could therefore decline part of the house and let your sister receive it. Probate will continue regardless, and I would recommend that we put your decision in writing. I can prepare the paperwork this week.",
+   "surprise": "Rosa asks: \"Could my cousin Tom challenge that decision later, as the executor?\"",
+   "adapt": "Responda com cautela: explique que o inventariante executa o testamento, mas que uma recusa válida e escrita reduz o risco de disputa.",
+   "reply": "As executor, Tom must carry out the will, but he cannot overrule a valid disclaimer. If the decision is written and signed, any later challenge would be very unlikely to succeed.",
+   "live": "Com o professor, leia em voz alta uma cláusula de testamento fictícia e explique shall, aforementioned e hereby."
+  },
+  "turn": {"index": 2, "offTopic": "I think the lawyer's office is closed on Mondays.", "why": "Ele perguntou se shall pass é pedido ou ordem. Falar do horário do escritório não responde à dúvida."},
+  "examples": {}
+ },
+ {
+  "n": 83,
+  "listen": {"index": 3, "fact": "Ela não vai comprar do cambista, mesmo que seja barato", "distractor": "Ela vai comprar do cambista porque é barato", "question": "O que ela decide sobre o homem que vende ingressos?"},
+  "change": {"source": 6, "old": "shirt", "new": "poster", "topic": "O que ela quer comprar na banca de mercadorias"},
+  "grammar": {
+   "quote": "That guy selling tickets by the door looks sketchy to me",
+   "variant": "That guy selling tickets by the door looks suspicious to me.",
+   "gap": "That website looks ___, so I won't enter my card number.",
+   "right": "sketchy",
+   "wrong": "sketch",
+   "rule": "Sketchy é o adjetivo informal para suspeito ou duvidoso: looks sketchy. Sketch é substantivo ou verbo e não funciona depois de looks nesse sentido.",
+   "before": "That guy looks sketchy to me.",
+   "after": "That guy looks friendly to me.",
+   "task": "Escreva uma frase informal usando low-key ou legit para falar de um lugar que você gosta.",
+   "sample": "Honestly, that café is low-key the best spot in town, and the coffee is legit.",
+   "change": "Reescreva de forma mais informal: I am still upset that we missed the soundcheck."
+  },
+  "story": "Camila Torres had waited eleven weeks for the show in Austin, so when the line outside the venue barely moved, her patience finally thinned. Her friend Jules kept checking his phone. The concert was sold out, the opener was already playing, and the general admission crowd pressed forward like one restless animal.\n\nThen a man in a baseball cap appeared beside them, whispering that he had two tickets. The price was low, suspiciously low. \"That looks sketchy,\" Jules murmured. Camila agreed, although part of her was tempted. Missing the soundcheck last time had left her salty for weeks, and she wanted the whole night, including the last song on the setlist. Still, a scalper who needs to whisper is rarely offering a bargain.\n\nShe turned him down. Ten minutes later the doors opened, and a staff member scanned her wristband without a glance. Inside, the room was louder and smaller than she had imagined, and the merch table glowed in the corner. Jules grabbed a poster while Camila claimed a spot near the mosh pit.\n\nHalfway through the set, she noticed the man in the cap being escorted out by security, clutching a fistful of counterfeit tickets. Camila laughed in spite of herself. The vibe of the night, she decided, was worth every slow minute in line, and honestly, turning him down was low-key the best decision she had made all month.",
+  "words": "venue = casa de shows · scalper = cambista · merch = mercadoria da banda · setlist = repertório do show",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Camila resiste a comprar ingressos suspeitos e aproveita o show com os ingressos reais.", "wrong": "Camila perde o show porque comprou ingressos falsos de um cambista.", "why": "Ela recusa o cambista e entra normalmente; quem acaba sendo retirado pela segurança é o vendedor."},
+   {"q": "Por que Camila ficou tentada pela oferta?", "right": "O preço era muito baixo e ela queria ver o show inteiro.", "wrong": "Ela já tinha perdido a passagem de som e não queria mais esperar.", "why": "O texto diz que o preço era suspeitosamente baixo e que ela queria a noite completa; a passagem de som perdida a deixou chateada, não a motivou a comprar."},
+   {"q": "O que o final da história sugere sobre a decisão de Camila?", "right": "Que desconfiar do vendedor foi acertado, pois os ingressos eram falsificados.", "wrong": "Que o vendedor era honesto, mas a segurança o confundiu com outra pessoa.", "why": "A segurança retira o homem carregando ingressos falsificados, o que confirma a desconfiança dela e de Jules."}
+  ],
+  "mission": {
+   "mission": "Uma amiga quer comprar ingressos de um desconhecido na porta de um show. Convença-a a não fazer isso em 4 a 6 frases, usando gírias como sketchy, legit ou low-key de forma natural.",
+   "hint": "Aponte o risco, sugira uma alternativa segura e mostre que entende a vontade dela de entrar.",
+   "model": "Honestly, that guy looks sketchy to me, and the price is way too low. If the tickets are fake, we lose our money and miss the show. Let's check the venue's official box office first, because they sometimes release a few tickets at the last minute. If that fails, we can wait for a legit resale site. It's low-key better to miss the opener than the whole night.",
+   "surprise": "Your friend says: \"But what if it's our only chance to see them? I'm really salty about last time.\"",
+   "adapt": "Mude de tom: reconheça a frustração dela e proponha um plano B concreto sem perder a firmeza.",
+   "reply": "I get it, and I'm bummed too. Still, let's ask security whether the box office has returns before we risk it. If not, we'll try the band's merch table for a trade.",
+   "live": "Com o professor, conte em 4 frases uma fila de show ou de evento, usando gírias como legit, sketchy e vibe."
+  },
+  "turn": {"index": 3, "offTopic": "My train to Dallas leaves at noon tomorrow.", "why": "Ela disse que não vai comprar do cambista. Falar do trem para Dallas não reage ao que foi dito."},
+  "examples": {}
+ },
+ {
+  "n": 84,
+  "listen": {"index": 1, "fact": "Na Grã-Bretanha, caminhão se diz lorry", "distractor": "Na Grã-Bretanha, caminhão se diz ute", "question": "Como Tom chama um caminhão?"},
+  "change": {"source": 3, "old": "Cheers", "new": "Hello", "topic": "A palavra que Lia usaria ao agradecer"},
+  "grammar": {
+   "quote": "Back home we say on the weekend",
+   "variant": "Back home we say over the weekend.",
+   "gap": "In Britain, a parking lot is called a car ___.",
+   "right": "park",
+   "wrong": "place",
+   "rule": "No inglês britânico, parking lot é car park. A combinação car place não existe com esse sentido.",
+   "before": "We will meet at the weekend.",
+   "after": "We will meet at the station.",
+   "task": "Escreva uma frase contrastando uma palavra britânica e a americana, como lorry e truck.",
+   "sample": "In Britain they say lorry, but in the United States we say truck.",
+   "change": "Reescreva com a variante britânica: I'll see you on the weekend."
+  },
+  "story": "On his first day at the Denver office, Oliver Grant, a Londoner, asked his manager where he could find the car park. She stared at him. \"You mean the parking lot?\" Within an hour, he had also mentioned a lorry, a jumper, and a flat, and his new colleagues were taking notes as if he were a visiting linguist.\n\nLunch made matters worse. Lia, a project manager from Sydney, invited everyone to a barbie at the end of the fortnight and promised to bring sunnies for anyone who forgot theirs. \"Wait,\" said Priya, the only Colorado native at the table, \"a barbie is a barbecue, right? And a fortnight is two weeks?\" Lia grinned and nodded. Oliver, meanwhile, insisted that saying on the weekend instead of at the weekend sounded faintly wrong.\n\nThe teasing was friendly, but it raised a real question. The team had to send a joint proposal to a client in Manchester, and nobody knew whose vocabulary it should follow. Priya argued for neutrality: plain, formal words that no one could misread. Oliver preferred his own spelling. Lia, diplomatically, suggested asking the client.\n\nThe client replied within the hour. They did not care, so long as the proposal was clear. Everyone laughed, and Oliver offered to buy the next round of coffee. By Friday, the office had a shared list pinned beside the printer, and even the manager could say \"lorry\" without blushing.",
+  "words": "fortnight = quinzena · car park = estacionamento (UK) · sunnies = óculos de sol (Aus) · barbie = churrasco (Aus)",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Colegas de países diferentes descobrem e resolvem, com humor, diferenças de vocabulário.", "wrong": "Uma equipe perde um cliente por causa de um erro de tradução.", "why": "O texto trata das diferenças de palavras entre britânicos, americanos e australianos e do bom humor com que a equipe as enfrenta."},
+   {"q": "O que Lia convidou todos a fazer no fim da quinzena?", "right": "Ir a um churrasco, e ela levaria óculos de sol para quem esquecesse.", "wrong": "Ir a um jogo de futebol e levar suéteres.", "why": "Lia convida para um barbie e promete levar sunnies, ou seja, churrasco e óculos de sol."},
+   {"q": "Por que a resposta do cliente resolveu o impasse?", "right": "Porque mostrou que a clareza importava mais do que a variante usada.", "wrong": "Porque o cliente exigiu o vocabulário britânico.", "why": "O cliente disse que não se importava, desde que a proposta fosse clara; por isso a equipe ficou livre da disputa."}
+  ],
+  "mission": {
+   "mission": "Você trabalha numa equipe internacional e precisa convencer os colegas a escolher uma variante do inglês para uma proposta. Escreva 4 a 6 frases ponderando as opções e propondo uma solução.",
+   "hint": "Compare as opções, diga quem vai ler o documento e proponha uma regra simples, como uma lista de termos.",
+   "model": "I suggest that we follow the client's own variety, since they are the ones who will read it. If they have no preference, plain American English is probably the safest choice for our team. We can keep a short list of terms, such as truck and lorry, so nobody is confused. Whatever we decide, clarity should matter more than habit. Does that sound fair to everyone?",
+   "surprise": "Oliver objects: \"But my spelling is correct too. Why should I give it up?\"",
+   "adapt": "Responda com tato: reconheça que a ortografia dele é válida e explique que a escolha depende do leitor, não de quem está certo.",
+   "reply": "Your spelling is perfectly correct, Oliver. It is simply a question of audience: a British client would probably prefer your version, and we can use it for them.",
+   "live": "Com o professor, liste cinco pares de palavras (britânico, americano, australiano) e use cada uma numa frase."
+  },
+  "turn": {"index": 0, "offTopic": "I think the meeting room is on the third floor.", "why": "Ele perguntou por que chamaram o porta-malas de boot. Falar do andar da sala de reunião não explica a diferença de palavras."},
+  "examples": {}
+ },
+ {
+  "n": 85,
+  "listen": {"index": 1, "fact": "O tom de voz dele subiu no final", "distractor": "O tom de voz dele desceu no final", "question": "O que aconteceu com o tom de voz de Paul ao dizer talvez?"},
+  "change": {"source": 0, "old": "corridor", "new": "elevator", "topic": "O lugar onde Paul falou"},
+  "grammar": {
+   "quote": "I'd rather hear a clear no than a wishy-washy answer",
+   "variant": "I prefer a clear no to a vague answer.",
+   "gap": "I'd ___ hear a clear no than a vague answer.",
+   "right": "rather",
+   "wrong": "better",
+   "rule": "Would rather + verbo na forma base expressa preferência: I'd rather hear. I'd better expressa conselho e não cabe aqui.",
+   "before": "His answer sounded very cagey.",
+   "after": "His answer sounded very friendly.",
+   "task": "Escreva uma resposta evasiva e educada com Possibly, though, a um colega que pede um favor.",
+   "sample": "Possibly, though I'd need to check my schedule before I promise anything.",
+   "change": "Reescreva de forma mais evasiva: Yes, I will join the project."
+  },
+  "story": "Nora Bell was fairly sure that her proposal had failed, although nobody had said so. Her director, Paul, had stopped her in the corridor and murmured, \"Possibly, though...\" before wandering away, leaving the sentence hanging like a coat on a hook. In her experience, a reply that cagey was rarely good news.\n\nShe described the moment to her colleague Sam, who listened with the patience of a man who had survived many budget meetings. \"It is not what he said,\" Sam explained. \"It is the tone of voice. The rise at the end is a hedge. He has a reservation, but he does not want to name it.\" Nora frowned. She would much rather hear a clear no than a wishy-washy answer that left her guessing for a week.\n\nSo she did something bold. The next morning, she knocked on Paul's door and asked directly whether the stocktake figures worried him. He looked surprised, then almost relieved. Yes, he admitted, the numbers looked tentative, and he had been reluctant to criticize a project he liked.\n\nTogether they revised the budget that afternoon. Nora left with a lukewarm approval that became a firm yes two days later. She learned, somewhat ruefully, that a noncommittal answer is often an invitation, provided one has the nerve to accept it.",
+  "words": "cagey = cauteloso · hedge = ressalva · noncommittal = evasivo · wishy-washy = vago, indeciso",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Nora descobre que uma resposta evasiva escondia uma ressalva e resolve perguntar diretamente.", "wrong": "Nora é demitida depois de uma resposta negativa de Paul.", "why": "Paul não disse não; Nora interpretou a hesitação e foi falar com ele, o que levou à revisão do orçamento."},
+   {"q": "Segundo Sam, o que o tom de Paul revelava?", "right": "Que Paul tinha uma ressalva que não queria nomear.", "wrong": "Que Paul estava irritado com Nora.", "why": "Sam diz que a subida no final é uma ressalva: Paul tem uma dúvida, mas não quer dizê-la."},
+   {"q": "O que a conclusão da história sugere sobre respostas evasivas?", "right": "Que elas costumam abrir espaço para uma conversa, se a pessoa tiver coragem de perguntar.", "wrong": "Que elas sempre significam recusa e devem ser ignoradas.", "why": "O texto termina dizendo que a resposta evasiva é muitas vezes um convite, e a aprovação morna virou um sim firme depois da conversa."}
+  ],
+  "mission": {
+   "mission": "Um colega deu uma resposta evasiva sobre o seu plano. Escreva 4 a 6 frases para ele, educadas mas diretas, pedindo que nomeie a ressalva e propondo como resolvê-la.",
+   "hint": "Comece reconhecendo o tom dele, peça a dúvida específica e ofereça tempo ou dados para responder.",
+   "model": "I got the impression you had a reservation about the plan, and I would rather hear it now than guess. Is it the budget, the schedule, or something else? Whatever it is, I can adjust the proposal or bring more numbers. I would really value a clear answer, even if it is a no. Could we talk for ten minutes tomorrow?",
+   "surprise": "Your colleague answers: \"Honestly, Possibly, though I'm not sure it's the right moment to discuss it.\"",
+   "adapt": "Insista com tato: explique que a falta de clareza custa mais tempo a ambos e proponha um prazo para decidir.",
+   "reply": "I understand, but leaving it open costs us both time. Could we agree to decide by Friday, with a clear yes or no?",
+   "live": "Com o professor, pratique dizer Possibly, though... e Well, maybe... com a entonação que mostra ressalva."
+  },
+  "turn": {"index": 2, "offTopic": "I had pasta for lunch, and it was delicious.", "why": "Ela perguntou se a ressalva de Paul vinha dos números do inventário. Falar do almoço não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 86,
+  "listen": {"index": 3, "fact": "Ela vai falar do rigor meticuloso da tese", "distractor": "Ela vai falar do talento de liderança da aluna", "question": "Sobre o que a professora vai falar na carta?"},
+  "change": {"source": 6, "old": "tonight", "new": "tomorrow", "topic": "Quando Mia vai enviar o currículo"},
+  "grammar": {
+   "quote": "I have no hesitation in recommending you",
+   "variant": "I recommend you without any doubt.",
+   "gap": "I have no hesitation ___ recommending her.",
+   "right": "in",
+   "wrong": "to",
+   "rule": "A expressão fixa é have no hesitation in + -ing: no hesitation in recommending. A preposição to não combina com essa estrutura.",
+   "before": "She is an exceptional student.",
+   "after": "She is an ordinary student.",
+   "task": "Escreva duas frases de uma carta de referência, recomendando um colega com ênfase e sem exageros.",
+   "sample": "In my capacity as his supervisor, I have no hesitation in recommending him. He is, without exception, the most meticulous analyst I have worked with.",
+   "change": "Reescreva com mais ênfase: I think she is a good candidate."
+  },
+  "story": "Dr. Helena Ortiz had written more than two hundred recommendation letters, yet the one on her desk tonight was different. Mia Santos, her former student, had applied for a fellowship in Toronto and had named Helena as her referee. The committee wanted frank language, and Helena, a careful writer, knew that frankness cuts both ways.\n\nShe began, as usual, with her credentials. \"In my capacity as Mia's thesis supervisor, I have watched her work for three years.\" Then she paused. Mia was meticulous, conscientious, and resourceful, qualities that sound like platitudes on paper. Helena wanted to show what they meant in practice, so she described the winter when Mia rebuilt an entire dataset after a server failure, without complaint and without being asked.\n\nA second problem arrived by email. Another student, Daniel, had also requested a letter. He was pleasant and hardworking, but hardly exceptional, and Helena could not honestly endorse him unreservedly. Had she written a glowing letter for both, the committee would have learned to distrust her. Declining felt unkind, yet a lukewarm letter would damage him more than an honest refusal.\n\nShe chose candor. She wrote to Daniel that she could support him only for positions where his steadiness mattered most, and she offered to review his application materials instead. Then she returned to Mia's letter and finished the last line: \"I have no hesitation in recommending her, and I do so without reservation.\" It was, she reflected, the easiest sentence she had written all year.",
+  "words": "referee = referência (pessoa) · meticulous = meticuloso · endorse = apoiar, endossar · unreservedly = sem reservas",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma professora escreve uma carta sincera para uma aluna e lida com honestidade com outro pedido.", "wrong": "Uma professora recusa escrever cartas porque não confia no comitê.", "why": "Helena escreve a carta de Mia com entusiasmo e responde com franqueza ao pedido de Daniel."},
+   {"q": "Que exemplo Helena usa para mostrar as qualidades de Mia?", "right": "O inverno em que Mia reconstruiu um banco de dados depois de uma falha de servidor.", "wrong": "O prêmio que Mia recebeu por sua tese em Toronto.", "why": "O texto diz que Helena descreveu o inverno em que Mia reconstruiu todo o conjunto de dados sem reclamar."},
+   {"q": "Por que Helena não escreveu uma carta elogiosa também para Daniel?", "right": "Porque não poderia endossá-lo sem reservas e isso faria o comitê desconfiar dela.", "wrong": "Porque Daniel não tinha pedido uma carta formal.", "why": "Ela reflete que cartas brilhantes para os dois fariam o comitê desconfiar e que uma carta morna prejudicaria Daniel mais do que uma recusa honesta."}
+  ],
+  "mission": {
+   "mission": "Você é supervisor(a) de um ex-aluno que pede uma carta de referência. Escreva de 4 a 6 frases de recomendação, com ênfase e exemplos, usando pelo menos uma expressão como I have no hesitation in recommending.",
+   "hint": "Apresente seu papel, cite duas qualidades com um exemplo concreto e feche com a recomendação.",
+   "model": "In my capacity as his supervisor, I have no hesitation in recommending Daniel for this position. He is, without exception, the most conscientious analyst I have taught. When our data failed last spring, he rebuilt the model in a weekend, without being asked. His flair for explaining complex results makes him an asset to any team. I endorse his application unreservedly.",
+   "surprise": "The committee writes back: \"Could you name one weakness, so the letter sounds more balanced?\"",
+   "adapt": "Mude o registro: admita uma fraqueza leve com honestidade e mostre como ela já está sendo superada, sem diminuir a recomendação.",
+   "reply": "If I must name one, he can be too modest about his achievements. This is a minor matter, and it has improved steadily, so it does not change my recommendation.",
+   "live": "Com o professor, escreva duas frases de carta de referência usando meticulous, resourceful e in my capacity as."
+  },
+  "turn": {"index": 4, "offTopic": "I think the library closes at nine tonight.", "why": "Ela disse estar nervosa e perguntou se as cartas importam tanto. Falar do horário da biblioteca não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 87,
+  "listen": {"index": 3, "fact": "Em vez de flores, pedem doações ao fundo de música", "distractor": "Em vez de flores, pedem que levem cartões ao memorial", "question": "O que a família pede no lugar de flores?"},
+  "change": {"source": 1, "old": "peacefully", "new": "suddenly", "topic": "Como o Sr. Reyes faleceu"},
+  "grammar": {
+   "quote": "he is survived by his wife and two daughters",
+   "variant": "His wife and two daughters survive him.",
+   "gap": "In lieu of flowers, the family asks for ___ to the music fund.",
+   "right": "donations",
+   "wrong": "donate",
+   "rule": "Depois de asks for precisamos de um substantivo: donations. Donate é verbo e não cabe nessa posição.",
+   "before": "He passed away peacefully.",
+   "after": "He passed away suddenly.",
+   "task": "Escreva duas frases sóbrias de um obituário usando passed away e is survived by.",
+   "sample": "Maria Lopez passed away peacefully on Tuesday at the age of eighty-four. She is survived by her husband and three grandchildren.",
+   "change": "Reescreva de forma sóbria: My aunt died, and her kids are still alive."
+  },
+  "story": "Hannah Reyes had been asked to write her grandfather's obituary, and she had been staring at a blank screen since breakfast. Her aunts wanted something grand, with a long list of honors and a poem. Hannah, who had known him as a lifelong music teacher with a quiet sense of humor, suspected he would have found that embarrassing.\n\nShe started with the facts. He passed away peacefully on a Tuesday, at home, and he is survived by his wife and two daughters. Those lines came easily. The harder part was deciding what he would be remembered for. Hannah considered his awards, then discarded them. What she wrote instead was a short paragraph about the decades he had spent teaching children who could barely hold a violin, and the way he always stayed late to help the ones who struggled.\n\nHer aunts objected, of course. \"It's too plain,\" said Aunt Carmen. \"People will think we did not grieve.\" Hannah explained that a sober notice was not a cold one. A heartfelt sentence, she argued, carries more weight than a paragraph of adjectives, and the bereaved rarely need to be told how to feel.\n\nIn the end they compromised. The obituary stayed short, but it added one line the family requested: in lieu of flowers, donations to the school's music fund. At the memorial, a former student read the notice aloud, and nobody in the room said it was too plain. Several were quietly wiping their eyes.",
+  "words": "obituary = obituário · lifelong = de toda a vida · heartfelt = sincero, comovente · bereaved = enlutado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Hannah defende um obituário sóbrio e sincero contra o desejo das tias por algo grandioso.", "wrong": "Hannah desiste de escrever o obituário por não saber o que dizer.", "why": "Ela escreve o texto e defende o tom simples, chegando a um acordo com as tias."},
+   {"q": "O que Hannah colocou no lugar da lista de prêmios?", "right": "Um parágrafo sobre as décadas em que ele ensinou crianças e ajudava as que tinham dificuldade.", "wrong": "Um poema escolhido pelas tias.", "why": "O texto diz que ela descartou os prêmios e escreveu sobre os anos de ensino e a atenção dada aos alunos com dificuldade."},
+   {"q": "O que a reação final no memorial sugere?", "right": "Que o tom simples foi bem recebido e tocou os presentes.", "wrong": "Que as tias continuaram insatisfeitas com o texto.", "why": "Ninguém disse que era simples demais e vários enxugavam os olhos, o que mostra que o texto emocionou."}
+  ],
+  "mission": {
+   "mission": "Escreva um pequeno obituário de 4 a 6 frases para um professor ou professora querido(a), em tom sóbrio, usando passed away, is survived by e in lieu of flowers.",
+   "hint": "Comece pelos fatos, depois diga pelo que a pessoa será lembrada e termine com o pedido da família.",
+   "model": "Mr. Daniel Reyes, a music teacher for thirty-eight years, passed away peacefully on Tuesday at home. He is survived by his wife, Elena, and two daughters. He will be remembered for his patience and for the hundreds of children he taught to love music. A memorial will be held on Saturday at the school. In lieu of flowers, the family asks for donations to the music fund.",
+   "surprise": "A relative says: \"Should we add a joke he used to tell? People loved it.\"",
+   "adapt": "Pondere a sugestão: explique se o humor cabe no obituário e, se sim, como incluí-lo com respeito e discrição.",
+   "reply": "A gentle touch of humor could honor him, but the obituary should stay respectful. Perhaps we can save the joke for the eulogy, where his friends can share it.",
+   "live": "Com o professor, pratique frases de pêsames e de tributo usando heartfelt, bereaved e will be remembered for."
+  },
+  "turn": {"index": 4, "offTopic": "I think the paper delivers at six every morning.", "why": "Ele perguntou se Noah falaria no memorial ou no sepultamento. Falar da entrega do jornal não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 88,
+  "listen": {"index": 5, "fact": "Ruas congestionadas e lombadas custam milhões em tempo perdido", "distractor": "Ruas congestionadas e lombadas custam milhões em multas", "question": "Quanto as ruas congestionadas e as lombadas custam à cidade, segundo Ben?"},
+  "change": {"source": 3, "old": "third", "new": "second", "topic": "O parágrafo em que ele se posiciona"},
+  "grammar": {
+   "quote": "Critics will argue that a protected lane costs too much",
+   "variant": "Some people will say that a protected lane is too expensive.",
+   "gap": "Critics will ___ that the lane costs too much.",
+   "right": "argue",
+   "wrong": "argument",
+   "rule": "Depois de will precisamos de um verbo na forma base: will argue. Argument é substantivo e não pode seguir will.",
+   "before": "It is time we gave e-bikes their own lane.",
+   "after": "It is time we gave e-bikes their own street.",
+   "task": "Escreva uma abertura de artigo de opinião com gancho e tese, começando com It is time...",
+   "sample": "It is time we built a safe lane for every cyclist in this city. Last spring, a delivery van pushed me into a curb, and I was lucky to walk away.",
+   "change": "Reescreva como concessão: Some people say bike lanes cost too much."
+  },
+  "story": "Renata Alves had ridden a bike to her clinic in Portland for nine years, and for nine years she had kept quiet about the route. Every morning she squeezed between congested traffic and a row of parked cars, praying that no one would open a door. When a delivery van forced her into a curb last spring, she finally decided to write an op-ed.\n\nHer editor, Ben, insisted that the opening must hook the reader. Renata's first draft began with statistics, and he rejected it at once. \"Tell me about the van,\" he said. So she rewrote it around the moment she landed on the asphalt, and only then moved to her thesis: it is time the city built a protected lane for e-bikes and e-scooters, because the current streets are unsafe for everyone.\n\nBen also pushed her to take a stand on cost. Critics will argue that a lane is too expensive, he warned, so she needed to rebut that argument with real numbers. Renata cited a study showing that congested roads, endless delays, and the fumes from every tailpipe cost the city far more than new paint and concrete. She conceded, briefly, that some shopkeepers would lose parking spaces, then ended with a call to action: sign the petition by Friday.\n\nThe piece ran on a Sunday. By Wednesday, four hundred readers had signed, and a councilwoman called to ask for a meeting. Renata was pleased, though still wary. Winning an argument in print, she knew, is easier than winning a budget vote.",
+  "words": "op-ed = artigo de opinião · rebut = refutar · congested = congestionado · call to action = apelo à ação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Renata transforma uma experiência pessoal em um artigo de opinião que pede uma faixa protegida.", "wrong": "Renata abandona a bicicleta depois de um acidente com uma van.", "why": "Ela usa o acidente como gancho do artigo e defende a faixa protegida, sem abandonar a bicicleta."},
+   {"q": "Por que Ben rejeitou o primeiro rascunho?", "right": "Porque começava com estatísticas em vez de um gancho pessoal.", "wrong": "Porque Renata tinha esquecido de incluir o apelo à ação.", "why": "O texto diz que o primeiro rascunho começava com números e que Ben pediu que ela falasse da van."},
+   {"q": "O que a última frase da leitura sugere sobre o futuro do projeto?", "right": "Que convencer os leitores foi só o primeiro passo, e a votação do orçamento ainda é incerta.", "wrong": "Que a faixa já estava aprovada pela prefeitura.", "why": "Renata ainda está cautelosa: vencer um debate por escrito é mais fácil do que vencer uma votação de orçamento."}
+  ],
+  "mission": {
+   "mission": "Escreva o parágrafo de abertura e a concessão de um artigo de opinião sobre um problema da sua cidade, em 4 a 6 frases. Inclua um gancho, uma tese e uma objeção refutada.",
+   "hint": "Abra com uma cena curta, declare a tese com It is time... e use Critics will argue... para refutar.",
+   "model": "Last winter, I waited forty minutes for a bus that never came. It is time our city invested in a reliable night bus network. Critics will argue that the service would be too expensive, but empty streets and lost wages cost far more. A pilot program on two routes would let us test the idea without risking the whole budget. Let's take a stand and ask the council to act this month.",
+   "surprise": "Your editor says: \"Your argument is strong, but readers will want a number. How much would it cost?\"",
+   "adapt": "Reescreva a tese com um número (real ou plausível) e mantenha o tom firme, admitindo que o custo existe.",
+   "reply": "A two-route pilot would cost roughly two million dollars a year. That is a real expense, but it is smaller than the cost of the lost hours and jobs that unreliable buses create.",
+   "live": "Com o professor, escreva um gancho e um apelo à ação para um artigo de opinião sobre mobilidade urbana."
+  },
+  "turn": {"index": 2, "offTopic": "I usually ride my bike to the office on Fridays.", "why": "Ele perguntou onde o autor se posiciona sobre o orçamento. Falar de ir de bicicleta ao trabalho não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 89,
+  "listen": {"index": 1, "fact": "Nove da manhã, no horário do leste", "distractor": "Nove da manhã, no horário do Pacífico", "question": "A que horas termina o embargo do comunicado?"},
+  "change": {"source": 3, "old": "morning", "new": "evening", "topic": "Quando o texto-padrão foi atualizado"},
+  "grammar": {
+   "quote": "nothing goes out before then",
+   "variant": "Nothing will be released before that time.",
+   "gap": "The link will be ___ from nine a.m.",
+   "right": "available",
+   "wrong": "avail",
+   "rule": "Depois de will be usamos um adjetivo: available. Avail é verbo ou substantivo raro e não funciona aqui.",
+   "before": "The release is under embargo until nine.",
+   "after": "The release is under embargo until ten.",
+   "task": "Escreva duas frases de abertura de um comunicado de imprensa, com FOR IMMEDIATE RELEASE e is pleased to announce.",
+   "sample": "FOR IMMEDIATE RELEASE. The city library is pleased to announce the opening of its new children's wing on March 3.",
+   "change": "Reescreva de forma formal: We are happy to say that the show starts at eight."
+  },
+  "story": "At ten the night before the launch, Imani Okafor was still proofreading a press release. As media officer for a space agency, she had learned that a single typo could follow a mission for years. The release began with FOR IMMEDIATE RELEASE, followed by a dateline from Cape Canaveral and a sentence she was proud of: the agency was pleased to announce the launch of Orion-3.\n\nThen her phone rang. A reporter from a national paper had somehow obtained a draft and wanted to publish it at once. The release was under embargo until nine the next morning, Eastern time, and Imani explained this politely. The reporter objected. Rival outlets, he said, would post the story from the launch pad before he could, and an embargo only rewards the slowest writer.\n\nImani understood the pressure, yet she also knew that other journalists had respected the same embargo in good faith. Breaking it for one reporter would be unfair to all the rest. She offered a compromise: an exclusive interview with the mission director an hour before liftoff, provided the article ran only after nine. The reporter hesitated, then agreed.\n\nThe next morning, ground control counted down, the rocket rose through a clear sky, and the press release went out exactly on time. The boilerplate was correct, the media contact was correct, and the link worked. Imani allowed herself one small smile. Then she opened her inbox and found forty-three new questions, and the smile vanished.",
+  "words": "embargo = embargo · dateline = linha de data e local · liftoff = decolagem · media contact = contato de imprensa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma assessora de imprensa mantém o embargo e oferece um acordo justo a um repórter impaciente.", "wrong": "Uma assessora de imprensa libera o comunicado antes do horário para evitar vazamentos.", "why": "Imani não quebra o embargo; propõe uma entrevista exclusiva desde que a matéria saia depois das nove."},
+   {"q": "O que o repórter argumentou para publicar antes?", "right": "Que os concorrentes publicariam primeiro, e o embargo só favorecia o mais lento.", "wrong": "Que a agência tinha permitido a publicação antecipada.", "why": "Ele disse que rivais postariam a notícia da plataforma de lançamento antes dele e que o embargo premia o redator mais lento."},
+   {"q": "Por que Imani recusou quebrar o embargo para um só repórter?", "right": "Porque seria injusto com os outros jornalistas que o respeitaram de boa-fé.", "wrong": "Porque o diretor da missão tinha proibido entrevistas.", "why": "Ela pondera que outros jornalistas respeitaram o mesmo embargo e que abrir exceção seria injusto com eles."}
+  ],
+  "mission": {
+   "mission": "Escreva um comunicado curto (4 a 6 frases) anunciando o lançamento de um produto ou evento da sua escolha, com FOR IMMEDIATE RELEASE, dateline, is pleased to announce e contato de imprensa.",
+   "hint": "Use o formato: cabeçalho, data e local, anúncio, detalhe, disponibilidade e contato.",
+   "model": "FOR IMMEDIATE RELEASE. Austin, Texas, March 3. The Riverside Science Center is pleased to announce the opening of its new robotics gallery. The gallery will be available to visitors from Saturday, March 10. Admission is free for students under eighteen. For more information, please contact Maria Lopez, media contact, at the center's press office.",
+   "surprise": "Your director says: \"Please add a quote from me, but keep it short and formal.\"",
+   "adapt": "Acrescente uma citação curta e formal do diretor, mantendo o tom do comunicado.",
+   "reply": "\"We are delighted to welcome families to a gallery that brings science to life,\" said Director James Porter.",
+   "live": "Com o professor, reescreva o primeiro parágrafo de uma notícia como comunicado com is pleased to announce."
+  },
+  "turn": {"index": 4, "offTopic": "The launch pad looks taller in photos than in person.", "why": "Ela disse que o e-mail voltou quando testou o link. Falar da altura da plataforma não reage ao problema."},
+  "examples": {}
+ },
+ {
+  "n": 90,
+  "listen": {"index": 3, "fact": "O dragão animatrônico é excepcional", "distractor": "O dragão animatrônico está quebrado", "question": "O que o colega diz sobre o dragão animatrônico?"},
+  "change": {"source": 6, "old": "summer", "new": "winter", "topic": "A estação em que a fila foi longa"},
+  "grammar": {
+   "quote": "we can film now, but we can't air anything yet",
+   "variant": "We may film now, but nothing can be broadcast yet.",
+   "gap": "The press release is under embargo, so we can't ___ anything yet.",
+   "right": "air",
+   "wrong": "airing",
+   "rule": "Depois de can't usamos o verbo na forma base: can't air. A forma airing exigiria um auxiliar, como was airing.",
+   "before": "Whilst we're backstage, we can film.",
+   "after": "Whilst we're backstage, we can rest.",
+   "task": "Escreva uma frase combinando um termo literário (whilst) e um termo do parque, como animatronic ou queue.",
+   "sample": "Whilst the queue grew longer, the animatronic dragon blinked slowly at the children.",
+   "change": "Reescreva de forma formal: The press release says we can't publish anything yet."
+  },
+  "story": "The documentary crew arrived at Starlight Harbor, a theme park six weeks from opening, with strict orders. Because the park's press release was under embargo, they could film everything but air nothing. Director Maya Chen found the restriction oddly freeing. Without a broadcast deadline, she could simply watch.\n\nBackstage, an animator named Gus showed them the star of the new ride, an animatronic dragon with glowing eyes and a wingspan of twelve feet. Its movements relied on hydraulics and dozens of tiny servo motors, and Gus spoke about each one tenderly, like a father describing his children. \"She's exceptional,\" he said, \"but she scares the toddlers in the queue.\"\n\nThat remark sparked a dilemma. Maya's producer, Tom, wanted the scariest footage possible, since frightened children made dramatic television. Maya hesitated. The safety bar on the ride was fine, and the dragon was harmless, yet presenting a friendly machine as a menace seemed dishonest. She decided to film Gus adjusting the dragon's smile instead, and to let the audience decide how they felt.\n\nTom grumbled, but he agreed after watching the first cut. The scene of a grown man adjusting a dragon's eyebrow, he admitted, was far more moving than any scream. When the embargo lifted in March, the film drew a larger audience than the park's own advertising, and the queue for the dragon stretched around the block.",
+  "words": "theme park = parque temático · animatronic = animatrônico · hydraulics = hidráulica · queue = fila",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma diretora de documentário escolhe mostrar o lado humano dos bastidores em vez de explorar o medo.", "wrong": "Uma equipe de filmagem abandona um parque por causa de um acidente com o dragão.", "why": "Maya resiste à ideia de Tom de filmar só o susto e prefere mostrar Gus ajustando o sorriso do dragão."},
+   {"q": "Por que a equipe não podia exibir nada ainda?", "right": "Porque o comunicado do parque estava sob embargo.", "wrong": "Porque a barra de segurança do brinquedo ainda estava em teste.", "why": "O texto diz que o comunicado do parque estava sob embargo: podiam filmar, mas não exibir."},
+   {"q": "O que o final da história sugere sobre a escolha de Maya?", "right": "Que a abordagem honesta e emocionante atraiu mais público do que um filme sensacionalista.", "wrong": "Que Tom continuou convencido de que o filme deveria ser mais assustador.", "why": "Tom concorda depois de ver o primeiro corte, e o filme teve mais audiência do que a publicidade do parque."}
+  ],
+  "mission": {
+   "mission": "Você é Maya e precisa convencer o produtor Tom, em 4 a 6 frases, a usar uma cena emocionante em vez de uma cena assustadora. Use um tom profissional e pelo menos dois termos do vocabulário da aula.",
+   "hint": "Reconheça o argumento dele, apresente o seu e proponha um teste simples, como mostrar um corte.",
+   "model": "I understand that a scream makes dramatic television, Tom. However, the animator adjusting the dragon's smile tells a truer story about the animatronic and the people behind it. It would also keep our film honest, since the ride is perfectly safe. Let's screen both cuts for the team before we decide. If the audience prefers the scream, I will reconsider.",
+   "surprise": "Tom replies: \"The network wants numbers, not feelings. Can you prove your version will get more viewers?\"",
+   "adapt": "Responda com ponderação: admita que não há prova, mas sugira um teste (como pesquisa rápida) e fale de risco e reputação.",
+   "reply": "I cannot prove it, but we can test both cuts with a small audience this week. An honest film also protects our reputation, which matters for the network in the long run.",
+   "live": "Com o professor, apresente uma cena dos bastidores de um parque temático usando whilst, ride, queue e animatronic."
+  },
+  "turn": {"index": 4, "offTopic": "I think the brochure is printed in three languages.", "why": "Ele perguntou se podiam entrevistar o animador nos bastidores. Falar do idioma do folheto não responde ao pedido."},
+  "examples": {}
+ }
+]
