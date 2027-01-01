@@ -79,3 +79,10 @@ Como os campos são usados no player (`professor/mural/a1.js`):
 - Planeje a história em torno de pelo menos 4 palavras do vocabulário da aula; não as encaixe à força depois.
 - Missões mais abertas: 4 a 5 frases, argumentar, comparar opções, negociar; o `surprise` deve introduzir um contra-argumento ou uma restrição nova.
 - `gap` e demais itens como nos outros níveis: só uma opção correta, natural em inglês americano; evite termos britânicos (use fall, apartment, truck, cookie, etc.).
+
+## Lotes do C1 (`tools/mural/lotes/c1_N_M.json`) e do C2 (`c2_N_M.json`)
+- Mesmo formato; base em `professor/mural/data/C1.json` / `C2.json`.
+- Leitura (`story`): C1 de 210 a 300 palavras; C2 de 230 a 330 palavras; 3 a 5 parágrafos (separados por \n\n), com personagem, dilema, decisão e consequência; registro avançado (inversão, subjuntivo, conectores formais, nuance, ironia, hedging), sem soar artificial.
+- Planeje a história em torno de pelo menos 4 palavras do vocabulário da aula; não as encaixe à força depois.
+- Missões abertas e exigentes: 4 a 6 frases, argumentar, ponderar, persuadir, resumir; o `surprise` traz contra-argumento, restrição ou mudança de registro.
+- `gap`/`before`/`after` só com uma opção correta, natural em inglês americano; evite termos britânicos nos exercícios (fall, apartment, vacation, truck, cookie) e inglês com acento (café permitido) em campos em inglês.
