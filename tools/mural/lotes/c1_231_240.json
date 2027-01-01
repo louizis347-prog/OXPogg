@@ -1,0 +1,362 @@
+[
+ {
+  "n": 231,
+  "listen": {"index": 3, "fact": "O reembolso foi aprovado, mas o pagamento nunca saiu", "distractor": "O reembolso foi negado desde o começo", "question": "O que deu errado com o reembolso da cliente?"},
+  "change": {"source": 7, "old": "three", "new": "four", "topic": "A que horas ele vai ligar para a cliente"},
+  "grammar": {
+   "quote": "I've been meaning to tell you",
+   "variant": "I meant to tell you earlier.",
+   "gap": "I ___ meaning to raise this with you for weeks.",
+   "right": "have been",
+   "wrong": "am",
+   "rule": "Para uma intenção que vem de antes e ainda vale agora, usa-se o presente perfeito contínuo: I've been meaning to... O presente simples (am meaning) não expressa esse período de tempo.",
+   "before": "It has come to my attention that the refund is late.",
+   "after": "It has come to my attention that the refund is missing.",
+   "task": "Escreva um e-mail formal de duas frases para um gerente usando It has come to my attention... e I've been meaning to...",
+   "sample": "It has come to my attention that several invoices remain unpaid. I've been meaning to raise the matter with you since last week.",
+   "change": "Reescreva com o presente perfeito: I noticed the problem yesterday, and it is still unsolved."
+  },
+  "story": "On Monday morning, Priya Raman opened her inbox and found a message that began, “It has come to my attention that one of your agents is a thief.” The complainant, a retired teacher named Gordon Walsh, claimed that a gate agent named Walter had emptied his suitcase. He had also posted the accusation online, where it had already been shared several hundred times.\n\nPriya's first instinct was to reprimand Walter at once. The board would be furious, and a swift punishment would look decisive. Yet she had worked beside Walter for nine years, and the charge sounded unwarranted. She had been meaning to review the baggage procedures for months, and she suspected that the truth was less dramatic than the headline.\n\nInstead of acting on instinct, she decided to get to the bottom of it. She pulled the loading records and the security footage, and she phoned Mr. Walsh, who was still indignant. Politely but firmly, she asked him to wait a day. By evening she had her answer: the lock had been crushed by a heavy crate in the cargo hold, and the contents had spilled out before anyone touched the bag. Walter had, in fact, been the one who reported the damage.\n\nPriya offered a full refund to rectify the loss, and she wrote a public reply to set the record straight. Mr. Walsh apologized, somewhat grudgingly. Walter, who had never heard about the charge until it was over, simply shrugged. “Next time,” Priya told the board, “we look into it before we pass judgment, not after.”",
+  "words": "complainant = reclamante · unwarranted = injustificado · rectify = corrigir · indignant = indignado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma gerente investiga uma acusação grave antes de punir o funcionário e descobre que ele era inocente.", "wrong": "Uma gerente demite um funcionário para proteger a imagem da empresa nas redes sociais.", "why": "Priya resiste ao impulso de repreender Walter, investiga e descobre que a mala foi danificada no porão de carga."},
+   {"q": "O que as investigações da Priya revelaram sobre a mala?", "right": "O cadeado foi esmagado por uma caixa pesada no porão, e o conteúdo caiu antes de qualquer pessoa tocar na mala.", "wrong": "O cadeado foi aberto com uma chave falsa durante a madrugada, no galpão de bagagens.", "why": "O texto diz que uma caixa pesada esmagou o cadeado no porão de carga e que o conteúdo se espalhou antes de qualquer contato."},
+   {"q": "O que a frase final de Priya sugere sobre o estilo de liderança dela?", "right": "Ela valoriza a apuração dos fatos antes de qualquer julgamento.", "wrong": "Ela prefere punir depressa para evitar críticas do conselho.", "why": "Ao dizer que a empresa deve investigar antes de julgar, ela mostra que rejeitou a punição imediata que o conselho esperava."}
+  ],
+  "mission": {
+   "mission": "Você é gerente de atendimento e recebeu uma reclamação grave sobre um colega. Escreva de 4 a 6 frases para o reclamante, reconhecendo o problema, explicando o que você já investigou e propondo uma solução.",
+   "hint": "Abra com It has come to my attention... e use o presente perfeito para o que já foi feito (I've already reviewed..., we have not yet found...). Feche com uma ação concreta e um prazo.",
+   "model": "It has come to my attention that you were treated unfairly at our counter, and I sincerely apologize. I've already reviewed the records and spoken to the staff involved. We have not yet found the cause, but I will look into it personally. I've been meaning to update our procedures for some time, so this is the right moment. You will hear from me by Friday, and I will rectify the matter at our expense.",
+   "surprise": "The complainant replies: \"A week is too long. Can you promise me that the employee will be disciplined?\"",
+   "adapt": "Responda ao cliente mantendo um tom firme e justo: você não promete punição antes de conhecer os fatos, mas se compromete com um prazo menor.",
+   "reply": "I understand your frustration, but I cannot promise a reprimand before I know the facts. What I can promise is an answer within forty-eight hours, and I will keep you informed at every step.",
+   "live": "Com o professor, debata: quando uma empresa deve agir depressa sobre uma reclamação e quando é melhor investigar com calma?"
+  },
+  "turn": {"index": 2, "offTopic": "I think the new printer is on the second floor.", "why": "Ele perguntou se alguém já investigou o problema do reembolso. Falar de uma impressora nova não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 232,
+  "listen": {"index": 1, "fact": "O trem saiu no horário e era o último da noite", "distractor": "O trem estava atrasado e ainda ia sair", "question": "O que o funcionário informa sobre o trem das 23h40?"},
+  "change": {"source": 5, "old": "Fifth", "new": "Sixth", "topic": "Em qual rua fica o ponto de ônibus"},
+  "grammar": {
+   "quote": "Had it not been for that meeting, I would have left an hour earlier.",
+   "variant": "If it hadn't been for that meeting, I would have left an hour earlier.",
+   "gap": "___ the storm, we would have arrived on time.",
+   "right": "Had it not been for",
+   "wrong": "Had not it been for",
+   "rule": "A condicional invertida com Had it not been for dispensa o if e mantém a ordem auxiliar + sujeito + not: Had it not been for the storm. A forma Had not it been é incorreta.",
+   "before": "I had hoped to catch the early train.",
+   "after": "I had expected to catch the early train.",
+   "task": "Escreva uma frase usando o passado perfeito e outra com Had it not been for para explicar por que você perdeu um compromisso.",
+   "sample": "I had planned to leave early, but the meeting ran long. Had it not been for the traffic, I would still have made it.",
+   "change": "Reescreva com inversão: If it hadn't been for your advice, I would have missed the train."
+  },
+  "story": "Daniel Ortiz had been told, twice, that the last ferry to Beaufort Island left at six. He had been foolish to bank on a schedule he had never verified, and he had arranged everything around it: a single morning audition with the island's famous chamber orchestra, the only one he would ever get. What he had not noticed was that the ferry company had switched to winter hours a week earlier. The last boat had left at five.\n\nHe reached the dock at ten past, violin case in hand, and watched the white stern shrink across the water. He stood forlorn on the pier, and his dismay turned into something closer to panic. He had practiced for eleven months, and now he felt like a man who had miscalculated his own life. He could only blame himself for not calling ahead.\n\nA frantic search along the harbor produced only a retired fisherman named Mr. Achebe, who was mending nets and looked entirely unbothered. “Had it not been for the fog, I'd have gone home an hour ago,” he said. “The water's rough, but I can take you.” Daniel hesitated. Crossing in a small boat at dusk was hardly prudent, yet the alternative was to lose everything he had worked for.\n\nThey cut it close. The harbor lights were already blinking when the boat bumped the island dock, and Daniel reached the concert hall in the nick of time, soaked and shaking. He played badly at first, then beautifully. Afterward, the conductor asked why he was so wet. “I had hoped to arrive quietly,” Daniel said, and the whole room laughed.",
+  "words": "bank on = contar com · forlorn = abatido · frantic = desesperado · in the nick of time = em cima da hora",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um violinista perde a última balsa por confiar num horário desatualizado, mas chega a tempo graças a um pescador.", "wrong": "Um violinista cancela o teste porque a tempestade destrói a balsa da ilha.", "why": "O texto mostra a falha no horário, a ajuda do Sr. Achebe e a chegada de Daniel ao salão no último instante."},
+   {"q": "Por que Daniel perdeu a balsa?", "right": "A empresa tinha adotado o horário de inverno uma semana antes, e a última saída era às cinco.", "wrong": "Ele chegou ao cais às sete porque o trânsito da cidade estava parado.", "why": "Ele confiava no horário das seis, mas a companhia tinha mudado para o horário de inverno e a última balsa saíra às cinco."},
+   {"q": "O que a última fala de Daniel revela sobre ele?", "right": "Ele consegue rir de si mesmo depois do susto.", "wrong": "Ele está irritado com o maestro e com o pescador.", "why": "A frase irônica, I had hoped to arrive quietly, faz a sala inteira rir e mostra bom humor depois da aventura."}
+  ],
+  "mission": {
+   "mission": "Você perdeu um compromisso importante por causa de um erro de cálculo. Escreva de 4 a 6 frases explicando à pessoa o que havia planejado, o que deu errado e o que teria mudado o resultado.",
+   "hint": "Use o passado perfeito para o que veio antes (I had planned..., I had been told...) e uma condicional invertida com Had it not been for... para explicar a causa.",
+   "model": "I had planned to arrive an hour early, and I had been told that the road would be clear. I had banked on that advice without checking the traffic report. Had it not been for the accident on the bridge, I would have made it easily. I could kick myself for cutting it so close. I apologize, and I would like to reschedule as soon as possible.",
+   "surprise": "The other person answers: \"We had already turned away two other candidates to hold your slot. Why should we give you another chance?\"",
+   "adapt": "Mude o registro: assuma a responsabilidade sem se justificar demais e ofereça uma garantia concreta para o futuro.",
+   "reply": "You have every right to ask, and I take full responsibility. I had not anticipated the delay, but from now on I will arrive a day early, and I will confirm every detail in advance.",
+   "live": "Com o professor, debata: até que ponto um imprevisto é desculpa válida e quando o planejamento é responsabilidade de quem chega atrasado?"
+  },
+  "turn": {"index": 6, "offTopic": "I'd recommend the soup at the station café.", "why": "Ele quer saber se o ônibus chega a Albany até as duas. Recomendar a sopa de um café não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 233,
+  "listen": {"index": 3, "fact": "O arroz vai se manter quente no forno", "distractor": "O arroz vai esfriar e terá de ser refeito", "question": "O que garante que o arroz não esfrie enquanto esperam?"},
+  "change": {"source": 6, "old": "ten", "new": "twenty", "topic": "Em quantos minutos a convidada chega"},
+  "grammar": {
+   "quote": "They'll be wondering whether we forgot to tell them the time.",
+   "variant": "They must be wondering whether we forgot to tell them the time.",
+   "gap": "By ten o'clock, I ___ the whole report.",
+   "right": "will have finished",
+   "wrong": "will have finish",
+   "rule": "O futuro perfeito usa will have + particípio passado: will have finished. O verbo principal nunca fica no infinitivo depois de will have.",
+   "before": "By nine, the guests will have eaten two bowls of olives.",
+   "after": "By nine, the guests will have eaten two plates of olives.",
+   "task": "Escreva duas frases sobre uma reunião atrasada: uma com will have + particípio e outra com will be + -ing, ambas como suposição.",
+   "sample": "By now, they will have started without us. They will be wondering where we are.",
+   "change": "Reescreva como suposição sobre o presente: I think she is sitting in traffic right now."
+  },
+  "story": "By half past eight, Omar Haddad had begun to pace the floor of his kitchen. His restaurant's opening night was fully booked, but the only guest who mattered sat at table twelve, reserved for Vivian Clarke, the city's most feared food critic. She had confirmed twice. She had not appeared.\n\n“She's not coming,” muttered the sous-chef. Omar shook his head. Critics were rumored to be fashionably late, he said, but this was rude even by their standards. The dining room was filling with disgruntled couples who had been promised a seven-thirty seating, and Omar could feel his own impatience rising like steam. He knew what the staff were thinking: by nine, the dessert would have collapsed, the lamb would be overcooked, and the review would be written before anyone tasted anything.\n\nThe easy decision was to hold off on every other order until Vivian arrived, so that her dishes would come out perfect. That would please the critic, but it would leave a room full of paying guests on tenterhooks, and Omar disliked the idea. “We will not make a hundred people wait for one,” he said. “Serve the others. The lamb will keep warm in the oven.”\n\nAt nine-fifteen, Vivian walked in, flustered and visibly agitated. Her taxi driver had collapsed with chest pains, and she had stayed with him until the ambulance came. She ate quietly, tasted everything, and left without a word. Two days later, her review praised the food, but it was a single sentence that Omar framed: “A kitchen that would not make a hundred strangers wait for one celebrity has its priorities right.”",
+  "words": "pace the floor = andar de um lado para o outro · disgruntled = contrariado · hold off on = adiar · on tenterhooks = na expectativa aflita",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um chef decide não sacrificar os demais clientes para agradar a uma crítica atrasada.", "wrong": "Um chef descobre que a crítica gastronômica não vai comparecer e cancela o jantar.", "why": "Omar recusa esperar e serve os outros convidados; a crítica aparece depois e elogia justamente essa decisão."},
+   {"q": "Por que Vivian Clarke chegou tão tarde?", "right": "Ela ficou com o motorista do táxi, que passou mal, até a ambulância chegar.", "wrong": "Ela se perdeu no caminho porque o restaurante mudou de endereço.", "why": "O texto diz que o motorista teve dor no peito e que ela esperou com ele até a ambulância."},
+   {"q": "O que a frase da crítica, emoldurada por Omar, sugere?", "right": "Ela valoriza o respeito ao público comum mais do que o tratamento especial a uma celebridade.", "wrong": "Ela considera a comida excelente, mas o serviço lento demais para o preço.", "why": "A crítica elogia a cozinha que não fez cem desconhecidos esperar por uma só pessoa famosa."}
+  ],
+  "mission": {
+   "mission": "Você organiza um jantar e uma convidada importante está atrasada. Escreva de 4 a 6 frases explicando aos outros convidados o que provavelmente está acontecendo, o que vocês vão fazer e por quê.",
+   "hint": "Use will have + particípio para suposições sobre o que já aconteceu (She will have left by now) e will be + -ing para o que deve estar acontecendo agora (She will be sitting in traffic).",
+   "model": "She will have left the office by now, so she will be sitting in traffic on the bridge. I'd rather not keep you waiting any longer, so we will hold off on the main course only for a few minutes. In the meantime, the starters will keep you busy, and the food will keep warm in the oven. By the time she arrives, we will have finished the first course. I hope you will forgive the delay.",
+   "surprise": "A guest says: \"Frankly, I'm disgruntled. If she stood us up, I think we should eat now without her.\"",
+   "adapt": "Mude o registro: responda com diplomacia, reconhecendo a impaciência do convidado e oferecendo uma alternativa com prazo.",
+   "reply": "I completely understand your impatience, and I appreciate your patience so far. If she hasn't arrived by nine, we will serve dinner, and she will simply have to catch up.",
+   "live": "Com o professor, debata: a pontualidade é uma regra universal de boas maneiras ou depende da cultura e da ocasião?"
+  },
+  "turn": {"index": 8, "offTopic": "I think the train to Boston leaves at noon.", "why": "Ele pergunta se deve servir o vinho agora ou esperar a convidada. Falar do horário de um trem não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 234,
+  "listen": {"index": 3, "fact": "A cessão termina em março", "distractor": "A cessão termina em setembro", "question": "Quando termina a cessão temporária dele?"},
+  "change": {"source": 5, "old": "Sunday", "new": "Friday", "topic": "Em que dia da semana ele mandará notícias"},
+  "grammar": {
+   "quote": "By the time they close the gates, I'll have finished my emails.",
+   "variant": "I'll have finished my emails before they close the gates.",
+   "gap": "As soon as the meeting ___, I'll send you the notes.",
+   "right": "ends",
+   "wrong": "will end",
+   "rule": "Depois de conectores de tempo como as soon as, once e by the time, usa-se o presente para falar do futuro: As soon as the meeting ends. Will end nessa posição é incorreto.",
+   "before": "Once you've met the team, you'll love it.",
+   "after": "Once you've met the manager, you'll love it.",
+   "task": "Escreva uma mensagem de despedida de duas frases usando By the time... I will have... e As soon as... com o presente.",
+   "sample": "By the time you read this, I will have left the city. As soon as I settle in, I'll send word.",
+   "change": "Reescreva sem will depois do conector: As soon as I will arrive, I will call you."
+  },
+  "story": "Rafael Moreira had drafted the letter four times. The secondment to Singapore was the opportunity of his career: a fourteen-month stint at the firm's Asian headquarters, with a promotion waiting at the end. The trouble was his father, who had just begun treatment and insisted, with typical stubbornness, that nobody should change plans on his account.\n\nRafael could see both sides. If he stayed, he would resent the decision, and his father would feel responsible. If he left, he might miss the hardest months. “Were I to go, I would never forgive myself,” he told his sister. “And yet, were I to stay, I would never forgive myself either.” She suggested, drily, that he stop forgiving himself in advance.\n\nIn the end, he made a compromise. He would accept the post, but only after arranging a video call every Sunday and a week at home every quarter. The letter he finally left on his father's kitchen table was short. “By the time you read this, I will have boarded the plane. As soon as I land, I'll send word. I intend to make the most of this sojourn, and the moment it ends, we can pick up where we left off. Dinner is on me.”\n\nHis father, who rarely showed emotion, read it twice. Then he called his daughter and said, in a voice she hadn't heard in months, “Tell him I'm already counting down the days.” The treatment worked slowly but well, and Rafael, now a seasoned expatriate, has never regretted the journey.",
+  "words": "secondment = cessão temporária a outro posto · stint = período de trabalho · sojourn = estadia · send word = mandar notícias",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um engenheiro dividido entre a carreira e o pai doente aceita a transferência com um plano para manter a família próxima.", "wrong": "Um engenheiro recusa a transferência para cuidar do pai e perde a promoção.", "why": "Rafael aceita o posto em Singapura, mas combina chamadas semanais e visitas trimestrais para cuidar da relação."},
+   {"q": "Que compromisso Rafael assumiu antes de partir?", "right": "Fazer uma chamada de vídeo todo domingo e passar uma semana em casa a cada trimestre.", "wrong": "Pedir à irmã que mora com o pai que lhe mande relatórios diários por e-mail.", "why": "O texto diz que ele arranjou uma chamada aos domingos e uma semana em casa a cada três meses."},
+   {"q": "O que a reação do pai à carta sugere?", "right": "Ele ficou tocado, embora raramente demonstre emoção.", "wrong": "Ele ficou irritado com a decisão do filho de partir.", "why": "O pai leu a carta duas vezes e disse à filha que já contava os dias, o que mostra afeto escondido."}
+  ],
+  "mission": {
+   "mission": "Você vai passar alguns meses trabalhando no exterior. Escreva de 4 a 6 frases para um amigo próximo, explicando o que terá feito até a partida, o que fará assim que chegar e como vão manter contato.",
+   "hint": "Use By the time... I will have + particípio e As soon as / Once / The moment + presente simples para as orações de tempo. Lembre-se: nada de will depois desses conectores.",
+   "model": "By the time you read this, I will have packed everything and left the apartment. As soon as I land, I'll send word, and once I've settled in, we can schedule a call. I intend to make the most of this stint, but I will be counting down the days until I'm back. Then we can pick up where we left off, and the first dinner will be on me.",
+   "surprise": "Your friend writes: \"Honestly, people always promise to stay in touch and then disappear. What makes you different?\"",
+   "adapt": "Mude o registro: responda com franqueza, admitindo o risco e propondo um hábito concreto para manter o contato.",
+   "reply": "That's fair, and I'm not going to pretend it never happens. But as soon as I arrive, I'll put a call on the calendar every other Sunday, so that staying in touch is a habit and not a promise.",
+   "live": "Com o professor, debata: o trabalho no exterior vale o custo pessoal de ficar longe da família e dos amigos?"
+  },
+  "turn": {"index": 2, "offTopic": "The gate number is displayed on the second screen.", "why": "Ele pergunta quanto tempo dura a estadia no exterior. Falar do portão de embarque não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 235,
+  "listen": {"index": 8, "fact": "As chaves estavam na geladeira, ao lado do leite", "distractor": "As chaves estavam no fogão, junto dos óculos", "question": "Onde estavam as chaves de Kofi?"},
+  "change": {"source": 4, "old": "church", "new": "school", "topic": "Aonde ele foi com as meias diferentes"},
+  "grammar": {
+   "quote": "You're always finding an excuse.",
+   "variant": "You find an excuse every single time.",
+   "gap": "My brother ___ borrowing my chargers and never returning them.",
+   "right": "is always",
+   "wrong": "always is",
+   "rule": "Com always + presente contínuo para reclamar ou comentar um hábito, o verbo to be vem antes do advérbio: is always borrowing. A ordem always is borrowing soa errada.",
+   "before": "You're always leaving your glasses on the stove.",
+   "after": "You're always leaving your glasses on the table.",
+   "task": "Escreva duas frases sobre os hábitos de uma pessoa próxima: uma irritante e uma carinhosa, ambas com always ou forever + presente contínuo.",
+   "sample": "He's always leaving his coffee cups around the house. She's forever humming in the kitchen, and I wouldn't change it.",
+   "change": "Reescreva com forever e o presente contínuo: She often tidies my desk without asking."
+  },
+  "story": "Maya Chen had lived next to Mr. Petrov for exactly three weeks when the petition arrived. It was a single sheet, signed by six neighbors, and it politely demanded that the old man stop feeding the pigeons on the shared balcony. “He's always scattering breadcrumbs,” wrote one. “He's forever talking to them,” wrote another. A third simply wrote, “This will drive me up the wall.”\n\nMaya was bemused. She had found the birds rather charming, and Mr. Petrov himself was forever offering her tea and absent-minded advice about her plants, most of which was wrong. He was forgetful, certainly; he had twice left his kettle on. But his quirks were hardly a crime, and Maya suspected that the petition said more about the neighbors than about the pigeons.\n\nStill, she could not ignore the complaints, which were not entirely unreasonable. The balcony was covered in droppings, and the smell, on hot days, was exasperating. Signing would be easy; refusing would make her the odd one out. After a sleepless night, she knocked on his door instead.\n\nTo her surprise, Mr. Petrov laughed. “For better or worse, they are my family,” he said. “My wife fed them every morning, come rain or shine. I am only continuing.” Maya suggested a compromise: a tray on his own windowsill and a cleaning schedule she would share. He agreed at once. The petition was withdrawn within the week, and the habit that had seemed so irritating turned out to be an endearing tribute.",
+  "words": "bemused = perplexo · quirk = mania · exasperating = exasperante · endearing = cativante",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma vizinha resolve um conflito por uma mania do Sr. Petrov conversando com ele em vez de assinar o abaixo-assinado.", "wrong": "Uma vizinha organiza um abaixo-assinado para expulsar o Sr. Petrov do prédio.", "why": "Maya resiste a assinar, vai falar com o vizinho e propõe um acordo que encerra a reclamação."},
+   {"q": "Por que o Sr. Petrov alimentava os pombos?", "right": "Era um hábito da esposa dele, e ele continuava a tradição em memória dela.", "wrong": "Ele queria atrair os pássaros para vender ração aos vizinhos.", "why": "Ele explica que a esposa alimentava os pombos toda manhã e que ele apenas dá continuidade."},
+   {"q": "O que o acordo final sugere sobre Maya?", "right": "Ela busca soluções que respeitem tanto as queixas quanto as pessoas envolvidas.", "wrong": "Ela decide ignorar as reclamações porque considera os vizinhos injustos.", "why": "Ela reconhece que as queixas são razoáveis, mas propõe uma bandeja na janela e uma escala de limpeza."}
+  ],
+  "mission": {
+   "mission": "Uma pessoa próxima tem um hábito que ao mesmo tempo irrita e comove você. Escreva de 4 a 6 frases descrevendo esse hábito, o efeito que ele tem e por que, no fim das contas, você o aceita.",
+   "hint": "Use always/forever + presente contínuo (She's always humming...) e uma ou duas expressões como for better or worse, come rain or shine, drive me up the wall. Termine com um contraste.",
+   "model": "My father is always leaving the radio on in every room, and it drives me up the wall. He's forever humming along, slightly off key, which I find exasperating on a busy morning. Still, for better or worse, that noise is the sound of home. I would miss it terribly if it stopped. So I grumble, but I would never ask him to change.",
+   "surprise": "A friend objects: \"I think that sounds like a polite way of tolerating rudeness. Shouldn't you just tell him to stop?\"",
+   "adapt": "Responda ao amigo ponderando: reconheça o argumento, mas explique a diferença entre uma mania inofensiva e uma falta de respeito.",
+   "reply": "That's a fair point, and if it affected other people, I would say something. But it's a harmless quirk, not rudeness, and talking about it gently would cost me more than putting up with it.",
+   "live": "Com o professor, debata: até que ponto devemos aceitar as manias das pessoas que amamos e quando é justo pedir que mudem?"
+  },
+  "turn": {"index": 0, "offTopic": "The museum closes at five o'clock on weekdays.", "why": "Ela reclama que achou os óculos dele no fogão de novo. Falar do horário do museu não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 236,
+  "listen": {"index": 2, "fact": "A velha gráfica virou uma padaria vegana", "distractor": "A velha gráfica virou uma academia de ginástica", "question": "No que a velha gráfica se transformou?"},
+  "change": {"source": 3, "old": "condos", "new": "offices", "topic": "O que substituiu o prédio em ruínas"},
+  "grammar": {
+   "quote": "The Greek diner is still there, and it's still cheap.",
+   "variant": "The Greek diner hasn't closed, and it hasn't raised its prices.",
+   "gap": "The old cinema closed in 2019, and it ___ shows movies.",
+   "right": "no longer",
+   "wrong": "not longer",
+   "rule": "No longer significa que algo que acontecia já não acontece mais e fica antes do verbo principal: it no longer shows movies. A forma not longer não existe nesse sentido.",
+   "before": "The old print shop is no longer here.",
+   "after": "The old print shop is no longer open.",
+   "task": "Escreva duas frases comparando um lugar como era e como está hoje, usando no longer e still.",
+   "sample": "The old bookstore is no longer on the corner, but the bakery is still there. It has been busy ever since it reopened.",
+   "change": "Reescreva com not... any more: The old cinema no longer shows movies."
+  },
+  "story": "Jamal Whitfield had grown up above his parents' hardware store on Alder Street, and the block had been his stomping ground long before he understood the word. When he returned after twelve years in Chicago, he barely found his way. The street had gentrified beyond recognition. Where the pawnshop once stood, there was a gallery selling candles, and the dilapidated theater had become a climbing gym. Only the store remained, its paint faded and its sign still hand-lettered.\n\nHis mother had written to him twice about an offer. A developer wanted the building and was willing to pay more than the family had earned in thirty years. “We are no longer young,” she said, “and nobody has asked for a left-handed hammer in a decade.” The shop was not yet failing, but it was no longer thriving, either. The big chains had already taken most of its customers.\n\nJamal spent a week behind the counter, and his view shifted. Regulars still came for advice, not merchandise. An elderly woman wanted to know how to fix a leaking faucet without calling a plumber. A teenager needed a single screw, and Jamal had never seen anyone look so relieved. It was a far cry from the anonymous aisles of a big-box store. It was, he realized, one of the last mom-and-pop places where people still spoke to each other.\n\nHe did not refuse the offer outright. Instead, he proposed a counteroffer: the developer could buy the upper floors, but the ground floor would stay a hardware store under a long lease. To his surprise, they agreed. The street has changed since he left, yet the hole-in-the-wall shop at number forty-one still knows everyone's name.",
+  "words": "gentrified = gentrificado · dilapidated = em ruínas · thriving = próspero · a far cry from = muito diferente de",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um homem que volta ao bairro natal negocia uma saída que preserva a loja da família em vez de vendê-la por completo.", "wrong": "Um homem vende a loja da família por um bom preço e se muda de volta para Chicago.", "why": "Jamal recusa a venda integral e propõe vender apenas os andares superiores, mantendo a loja no térreo."},
+   {"q": "Por que a mãe de Jamal queria considerar a oferta?", "right": "Ela e o marido estão mais velhos, e as grandes redes já tinham tirado a maior parte dos clientes da loja.", "wrong": "A loja estava falida, e o banco ameaçava tomar o prédio no fim do mês.", "why": "A mãe diz que já não são jovens e o texto explica que a loja perdeu clientes para as grandes redes, embora ainda não tenha falido."},
+   {"q": "O que a semana no balcão mudou na visão de Jamal?", "right": "Ele percebeu que a loja oferece um contato humano que as grandes lojas não têm.", "wrong": "Ele percebeu que a loja precisava se modernizar para competir com as redes.", "why": "Ao atender clientes que buscavam conselhos, ele passou a ver a loja como um dos últimos comércios familiares onde as pessoas conversam."}
+  ],
+  "mission": {
+   "mission": "Você voltou a um bairro onde cresceu e ele mudou muito. Escreva de 4 a 6 frases contrastando o passado e o presente e defendendo o que, na sua opinião, deveria ser preservado.",
+   "hint": "Use no longer, not... any more, still, already, not yet e ever since para marcar o que mudou e o que permaneceu. Termine com uma opinião justificada.",
+   "model": "Ever since I left, the neighborhood has changed beyond recognition. The old movie theater is no longer there, and the corner store has already been replaced by a gallery. Some things have survived, though: the bakery is still open, and it still smells the same. I haven't decided yet whether the change is good or bad. What I do know is that places like that bakery should be protected, because they hold the memory of the street.",
+   "surprise": "A neighbor argues: \"Nostalgia is easy. Those old buildings were falling apart, and the new shops have created jobs. Shouldn't we just welcome the change?\"",
+   "adapt": "Responda ao contra-argumento reconhecendo o que ele tem de válido e defendendo que o crescimento e a preservação não são incompatíveis.",
+   "reply": "You're right that the old buildings were dilapidated, and I welcome the new jobs. My point is that growth doesn't have to erase everything, and a thriving neighborhood can keep its history.",
+   "live": "Com o professor, debata: a gentrificação traz mais benefícios ou mais prejuízos para quem já morava no bairro?"
+  },
+  "turn": {"index": 5, "offTopic": "My flight to Denver leaves at six tomorrow morning.", "why": "Ela comenta que sentiu falta da torta da lanchonete. Falar do voo para Denver não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 237,
+  "listen": {"index": 7, "fact": "O relógio parou em 1998 e nunca foi consertado", "distractor": "O relógio parou em 2008 e foi consertado logo depois", "question": "O que a narradora conta sobre o relógio da família?"},
+  "change": {"source": 1, "old": "Friday", "new": "Monday", "topic": "Em que dia o advogado mandou os papéis"},
+  "grammar": {
+   "quote": "By the time the movers left, I had cried twice and laughed once.",
+   "variant": "The movers left, and before that I had cried twice and laughed once.",
+   "gap": "When we arrived at the station, the train ___.",
+   "right": "had already left",
+   "wrong": "has already left",
+   "rule": "Para uma ação que terminou antes de outro momento no passado, usa-se o passado perfeito: had already left. O presente perfeito (has left) não combina com when we arrived, que está no passado.",
+   "before": "He had emailed them on Friday.",
+   "after": "He had emailed them on Monday.",
+   "task": "Conte em duas frases o que aconteceu antes e depois de um momento importante, usando o passado simples e o passado perfeito.",
+   "sample": "By the time I reached the office, the meeting had already started. I quietly took a seat, and nobody noticed that I had been late.",
+   "change": "Reescreva com passado perfeito para mostrar o que veio antes: I read the letter, and then I called her."
+  },
+  "story": "By the time Nils Andersson put the sailboat on the market, it had already begun to fall into disrepair. He had built the Margit with his own hands in 1981, and for three decades it had carried his family along the Maine coast. After his wife died, however, the hull had gone untouched, and the varnish had peeled like old paint from a barn.\n\nHe liked to think himself unsentimental. Boats were objects, he told his daughter, and objects could be offloaded. Within a week, a developer named Pruitt made a generous offer, and it seemed that the boat would change hands by Friday. Nils was ready to sign over the papers. He had only to tie up loose ends at the harbor office.\n\nThen a young woman appeared at the dock. She was a shipwright named Carla Reyes, and she had heard about the sale from a friend. She could not match Pruitt's price, she admitted, but she had restored six wooden boats, and she wanted to give the Margit a second life. Nils asked why Pruitt had never mentioned his plans for the boat. Carla hesitated. Pruitt, she said, had bought two similar boats the year before and had cut them up for scrap.\n\nNils had assumed it was only a boat. Now he realized how unwilling he was to relinquish it to the wrong hands. It would be hard to part with the extra money, which would have paid for his granddaughter's tuition, yet he had spent his life valuing craft over profit. He chose Carla, asking only that she let him sail once more before the repairs began. Eight months later, the Margit slid back into the water, and the old man wept without embarrassment.",
+  "words": "put on the market = colocar à venda · change hands = mudar de dono · sign over = transferir por escrito · relinquish = abrir mão de",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um velho marinheiro escolhe vender o barco a quem vai restaurá-lo, mesmo ganhando menos dinheiro.", "wrong": "Um velho marinheiro vende o barco ao maior lance e usa o dinheiro para pagar a faculdade da neta.", "why": "Nils recusa a oferta mais alta do incorporador e prefere a restauradora, que valoriza o barco."},
+   {"q": "O que Carla revelou sobre o incorporador?", "right": "Ele tinha comprado dois barcos parecidos no ano anterior e os havia desmontado para vender como sucata.", "wrong": "Ele tinha falsificado documentos numa venda anterior e era investigado pela polícia.", "why": "Carla conta que Pruitt comprou dois barcos semelhantes e os cortou para sucata, o que muda a decisão de Nils."},
+   {"q": "O que o comportamento de Nils no começo da história revela?", "right": "Ele fingia ser pouco sentimental para esconder o quanto o barco significava para ele.", "wrong": "Ele realmente não se importava com o barco e só queria o dinheiro.", "why": "Ele se dizia pouco sentimental, mas ao saber dos planos de Pruitt muda de ideia e chora na hora da restauração."}
+  ],
+  "mission": {
+   "mission": "Você precisa se desfazer de algo que pertenceu à sua família. Escreva de 4 a 6 frases contando o que aconteceu antes da decisão, o que você decidiu e por quê, alternando passado simples e passado perfeito.",
+   "hint": "Use o passado perfeito para o que veio antes (I had inherited..., the roof had begun to leak) e o passado simples para os fatos principais (I decided..., I signed...). Explique a razão com um conector formal.",
+   "model": "My grandmother had left me her small shop, and it had begun to lose money years before she died. By the time the offer arrived, I had already spent a sleepless month weighing it. I decided to sell, although I had sworn that I never would. The buyer had promised to keep the name on the door, and that mattered more to me than the price. Looking back, I believe I chose wisely, even if it was hard to part with it.",
+   "surprise": "A relative says: \"You sold our family's history for money. How could you do that without asking us first?\"",
+   "adapt": "Mude o registro: responda a um parente ofendido com calma, explicando o que você tinha tentado antes e oferecendo uma forma de manter a memória.",
+   "reply": "I understand why you feel that way, and I should have called sooner. I had tried to contact everyone before deciding, but time was running out, and I kept the photo albums so that we can share them.",
+   "live": "Com o professor, debata: é certo vender um bem de família por razões práticas, ou há objetos que nunca deveriam mudar de dono?"
+  },
+  "turn": {"index": 8, "offTopic": "I'm afraid the bakery on Pine Street has closed.", "why": "Ela pergunta se pode levar o relógio para casa. Falar de uma padaria fechada não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 238,
+  "listen": {"index": 5, "fact": "Ela o levou a uma casa de chá em dois minutos", "distractor": "Ela o levou a um hotel em dez minutos", "question": "Para onde a mulher o levou no meio do apagão?"},
+  "change": {"source": 3, "old": "arm", "new": "hand", "topic": "Onde a mulher o segurou"},
+  "grammar": {
+   "quote": "So I'm standing there, and the whole street goes pitch black.",
+   "variant": "I was standing there, and the whole street went pitch black.",
+   "gap": "So I ___ on the platform when the lights go out.",
+   "right": "am standing",
+   "wrong": "am stand",
+   "rule": "No presente histórico, o cenário da cena usa o presente contínuo: I am standing. Depois de am vem o verbo com -ing, nunca o infinitivo.",
+   "before": "She points, I follow, and we're in a tea shop.",
+   "after": "She waves, I follow, and we're in a tea shop.",
+   "task": "Conte em duas frases uma cena dramática como se estivesse acontecendo agora, usando o presente histórico.",
+   "sample": "So I'm walking home, and it starts to pour. The next thing I know, a stranger hands me an umbrella.",
+   "change": "Reescreva no presente histórico: I was walking home, and a stranger offered me a ride."
+  },
+  "story": "At dinner, Felipe always tells the same story, and nobody minds, because he tells it so well. “So I'm on a rickety cable car above the Andes,” he begins, “and the whole thing jerks to a stop. I kid you not, it's pitch black outside, and the wind is howling.” The other passengers, eleven strangers, start to freak out. One man pounds on the window. A woman begins to pray aloud.\n\nFelipe, a nervous traveler by his own admission, is dumbfounded to find himself calm. Then the next thing he knows, a small boy is clutching his sleeve. The boy's mother has fainted from the cold, and the child cannot stop shaking. Felipe faces a dilemma. He has one warm jacket, and there is pandemonium all around him. Giving it away seems ludicrous, since he might need it himself. Keeping it seems worse.\n\nHe hands over the jacket. Then, to top it all off, he starts singing, badly, the only song he remembers in Quechua, which his grandmother taught him. The boy laughs. The man at the window stops pounding, and soon the whole cabin is humming along.\n\nTwo hours later, a rescue crew lowers them one by one. There is no stampede, no panic, only tired people wrapped in blankets. The boy's mother finds Felipe at the station and thanks him with tears in her eyes.\n\n“And that,” Felipe concludes, “is why I never leave home without a spare jacket.” Everyone laughs, though his wife, who has heard the story two hundred times, always adds, “Tell them about the singing.”",
+  "words": "rickety = bambo · pandemonium = tumulto · dumbfounded = atônito · freak out = surtar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Durante uma pane num teleférico, Felipe acalma um menino e o grupo com um gesto generoso e uma canção.", "wrong": "Durante uma pane num teleférico, Felipe consegue consertar o equipamento e salvar todos os passageiros.", "why": "O texto mostra Felipe dando o casaco ao menino e cantando até a cabine inteira se acalmar, antes do resgate."},
+   {"q": "O que aconteceu com a mãe do menino?", "right": "Ela desmaiou por causa do frio.", "wrong": "Ela caiu do teleférico e foi resgatada.", "why": "O texto diz que ela desmaiou de frio e que o menino não parava de tremer."},
+   {"q": "O que o comentário da esposa de Felipe no final sugere?", "right": "Ele conta a história com frequência e costuma esquecer o detalhe da cantoria.", "wrong": "Ela duvida de que a história tenha realmente acontecido.", "why": "Ela já ouviu a história duzentas vezes e lembra sempre do trecho em que ele canta, o que dá um toque bem-humorado."}
+  ],
+  "mission": {
+   "mission": "Você quer contar a amigos um imprevisto de viagem de forma vívida. Escreva de 4 a 6 frases narrando o episódio no presente histórico, com um momento de tensão e um desfecho.",
+   "hint": "Use o presente simples e contínuo como se estivesse acontecendo agora (So I'm standing there..., the next thing I know...). Inclua expressões como pitch black, to top it all off, I kid you not.",
+   "model": "So I'm standing at the station, and the departure board goes blank. I kid you not, the whole hall goes silent, and then the pandemonium begins. The next thing I know, a woman grabs my suitcase and points toward a side door. To top it all off, it's pouring rain outside, but we run to a small café and wait for two hours. By the time the trains start again, we're sharing sandwiches like old friends.",
+   "surprise": "A friend interrupts: \"Hold on, that sounds exaggerated. Did it really all happen that way?\"",
+   "adapt": "Responda com humor e honestidade, admitindo que você embelezou um detalhe sem perder a credibilidade da história.",
+   "reply": "Okay, I confess that the rain was more of a drizzle. But the blank board and the woman with my suitcase are completely true, I promise.",
+   "live": "Com o professor, debata: contar histórias com exagero é uma forma legítima de entretenimento ou uma falta de honestidade?"
+  },
+  "turn": {"index": 4, "offTopic": "The hotel serves breakfast until ten on weekends.", "why": "Ela pergunta se a mulher falava inglês. Falar do café da manhã do hotel não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 239,
+  "listen": {"index": 3, "fact": "Cerca de três anos", "distractor": "Cerca de três meses", "question": "Quanto tempo levou para a ideia se firmar na cidade?"},
+  "change": {"source": 7, "old": "patience", "new": "money", "topic": "O que uma cidade precisa para tentar essa ideia"},
+  "grammar": {
+   "quote": "Others ceased to complain once the shops started to thrive.",
+   "variant": "Others stopped complaining once the shops began to thrive.",
+   "gap": "After the ban, people gradually came ___ accept it.",
+   "right": "to",
+   "wrong": "for",
+   "rule": "Come to + infinitivo indica uma mudança gradual de atitude: came to accept. A preposição for não forma essa estrutura.",
+   "before": "People kept driving at first.",
+   "after": "People kept parking at first.",
+   "task": "Descreva em duas frases como uma mudança na sua cidade foi aceita aos poucos, usando begin, keep, go on, cease ou come to.",
+   "sample": "At first, residents kept complaining. Over time, they came to accept the change, and the protests ceased.",
+   "change": "Reescreva com come to: Gradually, I started to believe that the plan could work."
+  },
+  "story": "Councilwoman Ines Barros had not expected to lose sleep over a parking lot. But when she proposed turning Market Square into a car-free zone, the reaction was immediate. Shopkeepers wrote furious letters, and a radio host called the plan “a gift to pedestrians and a curse to everyone else.”\n\nInes understood the fear. Customers, the shopkeepers argued, would go to the mall if they could not park outside. What the critics did not see, she thought, was that the parking fee had always been a disincentive for casual visits anyway. She could have tried to dissuade them with statistics. Instead, she suggested a three-month trial, so that nobody would need to take her word for it.\n\nThe first weeks were rough. Sales dipped, and her phone kept ringing at midnight. One baker threatened to leave the neighborhood altogether. Yet by the second month, the complaints began to die down. Families had started to linger in the square, and the empty parking spaces gradually gave way to café tables. By the ninth week, even the baker reported that he was selling more than before.\n\nAt the final meeting, a grocer who had opposed the scheme from the start rose to speak. “I have come around to it,” he admitted, “though I will never say that again in public.” The council voted to extend the trial, and Ines, who had feared she would be blamed for a failure, found herself credited with vision.\n\nShe knew better. The idea had taken hold only because she had let people see it work. A modest start, she thought, would pave the way for bolder ones, provided the neighbors kept buying into the project.",
+  "words": "disincentive = desestímulo · die down = diminuir · take hold = pegar, firmar-se · pave the way = abrir caminho",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma vereadora ganha o apoio dos comerciantes a uma praça sem carros ao propor um teste em vez de impor a ideia.", "wrong": "Uma vereadora desiste da praça sem carros depois de uma queda permanente nas vendas.", "why": "Ines propõe um teste de três meses, as reclamações diminuem e o conselho prorroga o projeto."},
+   {"q": "Por que o dono da mercearia mudou de opinião?", "right": "Ele viu os resultados do teste e reconheceu, mesmo contra a vontade, que o projeto funcionava.", "wrong": "Ele recebeu uma compensação financeira da prefeitura pelas perdas do primeiro mês.", "why": "Ele afirma que passou a aceitar a ideia, mas diz que nunca repetirá isso em público, o que mostra relutância."},
+   {"q": "O que a última frase do texto sugere sobre a visão de Ines?", "right": "Ela acredita que resultados visíveis convencem mais do que argumentos.", "wrong": "Ela acredita que os comerciantes sempre acabam concordando com o governo.", "why": "Ines atribui o sucesso ao fato de ter deixado as pessoas verem o projeto funcionar, e vê isso como o caminho para ideias mais ousadas."}
+  ],
+  "mission": {
+   "mission": "Você defende uma mudança polêmica em sua cidade ou escola. Escreva de 4 a 6 frases explicando como ela começou, como a reação das pessoas evoluiu e por que vale a pena insistir.",
+   "hint": "Use begin/start to, keep + -ing, go on, cease to e come to para mostrar a evolução ao longo do tempo. Acrescente um conector formal de contraste (however, nevertheless).",
+   "model": "When the school first proposed a phone-free policy, many students began to protest. They kept arguing that they needed their phones for emotional support. Over time, however, the complaints started to die down, and students came to appreciate the quiet. Teachers ceased to repeat the same rules all day. I believe that, if we go on with patience, the change will take hold.",
+   "surprise": "A critic says: \"You're assuming that silence means acceptance. Maybe they have simply given up. How do you know the policy works?\"",
+   "adapt": "Responda com um dado ou critério concreto para medir o sucesso, reconhecendo que o silêncio por si só não prova nada.",
+   "reply": "That's a fair challenge. We should not rely on silence, so we will survey the students every term and compare attendance and results, and we will adjust the policy if the numbers don't improve.",
+   "live": "Com o professor, debata: mudanças impopulares devem ser impostas com firmeza ou testadas aos poucos para ganhar apoio?"
+  },
+  "turn": {"index": 6, "offTopic": "I parked my bicycle behind the library yesterday.", "why": "Ela pergunta se outras cidades também vão aderir à ideia. Falar sobre onde deixou a bicicleta não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 240,
+  "listen": {"index": 5, "fact": "Ela voltaria amanhã se pudesse", "distractor": "Ela nunca mais quer voltar lá", "question": "O que a avó diz sobre voltar à casa da infância?"},
+  "change": {"source": 6, "old": "hundred", "new": "fifty", "topic": "Há quantos anos a família terá a propriedade"},
+  "grammar": {
+   "quote": "We had already lived there for ten years by then.",
+   "variant": "By then, we had lived there for ten years.",
+   "gap": "By next spring, they ___ the house for a hundred years.",
+   "right": "will have owned",
+   "wrong": "have owned",
+   "rule": "Para falar de um período que se completará num momento futuro, usa-se o futuro perfeito: will have owned. O presente perfeito (have owned) não combina com By next spring.",
+   "before": "Dad says cousins kept arriving every summer.",
+   "after": "Dad says cousins kept arriving every winter.",
+   "task": "Escreva duas frases sobre um lugar da sua família, uma com o passado perfeito e outra com o futuro perfeito.",
+   "sample": "By the time I was ten, we had moved three times. By next year, we will have lived in this house for twenty years.",
+   "change": "Reescreva com o futuro perfeito: They own the house now, and next year it will be a century."
+  },
+  "story": "When Rosalind Hartmann turned ninety, her family gathered at the homestead she had left at eighteen. Nestled in a fold of the Blue Ridge, the old house was a ramshackle dwelling with a creaky porch and a roof that had lost half its shingles. Her granddaughter, Noor, had driven six hours to bring her there, wondering whether the visit was kind or cruel.\n\nRosalind had not been back in seventy years. By the time they arrived, she had been quiet for an hour. “The orchard is long gone,” she said at last, gazing at the weeds. “My father cut it down to make way for the road.” Yet when she climbed the steps, she ran a hand along the railing and smiled. “I have fond memories of this porch. We slept here every summer, whole families of cousins from far-flung towns.”\n\nThe dilemma arrived the next morning in the form of a polite man in a gray suit. A developer had offered to buy the land, he explained, and he believed that a small resort would be the best use of the property. Noor's father was tempted, for the roof alone would cost more than they could afford. Her aunt was outraged.\n\nNoor listened, then suggested something none of them had considered. They could keep the house, restore it gradually, and rent rooms to visitors who wanted a taste of a bygone era. A house that survives another century, she argued, outlasts every neighbor who ever wanted it gone.\n\nRosalind, who had not spoken, tapped her cane twice on the floor. “Good,” she said. “That, I can live with.”",
+  "words": "homestead = propriedade rural da família · ramshackle = caindo aos pedaços · bygone = de outros tempos · make way for = dar espaço a",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma família que reencontra a velha casa rural decide restaurá-la e alugar quartos em vez de vendê-la a um incorporador.", "wrong": "Uma família aceita vender a velha casa rural para construir um resort com o dinheiro da venda.", "why": "Noor propõe manter e restaurar a casa e a avó aprova, rejeitando a ideia do resort."},
+   {"q": "O que aconteceu com o pomar da família?", "right": "O pai de Rosalind o derrubou para abrir espaço para uma estrada.", "wrong": "Um incêndio o destruiu pouco antes de Rosalind sair de casa.", "why": "Rosalind diz que o pomar já não existe porque o pai o cortou para dar lugar à estrada."},
+   {"q": "O que o gesto final de Rosalind sugere?", "right": "Ela aprova a proposta de Noor, embora a aceite com discrição.", "wrong": "Ela está irritada com a neta por ter falado sem ser convidada.", "why": "Ela bate a bengala duas vezes e diz Good, That, I can live with, sinais de aprovação contida."}
+  ],
+  "mission": {
+   "mission": "Uma propriedade da sua família está em risco de ser vendida ou demolida. Escreva de 4 a 6 frases lembrando o passado do lugar, descrevendo o que se espera no futuro e argumentando a favor de uma decisão.",
+   "hint": "Use o passado perfeito para o que veio antes (we had spent every summer there), o futuro perfeito para o que estará concluído (by next year, the roof will have been repaired) e um verbo de aspecto como keep, go on ou come to.",
+   "model": "My grandparents had built the cabin before my father was born, and we kept gathering there every summer. By next spring, the family will have owned it for seventy years, so it feels wrong to let it go. The roof has begun to leak, but I have come to believe that repairing it is worth the cost. I have fond memories of that porch, and I'd like my own children to make some too. For those reasons, I propose that we restore the cabin instead of selling it.",
+   "surprise": "A cousin objects: \"Fond memories don't pay for a new roof. Why should I contribute money to a place I rarely visit?\"",
+   "adapt": "Responda ao primo com um argumento prático e um compromisso flexível, sem abandonar o valor emocional do lugar.",
+   "reply": "That's fair, and nobody should be forced to pay. Perhaps we can split the costs according to how often each family uses the cabin, and we can rent it out when it's empty.",
+   "live": "Com o professor, debata: o valor sentimental de uma propriedade familiar deve pesar mais do que o seu valor financeiro?"
+  },
+  "turn": {"index": 4, "offTopic": "I think the library is moving to a new building in May.", "why": "Ele pergunta se ela odiava a multidão de primos. Falar da mudança da biblioteca não responde a isso."},
+  "examples": {}
+ }
+]

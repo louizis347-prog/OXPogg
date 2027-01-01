@@ -1,0 +1,652 @@
+[
+ {
+  "n": 121,
+  "listen": {
+   "index": 1,
+   "fact": "Ele disse que se sentia bem, mesmo com a tempestade já se formando",
+   "distractor": "Ele disse que estava doente, mas que o céu estava limpo",
+   "question": "O que o alpinista disse em seu depoimento sobre aquele dia?"
+  },
+  "change": {
+   "source": 5,
+   "old": "signal",
+   "new": "connection",
+   "topic": "O que ele não conseguia obter para pedir ajuda"
+  },
+  "grammar": {
+   "quote": "Try as he might, he couldn't get a signal to call for help.",
+   "variant": "Although he tried hard, he couldn't get a signal to call for help.",
+   "gap": "___ as I admire her courage, I cannot call that climb wise.",
+   "right": "Much",
+   "wrong": "Many",
+   "rule": "Na concessão com as fronteado, o adjetivo, o advérbio ou much vem antes de as: Much as I admire her… (= Although I admire her very much…). Many não funciona aqui porque admire não tem plural contável.",
+   "before": "Brave as he was, he turned back.",
+   "after": "Tired as he was, he turned back.",
+   "task": "Escreva duas frases: conceda um ponto a favor de alguém e mantenha sua opinião, usando Much as… ou Try as…",
+   "sample": "Much as I respect her experience, I cannot support her decision. Try as they might, they will not change my mind.",
+   "change": "Reescreva com as fronteado: Although he was brave, he was also reckless."
+  },
+  "story": "Jury duty had sounded like a chore to Tomás Herrera, a retired high school physics teacher, until the prosecutor began to describe the photographs. A climber named Felix Braun had led two friends up a glacier peak in late fall, and one of them had not come home. Now Felix sat in the courtroom, accused of reckless endangerment.\n\nFor three days the jury heard the same facts from opposite angles. The route was arduous, the prosecutor said, and the forecast had warned of snow. Yet the defense showed that the avalanche risk had been rated low that morning, and that Felix had turned his group around once before. Much as Tomás admired the man's skill, he could not ignore the last hour of the climb, when Felix chose to rappel down in the dark, with a storm closing in. Was that the act of a daredevil, or of someone who had no better option? Try as he might, Tomás could not make the two pictures fit together.\n\nIn the jury room, eleven people argued until the coffee ran cold. Some wanted an acquittal, because the friend who died had insisted on going. Others felt that a leader answers for every life in his rope team. Tomás, ambivalent to the end, asked for the weather logs again and read them twice. The storm had been visible from the valley. Felix had simply decided that his pride weighed less than his friend's peril, and then had been wrong about the time.\n\nWhen the vote came, Tomás raised his hand for conviction on the lesser charge, and he did it slowly. Brave as Felix had been in the end, courage was not the question. The question was what a responsible leader would have done before the night began.",
+  "words": "rappel = descer de rapel · rope team = cordada · conviction = condenação",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um jurado divide-se entre admirar um alpinista e julgá-lo responsável pela morte de um amigo.",
+    "wrong": "Um jurado descobre que o alpinista inventou a tempestade para se defender.",
+    "why": "O texto acompanha o dilema de Tomás: ele admira a habilidade de Felix, mas não consegue ignorar a decisão de descer no escuro com uma tempestade chegando."
+   },
+   {
+    "q": "Que argumento a defesa usou sobre o risco de avalanche?",
+    "right": "Que o risco tinha sido classificado como baixo naquela manhã.",
+    "wrong": "Que o risco tinha sido classificado como alto e por isso Felix recuou.",
+    "why": "O texto diz que a defesa mostrou que o risco de avalanche era baixo naquela manhã e que Felix já tinha feito o grupo voltar uma vez."
+   },
+   {
+    "q": "Por que Tomás votou pela condenação na acusação menor?",
+    "right": "Porque considerou que a coragem não era a questão: um líder responsável teria agido antes do anoitecer.",
+    "wrong": "Porque acreditou que o amigo morto não tinha escolha e foi forçado a subir.",
+    "why": "O texto mostra que a tempestade era visível do vale e que Tomás concluiu que Felix errou no tempo. A bravura dele não anulava essa falha de julgamento."
+   }
+  ],
+  "mission": {
+   "mission": "Você é jurado ou jurada num caso de alguém que tomou um risco grande, mas teve boas razões. Em 4 a 6 frases, conceda um ponto à defesa e mantenha a sua posição sobre o veredicto.",
+   "hint": "Comece com Much as I admire… ou Try as I might…, depois use but ou still para marcar a sua decisão e dê uma razão concreta.",
+   "model": "Much as I admire his skill, I cannot vote for an acquittal. The route was arduous, but the storm was visible from the valley. Try as I might, I cannot see a reason to climb down in the dark. A leader answers for the people behind him, so I believe the charge is fair.",
+   "surprise": "Another juror says: “He lost a close friend. Isn't that punishment enough?”",
+   "adapt": "Responda com empatia e firmeza: reconheça a perda e explique por que isso não muda o veredicto.",
+   "reply": "Much as I feel for him, his grief is not the issue. The jury has to decide whether the risk was reasonable, and I believe it was not.",
+   "live": "Com o professor, defenda uma decisão difícil de um caso real ou fictício usando duas estruturas de concessão."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "I usually prefer hiking in the spring.",
+   "why": "Ele pergunta por que o alpinista desceu de rapel no escuro com uma tempestade chegando. Falar da estação preferida para caminhar não responde a isso."
+  },
+  "examples": {}
+ },
+ {
+  "n": 122,
+  "listen": {
+   "index": 1,
+   "fact": "O prefeito diz que a cidade não cede, seja qual for a exigência do sindicato",
+   "distractor": "O prefeito aceitou todas as exigências do sindicato",
+   "question": "O que o prefeito diz sobre a greve?"
+  },
+  "change": {
+   "source": 5,
+   "old": "drivers",
+   "new": "mechanics",
+   "topic": "Quem se recusa a voltar ao trabalho"
+  },
+  "grammar": {
+   "quote": "Whatever the union demands, the mayor says the city won't yield.",
+   "variant": "It doesn't matter what the union demands; the mayor says the city won't yield.",
+   "gap": "___ the union demands, the city will not yield.",
+   "right": "Whatever",
+   "wrong": "Whoever",
+   "rule": "Whatever se refere a coisas (seja o que for) e Whoever a pessoas (seja quem for). Aqui o sindicato exige algo, então a palavra certa é Whatever.",
+   "before": "However hard they push, the city will not yield.",
+   "after": "However hard they push, the union will not yield.",
+   "task": "Escreva uma frase dizendo que nada vai mudar sua decisão, usando Whatever, However ou No matter.",
+   "sample": "However long the talks take, we will not sign a weak contract. No matter what they offer, our answer is the same.",
+   "change": "Reescreva com However: It doesn't matter how hard they push."
+  },
+  "story": "Lena Park had covered city hall for six years, and she knew the smell of a bad negotiation. On the second morning of the bus strike, it filled the corridor outside the mayor's office like wet coats.\n\nThe union leader, a calm shop steward named Carlos Mejía, had stood on the picket line since dawn. He told Lena that the rank-and-file were not asking for a miracle, only for schedules that let drivers sleep eight hours. The mayor, however, called the demands unrealistic. Whatever the union asked for, his spokesperson said, the city would not yield. Lena wrote the sentence down and underlined the word “whatever.” It sounded less like a position than a door being locked.\n\nShe spent the afternoon talking to people on both sides. A negotiator from the state labor office confessed that each side treated the strike as its only bargaining chip, so neither could afford to blink. The night crew had become the last holdout, and rumors of a lockout were already moving through the depot. Meanwhile, commuters waited in the rain for buses that never came. One woman told Lena she supported the drivers but was apprehensive about losing her shift at the hospital.\n\nAt nine o'clock, Lena faced a choice. Her editor wanted a sharp headline about an intransigent mayor. The story she actually had was more complicated: two stubborn camps, a city that was slowly stalling, and one small sign of movement. Carlos had privately admitted that the night shift might accept a compromise on rest breaks.\n\nShe chose the accurate version. “Both Sides Dig In, but a Break May Be Near,” her headline read. It was less dramatic, but however the strike ended, she could stand behind every word.",
+  "words": "shop steward = delegado sindical · rest break = pausa para descanso · dig in = manter-se firme",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma repórter resiste a um título sensacionalista e escolhe retratar a greve com precisão.",
+    "wrong": "Uma repórter descobre que o prefeito aceitou todas as exigências do sindicato.",
+    "why": "O texto mostra o dilema de Lena entre um título forte e uma história mais complexa. Ela escolhe a versão precisa, que mostra dois lados firmes e um sinal de abertura."
+   },
+   {
+    "q": "O que os motoristas pediam, segundo Carlos Mejía?",
+    "right": "Escalas que permitissem dormir oito horas.",
+    "wrong": "Um aumento de cinquenta por cento no salário.",
+    "why": "Carlos diz que a base não pedia um milagre, apenas horários que deixassem os motoristas dormir oito horas."
+   },
+   {
+    "q": "O que o comentário de Carlos sobre as pausas sugere?",
+    "right": "Que a equipe da noite poderia aceitar um acordo sobre pausas para descanso.",
+    "wrong": "Que o sindicato havia decidido encerrar a greve naquela noite.",
+    "why": "Carlos admitiu em particular que a equipe da noite poderia aceitar um compromisso sobre as pausas. Isso é um sinal pequeno de movimento, não um fim da greve."
+   }
+  ],
+  "mission": {
+   "mission": "Você é porta-voz de um lado firme numa negociação (prefeitura, empresa ou sindicato). Em 4 a 6 frases, declare que nada muda sua decisão, mas deixe claro o que poderia ser discutido.",
+   "hint": "Use Whatever…, However… ou No matter… para a firmeza, depois um but ou still para apontar uma abertura.",
+   "model": "Whatever the union demands, the city will not sign a deal that raises fares. No matter how long the strike lasts, our position on the budget is the same. However, we are ready to talk about rest breaks. We would rather settle this week than watch the city stall.",
+   "surprise": "A reporter asks: “If nothing changes your mind, why are you still at the table?”",
+   "adapt": "Explique a diferença entre firmeza nos princípios e abertura para negociar detalhes.",
+   "reply": "Being firm on the budget is not the same as refusing to talk. However hard we push, a deal needs both sides, and that is why I am here.",
+   "live": "Com o professor, simule uma coletiva de imprensa em que você mantém uma posição apesar de perguntas difíceis."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "My cousin just bought a new bicycle.",
+   "why": "Ele pergunta se a situação pode terminar em locaute. Falar da bicicleta do primo não tem relação com a greve."
+  },
+  "examples": {}
+ },
+ {
+  "n": 123,
+  "listen": {
+   "index": 1,
+   "fact": "O enredo usa todos os clichês, mas é lindamente filmado",
+   "distractor": "O enredo é original, mas é mal filmado",
+   "question": "Qual é a opinião da pessoa sobre o curta?"
+  },
+  "change": {
+   "source": 4,
+   "old": "whispers",
+   "new": "sings",
+   "topic": "Como a estreia se comporta, segundo a fala"
+  },
+  "grammar": {
+   "quote": "the plot leans on every trope in the book, albeit beautifully shot",
+   "variant": "the plot leans on every trope in the book, although it is beautifully shot",
+   "gap": "It is a slow film, ___ a rewarding one.",
+   "right": "albeit",
+   "wrong": "because",
+   "rule": "Albeit é um conector formal que introduz uma ressalva curta, geralmente sem verbo: a slow film, albeit a rewarding one. Because indicaria causa, e não contraste.",
+   "before": "It is a brilliant, albeit flawed, debut.",
+   "after": "It is a brilliant, albeit rushed, debut.",
+   "task": "Escreva duas frases avaliando um filme, livro ou série que você conhece, contrastando um ponto fraco e um forte com albeit ou whereas.",
+   "sample": "The script is weak, albeit redeemed by the acting. Whereas the first half drags, the ending is moving.",
+   "change": "Reescreva com albeit: The film is short, but it is powerful."
+  },
+  "story": "Priya Nair had reviewed more than four hundred short films in eleven years, and she could usually guess the ending within ten minutes. That is why the 14-minute debut by a young director named Eli Moreau caught her off guard.\n\nOn paper, the film was a collection of tropes: a lonely lighthouse keeper, a mysterious letter, a storm. The runtime was short, and the budget was clearly shoestring. Priya took out her notebook expecting to write something polite and forgettable. Instead, she found herself watching the way the camera lingered on a kitchen table, a kettle, a pair of hands. Whereas most debut directors want to shout, Eli whispered. The acting was understated, and the silence did more work than any speech could.\n\nStill, the film was not perfect. The last scene collapsed into melodrama, with a rain-soaked confession that felt borrowed from another movie. The final payoff did not match the patience of the first twelve minutes. Priya spent a long evening drafting a sentence that was fair to both halves. “A flawed film, albeit one with a rare sense of restraint” was her first attempt. It was too cold. Her second, “a promising debut notwithstanding its finale,” was too formal.\n\nThe next morning, she rewrote the whole paragraph. She named the weak ending plainly and then gave the camerawork its full due. She knew the festival audience would remember the lackluster poster before they remembered the craft, and that a reviewer's job was to help them see past it. When the review went online, Eli sent a short note: “Thank you for watching it as I made it.” Priya kept the message for years.",
+  "words": "shoestring = orçamento apertado · lingered = demorou-se · restraint = contenção",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma crítica escreve uma avaliação justa de um curta falho, mas promissor, reconhecendo seus pontos fortes e fracos.",
+    "wrong": "Uma crítica desiste de escrever porque o curta era previsível do início ao fim.",
+    "why": "O texto mostra Priya procurando palavras justas para um filme imperfeito, mas cheio de contenção. Ela reescreve a avaliação para nomear o defeito e valorizar a câmera."
+   },
+   {
+    "q": "O que enfraquece o final do curta, segundo Priya?",
+    "right": "Uma confissão sob a chuva que cai no melodrama e parece copiada de outro filme.",
+    "wrong": "Uma cena de silêncio tão longa que o público perde o interesse.",
+    "why": "O texto diz que a última cena desmoronou em melodrama, com uma confissão na chuva que parecia emprestada de outro filme."
+   },
+   {
+    "q": "Por que Priya reescreve o parágrafo no dia seguinte?",
+    "right": "Porque as primeiras tentativas soavam frias demais ou formais demais para o filme.",
+    "wrong": "Porque o diretor pediu que ela suavizasse as críticas ao final.",
+    "why": "O texto mostra que a primeira frase era fria e a segunda formal demais. Só então ela reescreve o parágrafo inteiro, nomeando o defeito e elogiando a câmera."
+   }
+  ],
+  "mission": {
+   "mission": "Você é crítico ou crítica e precisa resumir um filme, série ou livro que tem pontos fracos e fortes. Em 4 a 6 frases, contraste as duas avaliações com precisão.",
+   "hint": "Use albeit, whereas ou while para colocar o ponto fraco ao lado do forte, e termine com uma recomendação clara.",
+   "model": "The story is predictable, albeit told with real warmth. Whereas the first half drags, the last twenty minutes are gripping. The acting is understated and it redeems the weak script. I would recommend it to anyone who values mood over plot.",
+   "surprise": "A reader writes: “You gave it three stars. Why waste my time if the script is weak?”",
+   "adapt": "Justifique a sua avaliação sem mudar a opinião: explique para quem o filme vale a pena.",
+   "reply": "Fair question. The script is weak, but the acting and the camerawork are worth seeing, especially if you enjoy quiet films.",
+   "live": "Com o professor, faça uma resenha oral de 40 segundos de um filme que você viu, contrastando dois aspectos."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I need to buy a ticket to Chicago.",
+   "why": "Ele pergunta o que o outro achou do curta no festival. Comprar passagem para Chicago não responde a isso."
+  },
+  "examples": {}
+ },
+ {
+  "n": 124,
+  "listen": {
+   "index": 1,
+   "fact": "Ela diz que já estaria aposentada se tivesse economizado mais",
+   "distractor": "Ela diz que está aposentada porque economizou muito",
+   "question": "O que a pessoa lamenta no seu passado financeiro?"
+  },
+  "change": {
+   "source": 3,
+   "old": "years",
+   "new": "decades",
+   "topic": "Por quanto tempo a carreira estagnou"
+  },
+  "grammar": {
+   "quote": "If I had saved more, I'd be retired by now.",
+   "variant": "I'm not retired now because I didn't save more.",
+   "gap": "If I had taken the job, I ___ in Lisbon now.",
+   "right": "would be living",
+   "wrong": "would have lived",
+   "rule": "Na condicional mista, a condição está no passado (If I had taken) e o resultado no presente (would be living now). Would have lived falaria de um resultado também no passado.",
+   "before": "If I had saved more, I'd be retired by now.",
+   "after": "If I had saved more, I'd be rich by now.",
+   "task": "Escreva duas frases sobre uma decisão do passado que mudaria a sua vida hoje, usando If + had + particípio e would + verbo.",
+   "sample": "If I had studied music, I would be a teacher now. If I hadn't moved here, I wouldn't have so many good friends today.",
+   "change": "Reescreva como condicional mista: I didn't save money, so I can't retire."
+  },
+  "story": "At fifty-two, Marguerite Dubois sat at a restaurant table she had booked three weeks earlier, looking at the empty chair across from her. Her old friend Anton was late, and she had time to think.\n\nThey had both worked at the same architecture firm in their thirties, in what Anton still called the heyday of the business. Back then, a senior partner had offered Marguerite a position in Lisbon. She had said no because her mother was ill. Every so often, over the years, she caught herself second-guessing that decision. If she had gone, she would be running her own studio by now. If she had stayed with the firm, she might at least have a better pension. Instead she had drifted, and her career had stagnated in a series of safe jobs.\n\nAnton arrived, out of breath, carrying an old folder. “I found these,” he said, and spread out sketches from the glory days, crooked and ambitious and full of mistakes. They laughed until the waiter came twice. Then, more quietly, Anton admitted his own version of the road not taken. If he hadn't left the firm so impulsively, he would have more savings today. He said it without self-pity, and Marguerite felt something loosen in her chest.\n\n“Every what-if has a price,” she said. “We just rarely see the other bill.”\n\nBefore dessert, they had agreed on a small project: to redesign the firm's old library together, for free. It was not Lisbon, and it would not change her retirement date. But walking home, Marguerite felt rueful in a lighter way, as if the fork in the road had turned out to have a third path after all.",
+  "words": "heyday = auge · pension = aposentadoria/pensão · loosen = afrouxar",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma mulher revê decisões antigas com um amigo e encontra um novo projeto que dá sentido ao presente.",
+    "wrong": "Uma mulher decide mudar para Lisboa depois de encontrar o amigo.",
+    "why": "O texto mostra o balanço de Marguerite e Anton sobre o passado e termina com um projeto pequeno que alivia o arrependimento, sem fazer a mudança para Lisboa."
+   },
+   {
+    "q": "Por que Marguerite recusou a posição em Lisboa?",
+    "right": "Porque a mãe dela estava doente.",
+    "wrong": "Porque não gostava da cidade de Lisboa.",
+    "why": "O texto diz que ela recusou a oferta porque a mãe estava doente. O arrependimento veio depois, com os anos."
+   },
+   {
+    "q": "O que a frase “We just rarely see the other bill” sugere?",
+    "right": "Que as pessoas raramente consideram os custos das escolhas que não fizeram.",
+    "wrong": "Que os dois amigos esperavam dividir a conta do jantar.",
+    "why": "A frase é uma metáfora: toda decisão tem um preço, mas só vemos o custo da escolha que fizemos, não o da alternativa."
+   }
+  ],
+  "mission": {
+   "mission": "Num jantar com um velho amigo, você olha para uma decisão do passado. Em 4 a 6 frases, ligue essa decisão a algo diferente na sua vida hoje.",
+   "hint": "Use uma condicional mista: If I had + particípio, I would + verbo (agora). Conclua com um sentimento, como rueful ou relieved.",
+   "model": "If I had taken the offer in Lisbon, I would be running my own studio now. If I hadn't stayed for my mother, I would feel guilty today. So I am rueful, but I am not sorry. I think every what-if has a price.",
+   "surprise": "Your friend says: “Come on, you'd have been miserable far from home. Admit it.”",
+   "adapt": "Responda com uma condicional mista para concordar em parte e manter sua visão.",
+   "reply": "Maybe. If I had gone, I might be more successful, but I wouldn't be as close to my family now. I honestly don't know which I would choose.",
+   "live": "Com o professor, conte uma decisão real do seu passado e o que seria diferente hoje, com duas condicionais mistas."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The restaurant closes at ten on Fridays.",
+   "why": "Ele estranha que a amiga, sempre cuidadosa com dinheiro, tenha se arrependido. Falar do horário do restaurante não responde a isso."
+  },
+  "examples": {}
+ },
+ {
+  "n": 125,
+  "listen": {
+   "index": 1,
+   "fact": "Ele acha que um técnico mais sábio teria poupado o capitão no intervalo",
+   "distractor": "Ele acha que o técnico deveria ter trocado o goleiro no início",
+   "question": "O que o falante pensa sobre o técnico no jogo?"
+  },
+  "change": {
+   "source": 3,
+   "old": "striker",
+   "new": "midfielder",
+   "topic": "Quem teria virado o jogo com mais tempo"
+  },
+  "grammar": {
+   "quote": "A wiser coach would have rested the captain at halftime.",
+   "variant": "If the coach had been wiser, he would have rested the captain at halftime.",
+   "gap": "___ more time, the team would have won.",
+   "right": "Given",
+   "wrong": "Giving",
+   "rule": "Given more time funciona como uma condição implícita: significa If they had been given more time. A forma Giving exigiria um sujeito que dá algo e mudaria o sentido da frase.",
+   "before": "Left alone, he would improve.",
+   "after": "Left alone, he would relax.",
+   "task": "Escreva duas frases com uma hipótese implícita, sem usar if, sobre uma decisão num jogo, trabalho ou projeto.",
+   "sample": "A wiser manager would have delayed the launch. Given a better budget, the team would have finished on time.",
+   "change": "Reescreva sem if: If she had been more careful, she would have noticed the error."
+  },
+  "story": "Old Arturo Salgado had coached the same small-town football club for nineteen years, and nobody could say how many of those years had ended in disappointment. What everyone could say was that he loved to talk.\n\nBefore the derby against the neighboring town, he gathered the players in the locker room and announced that his tactics were flawless. To hear him talk, you would think he had invented the game. Striker Diego Rojas rolled his eyes. He was nineteen, fast, and tired of an old man who would not make a substitution before the eightieth minute.\n\nThe match went badly. Left to his own devices, the club's captain, a veteran midfielder named Paco, played every minute with a sore ankle, and by halftime the team was losing two to nothing. A wiser coach would have rested him, and the fans shouted exactly that from the stands. Arturo ignored them. Only after the third goal did he finally send Diego onto the field, and within ten minutes the boy had scored twice. Given more time, the team might have won. Instead the whistle blew, and relegation loomed one step closer.\n\nAfter the game, reporters wanted someone to blame. The easiest scapegoat was the captain, who had played so badly. Arturo surprised everyone. He stood in front of the cameras and took the responsibility himself. “I kept a tired player on the pitch, and I waited too long for a young one,” he said. “If the club keeps me, I will learn from it.”\n\nDiego found him later, sitting alone on the sideline with a cold cup of tea. “Next week, Coach,” the boy said. “Start me.” Arturo looked at him for a long moment, and for once he did not make a speech.",
+  "words": "pitch = campo · relegation = rebaixamento · loom = aproximar-se de forma ameaçadora",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um técnico teimoso assume a culpa por uma derrota e é confrontado por um jovem jogador.",
+    "wrong": "Um técnico culpa o capitão pela derrota e o tira do time.",
+    "why": "O texto mostra Arturo assumindo a responsabilidade diante da imprensa, em vez de escolher um bode expiatório."
+   },
+   {
+    "q": "O que Arturo fez de errado durante o jogo?",
+    "right": "Manteve o capitão machucado em campo e demorou a colocar o jovem atacante.",
+    "wrong": "Tirou o capitão cedo demais e colocou o atacante no primeiro tempo.",
+    "why": "O texto diz que o capitão jogou todos os minutos com o tornozelo dolorido e que Diego só entrou depois do terceiro gol."
+   },
+   {
+    "q": "O que o silêncio final de Arturo sugere?",
+    "right": "Que ele pode estar considerando o pedido de Diego e deixou de lado o discurso.",
+    "wrong": "Que ele decidiu deixar o clube depois da derrota.",
+    "why": "O texto diz que, pela primeira vez, ele não fez um discurso. Isso sugere reflexão e abertura, não uma decisão de sair."
+   }
+  ],
+  "mission": {
+   "mission": "Você comenta uma decisão de um técnico, gerente ou líder de projeto que deu errado. Em 4 a 6 frases, insinue o que teria acontecido de outro modo sem usar if.",
+   "hint": "Use A wiser/better + substantivo + would have…, Given more time…, ou Left alone… para a hipótese; termine com o que você faria.",
+   "model": "A wiser coach would have rested the captain at halftime. Given more time, the young striker might have turned the game around. Left to his own ideas, the old man never changes. Still, I'd rather he admitted it than blame a scapegoat.",
+   "surprise": "Your friend says: “Easy to say after the game. Could you have done better?”",
+   "adapt": "Reconheça o viés da retrospectiva, mas mantenha a crítica de forma equilibrada.",
+   "reply": "Fair point. It is easy to judge afterward. Still, a tired captain on the field was a risk that even I could see at halftime.",
+   "live": "Com o professor, analise uma decisão recente de um time ou empresa usando três hipóteses implícitas."
+  },
+  "turn": {
+   "index": 3,
+   "offTopic": "I always buy my tickets online.",
+   "why": "Ele diz que, com mais tempo, o atacante teria virado o jogo. Falar sobre a compra de ingressos não responde a esse argumento."
+  },
+  "examples": {}
+ },
+ {
+  "n": 126,
+  "listen": {
+   "index": 1,
+   "fact": "A renovação é automática, desde que o pagamento seja feito em dia",
+   "distractor": "A renovação exige uma nova assinatura todos os anos",
+   "question": "O que a locadora diz sobre a renovação?"
+  },
+  "change": {
+   "source": 3,
+   "old": "ten",
+   "new": "thirty",
+   "topic": "Em quantos dias o atraso precisa ser pago"
+  },
+  "grammar": {
+   "quote": "Renewal is automatic, contingent on timely payment.",
+   "variant": "Renewal is automatic, as long as you pay on time.",
+   "gap": "The lease is renewed, ___ on timely payment.",
+   "right": "contingent",
+   "wrong": "contingency",
+   "rule": "Contingent on significa dependente de, sujeito a. É um adjetivo: contingent on payment. Contingency é um substantivo (um imprevisto) e não funciona nessa posição.",
+   "before": "You may sublet, on the understanding that I approve the tenant.",
+   "after": "You may sublet, on the understanding that I approve the lease.",
+   "task": "Escreva duas frases formais de contrato ou acordo com contingent on, assuming ou on the understanding that.",
+   "sample": "The discount is valid, contingent on payment within ten days. You may use the room, on the understanding that you leave it clean.",
+   "change": "Reescreva com assuming: You will get the deposit back if nothing is damaged."
+  },
+  "story": "Mira Kaplan had dreamed of owning a bakery for fifteen years, and on Tuesday she finally sat in the landlord's office with a pen in her hand. The lease lay on the desk, forty pages of small type.\n\nThe lessor, a tired man named Mr. Osei, had promised to walk her through the document. She had come prepared with three pages of questions. First, the renewal clause: it was automatic, contingent on timely payment. That seemed reasonable. Second, the arrears provision. One month late would not void the contract, assuming she paid within ten days. Mira underlined the sentence twice. Bakeries ran on thin margins, and she knew there would be slow winters.\n\nThen came the proviso that made her stop. The fit-out of the premises, including the oven and the ventilation, would be entirely at her expense, and anything she built would stay when she vacated. “That means I'm paying to improve your building,” she said quietly.\n\nMr. Osei did not argue. “Granted that it sounds unfair,” he said, “but the ground rent is lower than anywhere else on this street. That is the trade.” Mira also learned that her brother, who had agreed to be her guarantor, would be contacted only if she defaulted.\n\nShe thought about the oven, the flour, the early mornings. Then she asked for one change: a clause that would return part of the fit-out cost if the landlord sold the building. Mr. Osei frowned, wrote a note in the margin, and nodded. It was not everything, but it was fair.\n\nMira signed slowly, reading each initial line. When she stepped outside into the cold, the keys were in her coat pocket and the contract was, for once, her friend.",
+  "words": "lessor = locador · provision = cláusula · default = deixar de pagar",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma futura dona de padaria lê um contrato de aluguel com cuidado e consegue negociar uma mudança antes de assinar.",
+    "wrong": "Uma futura dona de padaria desiste do sonho ao ler o contrato.",
+    "why": "O texto mostra Mira lendo as cláusulas com atenção, questionando o que parecia injusto e pedindo uma alteração, que o proprietário aceita."
+   },
+   {
+    "q": "O que o contrato diz sobre o atraso de um mês?",
+    "right": "Não anula o contrato, supondo que ela pague em dez dias.",
+    "wrong": "Anula o contrato imediatamente, sem possibilidade de recurso.",
+    "why": "O texto diz que um mês de atraso não anularia o contrato, desde que ela pagasse em dez dias. Mira sublinhou a frase duas vezes."
+   },
+   {
+    "q": "Por que Mira pede a cláusula sobre a venda do prédio?",
+    "right": "Porque teria de pagar a reforma e perderia tudo o que construiu se o prédio fosse vendido.",
+    "wrong": "Porque o irmão dela queria comprar o prédio mais tarde.",
+    "why": "O texto diz que a reforma seria toda por conta dela e ficaria no prédio. A nova cláusula protegeria esse investimento."
+   }
+  ],
+  "mission": {
+   "mission": "Você está prestes a assinar um contrato importante (aluguel, emprego ou serviço). Em 4 a 6 frases, condicione o seu acordo com formalidade e peça uma mudança.",
+   "hint": "Use contingent on, assuming, on the understanding that ou provided that para as condições; peça a mudança com I would ask that… ou Would it be possible…",
+   "model": "I am prepared to sign, contingent on one change to the fit-out clause. On the understanding that I will pay for the oven, I would ask that part of the cost be returned if the building is sold. Assuming this is acceptable, I can sign today. Otherwise, I would need more time to review it.",
+   "surprise": "The landlord says: “That change is unusual. Why should I give you special terms?”",
+   "adapt": "Justifique o pedido em tom formal, sem soar agressivo, mostrando o benefício mútuo.",
+   "reply": "I understand your concern. My investment would improve the property, so the clause protects us both if circumstances change.",
+   "live": "Com o professor, negocie três cláusulas de um contrato fictício usando linguagem formal de condição."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "The weather has been lovely this week.",
+   "why": "Ele pergunta sobre a cláusula de renovação antes de assinar. Comentar o clima não tem relação com o contrato."
+  },
+  "examples": {}
+ },
+ {
+  "n": 127,
+  "listen": {
+   "index": 1,
+   "fact": "Eles perderam a segunda meta por três semanas",
+   "distractor": "Eles cumpriram a segunda meta com três semanas de folga",
+   "question": "O que a pessoa diz sobre o cronograma?"
+  },
+  "change": {
+   "source": 4,
+   "old": "costs",
+   "new": "delays",
+   "topic": "O que vai estourar se os extras não forem cortados"
+  },
+  "grammar": {
+   "quote": "I'd rather you didn't blame my team.",
+   "variant": "Please don't blame my team.",
+   "gap": "It's high time we ___ the delays.",
+   "right": "addressed",
+   "wrong": "will address",
+   "rule": "Depois de It's (high) time, usa-se o passado simples para falar do presente ou do futuro: It's high time we addressed it. Will address não combina com essa estrutura.",
+   "before": "It's about time we reviewed the schedule.",
+   "after": "It's about time we reviewed the budget.",
+   "task": "Escreva duas frases cobrando uma ação com educação firme, usando It's high time… e I'd rather you…",
+   "sample": "It's high time we told the client the truth. I'd rather you didn't promise a date we cannot meet.",
+   "change": "Reescreva com would rather: I prefer that you don't blame my team."
+  },
+  "story": "Ingrid Solberg stood at the edge of the embankment with a tablet in one hand and a cold coffee in the other. Three hundred meters of new railway track stretched behind her, and none of it would be finished on time.\n\nThe project was nine weeks behind schedule, and the knock-on effect was everywhere. The subcontractor who poured the concrete could not start until the earthwork was done. The electricians could not start until the concrete was dry. Each crew blamed the one upstream, and the site manager, Noah Bergström, blamed scope creep. “We've had eleven change orders in four months,” he told her. “The client keeps adding things.”\n\nIngrid did not disagree, but she refused to let the meeting turn into an argument. “It's high time we looked at the actual numbers,” she said. “I'd rather you didn't send another email copying the entire company.” Noah grudgingly opened his laptop. The penalty clause in their contract would start costing them real money in two weeks, and the client, who had been intransigent in every previous meeting, would not bend for a friendly phone call.\n\nWhat they found was less bad than either expected. The delays were concentrated in two tasks, and both had slack that nobody had noticed. If they cut the three most recent extras, the schedule might overshoot by only ten days instead of nine weeks. They drafted a remedial plan that night, with costs, dates, and a clear request: approval to remove the extras in exchange for a shorter extension.\n\nIngrid presented it the next morning. The client's representative listened, asked two sharp questions, and finally said, “Send me the revised schedule today.” It was not a victory, but it was a start.",
+  "words": "embankment = aterro · grudgingly = a contragosto · extension = prorrogação",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma engenheira transforma uma discussão sobre culpa em um plano concreto para reduzir o atraso da obra.",
+    "wrong": "Uma engenheira demite o gerente da obra depois de descobrir que ele escondeu os atrasos.",
+    "why": "O texto mostra Ingrid evitando uma briga e propondo revisar os números. O resultado é um plano corretivo apresentado ao cliente."
+   },
+   {
+    "q": "O que causou a maior parte dos atrasos, segundo Noah?",
+    "right": "Onze ordens de alteração do cliente em quatro meses.",
+    "wrong": "A falta de equipamentos para a equipe de eletricistas.",
+    "why": "Noah cita o aumento de escopo: o cliente continuava pedindo coisas novas, com onze ordens de alteração em quatro meses."
+   },
+   {
+    "q": "O que a resposta final do representante do cliente sugere?",
+    "right": "Que ele está disposto a considerar a proposta, embora ainda não tenha aprovado nada.",
+    "wrong": "Que ele rejeitou a proposta e vai aplicar a multa imediatamente.",
+    "why": "O representante pediu o cronograma revisado no mesmo dia, o que indica abertura. O texto diz que não foi uma vitória, mas um começo."
+   }
+  ],
+  "mission": {
+   "mission": "Você lidera uma equipe que está atrasada. Em 4 a 6 frases, cobre uma ação do grupo com polidez firme e explique o que prefere que não aconteça.",
+   "hint": "Use It's high time we… e I'd rather you didn't… para a firmeza. Acrescente uma proposta concreta e um prazo.",
+   "model": "It's high time we reviewed the schedule together. I'd rather you didn't send the update to the whole company before we agree on the numbers. Let's meet at nine tomorrow and bring the three biggest delays. Then we can decide which extras to cut.",
+   "surprise": "A colleague says: “We don't have time for another meeting. Can't this be handled by email?”",
+   "adapt": "Mantenha a sua exigência com educação e explique por que uma reunião funciona melhor.",
+   "reply": "I understand you're busy, but it's about time we dealt with this face to face. Fifteen minutes today will save us more time than ten emails.",
+   "live": "Com o professor, simule uma reunião em que você exige mudanças num projeto atrasado sem culpar ninguém."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "The new parking lot looks very clean.",
+   "why": "Ele diz que o efeito dominó atinge todas as equipes. Falar do estacionamento não se liga ao problema do cronograma."
+  },
+  "examples": {}
+ },
+ {
+  "n": 128,
+  "listen": {
+   "index": 5,
+   "fact": "O decreto deve ser publicado amanhã",
+   "distractor": "O decreto já foi publicado ontem",
+   "question": "O que a ministra diz sobre o decreto?"
+  },
+  "change": {
+   "source": 7,
+   "old": "month",
+   "new": "week",
+   "topic": "Quando o projeto-piloto começa"
+  },
+  "grammar": {
+   "quote": "The reforms are not to be delayed, whatever the opposition says.",
+   "variant": "The reforms must not be delayed, whatever the opposition says.",
+   "gap": "You ___ not to leave the building before noon.",
+   "right": "are",
+   "wrong": "do",
+   "rule": "Be to + infinitivo expressa ordem ou plano oficial: You are not to leave. O verbo auxiliar é be (are, is, am), nunca do.",
+   "before": "The decree is to be published tomorrow.",
+   "after": "The decree is to be published Monday.",
+   "task": "Escreva duas frases formais com be to: uma ordem ou proibição e um plano oficial.",
+   "sample": "The new rules are to take effect on Monday. Staff are not to share the report before the meeting.",
+   "change": "Reescreva com be to: The decree must be published tomorrow."
+  },
+  "story": "On the morning of the announcement, Minister Adaeze Okafor rehearsed one sentence in the mirror until it no longer sounded like a threat. “The reforms are not to be delayed.”\n\nHer white paper was forty pages long, and she had spent eight months defending it in private. The central idea was simple: to stem bureaucracy in the national parks agency, where a single permit to repair a trail had taken two years. Critics called the plan reckless. Her own deputy called it a shake-up, which in that building was not a compliment. Yet every experienced official she consulted agreed that nothing could improve unless the old system was replaced.\n\nAt the press conference, she read the directive aloud. The decree was to be published the next day, and the pilot scheme was to begin in three parks within the month. A journalist asked who was to blame if it failed. “I am,” Adaeze answered, without waiting. “If we are to succeed, someone has to be responsible, and it should be the person who signed it.”\n\nAfterward, her deputy found her in the corridor. He was not smiling, but he was not angry either. “You could have hedged,” he said. “Every minister does.” She shrugged. Hedging, she had learned, was how reforms died quietly in a drawer.\n\nThat evening, she read the opposition's statement once, then put it aside. Whoever was right about the details, the city's rangers were tired of waiting. Tomorrow, the decree would be law, and the first trail repair permit would take three days instead of two years. She felt no triumph, only a heavy, useful kind of calm.",
+  "words": "white paper = documento de política · permit = licença · hedge = esquivar-se",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma ministra assume responsabilidade pública por uma reforma que reduz a burocracia.",
+    "wrong": "Uma ministra adia uma reforma por medo de críticas da oposição.",
+    "why": "O texto mostra Adaeze anunciando a reforma sem hesitar e assumindo a culpa caso ela falhe."
+   },
+   {
+    "q": "Qual problema concreto a reforma pretende resolver?",
+    "right": "Uma licença para reparar uma trilha levava dois anos para sair.",
+    "wrong": "Uma licença para abrir um parque levava dez dias para sair.",
+    "why": "O texto diz que uma única licença para consertar uma trilha levava dois anos. Isso ilustra o problema da burocracia."
+   },
+   {
+    "q": "O que o comentário “Hedging was how reforms died quietly in a drawer” sugere?",
+    "right": "Que a ministra acredita que evitar compromisso claro faz as reformas morrerem sem ninguém notar.",
+    "wrong": "Que a ministra guardou o documento numa gaveta para protegê-lo.",
+    "why": "A frase é uma metáfora: quem evita assumir uma posição clara deixa a reforma parada. Por isso Adaeze prefere falar com firmeza."
+   }
+  ],
+  "mission": {
+   "mission": "Você é um gestor público ou diretor de empresa anunciando uma mudança importante. Em 4 a 6 frases, dê ordens e fale de planos oficiais com be to, e assuma a responsabilidade.",
+   "hint": "Use is/are to be + particípio para planos, are not to + verbo para proibições, e if we are to succeed para a condição.",
+   "model": "The new rules are to take effect on Monday. Staff are not to share the draft before the meeting. If we are to succeed, everyone is to follow the same process. I am responsible for the outcome, and any problems are to be reported to me directly.",
+   "surprise": "A reporter asks: “Isn't it unrealistic to expect everyone to follow the rules by Monday?”",
+   "adapt": "Responda com firmeza, reconhecendo a dificuldade e explicando o que será feito para ajudar.",
+   "reply": "It is ambitious, but the deadline is to stand. Training sessions are to begin on Friday, and anyone who needs help is to contact the office.",
+   "live": "Com o professor, anuncie em 40 segundos um plano oficial e responda a uma pergunta sobre quem é o responsável."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "I read that the museum opens at nine.",
+   "why": "Ele pergunta se as reformas começam este ano. Falar do horário do museu não responde a isso."
+  },
+  "examples": {}
+ },
+ {
+  "n": 129,
+  "listen": {
+   "index": 1,
+   "fact": "Quanto mais estereotipamos os mais velhos, menos aproveitamos a experiência deles",
+   "distractor": "Quanto mais jovens contratamos, mais aproveitamos a experiência deles",
+   "question": "Qual é o argumento da pessoa sobre o preconceito etário?"
+  },
+  "change": {
+   "source": 1,
+   "old": "experience",
+   "new": "knowledge",
+   "topic": "O que se perde ao estereotipar os mais velhos"
+  },
+  "grammar": {
+   "quote": "The sooner we plan succession, the better.",
+   "variant": "It is best to plan succession as soon as possible.",
+   "gap": "The ___ we plan succession, the better.",
+   "right": "sooner",
+   "wrong": "soon",
+   "rule": "Nos comparativos correlatos, as duas partes usam comparativo: the sooner…, the better. Soon (forma simples) não funciona nessa estrutura.",
+   "before": "The more we stereotype older staff, the less we benefit from their experience.",
+   "after": "The more we stereotype older staff, the less we benefit from their skills.",
+   "task": "Escreva duas frases relacionando processos que crescem juntos, com The more… the more… e The sooner… the better.",
+   "sample": "The more you practice, the more confident you become. The sooner we start the training, the better.",
+   "change": "Reescreva com the more… the less…: We stereotype older staff, and we benefit less."
+  },
+  "story": "For twenty-six years, Helena Varga had been the person everyone at the architecture firm turned to when a drawing went wrong. At fifty-eight, she was still the last to leave the office and the first to notice a mistake. So it stung when the managing partner called her into a meeting and began with the words “a fresh perspective.”\n\nThe firm, he said, wanted to promote younger staff. Helena understood what that meant. The old guard was being politely asked to step aside. She went home that night and did not sleep, because she could already see the pattern. The more the firm praised youth, the less it listened to anyone with gray hair. It was not that the new generation was bad, but that the generation gap had turned into a wall.\n\nThe next morning, instead of resigning, Helena drafted a proposal. She suggested pairing each seasoned architect with a young protege for a year, with shared credit on projects. The sooner the firm planned for succession, she wrote, the better the results would be. The glass ceiling for women over fifty was a separate issue, and she raised it gently, in a footnote, because she wanted the proposal to be read rather than rejected.\n\nThe partner was skeptical at first. But a young associate named Devon, who had worked with Helena on a stadium design, spoke up. “She caught a structural problem I would have missed,” he said. “I'd learn more from her in a year than from any course.”\n\nThe mentoring program started in spring. Helena did not get the title she once wanted, but the more she taught, the more she found herself needed, and that, she decided, was a better kind of recognition.",
+  "words": "seasoned = experiente · protege = pupilo · footnote = nota de rodapé",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma arquiteta responde ao preconceito etário com uma proposta de mentoria em vez de pedir demissão.",
+    "wrong": "Uma arquiteta processa o escritório por discriminação de idade.",
+    "why": "O texto mostra Helena transformando a ofensa em uma proposta construtiva de mentoria entre experientes e jovens."
+   },
+   {
+    "q": "O que Devon diz sobre Helena?",
+    "right": "Que ela encontrou um problema estrutural que ele teria deixado passar.",
+    "wrong": "Que ela se recusou a ajudá-lo num projeto de estádio.",
+    "why": "Devon lembra que Helena detectou um problema estrutural no projeto do estádio e diz que aprenderia mais com ela em um ano do que em qualquer curso."
+   },
+   {
+    "q": "Por que Helena colocou a questão do teto de vidro em uma nota de rodapé?",
+    "right": "Porque queria que a proposta fosse lida, e não rejeitada por parecer um protesto.",
+    "wrong": "Porque não achava importante a situação das mulheres acima de cinquenta anos.",
+    "why": "O texto explica que ela tratou o tema com delicadeza, pois queria evitar a rejeição da proposta. Isso mostra estratégia, não indiferença."
+   }
+  ],
+  "mission": {
+   "mission": "Você participa de um debate sobre carreira e idade no trabalho. Em 4 a 6 frases, relacione dois processos que crescem juntos e proponha uma solução.",
+   "hint": "Use The more… the more/less… e The sooner… the better; acrescente all the more ou none the less para reforçar.",
+   "model": "The more experience a team has, the more steady its decisions become. The younger members bring energy, so mixed teams are all the more useful. The sooner we start mentoring, the better the results will be. I am convinced that age should never decide who gets promoted.",
+   "surprise": "A manager says: “Experience is great, but older staff resist new technology. What then?”",
+   "adapt": "Responda ao contra-argumento sem generalizar: reconheça a preocupação e proponha treinamento conjunto.",
+   "reply": "Some people do resist change, at any age. The more we train people together, the less this becomes an issue, and the sooner we start, the better.",
+   "live": "Com o professor, debata prós e contras de equipes com idades variadas, usando três comparativos correlatos."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I think the coffee machine is broken again.",
+   "why": "Ele pergunta se o preconceito etário é o principal problema na carreira. Falar da cafeteira quebrada não responde a isso."
+  },
+  "examples": {}
+ },
+ {
+  "n": 130,
+  "listen": {
+   "index": 1,
+   "fact": "Ela acha que vai ficar emocionada, diga o que disser",
+   "distractor": "Ela acha que não vai dizer nada na cerimônia",
+   "question": "O que a diretora diz sobre seu discurso de despedida?"
+  },
+  "change": {
+   "source": 3,
+   "old": "skipped",
+   "new": "attended",
+   "topic": "O que ela teria feito se dependesse apenas dela"
+  },
+  "grammar": {
+   "quote": "Whatever I say, I'll probably get tearful.",
+   "variant": "No matter what I say, I'll probably get tearful.",
+   "gap": "If she hadn't climbed so fast, she ___ the principal today.",
+   "right": "wouldn't be",
+   "wrong": "wouldn't have been",
+   "rule": "Condicional mista: If she hadn't climbed (passado) + wouldn't be (presente, today). Wouldn't have been falaria de um resultado também no passado, e today pede o presente.",
+   "before": "Left alone, I'd have skipped it.",
+   "after": "Left alone, I'd have postponed it.",
+   "task": "Escreva duas frases de revisão: uma com Whatever/However e uma condicional mista sobre um momento da sua carreira.",
+   "sample": "Whatever happens tomorrow, I will speak briefly. If I hadn't changed schools, I wouldn't be a director today.",
+   "change": "Reescreva com provided that: You will do well if you speak slowly."
+  },
+  "story": "Dr. Ruth Calloway had run Lakeside High School for twenty-two years, and she had promised herself she would not cry at her own retirement ceremony. Standing behind the stage curtain with a folded sheet of paper, she was already failing.\n\nThe gymnasium was full. Former students had flown in from three states, and a banner across the stage read “Thank You, Dr. Calloway” in letters that someone had clearly painted by hand. Her successor, a quiet young man named Martin Ito, had insisted on the homage. Left alone, she would have skipped it. “We are to commemorate what you built,” he had told her, “and you are not to argue.”\n\nThe ceremony began with the school anthem, and then came a video of reminiscences. A graduate of 2003, now a surgeon, described how Dr. Calloway had once driven him home in a snowstorm because his ride never came. An elegy, in a way, but a cheerful one. Ruth stood at the back, smiling and wiping her eyes, and she thought about the road that had led her here. If she hadn't taken over the struggling school two decades earlier, she wouldn't be standing in this room now. She would have missed all of it.\n\nWhen her turn came, she walked to the microphone and held up the gold watch they had given her. “However long this takes, I will be brief,” she said, and the audience laughed. “The more I look at you, the harder it is to leave, so I am going to do it now.”\n\nShe thanked the teachers, the custodians, and the students who had tested her patience. Then she bowed out and handed the microphone to Martin. Whatever came next for the school, she had done her part.",
+  "words": "homage = homenagem · custodian = zelador · bow out = despedir-se",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Uma diretora se despede da escola com humor e emoção, reconhecendo o caminho que a levou até ali.",
+    "wrong": "Uma diretora cancela a cerimônia porque não quer ser homenageada.",
+    "why": "O texto acompanha Ruth, que tinha dúvidas sobre a cerimônia, mas acaba fazendo um discurso curto e emocionado."
+   },
+   {
+    "q": "O que o ex-aluno cirurgião lembra sobre Ruth?",
+    "right": "Que ela o levou para casa num temporal de neve quando a carona dele não apareceu.",
+    "wrong": "Que ela o ajudou a ganhar uma bolsa para estudar medicina.",
+    "why": "O texto diz que ela dirigiu até a casa dele numa tempestade de neve porque a carona não veio."
+   },
+   {
+    "q": "O que a frase final “she had done her part” sugere?",
+    "right": "Que Ruth sente que cumpriu sua missão e aceita que o futuro da escola é de outra pessoa.",
+    "wrong": "Que Ruth acha que o sucessor não vai cuidar bem da escola.",
+    "why": "A frase mostra que ela entrega o microfone com tranquilidade. Whatever came next indica aceitação, não desconfiança."
+   }
+  ],
+  "mission": {
+   "mission": "Você faz um discurso de despedida numa cerimônia de aposentadoria. Em 4 a 6 frases, revise concessão e hipótese: reconheça um desafio, ligue uma decisão do passado ao presente e agradeça.",
+   "hint": "Use Whatever/However para a concessão, If I hadn't… I wouldn't be… para a condicional mista, e provided that ou the more… the more… para fechar.",
+   "model": "However long I speak, I will not be able to thank you enough. If I hadn't taken this job twenty years ago, I wouldn't be standing here today. The more I worked with you, the more I learned. Provided that you keep the same spirit, this school will do very well.",
+   "surprise": "A former student asks: “Do you regret anything, Dr. Calloway?”",
+   "adapt": "Responda com honestidade e humor, usando uma condicional mista.",
+   "reply": "Only that I didn't sleep more. If I had relaxed a little, I would probably be less tired today, but I wouldn't have met all of you.",
+   "live": "Com o professor, faça um discurso curto de despedida usando concessão, uma condicional mista e uma comparação correlata."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I'm looking for the nearest post office.",
+   "why": "Ele pergunta se ela está nervosa com a cerimônia. Pedir o endereço do correio não responde a isso."
+  },
+  "examples": {}
+ }
+]

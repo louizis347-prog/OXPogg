@@ -1,0 +1,368 @@
+[
+ {
+  "n": 181,
+  "listen": {"index": 4, "fact": "Precisavam de sessenta votos e conseguiram cinquenta e quatro", "distractor": "Precisavam de cinquenta e quatro votos e conseguiram sessenta", "question": "O que a pessoa diz sobre a votação do encerramento do debate?"},
+  "change": {"source": 0, "old": "dawn", "new": "noon", "topic": "Até que horas o senador falou"},
+  "grammar": {
+   "quote": "The senator filibustered until dawn",
+   "variant": "The senator talked nonstop until dawn to block the vote.",
+   "gap": "Sixty votes were needed to invoke ___, but the majority fell short.",
+   "right": "cloture",
+   "wrong": "closure",
+   "rule": "Cloture é o termo técnico do Senado americano para encerrar um debate por votação. Closure existe em inglês, mas significa desfecho emocional, como em “I need closure after the breakup”.",
+   "before": "They needed sixty votes and found fifty-four.",
+   "after": "They needed sixty votes and found fifty-six.",
+   "task": "Em 2 ou 3 frases, narre uma manobra parlamentar que você imagina (real ou inventada), usando filibuster ou vote down.",
+   "sample": "The minority leader filibustered for six hours to stall the budget. In the end, the majority voted down his amendment and moved on.",
+   "change": "Reescreva na voz passiva: The senate voted down the bill."
+  },
+  "story": "Senator Ruth Okafor had eleven weeks left in office, and everyone in the capitol called her a lame duck. She had lost her primary in the spring, and the leadership no longer returned her calls. Yet on the night of the redistricting vote, she held the only card that mattered: the right to speak.\n\nThe new map was, in her words, a textbook gerrymander. It packed her opponents into two districts and turned a swing district into a safe seat for the majority. Her own caucus urged her to let it pass quietly. “Why burn your last favor on a bill you cannot stop?” the whip asked her in the hallway.\n\nShe had a procedural weapon, and she knew its cost. If she began a filibuster, she would anger her party, exhaust herself, and probably fail, because cloture needed only sixty votes and the majority had just counted fifty-eight. Still, each hour of debate gave reporters time to read the map aloud, and voters time to notice.\n\nRuth stood up at nine in the evening and spoke until the windows turned gray. Near dawn, two colleagues from the other side crossed the aisle, and a bipartisan group asked for an independent review of the map. The bill was not voted down, but it was tabled for a month. Ruth went home with a hoarse voice, no future in that chamber, and the quiet suspicion that a lame duck can still shape the flock.",
+  "words": "primary = eleição primária · aisle = corredor entre as bancadas · hoarse = rouca",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma senadora em fim de mandato usa a obstrução para chamar atenção para um mapa eleitoral manipulado.", "wrong": "Uma senadora em fim de mandato desiste de lutar e vota a favor do projeto para agradar seu partido.", "why": "Ruth sabe que perderá influência, mas escolhe falar até o amanhecer para expor o gerrymander; ela não cede à pressão do próprio partido."},
+   {"q": "Por que a liderança achava inútil a obstrução de Ruth?", "right": "Porque a maioria já tinha cinquenta e oito votos, perto dos sessenta necessários para o encerramento do debate.", "wrong": "Porque o mapa já tinha sido aprovado em uma votação anterior e não podia mais ser discutido.", "why": "O texto diz que a maioria acabara de contar cinquenta e oito votos, e a obstrução provavelmente fracassaria; o projeto ainda não tinha sido votado."},
+   {"q": "O que o final da história sugere sobre o poder de Ruth?", "right": "Que, mesmo sem futuro político, ela conseguiu adiar a votação e abrir espaço para uma revisão independente.", "wrong": "Que ela garantiu a reeleição e derrubou definitivamente o projeto naquela mesma noite.", "why": "O projeto não foi rejeitado, apenas engavetado por um mês, e Ruth continua sem futuro naquela câmara; a frase final mostra que a influência dela é pequena, mas real."}
+  ],
+  "mission": {
+   "mission": "Você é um(a) parlamentar em fim de mandato e pode bloquear um projeto que considera injusto. Em 4 a 6 frases, explique sua decisão de usar a obstrução, pese o custo político e diga o que espera conseguir.",
+   "hint": "Comece com o projeto e o problema, reconheça o custo (it may cost me…), explique a manobra (filibuster, table a motion) e termine com o resultado que você espera.",
+   "model": "I plan to filibuster the water bill tonight because it favors two big developers and hurts small towns. It may cost me my last favors in this chamber, and the whip has already warned me. Nevertheless, a few hours of debate will give the press time to read the fine print. If nothing else, I hope the majority agrees to table a motion and study the bill for a month.",
+   "surprise": "Your party leader says: “If you do this, we will strip you of your committee seat tomorrow. Is a one-month delay really worth that?”",
+   "adapt": "Responda com firmeza, mas de forma diplomática: reconheça a ameaça, ofereça uma concessão e defenda por que o prazo adicional importa.",
+   "reply": "I understand the risk, and I respect the party. However, a month is the difference between a rushed vote and an informed one. If you let me speak tonight, I will support a bipartisan review and stop there.",
+   "live": "Com o professor, simule uma sessão: você defende uma obstrução e ele(a) faz o papel do líder do partido que tenta convencê-lo(a) a desistir."
+  },
+  "turn": {"index": 3, "offTopic": "I love how quiet the chamber gets after midnight.", "why": "A pergunta era se a maioria conseguiu encerrar o debate. Comentar o silêncio da câmara não responde, e a resposta certa informa que faltaram votos."},
+  "examples": {
+   "vote down": ["The committee voted down the amendment by a single vote.", "A comissão rejeitou a emenda por um único voto."]
+  }
+ },
+ {
+  "n": 182,
+  "listen": {"index": 3, "fact": "Quando as fazendas drenam os banhados, a água subterrânea começa a se esgotar", "distractor": "Quando as fazendas drenam os banhados, a água subterrânea começa a aumentar", "question": "O que acontece com a água subterrânea quando os banhados são drenados?"},
+  "change": {"source": 1, "old": "carbon", "new": "nitrogen", "topic": "O que os banhados sequestram"},
+  "grammar": {
+   "quote": "When farms drain them, the groundwater begins to deplete",
+   "variant": "When farms drain them, the groundwater supply starts to run out.",
+   "gap": "If the town keeps pumping so much water, it will ___ the aquifer within a decade.",
+   "right": "deplete",
+   "wrong": "replenish",
+   "rule": "Deplete significa esgotar um recurso (deplete the aquifer). Replenish é o oposto: reabastecer. O contexto de bombear demais exige o verbo que reduz a reserva.",
+   "before": "I'll email it this afternoon.",
+   "after": "I'll email it this morning.",
+   "task": "Em 2 ou 3 frases, descreva o efeito de uma ação humana sobre um recurso natural, usando deplete, degrade ou replenish.",
+   "sample": "Overfishing will deplete the bay within a few years. Meanwhile, runoff from farms degrades the water, and only strict limits can help it recover.",
+   "change": "Reescreva com o verbo oposto: Wetlands replenish aquifers."
+  },
+  "story": "Tomás Reyes managed water for a county that had plenty of rivers and very little patience. One Monday, a developer offered him a deal. The company wanted to fill in forty acres of marshland to build a warehouse, and in exchange it would fund a large recycling plant and plant trees somewhere else, far from the river.\n\nOn paper, the trade looked generous. The developer's engineers spoke confidently about offsetting the loss. Tomás, however, had spent fifteen years watching the basin. He knew that marshland does not merely look pretty: it filters runoff, sequesters carbon in its soil, and slowly replenishes the groundwater that the town drinks in August. Plant a forest elsewhere, and the aquifer below the warehouse would still begin to deplete.\n\nHe also knew that saying no would cost him. The mayor wanted the jobs, and the plant's biomass boiler promised cheap heat for the school. Tomás asked for two weeks and spent them walking the edge of the marsh with a hydrologist, collecting samples and photographs. Their data showed that the water quality would degrade within three years if the marsh disappeared.\n\nAt the public hearing, he did not give a speech. He simply placed the numbers on the table and asked one question: “Who pays when the wells run dry?” The council voted to keep the marsh and invited the company to rebuild on an old parking lot instead. The developer grumbled, but it signed.",
+  "words": "runoff = escoamento superficial · hydrologist = hidrólogo(a) · well = poço",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um gestor de águas convence o conselho a proteger um banhado usando dados em vez de discursos.", "wrong": "Um gestor de águas aceita a proposta do empreiteiro porque ela traz empregos e calor barato para a escola.", "why": "Tomás resiste à oferta, reúne dados com uma hidróloga e leva os números à audiência; o conselho decide manter o banhado."},
+   {"q": "Por que plantar árvores em outro lugar não resolveria o problema, segundo Tomás?", "right": "Porque o banhado recarrega a água subterrânea e filtra o escoamento naquele local específico.", "wrong": "Porque as árvores plantadas longe do rio morreriam antes de crescer.", "why": "O texto afirma que o banhado filtra a água e reabastece o lençol freático que a cidade bebe; plantar em outro lugar não compensa essa função local."},
+   {"q": "O que a pergunta final de Tomás sugere sobre a estratégia dele?", "right": "Que ele prefere expor o custo futuro da decisão a fazer um apelo emocional.", "wrong": "Que ele pretende acusar o prefeito de corrupção diante do conselho.", "why": "Ele não faz discurso: apenas apresenta números e pergunta quem pagará quando os poços secarem, confiando na força do argumento."}
+  ],
+  "mission": {
+   "mission": "Você trabalha numa prefeitura e um projeto ameaça um rio ou uma mata da sua região. Em 4 a 6 frases, argumente contra ou a favor, explicando o impacto no ambiente e propondo uma alternativa.",
+   "hint": "Use pelo menos dois verbos da aula (degrade, deplete, restore, curb), compare o ganho de curto prazo com o custo futuro e termine com uma alternativa concreta.",
+   "model": "I recommend that the council reject the quarry proposal. The dust and runoff would degrade the river, and the wells downstream could begin to deplete. The jobs are real, but they will last perhaps ten years, while the damage could last fifty. Instead, the company could use the abandoned site near the highway and help restore the riverbank as part of the deal.",
+   "surprise": "A council member says: “The river has survived worse. Aren't you exaggerating the risk?”",
+   "adapt": "Reconheça o ponto com honestidade, mas responda com um dado, um exemplo ou uma condição que mostre por que o risco é real.",
+   "reply": "Perhaps the river has survived worse, but it had more wetlands to absorb the damage back then. Today, if we lose this buffer, we cannot easily replenish what we deplete. A small study now would cost much less than a repair later.",
+   "live": "Com o professor, debata um projeto ambiental local: um(a) defende o desenvolvimento e o outro(a), a proteção do ecossistema, usando os verbos da aula."
+  },
+  "turn": {"index": 2, "offTopic": "I'm planning to take a boat trip on the river next weekend.", "why": "A pessoa acabou de dizer que achava que os banhados só juntavam lama. A resposta certa corrige essa ideia; falar de um passeio de barco muda de assunto."},
+  "examples": {}
+ },
+ {
+  "n": 183,
+  "listen": {"index": 3, "fact": "O vice-prefeito confirmou, mas apenas em off", "distractor": "O vice-prefeito confirmou publicamente, com nome", "question": "Como o vice-prefeito confirmou a informação?"},
+  "change": {"source": 9, "old": "nine", "new": "eleven", "topic": "A hora do fechamento da edição"},
+  "grammar": {
+   "quote": "The deputy mayor, but only off the record",
+   "variant": "The deputy mayor spoke to me, but I can't quote him by name.",
+   "gap": "She would talk to me only ___ the record, so I can't print her name.",
+   "right": "off",
+   "wrong": "under",
+   "rule": "Off the record indica informação que a fonte não permite publicar com seu nome. A expressão fixa não aceita under the record; o contrário é on the record, quando a fonte aceita ser citada.",
+   "before": "Sent. We go to press at nine sharp.",
+   "after": "Sent. We go to press at ten sharp.",
+   "task": "Em 2 ou 3 frases, explique a um colega de redação por que você segura uma notícia, usando embargo, scoop ou off the record.",
+   "sample": "We have the scoop, but there is an embargo until noon. The source is off the record, so we need a second confirmation first.",
+   "change": "Reescreva com o contrário: The mayor spoke off the record."
+  },
+  "story": "At eleven forty on Saturday night, Priya Nair stared at her screen and felt the whole newsroom watching her back. She was the night editor, the Sunday edition was due at the printer at one o'clock, and her best tipster had just sent the biggest story of the year: the city's transit agency had paid a consultant twice for the same report.\n\nThe lede was already written, and it was good. Unfortunately, the proof was thin. A stringer had photographed one invoice, but the second payment came from a spreadsheet that nobody could verify. Meanwhile, the wire service had posted a short item about the agency's budget, and a rival paper was rumored to be chasing the same tip. Waiting meant risking the scoop. Publishing meant risking a retraction on the front page.\n\nThe sub-editor pleaded with her to run it. The copy desk sat frozen, waiting for a signal. Priya called the agency's spokesman and gave him twenty minutes to respond on the record. He hesitated, then admitted that the second payment existed, though he insisted it was a clerical mistake.\n\n“That is enough,” Priya said. She cut a paragraph of speculation, kept the spokesman's quote, and told the press run to start at one. The story appeared without the accusation she could not prove. Three days later, the agency returned the money, and the rival paper was still calling it a rumor.",
+  "words": "invoice = nota de cobrança · spokesman = porta-voz · clerical = administrativo",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma editora precisa decidir se publica uma exclusiva com provas incompletas antes do fechamento da edição.", "wrong": "Uma editora descobre que seu jornal foi processado por publicar uma informação falsa.", "why": "O dilema de Priya é publicar rapidamente ou esperar mais provas; o texto não menciona nenhum processo."},
+   {"q": "O que Priya fez para reduzir o risco de uma retratação?", "right": "Ligou para o porta-voz e obteve a confirmação oficial do segundo pagamento, cortando o trecho de especulação.", "wrong": "Adiou a tiragem até segunda-feira para conferir a planilha com o freelancer.", "why": "Ela deu vinte minutos ao porta-voz, que confirmou a existência do pagamento, e removeu a acusação que não podia provar; a tiragem começou às uma da manhã."},
+   {"q": "O que o desfecho sugere sobre a decisão de Priya?", "right": "Que publicar apenas o que podia ser comprovado foi uma escolha prudente e eficaz.", "wrong": "Que o jornal perdeu a exclusiva para a agência de notícias rival.", "why": "Três dias depois, a agência devolveu o dinheiro, e o jornal rival ainda falava em rumor; o cuidado de Priya se mostrou acertado."}
+  ],
+  "mission": {
+   "mission": "Você é editor(a) de plantão e tem uma exclusiva com uma fonte que só fala em off. Em 4 a 6 frases, explique à equipe se vai publicar, o que precisa confirmar e como protege o jornal de uma retratação.",
+   "hint": "Comece com a decisão, diga o que é público e o que é off the record, explique a segunda confirmação necessária e termine com o prazo do fechamento.",
+   "model": "I'm going to hold the story until we have a second confirmation. Our main source is off the record, and a single invoice is not enough for a headline this serious. Meanwhile, the copy desk can prepare the lede and the graphics. If the spokesman confirms before midnight, we go to press on time; otherwise, we run a shorter version tomorrow.",
+   "surprise": "The publisher says: “The wire service may publish this in an hour. Are you willing to lose the scoop?”",
+   "adapt": "Responda de forma profissional: reconheça o risco de perder a exclusiva, mas explique por que uma retratação seria mais cara.",
+   "reply": "Yes, I would rather lose an hour than print a mistake. A retraction would cost us more than a late scoop. If the wire service runs it first, we can still offer the full documents and the on-the-record quote.",
+   "live": "Com o professor, simule uma reunião de fechamento: você defende segurar ou publicar uma matéria e ele(a) faz o papel do publisher que pressiona por velocidade."
+  },
+  "turn": {"index": 6, "offTopic": "I think the newsroom should repaint its walls this year.", "why": "A pergunta era se queriam o texto da agência como reserva. Comentar sobre pintar a redação não responde, e a resposta certa diz que a versão do jornal é melhor."},
+  "examples": {
+   "masthead": ["The editor's name appeared on the masthead on page two.", "O nome da editora apareceu no expediente, na página dois."]
+  }
+ },
+ {
+  "n": 184,
+  "listen": {"index": 3, "fact": "Os professores contratados querem uma carga de aulas menor, mas nada está decidido", "distractor": "Os professores contratados já conseguiram uma carga de aulas menor", "question": "Qual é a situação dos professores contratados?"},
+  "change": {"source": 8, "old": "yes", "new": "no", "topic": "Como a pessoa vai votar"},
+  "grammar": {
+   "quote": "She is still on the tenure track",
+   "variant": "She hasn't been granted tenure yet.",
+   "gap": "Mia hasn't earned tenure yet; she is still on the ___.",
+   "right": "tenure track",
+   "wrong": "tenured track",
+   "rule": "Tenure track é a carreira que leva à estabilidade, e a expressão é fixa. Tenured é o adjetivo para quem já conquistou a estabilidade (tenured professor), por isso não se diz tenured track.",
+   "before": "Then I'll vote yes tomorrow.",
+   "after": "Then I'll vote no tomorrow.",
+   "task": "Em 2 ou 3 frases, descreva a situação de um(a) professor(a) ou pesquisador(a) na universidade, usando adjunct, tenure track ou teaching load.",
+   "sample": "Dr. Lima is an adjunct with a heavy teaching load. She hopes to join the tenure track next year, but the department has no open position yet.",
+   "change": "Reescreva com o contrário: He is a tenured professor."
+  },
+  "story": "Dr. Helen Park taught five courses at two different colleges, and neither paid her enough to cover the rent. She was an adjunct, which meant she had no office, no health insurance and no promise that her contract would be renewed in the spring. Still, she loved the students, and she refused to complain in public.\n\nThen the faculty senate announced a vote on a new policy. It would cap the teaching load for adjuncts, but it would also end the short-term contracts they relied on. The provost described it as a reform. Helen read the fine print twice and suspected it was a budget trick: fewer classes would mean fewer paychecks.\n\nAt the meeting, a young postdoc named Ravi, who was on the tenure track, asked her to sign a statement supporting the policy. “It's imperfect, but it's a start,” he said. Helen understood his hope, yet she also knew that his position was safer than hers. Her grad students, who depended on her recommendation letters, watched her from the back row.\n\nShe stood up, trembling a little, and said, “I will support the policy if it guarantees a one-year contract. Otherwise, it helps the university more than it helps us.” The room went quiet. Afterward, three tenured professors approached her and offered to draft an amendment. It took two months, but the final text included a written guarantee, and Helen's name was on the first page.",
+  "words": "contract = contrato · amendment = emenda · fine print = letras miúdas",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma professora contratada decide expor, diante do conselho, uma condição para apoiar uma política que a afeta.", "wrong": "Uma professora contratada recebe a estabilidade e deixa de se preocupar com o próprio contrato.", "why": "Helen, que é professora contratada e não tem estabilidade, escolhe falar publicamente e exige um contrato de um ano antes de apoiar a política."},
+   {"q": "Por que Helen desconfiava da nova política?", "right": "Porque limitar a carga de aulas podia significar menos aulas e, portanto, menos salário para os contratados.", "wrong": "Porque a política aumentaria o número de cursos que ela teria de ensinar.", "why": "O texto explica que menos turmas significariam menos pagamentos, e que a política também acabaria com os contratos de curto prazo dos quais ela dependia."},
+   {"q": "O que a reação dos professores estáveis no final sugere?", "right": "Que a fala de Helen teve efeito e gerou apoio de quem tem mais segurança.", "wrong": "Que os professores estáveis pretendiam impedir a votação da emenda.", "why": "Eles se aproximaram para propor uma emenda; o resultado foi uma garantia por escrito e o nome de Helen na primeira página, sinal de reconhecimento."}
+  ],
+  "mission": {
+   "mission": "Você é membro de um conselho universitário e precisa opinar sobre uma mudança que afeta professores contratados. Em 4 a 6 frases, argumente a favor ou contra, considerando os interesses de diferentes grupos.",
+   "hint": "Apresente sua posição, cite pelo menos dois grupos afetados (adjuncts, tenured professors, grad students), pese o custo e proponha uma condição ou emenda.",
+   "model": "I support the new policy, but only with an amendment. Capping the teaching load would protect adjuncts from burnout, and the grad students would receive better supervision. However, the university should guarantee a one-year contract so that nobody loses income. Without that guarantee, the policy would help the budget far more than it helps the faculty.",
+   "surprise": "The provost says: “A guaranteed contract would cost two million dollars. Where would that money come from?”",
+   "adapt": "Responda de forma realista: sugira uma fonte de recursos ou uma aplicação gradual, sem abandonar a sua condição principal.",
+   "reply": "I understand the cost, so let's phase it in over two years. We could start with the adjuncts who teach the most sections and review the budget each spring. That way, the university protects the classroom without risking a deficit.",
+   "live": "Com o professor, simule uma reunião do conselho docente: você defende uma emenda e ele(a) faz o papel do reitor que questiona o custo."
+  },
+  "turn": {"index": 2, "offTopic": "I heard the parking lot near the library is being repaved.", "why": "A pergunta era sobre os professores contratados. Falar do estacionamento muda de assunto, e a resposta certa explica que eles querem uma carga de aulas menor."},
+  "examples": {}
+ },
+ {
+  "n": 185,
+  "listen": {"index": 1, "fact": "O saque dela foi quase perfeito, com uma única dupla falta", "distractor": "O saque dela foi ruim, com várias duplas faltas", "question": "Como foi o saque da tenista, segundo a pessoa?"},
+  "change": {"source": 0, "old": "three", "new": "five", "topic": "Quantos match points ela salvou"},
+  "grammar": {
+   "quote": "she forced a tiebreaker through sheer nerve",
+   "variant": "Her nerve was what pushed the set into a tiebreaker.",
+   "gap": "Both of her serves landed outside the box, so it was a ___.",
+   "right": "double fault",
+   "wrong": "deuce",
+   "rule": "Double fault é quando o sacador erra os dois saques e perde o ponto. Deuce é o empate em 40 a 40 dentro de um game, e não descreve um erro de saque.",
+   "before": "Yes, in straight sets after the tiebreaker.",
+   "after": "Yes, in straight sets before the tiebreaker.",
+   "task": "Em 2 ou 3 frases, narre um momento decisivo de uma partida (real ou imaginada), usando match point, ace ou tiebreaker.",
+   "sample": "At match point, she hit an ace down the middle. The crowd roared, and the comeback was complete.",
+   "change": "Reescreva no passado: She saves a match point."
+  },
+  "story": "Elena Petrova had been a line judge for nineteen years, and in all that time she had never been asked to explain a call. Then came the regional final. The score was even at a tiebreaker in the third set, and the favorite, a local hero named Sofia, stood at match point with a crowd of four thousand behind her.\n\nSofia's opponent served, and the ball landed on the baseline. Elena saw it clearly. It was out by a whisker, perhaps two millimeters. She raised her arm and called it. The stadium erupted in protest, because a fault would have given Sofia the title on the spot. The chair umpire looked up, and Elena could feel every eye in the building.\n\nShe thought about her career and about the first rule she had ever learned: a judge does not decide who deserves to win. The crowd wanted the ace to count; her eyes said otherwise. Sofia challenged the call, and the replay appeared on the big screen, slow and merciless. The ball had touched the outside of the line.\n\nThe call was overturned: the serve was good, an ace, and Sofia's match point vanished. She lost the next point, then recovered and won the tiebreaker, and the title, after a long rally. Elena walked off the court in silence. Hours later, Sofia found her in the corridor and shook her hand. “You could have ignored the noise,” she said, “and you didn't. Thank you.”",
+  "words": "baseline = linha de fundo · challenge = desafio (pedido de revisão) · whisker = por muito pouco",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma juíza de linha faz a marcação que vê, apesar da pressão da torcida, e sua integridade é reconhecida.", "wrong": "Uma juíza de linha muda sua marcação porque a torcida gritou contra ela.", "why": "Elena sustenta a marcação diante do protesto de quatro mil pessoas; o replay mostra que a bola tocou a linha, e a decisão dela é reconhecida no fim."},
+   {"q": "O que aconteceu quando Sofia pediu a revisão?", "right": "O replay mostrou que a bola tocou o lado de fora da linha, e a marcação original foi corrigida.", "wrong": "O replay confirmou que a bola estava fora por dois milímetros.", "why": "O texto diz que a bola tocou a linha e que a chamada foi revertida, o que mostra que, por uma margem mínima, Elena tinha errado."},
+   {"q": "O que o gesto final de Sofia sugere?", "right": "Que ela respeitou a coragem de Elena de decidir sem se deixar levar pelo ruído da torcida.", "wrong": "Que ela estava irritada com Elena porque perdeu o título.", "why": "Sofia agradece a Elena e diz que ela não ignorou o ruído; é um sinal de respeito pela atitude da juíza, e não de raiva."}
+  ],
+  "mission": {
+   "mission": "Você é comentarista esportivo e acaba de ver um lance polêmico numa final. Em 4 a 6 frases, narre o lance, avalie a decisão do árbitro e diga o que isso revela sobre pressão e imparcialidade.",
+   "hint": "Use o passado para narrar, cite pelo menos duas palavras da aula (match point, tiebreaker, double fault), dê sua opinião com um conector (however, although) e feche com uma conclusão.",
+   "model": "At match point, the challenger hit a serve that looked long, and the line judge called it out. The crowd booed for a full minute. However, the replay confirmed the call, and the tiebreaker continued under heavy tension. In my view, this moment shows that officials must ignore the noise. A fair decision is not always a popular one.",
+   "surprise": "Your co-host says: “Some fans say the judge ruined the match. Isn't it better to let the players decide?”",
+   "adapt": "Responda com respeito, mas defenda o papel do árbitro e explique por que a regra precisa ser igual para todos.",
+   "reply": "I see why fans feel that way, but a match decided by rules is better than one decided by noise. If we let the crowd influence the call, the next final will be unfair to someone else. Players deserve the same standard every time.",
+   "live": "Com o professor, faça uma narração ao vivo de um lance esportivo, com ritmo e emoção, e depois comente a decisão do árbitro."
+  },
+  "turn": {"index": 4, "offTopic": "I think the stadium needs a bigger scoreboard.", "why": "A pergunta era sobre o que o juiz de linha disse do desafio. Comentar o placar não responde; a resposta certa informa que ele manteve a marcação."},
+  "examples": {}
+ },
+ {
+  "n": 186,
+  "listen": {"index": 3, "fact": "Primeiro sela-se o cordeiro, depois deglaça-se a panela com vinho", "distractor": "Primeiro deglaça-se a panela com vinho, depois sela-se o cordeiro", "question": "Qual é a ordem dos passos que o chef ensina?"},
+  "change": {"source": 6, "old": "carrots", "new": "onions", "topic": "O que será cortado em tirinhas"},
+  "grammar": {
+   "quote": "First sear it, then deglaze the pan with wine",
+   "variant": "First brown the meat, then add wine to the pan to lift the browned bits.",
+   "gap": "After searing the lamb, ___ the pan with wine to lift the browned bits.",
+   "right": "deglaze",
+   "wrong": "poach",
+   "rule": "Deglaze é usar um líquido (vinho, caldo) para soltar os pedacinhos dourados do fundo da panela. Poach é escalfar, ou seja, cozinhar em líquido quase fervendo, e não serve para esse passo.",
+   "before": "Now put the stockpot on the stove.",
+   "after": "Now put the stockpot on the counter.",
+   "task": "Em 2 ou 3 frases, ensine dois passos de uma receita, usando verbos de técnica como sear, blanch, braise ou reduce.",
+   "sample": "First, blanch the green beans for two minutes. Then sear the chicken and reduce the sauce until it coats the spoon.",
+   "change": "Reescreva como ordem: You should sear the steak first."
+  },
+  "story": "Anders had worked at a small bistro for three years, and on Friday he finally got his chance to run the kitchen alone. The chef had a fever, the owner was traveling, and forty reservations were waiting. Anders took a breath, tied his apron and went straight to his mise en place, because a calm station was the only thing he could control.\n\nThe menu featured a braised lamb shoulder that needed four hours, and the clock already said four. Normally, he would have braised the lamb overnight. Now, a tempting shortcut appeared: buy a frozen demi-glace from the supplier and pretend it was made in the kitchen. Nobody would know, the owner would never ask, and the lamb would be ready on time.\n\nHe thought about the old chef, who used to say that a kitchen is a promise. So Anders chose the harder way. He seared the lamb, deglazed the pan with red wine, and let the sauce simmer in the biggest stockpot. While it cooked, he blanched beans, cut carrots into julienne with his paring knife, and poached pears for dessert. He also pushed the opening by thirty minutes and personally told the first table why.\n\nThe dinner was a little late, but the lamb was tender, and the sauce tasted like patience. On Monday, the owner read the reviews twice. “Whatever you did,” she wrote on the staff board, “do it again.”",
+  "words": "shortcut = atalho · demi-glace = molho escuro reduzido · simmer = ferver em fogo baixo",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um cozinheiro assume a cozinha e escolhe o método honesto e mais demorado em vez de um atalho.", "wrong": "Um cozinheiro assume a cozinha e compra pratos prontos para servir no horário.", "why": "Anders resiste à tentação do molho congelado e prepara tudo na cozinha, aceitando um pequeno atraso."},
+   {"q": "Por que o cordeiro corria o risco de não ficar pronto?", "right": "Porque o prato exigia quatro horas e o relógio já marcava quatro da tarde.", "wrong": "Porque o cordeiro tinha sido esquecido na geladeira durante a noite.", "why": "O texto diz que o ensopado pedia quatro horas de cozimento e já era a hora de abrir; o problema era tempo, não esquecimento."},
+   {"q": "O que a mensagem final da dona sugere?", "right": "Que ela percebeu a qualidade do jantar e valorizou a atitude de Anders.", "wrong": "Que ela se irritou com o atraso e decidiu demitir Anders.", "why": "Ela leu as críticas duas vezes e pediu para ele repetir o que fez; a reação é de reconhecimento, e não de punição."}
+  ],
+  "mission": {
+   "mission": "Você é chef e precisa treinar um(a) cozinheiro(a) novo(a) para um prato de jantar. Em 4 a 6 frases, descreva o prato passo a passo e explique por que a técnica importa.",
+   "hint": "Use a ordem com First, Then, After that; inclua pelo menos três verbos de técnica (sear, deglaze, braise, blanch, reduce) e explique o motivo de um passo.",
+   "model": "First, blanch the green beans for two minutes so they keep their color. Then sear the chicken until it is golden, and deglaze the pan with white wine. After that, reduce the sauce and fold in a little butter. Don't skip the resting time, because it keeps the meat juicy. A good sauce depends on patience more than on tricks.",
+   "surprise": "The new cook says: “Can we use stock instead of wine? We are short on time.”",
+   "adapt": "Responda com flexibilidade, mas explique o que muda no sabor ou na técnica se a substituição for feita.",
+   "reply": "You can use stock, and it will work. However, the wine adds acidity and lifts the browned bits more effectively. If we are really short on time, add a spoonful of vinegar to compensate.",
+   "live": "Com o professor, ensine uma receita simples em voz alta, usando verbos de técnica, e responda a uma dúvida de substituição."
+  },
+  "turn": {"index": 4, "offTopic": "I think the stove in this kitchen is too old.", "why": "O aluno perguntou por que não simplesmente colocar caldo. A resposta certa explica o papel dos pedacinhos dourados; comentar o fogão não responde."},
+  "examples": {}
+ },
+ {
+  "n": 187,
+  "listen": {"index": 5, "fact": "O pináculo foi reconstruído em 1890, mas a pedra angular é medieval", "distractor": "O pináculo é medieval, mas a pedra angular foi reconstruída em 1890", "question": "O que o guia diz sobre o pináculo e a pedra angular?"},
+  "change": {"source": 5, "old": "medieval", "new": "modern", "topic": "A época da pedra angular"},
+  "grammar": {
+   "quote": "Those form the clerestory",
+   "variant": "Those high windows make up the clerestory.",
+   "gap": "The high windows that bring light into the nave are called the ___.",
+   "right": "clerestory",
+   "wrong": "buttress",
+   "rule": "Clerestory (clerestório) é a fileira de janelas altas que deixa entrar a luz em uma nave. Buttress é um contraforte, uma estrutura de pedra que sustenta a parede por fora, e não uma janela.",
+   "before": "They rebuilt it in 1890, though the keystone is medieval.",
+   "after": "They rebuilt it in 1890, though the keystone is ancient.",
+   "task": "Em 2 ou 3 frases, descreva um prédio (real ou imaginado), usando pelo menos dois termos de arquitetura.",
+   "sample": "The town hall has a tall spire and a stone facade. Inside, the rotunda is lit by a clerestory, which makes the room feel open.",
+   "change": "Reescreva no passado: A thick wall carries the weight."
+  },
+  "story": "Inès Moreau had restored churches for thirty years, and she had never met a problem like the one on her desk. The old cathedral in a small river town was crumbling. Water was seeping through the roof, the flying buttresses were cracked, and a chunk of the spire had fallen onto the square during a storm.\n\nThe town council wanted a quick repair. A wealthy donor had offered to pay for everything, but he had one condition: the new spire should be made of glass and steel, “a symbol of the future.” His architects had already drawn it, and the drawing was undeniably elegant. Inès, however, had climbed the scaffolding and touched the medieval stone of the nave with her own hands. She felt it would be a mistake to erase what the original builders had solved so carefully.\n\nShe proposed a compromise. The cantilevered walkway and the visitor rotunda could be modern, clearly marked as new, while the spire and the vaulted ceiling would be restored in stone. She also brought a model of the keystone, which she explained was the piece that holds the arch together. “If you remove it,” she said, “the whole design falls. Respect is also structural.”\n\nThe donor was silent for a long time. Then he nodded. Two years later, the cathedral reopened, and on its facade a small plaque explained which parts were old and which were new.",
+  "words": "seep = infiltrar · donor = doador · plaque = placa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma arquiteta defende a restauração fiel de uma catedral e propõe um meio-termo a um doador que queria um pináculo moderno.", "wrong": "Uma arquiteta aceita construir um pináculo de vidro para agradar ao doador.", "why": "Inès propõe restaurar o pináculo em pedra e reservar o estilo moderno para áreas novas, como a passarela e a rotunda."},
+   {"q": "Por que o doador queria mudar o pináculo?", "right": "Porque ele via um pináculo de vidro e aço como símbolo do futuro.", "wrong": "Porque o pináculo original era de madeira e estava apodrecendo.", "why": "O texto diz que ele pediu um pináculo de vidro e aço como símbolo do futuro; o original era de pedra."},
+   {"q": "O que a frase “Respect is also structural” sugere?", "right": "Que preservar o que é essencial do projeto original também mantém o prédio estável.", "wrong": "Que os visitantes devem respeitar as regras dentro da catedral.", "why": "Inès usa o exemplo da pedra angular: se for removida, a estrutura cai; a frase une respeito à história e solidez do prédio."}
+  ],
+  "mission": {
+   "mission": "Você é arquiteto(a) responsável por restaurar um prédio histórico e um patrocinador quer uma mudança moderna. Em 4 a 6 frases, proponha um meio-termo e justifique a decisão.",
+   "hint": "Descreva o prédio com pelo menos dois termos da aula (facade, buttress, spire, rotunda), reconheça o desejo do patrocinador e proponha onde o moderno entra.",
+   "model": "I understand that you want the building to feel modern, and I respect that goal. However, the stone facade and the spire are part of what makes the town recognizable. My proposal is to restore them carefully and add a glass walkway and a new rotunda at the back. That way, visitors can see what is old and what is new. The result would honor the past and still look forward.",
+   "surprise": "The donor says: “A restoration will take twice as long as a new building. Why should I wait?”",
+   "adapt": "Responda com dados ou uma vantagem: explique o valor de longo prazo e ofereça um cronograma mais rápido em alguma parte.",
+   "reply": "It will take longer, that's true. But a restored spire will attract visitors for centuries, while a new one may look dated in twenty years. We can open the modern wing first, so the public sees progress within a year.",
+   "live": "Com o professor, faça um tour guiado por um prédio conhecido da sua cidade, descrevendo pelo menos quatro elementos arquitetônicos."
+  },
+  "turn": {"index": 6, "offTopic": "I think the brochure should have more photos of the garden.", "why": "A pergunta era se a fachada sustenta algum peso. Falar sobre fotos do jardim não responde, e a resposta certa diz que uma parede estrutural faz o trabalho real."},
+  "examples": {
+   "scaffolding": ["Workers climbed the scaffolding to repair the cracked stone.", "Os operários subiram no andaime para consertar a pedra rachada."]
+  }
+ },
+ {
+  "n": 188,
+  "listen": {"index": 2, "fact": "O timbre da violoncelista foi notavelmente quente", "distractor": "O timbre da violoncelista foi notavelmente frio", "question": "Como a pessoa descreve o timbre da violoncelista?"},
+  "change": {"source": 8, "old": "tuning fork", "new": "metronome", "topic": "O objeto que ele usou após o tempo forte"},
+  "grammar": {
+   "quote": "He used a tuning fork right after the downbeat",
+   "variant": "He struck a tuning fork just after the first beat.",
+   "gap": "The conductor raised her baton and gave the ___, and the orchestra began.",
+   "right": "downbeat",
+   "wrong": "motif",
+   "rule": "Downbeat é o primeiro tempo do compasso, marcado pelo regente para iniciar a música. Motif é um tema curto que se repete na obra, e não um gesto de regência.",
+   "before": "He used a tuning fork right after the downbeat.",
+   "after": "He used a tuning fork right before the downbeat.",
+   "task": "Em 2 ou 3 frases, comente um trecho de música que você ouviu, usando timbre, motif, tempo ou crescendo.",
+   "sample": "The motif returned in the last movement, and the strings swelled in a slow crescendo. The timbre of the cello made the ending feel warm.",
+   "change": "Reescreva com o contrário: The tempo was fast."
+  },
+  "story": "Yuki Tanaka, a young cellist with the city's chamber music ensemble, arrived at the hall three hours before the concert. She carried her cello in one hand and a folder of sheet music in the other, and she felt the particular calm of someone who had rehearsed too much. Tonight she would play the solo in a sonata she had loved since childhood.\n\nThen she opened the folder. The third movement was missing. She searched her coat, her car and the dressing room, but the pages had vanished. The conductor, a stern woman who disliked surprises, was already on stage warming up the violins. Yuki could ask for a delay and admit her mistake, or she could trust her memory and say nothing.\n\nShe chose a third option. She walked to the conductor, explained the problem in two sentences and offered to play the solo from memory if the page turner would mark the entrances. “I know the motif, and I know the fugue,” she said, “but I do not want to risk the whole piece on my nerves alone.” The conductor looked at her for a long moment, then nodded and handed her a spare copy from her own bag.\n\nWhen the downbeat came, Yuki played with a warm timbre she had never achieved in rehearsal. Afterward, a critic wrote that the soloist sounded unhurried and unafraid. Yuki smiled at that. The truth, she knew, was that asking for help had made her brave.",
+  "words": "entrance = entrada (momento em que o músico começa a tocar) · spare = reserva · page turner = virador de páginas",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma violoncelista perde parte da partitura e decide pedir ajuda em vez de arriscar tocar sozinha de memória.", "wrong": "Uma violoncelista cancela o concerto porque perdeu a partitura e não confia na memória.", "why": "Yuki não cancela nem esconde o problema: explica a situação à regente e recebe uma cópia reserva."},
+   {"q": "Quais eram as duas opções que Yuki considerou inicialmente?", "right": "Pedir um adiamento e admitir o erro, ou confiar na memória e não dizer nada.", "wrong": "Trocar o solo por outra obra ou chamar outro violoncelista.", "why": "O texto apresenta exatamente essas duas possibilidades antes de ela escolher uma terceira: pedir ajuda com um plano."},
+   {"q": "O que o comentário final sobre a coragem sugere?", "right": "Que pedir ajuda no momento certo pode dar mais segurança do que tentar resolver tudo sozinho.", "wrong": "Que a crítica do jornal foi injusta porque ignorou o erro de Yuki.", "why": "Yuki reconhece que a coragem veio de pedir ajuda; o crítico elogia a tranquilidade dela, e nada no texto sugere injustiça."}
+  ],
+  "mission": {
+   "mission": "Você é crítico(a) musical e assistiu a um concerto de câmara em que algo deu errado. Em 4 a 6 frases, descreva o problema, avalie como os músicos reagiram e dê sua opinião final.",
+   "hint": "Use vocabulário da aula (timbre, motif, tempo, downbeat), descreva o momento com um conector de contraste (although, yet) e feche com uma avaliação.",
+   "model": "The concert began with a graceful sonata, but a page of sheet music fell in the second movement. Although the cellist paused for a second, the tempo never wavered, and the motif returned with a warm timbre. What impressed me most was the calm of the whole ensemble. In my view, a live performance is valuable precisely because it is not perfect.",
+   "surprise": "Your editor says: “Readers want a clear verdict. Was the concert good or not?”",
+   "adapt": "Dê um veredito claro, mas mantenha a nuance: cite um ponto forte e uma ressalva.",
+   "reply": "My verdict is that it was very good, though not flawless. The ensemble showed real poise under pressure, and the soloist's timbre was outstanding. I would only ask for a steadier tempo in the fugue.",
+   "live": "Com o professor, comente em voz alta uma música ou apresentação que você conhece, usando pelo menos três termos de crítica musical."
+  },
+  "turn": {"index": 3, "offTopic": "I'm glad the hall has such comfortable seats.", "why": "A pergunta era se a fuga não ficou apressada. Falar das cadeiras não responde; a resposta certa admite um leve apuro, mas elogia o retorno do motivo."},
+  "examples": {}
+ },
+ {
+  "n": 189,
+  "listen": {"index": 4, "fact": "A afirmação é uma tautologia se for assumida a priori", "distractor": "A afirmação é um paradoxo se for assumida a posteriori", "question": "O que a pessoa diz sobre assumir a premissa a priori?"},
+  "change": {"source": 6, "old": "paradox", "new": "puzzle", "topic": "O que a filosofia adora"},
+  "grammar": {
+   "quote": "your premise is simply that free will is an illusion",
+   "variant": "You are starting from the claim that free will is an illusion.",
+   "gap": "Her argument rests on a single ___: that every choice has a prior cause.",
+   "right": "premise",
+   "wrong": "verdict",
+   "rule": "Premise (premissa) é a afirmação de partida de um argumento. Verdict é o resultado de um julgamento, e não a base sobre a qual um raciocínio se apoia.",
+   "before": "Deal. Let's talk after the dichotomy panel.",
+   "after": "Deal. Let's talk before the dichotomy panel.",
+   "task": "Em 2 ou 3 frases, exponha um argumento curto seu, indicando a premissa e a conclusão.",
+   "sample": "My premise is that every citizen should have access to clean water. Therefore, the city is obligated to fix the old pipes.",
+   "change": "Reescreva com a outra ideia: The conclusion follows from the premise."
+  },
+  "story": "Lena Vasquez was the best debater in her university's philosophy club, and she knew it. On Thursday night, in a crowded bookstore, she faced Dr. Adam Brooks on the question of free will. Her argument was elegant: if determinism is true, every choice is the result of earlier causes; if every choice is caused, then no one is truly free. Her syllogism had three lines, and she delivered it like a magician pulling a coin from thin air.\n\nDr. Brooks, a retired professor with a tired smile, asked a simple question. “Lena, when did you decide to defend this position?” She answered that she had chosen it last week. “Then you weighed reasons and made a decision,” he said. “Isn't that the very thing your argument says cannot exist?”\n\nThe crowd murmured. Lena felt the floor move. She could see two options: attack him with a clever distinction and likely win the room, or admit that the inference was less solid than she had claimed. Winning would have been easy. Honesty was riskier.\n\n“You are right,” she said. “My premise assumes what it tries to prove. I accept the contradiction, and I would like to revise the argument.” A silence fell, and then someone began to applaud. Afterward, Dr. Brooks bought her a coffee. “A good philosopher,” he told her, “is not the one who never falls into a paradox, but the one who notices.”",
+  "words": "weigh = ponderar · revise = revisar · applaud = aplaudir",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma debatedora reconhece uma falha no próprio argumento em vez de tentar vencer a qualquer custo.", "wrong": "Uma debatedora derrota o professor com uma distinção inteligente e vence o debate.", "why": "Lena poderia ter vencido com um truque, mas escolhe admitir a contradição e propõe revisar o argumento."},
+   {"q": "Qual foi a pergunta que revelou o problema do argumento?", "right": "Quando ela havia decidido defender aquela posição, o que sugeria que ela tinha feito uma escolha ponderada.", "wrong": "Se ela acreditava no determinismo desde a infância.", "why": "Dr. Brooks pergunta quando ela decidiu e aponta que ponderar razões é justamente o que o argumento diz ser impossível."},
+   {"q": "O que a frase final de Dr. Brooks sugere?", "right": "Que um bom filósofo se define por perceber os próprios erros, e não por nunca cair neles.", "wrong": "Que um bom filósofo evita debates públicos para não cometer erros.", "why": "Ele diz que o bom filósofo é quem percebe o paradoxo, valorizando a honestidade intelectual de Lena."}
+  ],
+  "mission": {
+   "mission": "Você participa de um debate sobre livre-arbítrio ou outra questão ética. Em 4 a 6 frases, apresente seu argumento com uma premissa e uma conclusão, e antecipe uma objeção.",
+   "hint": "Comece com My premise is…, derive a conclusão com therefore ou it follows that…, cite uma objeção possível (one might object that…) e responda a ela.",
+   "model": "My premise is that a society should not punish people for acts they could not have avoided. If determinism is true, it follows that punishment loses its moral basis. One might object that we still need laws to protect the public. I agree, but protection is different from blame. Therefore, the law should focus on prevention, not revenge.",
+   "surprise": "Your opponent says: “Your argument proves too much. If no one is responsible, why would anyone care about prevention?”",
+   "adapt": "Reconheça a força da objeção e reformule sua posição para evitar a contradição, sem abandonar a premissa.",
+   "reply": "That is a fair challenge. I still care about prevention because people respond to incentives, even if their choices have causes. I am not claiming that nothing matters, only that blame should not be the foundation.",
+   "live": "Com o professor, faça um mini-debate de dois minutos sobre uma pergunta filosófica e reconheça pelo menos uma objeção forte do outro lado."
+  },
+  "turn": {"index": 2, "offTopic": "I think the bookstore should sell more coffee.", "why": "O interlocutor acabou de dizer que a premissa é apenas que o livre-arbítrio é uma ilusão. A resposta certa discute se essa premissa é razoável; falar de café não responde."},
+  "examples": {}
+ },
+ {
+  "n": 190,
+  "listen": {"index": 3, "fact": "Uma hidróloga, um fazendeiro e um senador que adora fazer obstrução", "distractor": "Uma engenheira, um professor e um senador que adora viajar", "question": "Quem são os palestrantes da sala de sessão?"},
+  "change": {"source": 1, "old": "ten", "new": "eleven", "topic": "A hora do fórum sobre sustentabilidade"},
+  "grammar": {
+   "quote": "I'm chairing the forum on sustainability at ten",
+   "variant": "I'm the one leading the sustainability forum at ten.",
+   "gap": "Rosa is ___ the forum, so she will introduce each speaker and keep time.",
+   "right": "chairing",
+   "wrong": "chair",
+   "rule": "Depois de is, usa-se o gerúndio para ação em andamento: is chairing. A forma chair (sem -ing) é um substantivo ou um verbo no presente, e não completa essa estrutura.",
+   "before": "Will do. See you in the session room at ten.",
+   "after": "Will do. See you in the session room at noon.",
+   "task": "Em 2 ou 3 frases, descreva sua programação de um dia de evento, usando program, breakout session ou time slot.",
+   "sample": "My morning is packed. I have a breakout session at nine and a forum at eleven, and my time slot for questions is only ten minutes.",
+   "change": "Reescreva no futuro: She chairs the forum."
+  },
+  "story": "Gabriel Santos had volunteered to staff the sign-up desk at the municipal theater's festival of debates, and by nine in the morning he regretted it. The program was packed: a forum on water policy, a breakout session on press ethics, a cooking demo and a long panel on free will. Hundreds of visitors lined up, and every one of them needed a badge and a map.\n\nThen the phone rang. The keynote speaker had missed her flight, and the organizers had to fill a one-hour time slot in the main session room before the closing remarks. Gabriel's manager looked at the crowd and then at him. “You were a debate champion in college, weren't you?” she asked.\n\nHe hesitated. It had been ten years, and his only preparation was a cup of cold coffee. Still, refusing would leave an empty stage, and two hundred visitors had paid to hear something. He asked for fifteen minutes, found a quiet corner, and scribbled a plan: open with a short story, offer three questions for the audience, and close with a promise to listen.\n\nHe walked onto the stage with shaking hands. Instead of giving a speech, he began by asking people what they had learned that morning. Soon the room was talking, and Gabriel was mostly chairing the conversation. At the end, the organizers thanked him, and a woman from the audience said it was the best session of the day. Gabriel thought, with relief, that an empty slot can also be an invitation.",
+  "words": "keynote = palestra de abertura · badge = crachá · scribble = rabiscar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um voluntário improvisa e conduz uma sessão de debates quando a palestrante principal não chega ao evento.", "wrong": "Um voluntário perde o emprego porque não conseguiu organizar as inscrições do festival.", "why": "Gabriel aceita preencher a vaga deixada pela palestrante e conduz uma conversa com o público; o texto não menciona demissão."},
+   {"q": "Como Gabriel se preparou para a sessão?", "right": "Rabiscou um plano em quinze minutos com uma história, três perguntas ao público e um compromisso de ouvir.", "wrong": "Escreveu um discurso longo e o decorou durante a tarde.", "why": "Ele pediu quinze minutos e esboçou uma estrutura curta, sem discurso decorado; a sessão foi uma conversa com o público."},
+   {"q": "O que a frase final sugere?", "right": "Que um imprevisto pode se tornar uma oportunidade quando se responde a ele com criatividade.", "wrong": "Que eventos sempre devem ter um plano reserva para evitar vagas abertas.", "why": "Gabriel vê o horário vazio como um convite; a lição é a de que a improvisação cuidadosa criou algo valioso, e não a de que falta de planejamento é boa."}
+  ],
+  "mission": {
+   "mission": "Você organiza um festival de debates e a principal palestrante cancelou no último minuto. Em 4 a 6 frases, explique à sua equipe como vai preencher a vaga, quem fará o quê e como mantém a qualidade.",
+   "hint": "Proponha um plano em etapas (first, then, finally), use vocabulário do evento (time slot, forum, closing remarks, session room) e mencione um risco com a solução.",
+   "model": "First, we will ask the moderator of the morning forum to open the session with a short summary of her topic. Then we will invite two speakers from the breakout sessions to join her on stage. The time slot will be shorter than planned, so we will reserve the last fifteen minutes for audience questions. The risk is that the conversation loses focus, so I will chair it myself. That way, the closing remarks can start on time.",
+   "surprise": "Your manager says: “The audience paid for a keynote. Won't a panel feel like a downgrade?”",
+   "adapt": "Reconheça a expectativa do público e proponha algo que mostre valor, como perguntas ao vivo ou um desconto no próximo evento.",
+   "reply": "That is a fair concern, so I will tell the audience the truth at the start. We will replace the lecture with live questions, which a keynote rarely allows. I will also offer a discount on next year's forum, so no one feels shortchanged.",
+   "live": "Com o professor, simule a abertura de um evento no qual você apresenta a programação e comunica uma mudança de última hora ao público."
+  },
+  "turn": {"index": 4, "offTopic": "I think the theater needs a larger parking garage.", "why": "A pessoa disse que seria preciso um horário rígido para cada palestrante. A resposta certa descreve como isso será controlado; falar do estacionamento muda de assunto."},
+  "examples": {}
+ }
+]

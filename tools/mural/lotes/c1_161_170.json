@@ -1,0 +1,362 @@
+[
+ {
+  "n": 161,
+  "listen": {"index": 2, "fact": "Ele tem boa intenção e trouxe doces", "distractor": "Ele tem pressa e trouxe flores", "question": "O que a pessoa diz sobre o pai?"},
+  "change": {"source": 1, "old": "Sunday", "new": "Saturday", "topic": "Qual é o único dia livre"},
+  "grammar": {
+   "quote": "Nothing like a surprise to keep us humble, right?",
+   "variant": "Surprises are good for keeping us humble, aren't they?",
+   "gap": "Oh, great. Just ___ I needed on my day off.",
+   "right": "what",
+   "wrong": "that",
+   "rule": "A fórmula irônica é Just what I needed, com what. O tom de voz e o contexto mostram que a pessoa quer dizer o contrário: não era nada do que ela precisava.",
+   "before": "How very thoughtful of you to skip calling first.",
+   "after": "How very thoughtful of him to skip calling first.",
+   "task": "Reaja com ironia a uma visita que chegou sem avisar, usando Oh, great e How very thoughtful.",
+   "sample": "Oh, great. How very thoughtful of you to arrive while I'm still in my pajamas.",
+   "change": "Reescreva sem ironia, dizendo o que você realmente sente: Oh, great. Just what I needed on my one free Sunday."
+  },
+  "story": "Daniel Reyes had eleven pages left to write and eleven hours until his deadline. He had driven three hours to a borrowed cabin with no internet precisely so nobody could interrupt him. The novel was late, his editor was nervous, and the silence was finally working.\n\nAt two in the afternoon, a car crunched up the gravel drive. Through the window he recognized the coat of his editor, Marguerite, who had clearly decided that an unannounced visit was better than another email. She stood on the porch holding a bag of bagels and a wry smile.\n\n“Oh, great,” Daniel muttered, opening the door. “Just what I needed. How very thoughtful of you to skip the phone call.”\n\n“I knew you'd say something sardonic,” she answered. “I brought cream cheese as a peace offering.”\n\nHis first instinct was to lob a barb that would send her back to the city. Instead, he noticed the bag was warm, and that the grudging part of him was already hungry. He had been unwelcoming for a reason, but the reason was fear, not anger.\n\nSo he held the door open. “One hour,” he said. “You may read the last chapter, but you may not speak.”\n\nMarguerite read in silence while he ate. When she finished, she looked up, and for once she had no quip ready. “The ending works,” she said quietly. “Fix the second page, and I'll leave.”\n\nDaniel fixed it in forty minutes. Nothing like an uninvited guest, he admitted afterward, to cure a writer's panic.",
+  "words": "unannounced = sem aviso · wry = irônico · barb = farpa · grudging = relutante",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um escritor recebe uma visita indesejada, reage com ironia e acaba se beneficiando dela.", "wrong": "Um escritor termina o livro sozinho porque expulsa a editora da cabana.", "why": "Daniel reclama com ironia, mas deixa Marguerite entrar e lê o final com ela; a visita ajuda a resolver o problema do texto."},
+   {"q": "Por que Daniel escolheu aquela cabana?", "right": "Porque lá, sem internet, ninguém poderia interrompê-lo enquanto terminava o livro.", "wrong": "Porque sua editora mora perto da cabana e queria visitá-lo.", "why": "O texto diz que ele dirigiu três horas até uma cabana sem internet justamente para não ser interrompido."},
+   {"q": "O que a frase final sobre o convidado indesejado sugere?", "right": "Que Daniel reconhece, com humor, que a visita foi útil apesar da irritação inicial.", "wrong": "Que Daniel continua furioso e arrependido de ter aberto a porta.", "why": "Ele conserta a página em quarenta minutos e admite, de forma irônica, que nada como um convidado inesperado para curar o pânico."}
+  ],
+  "mission": {
+   "mission": "Um colega aparece no seu apartamento sem avisar, no seu único dia de folga, trazendo um favor de que você precisa. Em 4 a 6 frases, receba-o com ironia leve, mas deixe claro que você aceita a ajuda.",
+   "hint": "Comece com Oh, great ou How very thoughtful, mostre o incômodo com uma tirada curta e então agradeça de verdade.",
+   "model": "Oh, great. How very thoughtful of you to show up without calling. Just what I needed on my one free Saturday. Still, I see you brought the printed report I lost, so come in. Coffee is on me, and I promise the sarcasm ends when the door closes.",
+   "surprise": "Your colleague says: “If I'm unwelcome, I can leave and mail it to you on Monday.”",
+   "adapt": "Desfaça o mal-entendido: deixe claro que era ironia e que você quer que ele fique.",
+   "reply": "Please stay. I was only being wry; I'm glad you came. Sit down, and I'll put the kettle on.",
+   "live": "Com o professor, encenem uma visita sem aviso: um de vocês usa ironia, o outro percebe o tom e responde com humor."
+  },
+  "turn": {"index": 4, "offTopic": "I think the pastries came from the bakery on Main Street.", "why": "Ela apontou que o comentário soou como uma farpa maldosa. Falar da origem dos doces não responde a essa observação."},
+  "examples": {}
+ },
+ {
+  "n": 162,
+  "listen": {"index": 3, "fact": "O moral já está caindo e os cortes começam no próximo trimestre", "distractor": "O moral melhorou e os cortes começam no próximo mês", "question": "O que a pessoa diz sobre a situação na empresa?"},
+  "change": {"source": 3, "old": "quarter", "new": "week", "topic": "Quando os cortes começam"},
+  "grammar": {
+   "quote": "They even call the lost jobs collateral damage.",
+   "variant": "They even describe the lost jobs as collateral damage.",
+   "gap": "When they say they will ___ the company, they mean cutting jobs.",
+   "right": "downsize",
+   "wrong": "upgrade",
+   "rule": "Downsize é o eufemismo corporativo para reduzir o quadro de pessoal. A empresa usa a palavra para soar técnica, mas o sentido real é cortar vagas.",
+   "before": "We have let go of forty staff.",
+   "after": "We have let go of sixty staff.",
+   "task": "Reescreva, em linguagem direta, um comunicado que diga que a empresa vai passar por uma reorganização e reduzir custos com pessoal.",
+   "sample": "The company is going to fire about thirty employees to save money, and the cuts begin in March.",
+   "change": "Reescreva de forma clara e direta: We have let go of forty staff."
+  },
+  "story": "Maya Okafor had worked in internal communications for six years, and she was good at her job. Too good, perhaps. On Monday her director slid a one-page draft across the table and asked her to polish it before Friday.\n\nThe draft announced a “strategic restructuring” that would “right-size” three departments through “voluntary attrition” and “role eliminations.” Maya read it twice, then a third time. Somewhere behind the phrases there were ninety real people, and at least forty of them would lose their jobs.\n\n“We want to protect morale,” the director said. “The talking points should sound calm and confident.”\n\n“Calm, yes,” Maya said. “But people will decode this in five minutes. They always do.”\n\nThat night she rewrote the memo in plain sentences. She explained how many positions were ending, when the layoffs would happen, and what the outplacement program would actually provide. She added a line she had never put in a corporate memo before: “We know this is painful, and we will not pretend otherwise.”\n\nThe director hesitated for a long time. The legal team worried, and the vice president asked whether honesty could be taken as a weakness. Yet when the memo went out, the reaction surprised everyone. Employees were upset, but they were not insulted. Several wrote to thank her for saying the quiet part out loud.\n\nAs for Maya, she kept her job, and she kept a new rule pinned above her desk: if a sentence needs a translator, it is not a message.",
+  "words": "restructuring = reestruturação · layoffs = cortes · morale = moral da equipe · outplacement = apoio à recolocação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma redatora de comunicação troca eufemismos corporativos por linguagem clara num aviso de demissões.", "wrong": "Uma redatora é demitida por escrever um comunicado que a diretoria considerou rude.", "why": "Maya reescreve o comunicado de forma direta, e a reação dos funcionários é melhor do que o esperado; ela continua no emprego."},
+   {"q": "Por que Maya decide reescrever o comunicado?", "right": "Porque acredita que os funcionários perceberiam rapidamente o que as expressões vagas escondiam.", "wrong": "Porque a equipe jurídica a obrigou a incluir detalhes sobre cada cargo.", "why": "Ela diz ao diretor que as pessoas decodificam esse tipo de linguagem em cinco minutos."},
+   {"q": "O que a regra colada acima da mesa de Maya sugere?", "right": "Que uma mensagem precisa ser compreensível sem depender de interpretação.", "wrong": "Que toda mensagem corporativa deve ser revisada pelo departamento jurídico.", "why": "“Se uma frase precisa de tradutor, não é uma mensagem” resume a lição dela: clareza vale mais do que a aparência de confiança."}
+  ],
+  "mission": {
+   "mission": "Sua empresa anunciou um memorando cheio de eufemismos sobre cortes. Em 4 a 6 frases, explique a um colega o que o texto realmente quer dizer e proponha uma forma mais honesta de comunicar isso.",
+   "hint": "Use expressões como means, in other words e what they really mean is, e sugira frases diretas no lugar de downsizing ou let go.",
+   "model": "When the memo says “right-sizing,” it means they will cut jobs. “Attrition” sounds gentle, but in practice it means people will not be replaced. I would rewrite it in plain language: how many positions end, when, and what support we offer. Morale will be low either way, but at least people will trust us.",
+   "surprise": "Your manager says: “If we write it that bluntly, people will panic.”",
+   "adapt": "Responda ao medo do gerente: mantenha a clareza, mas proponha um tom respeitoso e apoio prático.",
+   "reply": "I understand the worry. Still, vague wording creates more rumors. Let's be clear and kind, and include outplacement details so people see a plan.",
+   "live": "Com o professor, pegue três eufemismos de trabalho e diga em voz alta o que cada um realmente significa."
+  },
+  "turn": {"index": 2, "offTopic": "I'd love to try the new cafeteria menu tomorrow.", "why": "Ele disse achar que os cortes eram só boato. Falar do cardápio do refeitório ignora totalmente o que foi dito."},
+  "examples": {}
+ },
+ {
+  "n": 163,
+  "listen": {"index": 3, "fact": "A fila da última sessão tinha exatamente três horas", "distractor": "A fila da última sessão tinha exatamente duas horas", "question": "Como foi a fila da última sessão segundo Ben?"},
+  "change": {"source": 1, "old": "Eleven", "new": "Seven", "topic": "Quantos filmes Ben viu"},
+  "grammar": {
+   "quote": "I'm absolutely exhausted, but it was worth it.",
+   "variant": "I'm really tired, but it was worth it.",
+   "gap": "The final film was ___ breathtaking.",
+   "right": "absolutely",
+   "wrong": "very",
+   "rule": "Adjetivos extremos, como breathtaking, exhausted e astonishing, já contêm a ideia de intensidade; por isso combinam com absolutely, utterly ou completely, não com very.",
+   "before": "It was utterly riveting from the first scene.",
+   "after": "It was utterly riveting from the last scene.",
+   "task": "Descreva um filme ou uma série que você viu, usando um adjetivo extremo com absolutely, utterly ou completely.",
+   "sample": "The documentary was absolutely astonishing, and the ending was utterly heartbreaking.",
+   "change": "Reescreva com um adjetivo extremo: I'm very tired, and the film was very good."
+  },
+  "story": "Clara Dias called herself a cinephile, and she meant it. She kept a notebook of every film she had seen since age fourteen, with scores, dates and tiny drawings of the posters. So when the student film festival invited her to write the official reviews, she said yes before the email ended.\n\nThe first night was spellbinding. A short documentary about a fishing village had perfect sound and an immaculate sense of timing. Clara wrote four glowing paragraphs and went to bed happy.\n\nThe second night was different. A drama about a hospital in wartime was harrowing, and she left the theater unable to speak. But the third night brought a comedy so dreadful that half the audience walked out before the midpoint. Clara stayed, clutching her notebook and wondering how to be honest without crushing the young directors.\n\nBy Friday she was exhausted, and her editor was waiting for the final piece. “Just tell me who won,” he texted.\n\nClara stared at her draft. Every paragraph said very good, very bad, very sad. The words had gone flat, like coins rubbed smooth. She deleted them and started again, choosing each adjective as if it were the last she owned. The fishing documentary became astonishing, the hospital drama harrowing, and the comedy, gently but truthfully, unfinished.\n\nWhen the review appeared, a young director she had criticized wrote to her. “It stung,” he said, “but it was the first review that described my film instead of just grading it.” Clara closed the notebook and smiled.",
+  "words": "cinephile = cinéfila · spellbinding = hipnotizante · harrowing = angustiante · dreadful = terrível · immaculate = impecável",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma crítica de cinema aprende a escolher palavras mais precisas para descrever os filmes de um festival.", "wrong": "Uma crítica desiste do festival depois de ver uma comédia muito ruim.", "why": "Clara enfrenta o desafio de escrever a resenha final e troca adjetivos vagos por palavras exatas, o que melhora seu texto."},
+   {"q": "Qual era o problema no rascunho de Clara na sexta-feira?", "right": "Todos os parágrafos repetiam very good, very bad e very sad, o que deixava o texto sem força.", "wrong": "O rascunho era longo demais e ela não tinha tempo de cortá-lo.", "why": "O texto diz que as palavras tinham ficado lisas, como moedas gastas, por causa da repetição de very."},
+   {"q": "O que o comentário do jovem diretor sugere?", "right": "Que uma crítica precisa e honesta pode doer, mas ajuda mais do que uma nota vaga.", "wrong": "Que ele ficou zangado e pediu para o jornal retirar a resenha.", "why": "Ele diz que doeu, mas que foi a primeira resenha a descrever o filme em vez de só dar nota."}
+  ],
+  "mission": {
+   "mission": "Um amigo pergunta sobre um filme ou uma série que você acabou de ver. Em 4 a 6 frases, descreva sua experiência usando pelo menos dois adjetivos extremos com advérbios adequados e diga se recomenda.",
+   "hint": "Troque very good por absolutely brilliant, very bad por utterly dreadful, e explique o motivo com um detalhe concreto.",
+   "model": "The first episode was absolutely gripping. By the end I was completely exhausted, because the plot never slowed down. The acting was utterly convincing, although the final twist felt a little rushed. I would recommend it to anyone who likes a good mystery.",
+   "surprise": "Your friend says: “You sound like you love everything. Was anything actually bad?”",
+   "adapt": "Admita uma crítica real, com um adjetivo extremo para o defeito e um motivo específico.",
+   "reply": "Fair question. The soundtrack was absolutely unbearable in two scenes; it was so loud I missed the dialogue.",
+   "live": "Com o professor, resuma um filme com pelo menos quatro adjetivos extremos e os advérbios certos."
+  },
+  "turn": {"index": 4, "offTopic": "I usually buy my tickets online to avoid the line.", "why": "Ela perguntou se o filme de encerramento foi mesmo assombroso. Falar de compra de ingressos não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 164,
+  "listen": {"index": 1, "fact": "O molho não era desprovido de charme", "distractor": "O molho era péssimo e sem charme", "question": "O que Noah diz sobre o molho?"},
+  "change": {"source": 5, "old": "fish", "new": "chicken", "topic": "Qual ingrediente o prato tinha"},
+  "grammar": {
+   "quote": "I can't say I'm unhappy, but the richness got tiresome quickly.",
+   "variant": "I'm a little happy, but the richness got tiresome quickly.",
+   "gap": "The sauce is not ___ charm.",
+   "right": "without",
+   "wrong": "with",
+   "rule": "Not without charm é litotes: a negação de without dá um elogio contido e significa that it has some charm. Not with charm diria outra coisa.",
+   "before": "The sauce was not without charm.",
+   "after": "The sauce was not without merit.",
+   "task": "Dê uma opinião moderada sobre um lugar que você visitou, usando uma litotes como not bad ou not without charm.",
+   "sample": "The hotel wasn't bad at all, and the view was not without charm, although the breakfast was mediocre.",
+   "change": "Reescreva com litotes, dizendo o mesmo de forma indireta: I think the sauce is nice."
+  },
+  "story": "Omar Haddad had spent two years preparing his restaurant, and the opening weekend went better than anyone expected. The fusion menu paired Lebanese spices with Korean fermentation, and the dish everyone talked about was the lamb main course with a tamarind glaze. Locals loved its tang; tourists photographed it.\n\nThen the review appeared in the city's most respected food column. Omar read it standing in the kitchen, still wearing his apron.\n\n“The seasoning is not without ambition,” the critic wrote. “The richness of the lamb is not unlike a heavy velvet curtain, and the pairing with the pickled plum is not uncommon in this kind of cooking. One cannot say the evening was disappointing.”\n\nOmar read it again. Was it praise? An insult? His sous-chef, Lina, leaned over his shoulder. “That is British understatement,” she said. “Or American politeness. Either way, I think he is saying the food is mediocre.”\n\nOmar's first impulse was to call the newspaper and complain. Instead, he walked to the dining room and watched guests mop up the glaze with bread. They were not polite; they were hungry.\n\nAfter closing, he made a decision that surprised his staff. He kept the lamb, but he cut the savory sauce in half and added a bright herb salad to lift the richness. The next month the same critic returned and wrote only one sentence: “I cannot say I am sorry I came back.”\n\nOmar framed it. “Best review I ever got,” he told Lina, grinning.",
+  "words": "fusion = fusão · savory = salgado, saboroso · tang = acidez marcante · richness = untuosidade · understatement = eufemismo de subestimação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um chef recebe uma crítica ambígua, interpreta o que ela quer dizer e melhora seu prato.", "wrong": "Um chef fecha o restaurante depois de ler uma crítica muito negativa.", "why": "Omar entende a crítica contida como uma avaliação mediana, corrige o molho e ganha um comentário melhor depois."},
+   {"q": "Como Lina interpreta a crítica?", "right": "Como uma forma educada de dizer que a comida é medíocre.", "wrong": "Como um elogio entusiasmado ao prato de cordeiro.", "why": "Ela diz que é um eufemismo de subestimação e que o crítico provavelmente acha a comida medíocre."},
+   {"q": "O que a última frase do crítico sugere?", "right": "Que ele gostou mais da segunda visita, mas ainda se expressa com cautela.", "wrong": "Que ele se arrependeu de ter voltado ao restaurante.", "why": "I cannot say I am sorry I came back é uma litotes: significa, de modo contido, que ele ficou contente em voltar."}
+  ],
+  "mission": {
+   "mission": "Um colega pergunta como foi um restaurante, um hotel ou um filme do qual você gostou só mais ou menos. Em 4 a 6 frases, responda usando pelo menos duas litotes e explique o motivo.",
+   "hint": "Use not bad, not without charm, can't say I'm unhappy ou not unlike, e termine com uma avaliação concreta.",
+   "model": "The restaurant was not bad at all. The decor is not without charm, and the fish was not unlike what my grandmother used to cook. I can't say I'm unhappy, but the service was slow. I would probably go back for lunch, not for a special dinner.",
+   "surprise": "Your colleague says: “So, do I book a table for my anniversary or not?”",
+   "adapt": "Dê uma recomendação clara, mas mantenha um tom contido e justifique.",
+   "reply": "Honestly, I would wait. It is not a disaster, but it is not quite special enough for an anniversary. Try it for lunch first.",
+   "live": "Com o professor, avalie um lugar real da sua cidade usando três litotes diferentes."
+  },
+  "turn": {"index": 2, "offTopic": "I think the restaurant closes at ten on Saturdays.", "why": "Ele reage ao comentário sobre o molho, dizendo que foi a coisa mais gentil que já ouviu sobre um restaurante. Falar do horário de fechamento não responde."},
+  "examples": {}
+ },
+ {
+  "n": 165,
+  "listen": {"index": 5, "fact": "No ano passado perderam o formulário dele duas vezes", "distractor": "No ano passado perderam o formulário dele cinco vezes", "question": "O que aconteceu no ano passado, segundo a fala?"},
+  "change": {"source": 1, "old": "seven", "new": "nine", "topic": "A hora em que a pessoa começou a atualizar a página"},
+  "grammar": {
+   "quote": "Tell me about it. The admissions office took forever this year.",
+   "variant": "I agree completely. The admissions office was very slow this year.",
+   "gap": "Did you see the price? ___ Everyone noticed it.",
+   "right": "Don't I know it.",
+   "wrong": "Don't you know?",
+   "rule": "Don't I know it é uma réplica coloquial que significa I know it very well. Não é uma pergunta: a pessoa concorda enfaticamente, geralmente porque passou pela mesma situação.",
+   "before": "You don't say. I've been refreshing that page since seven.",
+   "after": "You don't say. I've been refreshing that page since nine.",
+   "task": "Responda a um colega que diz que a reunião será às sete da manhã, usando uma réplica curta e cortante, como You don't say ou Tell me about it.",
+   "sample": "Seven in the morning? Tell me about it. I'll have to drink three coffees just to survive.",
+   "change": "Reescreva com uma réplica coloquial no lugar de I agree: I agree, the admissions office was very slow."
+  },
+  "story": "Tomás Ibarra had a reputation in the debate club: he never lost an argument, and he never let a line go by without a comeback. His teammates called him the zinger machine. When a rival once accused the club of being all talk, Tomás replied, “At least we talk in complete sentences.” The room cheered for a full minute.\n\nThe regional final was different. His opponent, a quiet girl named Hana, spoke slowly and made her points with careful examples. Tomás waited for a weak spot. When she finally hesitated, he prepared his sharpest rejoinder, a riposte so witty that the judges would remember it for months.\n\nHe opened his mouth. Then he saw that Hana's hands were shaking, and that her hesitation was not a mistake but a breath. She was not finishing a weak argument; she was finding the strongest one.\n\nTomás swallowed his line. “Please continue,” he said. “I'd like to hear the rest.”\n\nHana looked at him, surprised, and then she delivered a beautiful closing that turned his own statistics against him. It was the best answer of the night, and he had no snappy retort ready. He could only parry with a polite question, which she answered easily.\n\nHe lost the round. But in the hallway afterward, Hana said, “You could have interrupted me. Why didn't you?”\n\nTomás shrugged. “Because a zinger wins the room,” he said. “But listening wins the argument, and tonight you won it.” She laughed, and he realized that, for once, he had not planned a joke.",
+  "words": "retort = réplica · rejoinder = resposta ágil · riposte = réplica · zinger = tirada certeira · parry = rebater",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um debatedor famoso por suas tiradas escolhe ouvir a adversária em vez de interrompê-la com uma réplica.", "wrong": "Um debatedor ganha a final com uma réplica tão boa que ninguém a esquece.", "why": "Tomás engole a tirada, deixa Hana terminar e perde a rodada; o texto valoriza a escolha de ouvir."},
+   {"q": "Por que Tomás desiste de usar sua resposta afiada?", "right": "Porque percebe que a hesitação de Hana era uma pausa para respirar, não um erro.", "wrong": "Porque os juízes o avisaram que piadas eram proibidas na final.", "why": "O texto diz que ele viu as mãos trêmulas dela e entendeu que ela estava encontrando o melhor argumento."},
+   {"q": "O que a última frase do texto sugere?", "right": "Que Tomás mudou de atitude e passou a valorizar a escuta mais do que a piada pronta.", "wrong": "Que Tomás continuava planejando piadas para todas as situações.", "why": "Ele admite que, daquela vez, não havia planejado uma piada; isso indica a mudança."}
+  ],
+  "mission": {
+   "mission": "Dois amigos reclamam de um atraso e você quer reagir com réplicas curtas e coloquiais. Em 4 a 6 frases, responda a três comentários diferentes, usando You don't say, Tell me about it e Don't I know it de forma natural.",
+   "hint": "Use uma réplica para cada comentário, e depois acrescente um detalhe pessoal para mostrar que você realmente viveu a situação.",
+   "model": "You don't say. The train is late again? Tell me about it. I waited forty minutes yesterday, and nobody told us why. Don't I know it, the announcements are always useless. Anyway, let's grab coffee while we wait.",
+   "surprise": "Your friend says: “Stop being sarcastic. I'm actually upset.”",
+   "adapt": "Mude de registro: peça desculpas pelo tom e reaja de forma sincera e empática.",
+   "reply": "Sorry, I was joking too much. That sounds really frustrating, and I'm here if you want to talk about it.",
+   "live": "Com o professor, façam uma troca rápida de réplicas curtas sobre um assunto cotidiano."
+  },
+  "turn": {"index": 1, "offTopic": "I think the library closes early on Fridays.", "why": "A pessoa acabou de reagir à notícia e contar que vinha atualizando a página desde as sete. Falar da biblioteca não responde ao que foi dito."},
+  "examples": {"hot take": ["That was a hot take, but he defended it well.", "Foi uma opinião polêmica de efeito, mas ele a defendeu bem."]}
+ },
+ {
+  "n": 166,
+  "listen": {"index": 5, "fact": "Ele fez um recomeço e a plateia riu", "distractor": "Ele esqueceu o texto e a plateia aplaudiu", "question": "O que aconteceu uma vez no palco, segundo Noah?"},
+  "change": {"source": 7, "old": "forty", "new": "ten", "topic": "Quantas vezes ele não quer ouvir um hum"},
+  "grammar": {
+   "quote": "Sort of. I mean, we planned the plot but not the lines.",
+   "variant": "Not exactly. We planned the plot but not the lines.",
+   "gap": "It was, ___ ___ speak, a bit of a gamble.",
+   "right": "so to",
+   "wrong": "as to",
+   "rule": "So to speak é o marcador de suavização que significa por assim dizer. Ele indica que a expressão é figurada ou aproximada. As to speak não existe nesse uso.",
+   "before": "Well, the thing is, we had no script at all.",
+   "after": "Well, the thing is, we had no budget at all.",
+   "task": "Explique como um projeto começou, usando pelo menos dois marcadores de fala, como I mean, sort of ou the thing is.",
+   "sample": "Well, the thing is, we sort of started by accident. I mean, nobody planned a company.",
+   "change": "Reescreva de forma mais espontânea, com marcadores: We planned the plot but not the lines."
+  },
+  "story": "Dr. Imani Carter could explain a black hole to a room of ten-year-olds without a single slide. Put her in front of a microphone, however, and her brain dissolved into static. When a popular podcast invited her for a forty-minute conversation, she panicked.\n\nShe wrote out every answer, printed them in a large font, and rehearsed in the shower. The producer, Jonah, listened to the first five minutes and winced. “It sounds scripted,” he said. “You sound like someone reading the terms and conditions.”\n\n“I can't improvise,” Imani admitted. “I keep saying ‘um’ and ‘you know’ and starting sentences three times. My verbal tic is embarrassing.”\n\nJonah laughed. “Everyone has one. We can edit out the worst filler words. What we can't edit is a voice with no life in it.” He asked her to put the papers away and just talk, as if she were explaining her work to a friend over coffee.\n\nShe hesitated, took a breath, and began again. The first minute was rough, full of false starts and half-finished thoughts. But then she told the story of her first telescope, a broken one she had repaired with tape, and her voice warmed. She used “sort of” and “I mean” naturally, and her candid laugh made Jonah grin at the control board.\n\nWhen the episode aired, listeners wrote that it felt like overhearing a brilliant friend. One message read, “She says ‘you know’ a lot, and I loved every one.”\n\nImani printed that message, and this time she did not read it aloud. She simply smiled.",
+  "words": "scripted = com roteiro · filler = palavra de preenchimento · candid = franco · false start = recomeço · edit out = cortar na edição",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma cientista aprende que falar de forma natural, com marcadores e imperfeições, conecta mais do que ler um roteiro.", "wrong": "Uma cientista desiste do podcast depois de perceber que não sabe improvisar.", "why": "Imani larga os papéis, fala espontaneamente e o episódio é elogiado pelos ouvintes."},
+   {"q": "Por que Jonah diz que ela parece estar lendo os termos e condições?", "right": "Porque ela lia respostas escritas, sem vida na voz.", "wrong": "Porque ela falava depressa demais e engolia as palavras.", "why": "Ele critica o fato de o texto parecer roteirizado e sem vida; o problema não é a velocidade."},
+   {"q": "O que a reação dos ouvintes sugere?", "right": "Que marcadores como you know podem tornar uma fala mais humana e agradável.", "wrong": "Que os ouvintes preferem episódios sem nenhuma palavra de apoio.", "why": "Um ouvinte diz que ela fala you know muitas vezes e que amou cada uma; a naturalidade conquistou o público."}
+  ],
+  "mission": {
+   "mission": "Você foi convidado para uma entrevista curta sobre um projeto seu. Em 4 a 6 frases, explique como ele começou, usando de forma natural pelo menos três marcadores, como I mean, sort of, you know, the thing is ou so to speak.",
+   "hint": "Comece com Well, the thing is… e use os marcadores para ganhar tempo, suavizar e corrigir o que disse, sem exagerar.",
+   "model": "Well, the thing is, it started as a hobby. I mean, I was sort of teaching myself to bake, and my neighbors became, so to speak, my test audience. You know, one of them suggested I sell bread at the market. So here we are, two years later, with a tiny bakery.",
+   "surprise": "The host says: “That's charming, but can you give a concrete number?”",
+   "adapt": "Mude para um registro mais preciso, com dados, e reduza os marcadores.",
+   "reply": "Of course. We sell about two hundred loaves a week, and we have three part-time employees.",
+   "live": "Com o professor, façam uma entrevista de 1 minuto sobre um projeto real, usando marcadores naturais."
+  },
+  "turn": {"index": 3, "offTopic": "I'd like to visit the theater downtown next weekend.", "why": "Ele acabou de dizer que planejaram o enredo, mas não as falas. Falar de uma visita ao teatro não responde à pergunta sobre o erro diante da plateia."},
+  "examples": {}
+ },
+ {
+  "n": 167,
+  "listen": {"index": 4, "fact": "Dois dias de trilha e depois quatro na praia", "distractor": "Quatro dias de trilha e depois dois na praia", "question": "Qual é o meio-termo proposto?"},
+  "change": {"source": 4, "old": "beach", "new": "lake", "topic": "Onde ficariam os últimos dias"},
+  "grammar": {
+   "quote": "I stand corrected; I thought you would overrule any compromise.",
+   "variant": "I was wrong; I thought you would reject any compromise.",
+   "gap": "Point taken, ___ let's vote anyway.",
+   "right": "but",
+   "wrong": "so",
+   "rule": "Point taken admite que o argumento do outro é válido, e but introduz a ressalva: a pessoa aceita o ponto, mas mantém sua proposta. So mudaria o sentido lógico.",
+   "before": "Fair enough. But I still prefer the mountains.",
+   "after": "Fair enough. But I still prefer the beach.",
+   "task": "Aceite o argumento de um colega e, ao mesmo tempo, mantenha sua proposta, usando Point taken, but… ou Fair enough, but….",
+   "sample": "Point taken, but let's compare the prices before we decide. Fair enough if it's too far.",
+   "change": "Reescreva com uma reação curta de concordância: You're right about the sunburn."
+  },
+  "story": "The Alvarez family had a tradition: each November they picked the destination for the big family trip together. This year the vote was a disaster. Grandpa Ernesto wanted the mountains. His daughter, Lena, wanted a city with museums. The twins wanted an amusement park, and Lena's husband wanted anything cheap.\n\nBy the second evening the dinner table had become an impasse. Ernesto stood firm on the mountains. Lena conceded a point about prices but would not give up museums. The twins threatened to veto every suggestion that did not include a roller coaster.\n\n“We can't overrule each other,” Lena finally said. “We'll all end up sulking.”\n\nShe opened a map and studied it. The mountain town of Asheville had a small art museum, a budget-friendly cabin rental, and an hour from the amusement park in Tennessee. Perhaps there was wiggle room after all.\n\nShe proposed it carefully. “Three days in the cabin for Grandpa. One museum morning. One day at the park for the kids. Nobody gets everything, but everybody gets something.”\n\nErnesto frowned, then nodded. “Fair enough,” he said. “I thought you would only agree to a city.” Lena raised an eyebrow. “I stand corrected, too. I thought you would refuse any compromise.”\n\nThe twins cheered, and her husband studied the price list and smiled. The trip was not perfect, but it was theirs. On the final night, Ernesto toasted the middle ground. “Next year,” he said, “I want the coast. Point taken?”\n\nLena laughed. “Point taken, Dad, but we vote first.”",
+  "words": "impasse = beco sem saída · middle ground = meio-termo · stand firm = manter-se firme · veto = vetar · wiggle room = margem de manobra",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma família em impasse encontra um meio-termo que dá a cada um parte do que quer.", "wrong": "Uma família cancela a viagem porque ninguém aceita ceder.", "why": "Lena propõe uma viagem que combina cabana, museu e parque; todos aceitam e a viagem acontece."},
+   {"q": "Por que a votação virou um beco sem saída?", "right": "Porque cada membro da família queria um destino diferente e ninguém cedia.", "wrong": "Porque a família não tinha dinheiro para viajar.", "why": "O texto mostra preferências por montanhas, museus, parque e preço baixo, e cada um se mantém firme."},
+   {"q": "O que a última frase de Lena sugere?", "right": "Que ela aceita o argumento do pai, mas ainda quer que a escolha seja feita por votação.", "wrong": "Que ela decidiu que o pai escolherá sozinho o próximo destino.", "why": "Point taken, but we vote first mostra concessão com ressalva: reconhece o pedido e mantém o processo coletivo."}
+  ],
+  "mission": {
+   "mission": "Você e dois colegas discordam sobre onde fazer a comemoração da equipe. Em 4 a 6 frases, aceite o argumento de um deles com uma frase curta, mantenha sua preferência e proponha um meio-termo.",
+   "hint": "Use Fair enough, Point taken ou Touché para ceder, but para manter sua ideia, e what if we… para propor o acordo.",
+   "model": "Fair enough, a restaurant downtown is too expensive. Point taken, but I still think we deserve something special. What if we reserve a private room at the cheaper place near the office? That way it's budget-friendly, and we still get a nice evening. Would that work for you both?",
+   "surprise": "Your colleague says: “A private room costs extra, and the boss will veto it.”",
+   "adapt": "Reconheça a restrição e ajuste a proposta dentro do orçamento, sem abandonar a ideia.",
+   "reply": "I stand corrected about the cost. Let's check if there's any wiggle room on the price, or hold it on a weekday, when it's cheaper.",
+   "live": "Com o professor, negociem um destino de viagem em que cada um cede uma vez e mantém uma vez."
+  },
+  "turn": {"index": 2, "offTopic": "I think the mountain town has great restaurants.", "why": "Ela está dizendo que uma semana de queimadura de sol não agrada. Comentar sobre restaurantes na montanha não responde ao argumento nem à concessão."},
+  "examples": {}
+ },
+ {
+  "n": 168,
+  "listen": {"index": 4, "fact": "Aumentar o título e corrigir o espaçamento entre letras", "distractor": "Diminuir o título e trocar a foto", "question": "O que ela estaria inclinada a fazer?"},
+  "change": {"source": 2, "old": "whitespace", "new": "contrast", "topic": "O que pode ajudar em volta da foto"},
+  "grammar": {
+   "quote": "One thing that might help is more whitespace around the photo.",
+   "variant": "You should add more whitespace around the photo.",
+   "gap": "I'd be ___ to enlarge the title.",
+   "right": "inclined",
+   "wrong": "inclining",
+   "rule": "I'd be inclined to + verbo é uma forma diplomática de dar uma sugestão: suaviza o conselho. Depois de be, usa-se o particípio-adjetivo inclined.",
+   "before": "Have you considered a lighter palette for the main title?",
+   "after": "Have you considered a lighter palette for the subtitle?",
+   "task": "Dê uma sugestão diplomática para um colega, começando com One thing that might help is… ou What if we…?",
+   "sample": "One thing that might help is a shorter headline. What if we move the date to the bottom?",
+   "change": "Reescreva de forma diplomática: You should make the title bigger."
+  },
+  "story": "Jamal Brooks had spent two weeks designing a flyer for his neighborhood food bank. He was proud of it. The cover had a photo of volunteers, a bright orange font, three slogans, and a border of little vegetables. He printed fifty copies and pinned one to the wall of the design studio where he worked part time.\n\nHis mentor, Ms. Park, studied it for a long minute. Jamal waited for praise. She did not offer any. Instead, she asked a question. “Where do you want people to look first?”\n\nJamal blinked. “Everywhere, I guess? There's a lot of information.”\n\n“That's the problem,” she said gently. “The page is cluttered, and nothing is the focal point. A reader walking past will see noise.” She did not call it bad. She said, “One thing that might help is cutting two slogans. Have you considered giving the photo more whitespace? And I'd be inclined to use a font that is legible from across the room.”\n\nJamal felt his face grow warm. He had wanted a compliment, not an edit. But he thought of the people who might read the flyer, people with heavy bags and little time, and he realized that Ms. Park was protecting them.\n\nThat night he made a tiny thumbnail of a new version: one photo, one line of large text, and the time and address in clear letters. The next morning Ms. Park nodded. “Now it speaks,” she said.\n\nAt the next food drive, forty new volunteers arrived. Several said the same thing: “We saw your flyer.”",
+  "words": "cluttered = poluído · legible = legível · focal point = ponto focal · whitespace = espaço em branco · thumbnail = miniatura",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um jovem designer recebe uma crítica diplomática, refaz seu cartaz e atrai mais voluntários.", "wrong": "Um jovem designer abandona o projeto depois de uma crítica dura de sua mentora.", "why": "Jamal se incomoda, mas usa a crítica para simplificar o cartaz, e o resultado é melhor."},
+   {"q": "Qual era o principal problema do cartaz de Jamal?", "right": "Tinha informação demais e nenhum ponto focal claro.", "wrong": "Usava uma foto de baixa qualidade e cores muito escuras.", "why": "Ms. Park diz que a página estava poluída e que nada era o ponto focal."},
+   {"q": "O que a reação final dos voluntários sugere?", "right": "Que o novo cartaz cumpriu seu objetivo de chamar atenção e informar.", "wrong": "Que os voluntários preferiam o cartaz original, cheio de slogans.", "why": "Quarenta novos voluntários apareceram e disseram ter visto o cartaz, o que mostra que a nova versão funcionou."}
+  ],
+  "mission": {
+   "mission": "Um colega mostra um slide ou um cartaz poluído e pergunta sua opinião. Em 4 a 6 frases, dê uma crítica construtiva e diplomática, com pelo menos duas sugestões concretas.",
+   "hint": "Comece com algo positivo, use One thing that might help is…, Have you considered…? e What if we…?, e evite frases como It's bad.",
+   "model": "I like the colors, and the photo is strong. One thing that might help is cutting some of the text. Have you considered using a larger font for the title? I'd be inclined to leave more whitespace around the photo, so people look at it first.",
+   "surprise": "Your colleague says: “I worked on this all weekend, and you want me to delete half of it?”",
+   "adapt": "Reconheça o esforço e explique o benefício da mudança, sem desvalorizar o trabalho.",
+   "reply": "I can see how much work went into it, and none of it is wasted. Keeping only the strongest parts will make your message clearer.",
+   "live": "Com o professor, critiquem um slide ou cartaz real usando três fórmulas diplomáticas diferentes."
+  },
+  "turn": {"index": 0, "offTopic": "I think my laptop needs a new battery.", "why": "Lia sugeriu uma paleta mais clara para o título. Falar da bateria do notebook não tem ligação com a sugestão."},
+  "examples": {}
+ },
+ {
+  "n": 169,
+  "listen": {"index": 4, "fact": "Vão resolver isso fora da reunião e marcar uma data até sexta", "distractor": "Vão resolver isso na reunião e marcar uma data até segunda", "question": "O que eles decidem sobre o assunto?"},
+  "change": {"source": 6, "old": "brand", "new": "logo", "topic": "O que Tom ainda quer manter"},
+  "grammar": {
+   "quote": "Let's circle back on that once the launch is behind us.",
+   "variant": "Let's talk about that again after the launch.",
+   "gap": "We don't have the ___ to take on another project.",
+   "right": "bandwidth",
+   "wrong": "broadband",
+   "rule": "Bandwidth, no jargão de escritório, significa tempo e energia disponíveis. Broadband é internet de alta velocidade e não serve aqui.",
+   "before": "Then let's take it offline and set a date by Friday.",
+   "after": "Then let's take it offline and set a date by Monday.",
+   "task": "Reescreva em linguagem simples, sem jargão: Let's circle back once we have the bandwidth to move the needle.",
+   "sample": "Let's talk again when we have more time and can make a real difference.",
+   "change": "Reescreva em jargão corporativo: Let's talk again after the launch."
+  },
+  "story": "Rita Moreau's first week at a fast-growing startup taught her a new language. On Monday, her manager asked for her “buy-in.” On Tuesday, someone wanted to “circle back.” On Wednesday, a slide promised “synergy.” By Thursday she had started a private game: a bingo card of office jargon, folded inside her notebook.\n\nAt the Friday meeting she was one word away from a full row. The product lead, Caleb, announced a “deep dive” into the roadmap. An engineer said the team lacked the bandwidth. Someone proposed going after the “low-hanging fruit,” and Rita, hiding a smile, crossed out a square.\n\nThen the discussion took a serious turn. The roadmap was full of ambitious goals but nothing actionable. The designers wanted alignment on the brand; the engineers wanted a date; the founder wanted everything at once.\n\n“Let's take it offline,” Caleb said, for the fourth time that week.\n\nRita raised her hand. “With respect, could we say it plainly? Three things need decisions: the logo, the launch date, and who owns the onboarding flow. If we agree on an owner for each by Tuesday, I'll write the summary.”\n\nThe room went silent. Then Caleb laughed. “That is the clearest thing anyone has said all month.”\n\nAfterward, he stopped by her desk and glanced at the bingo card sticking out of her notebook. “Did I win?” he asked. “Almost,” Rita said. “You still owe me a synergy.” He grinned, and the next meeting began without a single circle back.",
+  "words": "roadmap = plano de rota · buy-in = adesão · alignment = alinhamento · low-hanging fruit = ganho fácil · actionable = aplicável na prática",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma funcionária nova observa o jargão da empresa com humor e ajuda a equipe a falar de forma direta.", "wrong": "Uma funcionária nova é repreendida por zombar do jargão da empresa.", "why": "Rita joga bingo de jargão em segredo, mas na reunião propõe linguagem clara e é elogiada por Caleb."},
+   {"q": "Quais decisões Rita diz que precisam ser tomadas?", "right": "O logotipo, a data de lançamento e quem cuida do fluxo de integração.", "wrong": "O orçamento, o nome da empresa e a lista de clientes.", "why": "Ela cita exatamente o logo, a data de lançamento e o responsável pelo onboarding."},
+   {"q": "O que a última cena com Caleb sugere?", "right": "Que ele aceitou a brincadeira e a crítica, e passou a usar menos jargão.", "wrong": "Que ele ficou ofendido e proibiu o bingo no escritório.", "why": "Ele pergunta, rindo, se ganhou o bingo, e a reunião seguinte começa sem nenhum circle back."}
+  ],
+  "mission": {
+   "mission": "Numa reunião, o líder só fala em jargão e ninguém entende o plano. Em 4 a 6 frases, peça esclarecimento com educação, traduza o jargão para linguagem simples e proponha um próximo passo concreto.",
+   "hint": "Use jargão com ironia consciente (circle back, bandwidth, take it offline) e depois traduza: In other words… Here is the next step…",
+   "model": "If I understand correctly, you want us to circle back on the roadmap once we have the bandwidth. In other words, we talk again after the launch, when the team has more time. In the meantime, let's pick one low-hanging fruit and finish it by Friday. Can I send the summary tonight?",
+   "surprise": "Your manager says: “I don't see why we can't just keep things flexible.”",
+   "adapt": "Concorde em parte, mas insista em um prazo e um responsável, sem confronto.",
+   "reply": "Fair point, flexibility helps. Still, I'd be inclined to set one owner and one date, so nothing slips through the cracks.",
+   "live": "Com o professor, traduzam cinco frases de jargão para linguagem simples e vice-versa."
+  },
+  "turn": {"index": 1, "offTopic": "I think the coffee machine on the third floor is broken.", "why": "Ele perguntou se havia capacidade de trabalho para aquilo naquela semana, e a resposta natural é sobre adiar. A máquina de café não tem relação com isso."},
+  "examples": {}
+ },
+ {
+  "n": 170,
+  "listen": {"index": 1, "fact": "Ela diz ironicamente que adora o som do próprio coração", "distractor": "Ela diz, sem ironia, que está calma e confiante", "question": "Como Rosa responde quando perguntam como ela se sente?"},
+  "change": {"source": 3, "old": "landlord", "new": "mechanic", "topic": "Sobre quem é a piada"},
+  "grammar": {
+   "quote": "I'd be inclined to open with the punchline you love most.",
+   "variant": "You should open with the punchline you love most.",
+   "gap": "Rosa was the closing ___ at the comedy night.",
+   "right": "act",
+   "wrong": "action",
+   "rule": "Closing act é a atração que encerra um show. Action é ação; não se usa nessa expressão.",
+   "before": "What if I start slowly, to win over the room?",
+   "after": "What if I start loudly, to win over the room?",
+   "task": "Dê uma sugestão diplomática a um comediante nervoso, usando What if… ou I'd be inclined to…, e acrescente uma litotes.",
+   "sample": "What if you open with your best joke? I'd be inclined to do that; it's not a bad idea at all.",
+   "change": "Reescreva com ironia: I'm nervous and I hate the noise of my heartbeat."
+  },
+  "story": "The basement of the Lantern Café smelled of coffee and old carpet, but on Thursdays it became the best comedy room in town. Bruno Ferreira stood behind the curtain, holding a microphone stand he had no idea what to do with, waiting to be the closing act.\n\nHe had written his material on index cards, but an hour earlier the host had told him the show was running long, and that his ten minutes would be seven. Worse, a loud man at table four had been heckling every performer. He had already called one comedian's joke “old.”\n\n“Oh, great,” Bruno whispered. “Just what I needed.”\n\nHe shuffled the cards. The bit about his landlord was solid; the gag about airport security was not without merit; the improv section, where he talked to the audience, was risky. Cut seven minutes to five? Which joke would he sacrifice?\n\nHis friend Camila, waiting in the wings, read his face. “What if you open with the landlord bit and skip the rest? And if the heckler starts, use a quick rejoinder. You're sharp-tongued off stage anyway.”\n\n“That's easy for you to say,” Bruno muttered. But he walked out, adjusted the mic stand and began. The landlord bit landed. Then, as predicted, the man at table four shouted something. Bruno paused and said, “Sir, I appreciate your support, but the show is up here.” The room erupted.\n\nHe left the stage four minutes early, still killing it. Camila handed him a drink. “Not unlike a miracle,” she said.\n\n“Not unlike luck,” Bruno replied. “But I'll take it.”",
+  "words": "closing act = atração final · heckling = provocação da plateia · gag = piada · mic stand = pedestal de microfone · material = repertório",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um comediante nervoso adapta seu número, lida com um provocador e se sai bem no palco.", "wrong": "Um comediante desiste de subir ao palco por causa de um espectador que o provoca.", "why": "Bruno corta o repertório, abre com a melhor piada e responde ao provocador com humor; o público reage bem."},
+   {"q": "Que mudança inesperada o apresentador trouxe a Bruno?", "right": "O tempo dele foi reduzido de dez para sete minutos.", "wrong": "Ele teve que trocar de lugar com outro comediante.", "why": "O texto diz que o show estava atrasado e que seus dez minutos passariam a ser sete."},
+   {"q": "O que a última fala de Bruno sugere?", "right": "Que ele reconhece o sucesso, mas mantém humildade e humor.", "wrong": "Que ele acredita que o sucesso se deve unicamente ao seu talento.", "why": "Ele compara o resultado a sorte, com tom modesto e leve, e aceita o elogio de Camila."}
+  ],
+  "mission": {
+   "mission": "Um amigo vai se apresentar pela primeira vez num open mic e está nervoso. Em 4 a 6 frases, use ironia leve para aliviar o clima, dê uma sugestão diplomática e uma litotes, e combine como ele reagirá se alguém o provocar.",
+   "hint": "Misture Oh, great, What if you…?, I'd be inclined to… e uma litotes, como not bad ou not without merit.",
+   "model": "Oh, great, just what you needed, a room full of strangers. What if you open with your best joke? I'd be inclined to start strong, and your landlord bit is not without merit. If anyone heckles you, smile and use a short retort. You will be fine.",
+   "surprise": "Your friend says: “What if nobody laughs at all?”",
+   "adapt": "Tranquilize-o sem negar o risco: use humor e um plano prático.",
+   "reply": "Then you will have a great story for next time. Honestly, bombing once is not unusual. Keep your material tight, and breathe.",
+   "live": "Com o professor, encenem um número de três minutos com ironia, litotes e uma réplica a um provocador."
+  },
+  "turn": {"index": 4, "offTopic": "I think the basement needs better lighting.", "why": "Ela está dizendo que, se o provocador voltar, Rosa já tem uma réplica pronta. Falar da iluminação não responde a isso."},
+  "examples": {}
+ }
+]
