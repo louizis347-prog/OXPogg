@@ -1,0 +1,362 @@
+[
+ {
+  "n": 211,
+  "listen": {"index": 3, "fact": "Ele fala um pouco de português", "distractor": "Ele fala português fluentemente", "question": "O que o falante diz sobre o português que sabe?"},
+  "change": {"source": 5, "old": "five", "new": "twelve", "topic": "O preço da bússola"},
+  "grammar": {
+   "quote": "There's a plethora of stalls, and a myriad of colors",
+   "variant": "There are lots of stalls and many colors.",
+   "gap": "She speaks only ___ French, just enough to order lunch.",
+   "right": "a smattering of",
+   "wrong": "a myriad of",
+   "rule": "A smattering of indica um conhecimento superficial e pequeno; a myriad of indica um número enorme de coisas e não combina com um idioma que a pessoa mal fala.",
+   "before": "The stall had a plethora of old clocks.",
+   "after": "The stall had a handful of old clocks.",
+   "task": "Escreva uma frase descrevendo um mercado, usando a plethora of ou a myriad of para a quantidade e a modicum of ou a smattering of para algo pequeno.",
+   "sample": "The market offered a myriad of colors, but I had only a modicum of cash.",
+   "change": "Reescreva com um quantificador mais elegante: There were many stalls and a little interest."
+  },
+  "story": "Priya Raman had volunteered to run the library's rummage sale, and by seven on Saturday morning the school gym held a plethora of folding tables and a myriad of cardboard boxes. Most of it was bric-a-brac: chipped mugs, plastic tchotchkes, and a mishmash of paperbacks nobody had opened in years. She expected to raise a modicum of money, perhaps enough to fix one leaking window.\n\nThen, while rummaging through a box marked \"miscellaneous,\" Priya found a small oil painting of a harbor, signed in one corner. A neighbor with a smattering of art knowledge squinted at it and whispered, \"Not one person here will recognize this. Sell it for five dollars, and nobody will ever know.\" Priya hesitated. The library needed every cent, and a quick sale would keep the line moving. Yet she could not shake the feeling that the gym had, without warning, turned into a treasure trove.\n\nShe did the harder thing. She pulled the painting from the table, apologized to a disappointed buyer, and drove it to an appraiser that afternoon. The man studied it for a long minute and then smiled. The artist was regional and little known, but collectors sought his work, and the painting was worth several thousand dollars.\n\nHad she sold it at the table, the library would have lost a small fortune. Instead, the proceeds paid for a new roof, and Priya hung a photograph of the harbor above the checkout desk, a reminder that patience sometimes pays better than speed.",
+  "words": "plethora = abundância · tchotchke = bugiganga · treasure trove = tesouro escondido · rummage sale = bazar de usados",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma voluntária descobre uma pintura valiosa num bazar e decide avaliá-la em vez de vendê-la barato.", "wrong": "Uma voluntária vende uma pintura barata e depois se arrepende de ter organizado o bazar.", "why": "Priya recusa a venda rápida e leva a obra a um avaliador, o que gera dinheiro para o telhado da biblioteca."},
+   {"q": "Quanto o vizinho sugeriu cobrar pela pintura?", "right": "Cinco dólares.", "wrong": "Cinquenta dólares.", "why": "O vizinho diz: 'Sell it for five dollars, and nobody will ever know.'"},
+   {"q": "Por que Priya pendurou a foto do porto perto do balcão da biblioteca?", "right": "Para lembrar que a paciência pode render mais do que a pressa.", "wrong": "Para agradecer ao vizinho que entendia de arte.", "why": "O texto termina dizendo que a foto é um lembrete de que a paciência às vezes compensa mais que a velocidade."}
+  ],
+  "mission": {
+   "mission": "Você organiza um bazar beneficente e descobre que um item vale muito mais do que a etiqueta indica. Escreva de 4 a 6 frases descrevendo o bazar, a descoberta e a decisão que você tomou.",
+   "hint": "Use pelo menos dois quantificadores raros (a plethora of, a myriad of, a modicum of, a smattering of) e explique por que a decisão foi a mais justa.",
+   "model": "Our rummage sale offered a plethora of old books and a myriad of chipped dishes. Then I found a small vase worth far more than its two-dollar tag. I had only a modicum of time to decide, but I pulled it from the table. A smattering of customers complained, yet the charity will earn much more from an honest appraisal.",
+   "surprise": "A buyer insists: \"The tag says two dollars, and a deal is a deal. Are you really going to go back on your word?\"",
+   "adapt": "Responda ao cliente de modo educado e firme, num registro mais formal, explicando por que a etiqueta não vale neste caso.",
+   "reply": "I understand your frustration, and I apologize. However, the tag was a mistake, and I owe it to the charity to correct it. Would you like to bid when the vase goes to auction?",
+   "live": "Com o professor, debata: vale mais vender rápido e arrecadar algo, ou esperar e arriscar a perda de um cliente?"
+  },
+  "turn": {"index": 4, "offTopic": "I think the train to the airport leaves at nine.", "why": "Ele aconselhou perguntar sobre a bússola e não recuar. Falar do horário do trem não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 212,
+  "listen": {"index": 5, "fact": "Ele afirma ter pago o hotel sozinho", "distractor": "Ele admite que a comissão pagou o hotel", "question": "O que o senador afirma sobre o hotel?"},
+  "change": {"source": 9, "old": "tomorrow", "new": "Monday", "topic": "Quando ele publicará os recibos"},
+  "grammar": {
+   "quote": "Since when is a trip a crime?",
+   "variant": "A trip is not a crime.",
+   "gap": "How should I know? ___ I a mind reader?",
+   "right": "Am",
+   "wrong": "Do",
+   "rule": "A pergunta retórica usa a forma de pergunta para afirmar o contrário. Com o verbo be, o auxiliar é o próprio verbo invertido: Am I a mind reader? Do I a mind reader? não é gramatical.",
+   "before": "Since when is a trip a crime?",
+   "after": "Since when is a gift a crime?",
+   "task": "Escreva uma pergunta retórica começando com Since when ou What's the use of, rebatendo uma acusação injusta.",
+   "sample": "Since when is asking questions a crime? Nobody should fear the truth.",
+   "change": "Reescreva como pergunta retórica: A trip is not a crime."
+  },
+  "story": "Press secretary Daniel Okoye had heard the allegation at dawn: a regional newspaper claimed that Senator Maria Lindqvist's flight to a trade summit had been paid for by a company seeking a contract. By nine, the senator was pacing her office. \"Since when is attending a summit a scandal?\" she asked. \"It's a smear campaign, and I want a vehement denial on every channel.\"\n\nDaniel had reason for caution. He had read the records himself. The company had, in fact, covered one hotel night, a detail the senator had forgotten. Denying everything would be simple, and her supporters, outraged by the story, would applaud. But what would happen if a reporter found the invoice? Who would believe her after that?\n\n\"Senator,\" he said quietly, \"if we call the story baseless, we stake your credibility on a single receipt. Not only would the story survive, but it would grow.\" She glared at him, then at the window. \"You want me to confess to a hotel room?\" \"I want you to correct the record before someone else does.\"\n\nIt cost her a difficult afternoon. She called the allegation exaggerated, not invented, and she repaid the hotel bill. The witch hunt she had expected never came. Editors lost interest within two days, and one columnist even praised her candor. Daniel said nothing about it, but he kept a copy of the invoice in his desk drawer, just in case.",
+  "words": "allegation = alegação · baseless = infundado · outraged = indignado · witch hunt = caça às bruxas",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um assessor convence a senadora a corrigir o registro em vez de negar tudo com veemência.", "wrong": "Um assessor ajuda a senadora a processar o jornal que publicou a acusação.", "why": "Daniel aconselha admitir o detalhe do hotel para proteger a credibilidade dela."},
+   {"q": "Que detalhe a senadora havia esquecido?", "right": "Uma empresa tinha coberto uma noite de hotel.", "wrong": "Uma empresa tinha pago toda a passagem aérea.", "why": "O texto diz que a empresa havia coberto one hotel night, e não a viagem inteira."},
+   {"q": "Por que Daniel temia a negação total?", "right": "Porque um recibo descoberto depois destruiria a credibilidade dela.", "wrong": "Porque os apoiadores dela ficariam indignados com a negação.", "why": "Ele pergunta quem acreditaria nela se um repórter achasse a fatura; os apoiadores, aliás, aplaudiriam."}
+  ],
+  "mission": {
+   "mission": "Você é assessor de um político acusado de algo que é apenas parcialmente verdadeiro. Escreva de 4 a 6 frases aconselhando-o a responder, ponderando negar tudo contra corrigir o registro.",
+   "hint": "Use uma pergunta retórica (Since when...? What's the use of...?) e pelo menos duas palavras como allegation, baseless, denial ou outraged.",
+   "model": "Since when does a flat denial protect a politician? What's the use of calling the story baseless if a single receipt proves otherwise? I advise admitting the small detail and stressing that the rest of the allegation is false. Your supporters may be outraged, but a calm correction will last longer than a loud denial.",
+   "surprise": "The politician answers: \"If I admit one thing, they'll demand ten more. Who knows where it will stop?\"",
+   "adapt": "Responda ao político com um contra-argumento firme, mas respeitoso, e proponha uma restrição clara (o que dizer e o que não dizer).",
+   "reply": "That risk is real, but how should we know it stops if we hide the first fact? I suggest one statement, one correction, and no further comment until the records are public.",
+   "live": "Com o professor, debata: em que momento uma negação veemente se torna mais perigosa do que uma admissão parcial?"
+  },
+  "turn": {"index": 2, "offTopic": "I think the press room closes at six o'clock.", "why": "Ele disse que os registros não mostram nada claro, mas outra fonte diz o contrário. Comentar o horário da sala de imprensa não responde a isso."},
+  "examples": {"smear campaign": ["The mayor called the leaked report a smear campaign.", "O prefeito chamou o relatório vazado de campanha de difamação."]}
+ },
+ {
+  "n": 213,
+  "listen": {"index": 4, "fact": "Manter o bico de Bunsen apagado", "distractor": "Manter o bico de Bunsen aceso", "question": "O que a professora manda fazer com o bico de Bunsen?"},
+  "change": {"source": 1, "old": "corrosive", "new": "fragile", "topic": "A característica do reagente"},
+  "grammar": {
+   "quote": "put on your goggles lest a splash damage your eyes",
+   "variant": "Put on your goggles so that a splash does not damage your eyes.",
+   "gap": "Wear gloves ___ the acid burn your skin.",
+   "right": "lest",
+   "wrong": "unless",
+   "rule": "Lest expressa o medo de algo indesejado e leva o verbo na forma base: lest the acid burn. Unless significa 'a menos que' e mudaria o sentido da frase.",
+   "before": "Keep the burner off in case the fume ignites.",
+   "after": "Keep the burner off in case the fume spreads.",
+   "task": "Escreva uma frase formal de precaução usando lest, in case ou so as not to.",
+   "sample": "Close the window lest the wind blow the papers away.",
+   "change": "Reescreva com lest: Wear goggles so that splashes won't damage your eyes."
+  },
+  "story": "Hana Kowalski had forty minutes to finish an experiment, and her lab partner, Victor, had a plan. \"Let's skip the fume cupboard,\" he said, holding a flask of corrosive acid. \"Setting it up takes ten minutes, and nobody will notice.\" Hana looked at the bench. The fume cupboard was across the room, and the deadline was real: their results were due at noon, and a late grade would hurt both of them.\n\nShe remembered what Dr. Abara had told the class on the first day. Every hazardous substance, she had said, must be opened under extraction so as not to breathe the fumes, and nobody should ever work alone with acid lest a small accident become a serious one. Hana picked up the flask herself. \"We do it properly,\" she said, \"in case something goes wrong.\"\n\nVictor rolled his eyes but helped her carry the equipment. Halfway through, his sleeve caught the edge of a beaker, and a thin line of acid spilled across the bench. The spillage was small, and the fan in the fume cupboard pulled the vapor away at once. Hana slid the safety shield into place, and Victor, suddenly pale, rinsed his hands at the eyewash station.\n\nThey missed the noon deadline by twenty minutes. Dr. Abara listened to the story and extended it without comment. \"In the event that you ever doubt the rule,\" she said, \"remember this morning.\" Victor never again asked to cut a corner.",
+  "words": "fume cupboard = capela de exaustão · spillage = derramamento · safety shield = anteparo de segurança · eyewash = lava-olhos",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma estudante insiste em seguir as regras de segurança mesmo com pressa, e isso evita um acidente grave.", "wrong": "Uma estudante descobre uma forma mais rápida de manusear ácido sem a capela de exaustão.", "why": "Hana recusa o atalho de Victor, e o pequeno derramamento é controlado por causa disso."},
+   {"q": "Que regra a professora explicou no primeiro dia?", "right": "Substâncias perigosas devem ser abertas sob exaustão, e ninguém deve trabalhar sozinho com ácido.", "wrong": "Todo experimento deve ser entregue antes do meio-dia, sem exceções.", "why": "O prazo é apenas a pressão da história; a regra citada trata de exaustão e de trabalho sozinho com ácido."},
+   {"q": "Por que a professora estendeu o prazo sem comentar?", "right": "Porque entendeu que o atraso veio do cumprimento das regras de segurança.", "wrong": "Porque não quis que Victor fosse punido pelo acidente.", "why": "Ela ouve a história e adia o prazo, e sua frase final reforça que o atraso tinha um bom motivo."}
+  ],
+  "mission": {
+   "mission": "Você supervisiona um laboratório e um colega quer pular uma etapa de segurança para cumprir o prazo. Escreva de 4 a 6 frases recusando o atalho e explicando o risco.",
+   "hint": "Use lest, in case ou in the event that e uma palavra do vocabulário, como fume, hazardous ou spillage.",
+   "model": "I understand the pressure, but we will not skip the fume cupboard. We must work carefully lest a small spillage become a real emergency. In the event that something goes wrong, we need the safety shield and the eyewash ready. A late report is embarrassing, but an injury is not something we can fix.",
+   "surprise": "Your colleague says: \"We've done this a hundred times. Isn't the rule just paperwork?\"",
+   "adapt": "Responda com um argumento persuasivo, sem ofender, e proponha uma alternativa que economize tempo sem reduzir a segurança.",
+   "reply": "I see why it feels like paperwork, but the rules exist because accidents are rare until they happen. Let's prepare the next batch tonight so that we save time tomorrow.",
+   "live": "Com o professor, debata: até que ponto um prazo justifica correr riscos em um laboratório?"
+  },
+  "turn": {"index": 5, "offTopic": "I think the cafeteria opens at noon today.", "why": "Ele perguntou o que fazer se houver um derramamento e se o lava-olhos fica perto. Falar do horário da cantina não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 214,
+  "listen": {"index": 3, "fact": "Só sabia que ela tocaria em grandes salas", "distractor": "Sabia que ela seria uma estrela mundial", "question": "O que a entrevistada sabia sobre o futuro de Clara?"},
+  "change": {"source": 1, "old": "five", "new": "seven", "topic": "A idade da menina na primeira aula"},
+  "grammar": {
+   "quote": "Did you know she was to become a star?",
+   "variant": "Did you know she would become a star?",
+   "gap": "Nobody knew it then, but Clara ___ become a star.",
+   "right": "was to",
+   "wrong": "is to",
+   "rule": "Was to + verbo expressa o futuro visto do passado, com ideia de destino. Is to seria futuro a partir do presente e não combina com Nobody knew it then.",
+   "before": "She was to win three awards.",
+   "after": "She was to win four awards.",
+   "task": "Escreva uma frase narrando o destino de alguém olhando para trás, usando was to, would later ou was destined to.",
+   "sample": "He was to win three awards, but that day lay far ahead.",
+   "change": "Reescreva com was to: Years later, she became a famous teacher."
+  },
+  "story": "When Tomás Herrera was seventeen, nobody in his village doubted his trajectory. His violin teacher, Mr. Alves, liked to say that the boy was destined for concert halls, and the prodigious speed of his progress seemed to prove it. Tomás was to become, within a single decade, the most celebrated virtuoso his country had produced, but that summer none of it had happened yet.\n\nOne afternoon, a letter arrived from a conservatory in Vienna offering him a full scholarship. Tomás read it twice and felt his stomach tighten. His father, a carpenter with failing lungs, could no longer work alone in the shop, and the family needed the income. Leaving would mean an early rise to fame, perhaps, but it would also mean abandoning his father. Staying would protect the family and might bury his early promise forever.\n\nHe told Mr. Alves that he would decline. The old teacher listened for a long time and then said, \"Fate does not ask permission. But it does not forgive cowards, either.\" That night Tomás's father overheard them, and the next morning he put down his tools. \"I will manage,\" he said. \"Go.\"\n\nTomás left in September. He would later collect every major accolade in Europe, yet he was never to hear his father's hammer again, for the old man died the following spring. Years afterward, when interviewers asked about his success, he gave the same answer: the music had chosen him, but his father had chosen the music.",
+  "words": "destined = predestinado · trajectory = trajetória · virtuoso = virtuose · accolade = honraria",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um jovem violinista precisa decidir entre uma bolsa no exterior e o pai doente, e o pai o incentiva a partir.", "wrong": "Um jovem violinista abandona a música para cuidar da oficina do pai.", "why": "Tomás quase recusa a bolsa, mas o pai o manda ir."},
+   {"q": "O que a carta de Viena oferecia?", "right": "Uma bolsa integral num conservatório.", "wrong": "Um contrato para tocar em uma orquestra.", "why": "O texto diz que a carta oferecia uma full scholarship."},
+   {"q": "O que a frase final sugere sobre o pai de Tomás?", "right": "Que o sacrifício dele foi decisivo para a carreira do filho.", "wrong": "Que ele nunca aprovou a escolha do filho pela música.", "why": "Tomás diz que a música o escolheu, mas que o pai escolheu a música, ou seja, abriu mão de tê-lo por perto."}
+  ],
+  "mission": {
+   "mission": "Escreva a biografia curta de alguém que você admira, olhando para trás e destacando um momento decisivo da infância ou da juventude. Use de 4 a 6 frases.",
+   "hint": "Use was to, would later e was destined to, e inclua palavras como trajectory, fate ou accolade.",
+   "model": "At twelve, Amara had no idea that she was to become a famous surgeon. Her trajectory seemed ordinary, but a single accident in her village changed it. She was destined to help others, although fate tested her with years of poverty. She would later win every major accolade in her field, yet she always returned to that village.",
+   "surprise": "A critic says: \"Isn't it easy to claim that everything was fate, once someone is already famous?\"",
+   "adapt": "Responda ao crítico reconhecendo o argumento e reformulando a biografia com ênfase em escolhas, não em destino.",
+   "reply": "That's a fair objection. She was not guaranteed success; she worked for it, and fate only gave her the chance. Looking back, the decisions she made mattered more than any promise.",
+   "live": "Com o professor, debata: talento precoce é um destino ou apenas um ponto de partida?"
+  },
+  "turn": {"index": 4, "offTopic": "I think the concert hall has a very nice parking lot.", "why": "Ele perguntou sobre os anos de conservatório e se foram difíceis. Falar do estacionamento da sala de concertos não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 215,
+  "listen": {"index": 3, "fact": "O rolo de massa estava alto demais", "distractor": "A massa tinha acabado", "question": "Por que o menino começou a fazer beicinho e choramingar?"},
+  "change": {"source": 1, "old": "pizza", "new": "pancakes", "topic": "O que eles estão cozinhando"},
+  "grammar": {
+   "quote": "Is Leo being difficult again?",
+   "variant": "Is Leo always difficult?",
+   "gap": "I can't talk right now; I ___ lunch with a client.",
+   "right": "am having",
+   "wrong": "have",
+   "rule": "Have no sentido de 'possuir' é estativo, mas have lunch é uma ação e aceita o contínuo: I am having lunch. Have no presente simples indicaria hábito, e não algo que acontece agora.",
+   "before": "He is being difficult today.",
+   "after": "He is being silly today.",
+   "task": "Escreva uma frase em que um verbo normalmente estativo (be, think, see, have) apareça no contínuo para falar de um comportamento ou ação momentânea.",
+   "sample": "You are being unreasonable about the deadline today.",
+   "change": "Reescreva para falar do comportamento de hoje: He is difficult."
+  },
+  "story": "On the third Saturday of the month, Rosa Medina took her grandson Mateo to the toy store, and within ten minutes she knew she was in trouble. Mateo, who was five, was being impossible. He wanted a giant plastic dinosaur that cost more than her weekly groceries, and when she said no, he began to pout. Then came the whine, and finally the tantrum: a full collapse on the floor between the puzzles and the board games.\n\nRosa's first instinct was to be indulgent. It would be so easy to buy a smaller toy, stop the noise, and avoid the stares. Her daughter, however, had asked her politely not to reward such behavior, and Rosa was thinking it over, because she had never enjoyed saying no to a child who looked so miserable.\n\nShe knelt beside him instead. \"Mateo, I'm not angry,\" she said, \"but I'm not buying the dinosaur. Can you help me find something for the bath?\" She coaxed him with a game, asking him to count how many red boxes he could see. Slowly, the crying faded. He was still fussy, and he studied every shelf with suspicion, but he took her hand.\n\nThey left with a small rubber duck. In the car, Mateo announced that he was having the best day ever, which Rosa found unlikely. Still, when her daughter asked that evening how it went, she smiled. \"He was being difficult,\" she said, \"and I was being firm. I think we both survived.\"",
+  "words": "tantrum = birra · pout = fazer beicinho · indulgent = indulgente · coax = convencer com jeito",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma avó resiste à tentação de ser indulgente e acalma o neto sem comprar o brinquedo caro.", "wrong": "Uma avó cede ao neto e compra o dinossauro para evitar uma cena na loja.", "why": "Rosa se abaixa, conversa e distrai Mateo; eles saem só com um patinho de borracha."},
+   {"q": "O que a filha de Rosa tinha pedido?", "right": "Que ela não recompensasse esse tipo de comportamento.", "wrong": "Que ela levasse o menino a outra loja.", "why": "O texto diz que a filha pediu educadamente que Rosa não premiasse a birra."},
+   {"q": "O que a última fala de Rosa sugere?", "right": "Que ela se mantém firme, mas reconhece que o dia foi cansativo para os dois.", "wrong": "Que ela se arrepende de ter levado o neto à loja.", "why": "Ela diz que ele estava difícil e que ela estava firme, e que os dois sobreviveram, num tom bem-humorado."}
+  ],
+  "mission": {
+   "mission": "Você precisa lidar com uma criança (ou um colega) que está sendo teimoso. Escreva de 4 a 6 frases descrevendo o comportamento no momento e o que você decide fazer.",
+   "hint": "Use verbos estativos no contínuo (is being, I'm thinking, I'm having) e palavras como whine, coax ou indulgent.",
+   "model": "My nephew is being impossible today, and he is starting to whine about everything. I'm thinking it over, because being indulgent would end the noise but teach the wrong lesson. Instead, I'm trying to coax him with a small task. I'm having a hard time staying calm, but I believe it's working.",
+   "surprise": "His mother says: \"You are being too strict with him. He's only five!\"",
+   "adapt": "Responda com calma, mudando de registro para algo mais cordial, e explique o que vai fazer de diferente a partir de agora.",
+   "reply": "I understand, and I don't mean to be harsh. I'm simply thinking of the long run. Let's agree on one rule together, and I will apply it kindly.",
+   "live": "Com o professor, debata: quando ser indulgente com uma criança ajuda, e quando atrapalha?"
+  },
+  "turn": {"index": 6, "offTopic": "I think the bus to the station is late again.", "why": "Ele perguntou sobre a Mia e se ela fez birra. Falar do ônibus atrasado não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 216,
+  "listen": {"index": 3, "fact": "As chaves estavam na gaveta de bagulhos", "distractor": "As chaves estavam no sótão", "question": "Onde as chaves foram encontradas?"},
+  "change": {"source": 1, "old": "attic", "new": "basement", "topic": "Por onde eles começam a limpeza"},
+  "grammar": {
+   "quote": "The keys were in the junk drawer, safe and sound",
+   "variant": "The keys were in the junk drawer, completely unharmed.",
+   "gap": "We searched for hours, and the missing keys turned up ___ in the kitchen.",
+   "right": "safe and sound",
+   "wrong": "sound and safe",
+   "rule": "Binômios fixos têm ordem fixa: safe and sound, odds and ends, give and take. Inverter os elementos (sound and safe) soa estranho para falantes nativos.",
+   "before": "By and large, the house is in good shape.",
+   "after": "By and large, the house is in bad shape.",
+   "task": "Escreva uma frase usando um binômio fixo (safe and sound, odds and ends, give and take, spick and span, by and large).",
+   "sample": "We found the old photos safe and sound among the odds and ends.",
+   "change": "Reescreva com um binômio fixo: The keys were found, and they were unharmed."
+  },
+  "story": "When their aunt died, Jun and his sister Mei inherited a cluttered cabin by the lake, and they agreed to spring-clean it before listing it for sale. By and large, they worked well together, but their approaches could not have been more different. Jun wanted a dumpster in the driveway by noon. Mei, who admitted she was something of a hoarder, wanted to read every old receipt.\n\n\"It's all odds and ends,\" Jun insisted, tossing a box of knick-knacks aside. \"Nobody needs forty mothballs and a broken clock.\" Mei said nothing, but she quietly rescued the clock. By the second day, the dust bunnies had been swept from every corner, the grime on the windows had been scrubbed away, and the kitchen looked spick and span.\n\nOnly the junk drawer remained. Jun pulled it open, ready to empty it into a bag, when Mei grabbed his wrist. Under a tangle of rubber bands, she had found a small envelope of photographs, safe and sound after decades: their aunt as a young woman, laughing beside a canoe, with their own mother at her side.\n\nJun went silent. For a long moment, he simply looked at the pictures. Then he set the bag down. \"Fine,\" he said. \"It's a matter of give and take. You keep the photographs, and I keep the dumpster.\"\n\nIn the end, they agreed on one rule: a single box of memories, no more. The cabin sold within a month, and the box sat in Mei's hallway, a reminder that cleaning is not the same as erasing.",
+  "words": "spick and span = impecável · dust bunny = bolo de poeira · junk drawer = gaveta de bagulhos · hoarder = acumulador",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dois irmãos com hábitos opostos chegam a um acordo ao limpar a casa da tia, guardando só uma caixa de lembranças.", "wrong": "Dois irmãos brigam e desistem de vender a casa da tia.", "why": "Eles negociam, com ceder de ambos os lados, e a cabana é vendida em um mês."},
+   {"q": "O que Mei encontrou na gaveta de bagulhos?", "right": "Um envelope com fotografias antigas.", "wrong": "Uma chave do barco da tia.", "why": "O texto descreve um small envelope of photographs sob um emaranhado de elásticos."},
+   {"q": "O que a regra final do acordo revela sobre os dois irmãos?", "right": "Que cada um cedeu um pouco: Jun aceitou guardar algo e Mei aceitou limitar o que guarda.", "wrong": "Que Mei venceu a discussão e guardou tudo o que quis.", "why": "A regra de uma única caixa limita o exagero de Mei e reconhece o valor sentimental que Jun ignorava."}
+  ],
+  "mission": {
+   "mission": "Você e um familiar precisam esvaziar uma casa antiga, mas discordam sobre o que guardar. Escreva de 4 a 6 frases propondo um acordo e justificando-o.",
+   "hint": "Use pelo menos dois binômios fixos (odds and ends, give and take, safe and sound, by and large, spick and span) e uma palavra como hoarder ou knick-knack.",
+   "model": "By and large, I agree that most of this is just odds and ends. However, I would like to keep the family photographs, because they are more valuable than they look. It's a matter of give and take: I will donate the knick-knacks, and you will help me pack the albums. With that agreement, the house will be spick and span by Sunday.",
+   "surprise": "Your sibling answers: \"You always say that, and then you keep twenty boxes. How do I know you won't turn into a hoarder again?\"",
+   "adapt": "Responda ao contra-argumento com uma restrição concreta (limite de caixas ou prazo) e num tom conciliador.",
+   "reply": "That's fair. Let's set a limit of two boxes, and you can check them yourself. If I break the rule, you may throw out anything you like.",
+   "live": "Com o professor, debata: o que torna um objeto velho digno de ser guardado e quem deve decidir isso em uma família?"
+  },
+  "turn": {"index": 4, "offTopic": "I think the new bakery opens next Monday.", "why": "Ele perguntou se guardam o bibelô feio da vovó. Falar da padaria nova não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 217,
+  "listen": {"index": 1, "fact": "A fábrica fechou", "distractor": "A prefeitura aumentou os impostos", "question": "Por que a receita da cidade despencou?"},
+  "change": {"source": 9, "old": "plan", "new": "loan", "topic": "O que a prefeitura diz ter para mudar a trajetória"},
+  "grammar": {
+   "quote": "Revenues plummeted after the factory closed",
+   "variant": "Revenues fell sharply after the factory closed.",
+   "gap": "Sales ___ after the scandal, and the stock lost half its value.",
+   "right": "plummeted",
+   "wrong": "plummet",
+   "rule": "Para narrar uma queda já ocorrida, use o passado: plummeted, nosedived, slumped. A forma base plummet não combina com after the scandal em uma narração no passado.",
+   "before": "Revenues plummeted last year.",
+   "after": "Revenues plummeted last spring.",
+   "task": "Escreva uma frase descrevendo um colapso econômico com um verbo preciso (plummet, nosedive, slump, crumble, go under, tank).",
+   "sample": "Exports slumped in March, and several small firms went under.",
+   "change": "Reescreva com um verbo mais preciso: Sales fell very fast."
+  },
+  "story": "When the Brightwell textile mill closed, the town's tax revenue did not simply slump; it plummeted. Within a year, the municipality's credit rating nosedived, and Lucía Fernández, the finance director, found herself staring at a budget that would not balance. The population was dwindling, shops were closing, and the next payment to bondholders was due in March.\n\nLucía had two options. The first was to raise property taxes by eighteen percent, which would almost certainly keep the town solvent but drive more families away. The second was to negotiate with the bondholders, which could look like an admission that the town might default. Not since the 1970s had a municipality in the state gone under, and the mayor wanted nothing to do with that word.\n\nShe chose to be honest. At a public meeting, she showed charts of the debt crisis, explained how close the fiscal cliff really was, and asked residents to accept a smaller tax rise of six percent. Rarely had the hall been so quiet. Then she flew to the capital and asked the bondholders to extend the schedule by two years, promising audits every quarter.\n\nSome of them refused. Others, however, valued a transparent borrower more than a panicked one. The credit rating stopped falling, and the town avoided default by a narrow margin. Lucía never claimed victory. \"If we had kept hiding the numbers,\" she told a reporter, \"the whole budget would have crumbled, and so would our reputation.\"",
+  "words": "municipality = município · bondholder = detentor de título · solvent = solvente · fiscal cliff = abismo fiscal",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma diretora financeira escolhe a transparência, negociando com credores e com moradores, para evitar a falência da cidade.", "wrong": "Uma diretora financeira esconde os números da cidade para proteger a classificação de crédito.", "why": "Lucía mostra os dados publicamente e pede mais prazo aos credores."},
+   {"q": "Qual era a desvantagem de aumentar os impostos em dezoito por cento?", "right": "Poderia afastar mais famílias da cidade.", "wrong": "Poderia levar os credores a exigir pagamento imediato.", "why": "O texto diz que a medida manteria a cidade solvente, mas drive more families away."},
+   {"q": "O que a frase final de Lucía sugere?", "right": "Que esconder os números teria destruído a confiança, além do orçamento.", "wrong": "Que ela se arrepende de ter falado com a imprensa.", "why": "Ela diz que o orçamento desmoronaria, e a reputação também, se os dados continuassem escondidos."}
+  ],
+  "mission": {
+   "mission": "Você precisa explicar a um conselho municipal (ou à diretoria de uma empresa) por que as finanças entraram em colapso e o que fazer. Escreva de 4 a 6 frases, ponderando duas soluções.",
+   "hint": "Use verbos de queda (plummet, nosedive, slump, crumble, go under) e palavras como default, solvent ou credit rating.",
+   "model": "Revenues plummeted after our main client left, and our credit rating nosedived soon after. We can raise prices, which might keep us solvent, or we can renegotiate our debt, which risks looking like a default. I recommend the second option, because a raise would drive away the customers we still have. If we do nothing, the whole budget will crumble.",
+   "surprise": "A board member objects: \"If we renegotiate, the bondholders will panic. Can we really afford that?\"",
+   "adapt": "Responda ao conselheiro com um argumento persuasivo e uma condição clara (auditoria, prazo ou meta) que reduza o risco.",
+   "reply": "The risk is real, but hiding the problem is worse. If we offer quarterly audits, bondholders will see that we are solvent and serious, and the panic may never start.",
+   "live": "Com o professor, debata: é mais ético aumentar impostos ou renegociar uma dívida pública?"
+  },
+  "turn": {"index": 2, "offTopic": "I think the old bridge needs a new coat of paint.", "why": "Ele perguntou se a cidade vai dar calote nos títulos municipais. Comentar a pintura da ponte não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 218,
+  "listen": {"index": 6, "fact": "Perguntou se o colega foi ao bufê de sobremesas", "distractor": "Perguntou se o colega gostou do jantar principal", "question": "O que a pessoa pergunta ao colega?"},
+  "change": {"source": 8, "old": "three", "new": "two", "topic": "Quantos pratos a presidente pegou"},
+  "grammar": {
+   "quote": "She prides herself on being modest",
+   "variant": "She is proud of being modest.",
+   "gap": "My brother prides ___ on never being late.",
+   "right": "himself",
+   "wrong": "him",
+   "rule": "Pride oneself on exige o pronome reflexivo que concorda com o sujeito: he prides himself, she prides herself. O pronome comum (him) não é gramatical aqui.",
+   "before": "She prides herself on being punctual.",
+   "after": "She prides herself on being modest.",
+   "task": "Escreva uma frase com um reflexivo de atitude ou ênfase (pride oneself on, avail oneself of, by oneself, the director herself).",
+   "sample": "The director herself prides herself on answering every email.",
+   "change": "Reescreva com reflexivo: The CEO thinks well of her honesty (use prides)."
+  },
+  "story": "Architect Nadia Farouk had won the city's lifetime design award, and the gala committee expected a short speech. She prided herself on being modest, yet the evening tested her. By the time dinner ended, three guests had already called her a genius, and the chairman himself had shaken her hand twice.\n\nShe stood at the podium with her notes trembling slightly. The honest speech, she knew, was a list of names: the engineers who had rescued her first bridge, the apprentice who had drawn the winning staircase, the widow whose garden had inspired the library. The flattering speech was different, and it lay ready in her pocket, full of clever little jokes that sounded self-deprecating but were really humblebrags. Only an immodest person could read it without blushing.\n\nNobody had warned her how tempting a standing ovation would feel. For a moment, she nearly flaunted her medal. Then she looked at the apprentice at table six, a young man who had never been to a gala, and she put the pocket notes away.\n\n\"I did not build a single thing by myself,\" she said. \"Tonight, I wish to avail myself of this opportunity to thank the people who did.\" She named twelve of them, slowly, and she downplayed nothing about their work.\n\nAfterward, the apprentice found her at the coat check, his eyes red. \"You were very gracious,\" he said. \"Gracious?\" she answered. \"I was simply accurate.\"",
+  "words": "humblebrag = falsa modéstia · immodest = imodesto · flaunt = ostentar · gracious = elegante, cortês",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma arquiteta premiada resiste à vaidade e usa o discurso para reconhecer as pessoas que a ajudaram.", "wrong": "Uma arquiteta premiada usa o discurso para criticar o comitê que a homenageou.", "why": "Nadia troca o discurso vaidoso por uma lista de nomes e de agradecimentos."},
+   {"q": "Por que o discurso que estava no bolso era problemático?", "right": "Porque parecia autodepreciativo, mas era na verdade uma falsa modéstia.", "wrong": "Porque era longo demais para o evento.", "why": "O texto diz que as piadas soavam self-deprecating, mas eram humblebrags."},
+   {"q": "O que a resposta final de Nadia sugere?", "right": "Que ela vê sua atitude como honestidade, não como gentileza especial.", "wrong": "Que ela se sentiu ofendida pelo elogio do aprendiz.", "why": "Ela diz 'I was simply accurate', rejeitando o elogio de ser graciosa e reforçando a sinceridade."}
+  ],
+  "mission": {
+   "mission": "Você recebeu um prêmio e precisa escolher entre um discurso vaidoso e outro humilde. Escreva de 4 a 6 frases de discurso, agradecendo sem falsa modéstia.",
+   "hint": "Use reflexivos (I pride myself on, I avail myself of, by myself, the chairman himself) e palavras como gracious, downplay ou humblebrag.",
+   "model": "I pride myself on telling the truth, so I will say it plainly: I did not earn this award by myself. The chairman himself once told me that good work is never solitary. I wish to avail myself of this moment to thank my team, who never downplayed a problem. Any credit I accept tonight belongs to them as well.",
+   "surprise": "A journalist asks: \"Isn't this just another humblebrag? You are being very gracious, but you're still holding the trophy.\"",
+   "adapt": "Responda com humor e autocrítica, num registro mais leve, sem abandonar sua mensagem.",
+   "reply": "Guilty as charged! I'm holding it, but I'm sharing it. If the trophy were smaller, I would pass it around the room.",
+   "live": "Com o professor, debata: onde termina a modéstia sincera e começa a falsa modéstia?"
+  },
+  "turn": {"index": 0, "offTopic": "I think the valet parking is on the other side.", "why": "Ele perguntou se o outro ouviu o discurso da presidente. Falar do estacionamento com manobrista não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 219,
+  "listen": {"index": 3, "fact": "Vieram de um sensor no telhado", "distractor": "Vieram de um satélite", "question": "De onde veio cada dado da pesquisa?"},
+  "change": {"source": 7, "old": "three", "new": "five", "topic": "Quantas hipóteses foram elaboradas"},
+  "grammar": {
+   "quote": "Will the new curricula use both analyses?",
+   "variant": "Will the new curriculum use this analysis?",
+   "gap": "The two ___ agree, so the conclusion is solid.",
+   "right": "analyses",
+   "wrong": "analysises",
+   "rule": "Analysis, de origem grega, faz o plural analyses (pronuncia-se /əˈnæləsiːz/). Analysises não existe. Outros pares: phenomenon/phenomena, criterion/criteria, thesis/theses.",
+   "before": "Each datum came from a rooftop sensor.",
+   "after": "Each datum came from a street sensor.",
+   "task": "Escreva uma frase técnica usando dois plurais irregulares de origem grega ou latina (analyses, theses, criteria, phenomena, curricula).",
+   "sample": "Both analyses suggest that the phenomena are linked to the criteria we chose.",
+   "change": "Passe para o plural: This phenomenon needs a new analysis."
+  },
+  "story": "Dr. Imani Okoye had spent three summers cataloging insects around a desert oasis, and her analyses were nearly finished. Her hypothesis was elegant: as temperatures rose, the number of taxa near the water would fall. The matrix of results, built from four thousand samples, supported it almost perfectly. Almost.\n\nOne datum did not fit. In a single trap, collected on the hottest day of July, there were more species than anywhere else. Her assistant, Kofi, suggested what many researchers would: \"Call it an outlier and drop it. Nobody will miss one number.\" Imani knew the criteria for exclusion, and technically the sample met none of them. The trap had been intact, the labels were clear, and there was no sign of contamination.\n\nShe felt the pressure of her thesis deadline. Her committee admired clean conclusions, and an inconvenient datum could mean another year of fieldwork. Yet deleting it would make her thesis dishonest, and she had always believed that unusual phenomena deserved curiosity, not silence.\n\nShe kept the datum. In her chapter, she described it openly and proposed that a shaded rock pool might have acted as a stimulus, drawing species to one spot. The committee asked hard questions, and one member called the explanation speculative. Still, they passed her, and the next spring another team visited the site. They found a hidden spring beneath the rock, a second oasis that no map had shown. Imani's strange number had been a signpost all along.",
+  "words": "datum = dado (singular) · taxon = táxon · criterion = critério · stimulus = estímulo",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma pesquisadora decide manter um dado incômodo em vez de descartá-lo, e isso leva a uma descoberta.", "wrong": "Uma pesquisadora elimina um dado incômodo para cumprir o prazo da tese.", "why": "Imani mantém o dado, e uma equipe posterior encontra um segundo oásis."},
+   {"q": "O que havia de incomum na armadilha coletada em julho?", "right": "Tinha mais espécies do que qualquer outra.", "wrong": "Estava danificada e sem etiquetas.", "why": "O texto diz que a armadilha estava intacta, com etiquetas claras, e continha mais espécies."},
+   {"q": "Por que Imani não quis descartar o dado?", "right": "Porque isso tornaria sua tese desonesta e ignoraria um fenômeno que merecia curiosidade.", "wrong": "Porque a comissão tinha exigido que todos os dados fossem mantidos.", "why": "A decisão é dela, baseada em honestidade científica; a comissão, aliás, preferia conclusões limpas."}
+  ],
+  "mission": {
+   "mission": "Você apresenta resultados de pesquisa a um comitê e um dado não confirma sua hipótese. Escreva de 4 a 6 frases explicando como vai tratá-lo e por quê.",
+   "hint": "Use plurais irregulares (analyses, criteria, phenomena, theses, data) e palavras como matrix, stimulus ou datum.",
+   "model": "Our analyses support the hypothesis, but one datum does not fit. According to our criteria, it cannot be excluded, because the sample was intact. I propose to report it openly and to treat it as a new phenomenon worth studying. Hiding it would weaken our theses, whereas explaining it may strengthen them.",
+   "surprise": "A committee member says: \"A single datum proves nothing. Why should we waste time on an outlier?\"",
+   "adapt": "Responda com um contra-argumento técnico e proponha uma restrição (quantos testes adicionais você aceita fazer).",
+   "reply": "I agree that one datum alone is not proof. However, I suggest two additional samples at the same site; if they show nothing, we will treat it as an outlier and move on.",
+   "live": "Com o professor, debata: quando um dado é um erro e quando é uma descoberta?"
+  },
+  "turn": {"index": 0, "offTopic": "I think the cafeteria serves lunch after the lecture.", "why": "Ele perguntou se as ilhas de calor são fenômenos naturais ou feitos pelo homem. Falar do almoço da cantina não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 220,
+  "listen": {"index": 7, "fact": "Ela termina os projetos sem problemas", "distractor": "Ela costuma adiar os projetos", "question": "Do que a consultora se orgulha?"},
+  "change": {"source": 1, "old": "reports", "new": "charts", "topic": "O que foi entregue, além da matriz de riscos"},
+  "grammar": {
+   "quote": "I'm thinking it over",
+   "variant": "I'm considering it.",
+   "gap": "Sorry, I can't decide yet; I ___ it over.",
+   "right": "am thinking",
+   "wrong": "think",
+   "rule": "Think no sentido de refletir, ponderar, aceita o contínuo: I am thinking it over. Think no sentido de opinião (I think it's fine) permanece no presente simples.",
+   "before": "The stakeholders were nervous at the kickoff.",
+   "after": "The stakeholders were calm at the kickoff.",
+   "task": "Escreva uma frase de encerramento de projeto usando lest, in case ou not a single, e uma palavra como deliverables ou stakeholders.",
+   "sample": "We kept a backup plan lest the budget crumble before the deliverables were ready.",
+   "change": "Reescreva com lest: We kept a backup so that the budget wouldn't crumble."
+  },
+  "story": "On her last day with Halvorsen Logistics, consultant Gabriela Torres sat across from the director, Mr. Lindgren, and prepared to close out a twelve-month contract. The deliverables were finished: a raft of reports, a risk matrix, and a redesigned schedule that had cut delays by a third. By and large, the stakeholders were pleased.\n\nThen Lindgren leaned back. \"We would like you to stay another six months,\" he said, \"at the same fee, of course.\" Gabriela took pride in finishing every project on time, and she understood what the offer really meant: the company had not yet learned to run the system itself. Never had she seen a team so dependent on one outsider. Staying would be comfortable and profitable, but it would defeat the purpose of the contract, whose real aim was knowledge transfer.\n\nShe thought it over carefully. If she agreed, nobody would feel pressure to learn, and the next crisis would bring her back, lest the whole schedule collapse. If she refused, the director might feel abandoned, and the post-mortem could turn bitter.\n\nShe chose a third path. \"I will not extend the contract,\" she said, \"but I will mentor your two supervisors for three months, free of charge, so that you never need me again.\" Lindgren blinked. \"Why would you give that away?\" \"Because a consultant who is indispensable has failed,\" she said.\n\nIt was not the answer he had expected, but it was one he could respect. In the post-mortem the following Friday, the team rated the handover as the strongest part of the project. Gabriela's parting words were brief: keep asking questions, and write everything down. Six months later, a colleague told her the supervisors were running the system by themselves.",
+  "words": "deliverables = entregáveis · stakeholders = envolvidos · post-mortem = análise pós-projeto · knowledge transfer = transferência de conhecimento",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma consultora recusa estender o contrato e oferece mentoria para tornar o cliente independente.", "wrong": "Uma consultora aceita estender o contrato porque o cliente paga o mesmo valor.", "why": "Gabriela diz que um consultor indispensável fracassou e oferece mentorar os supervisores."},
+   {"q": "O que ela ofereceu no lugar da extensão?", "right": "Três meses de mentoria gratuita para dois supervisores.", "wrong": "Seis meses de trabalho com desconto.", "why": "O texto traz a oferta de mentorar dois supervisores por três meses, sem custo."},
+   {"q": "Por que o diretor ficou surpreso com a resposta dela?", "right": "Porque esperava que ela aproveitasse a chance de ganhar mais, e não que entregasse trabalho de graça.", "wrong": "Porque ele não sabia que o contrato terminava naquele dia.", "why": "Ele pergunta por que ela daria isso de graça; a resposta dela mostra que o objetivo era a independência do cliente."}
+  ],
+  "mission": {
+   "mission": "Você encerra um projeto de consultoria e o cliente pede que você continue. Escreva de 4 a 6 frases resumindo o que foi entregue, argumentando sobre a extensão e deixando palavras de despedida.",
+   "hint": "Retome estruturas do C1 (lest, inversão com not a single / never, estados no contínuo como I'm thinking it over, binômios) e palavras como deliverables e stakeholders.",
+   "model": "All the deliverables are finished, and not a single stakeholder has raised a serious complaint. I am thinking it over, but I believe another extension would keep you dependent on me. Instead, I will train your team so that the system runs safe and sound without me. My parting words are simple: write everything down, lest the knowledge disappear.",
+   "surprise": "The client answers: \"That sounds noble, but my team is too busy to learn anything new. What if we simply pay you more?\"",
+   "adapt": "Responda com um contra-argumento firme e cordial e proponha uma condição (prazo curto de treinamento ou revisão posterior).",
+   "reply": "I appreciate the offer, but more money would not solve the problem. Let's schedule two hours a week for training; if it fails, we can discuss a short extension.",
+   "live": "Com o professor, debata: qual é o verdadeiro sucesso de um consultor, entregar resultados ou tornar o cliente independente?"
+  },
+  "turn": {"index": 4, "offTopic": "I think the printer on this floor is jammed.", "why": "Ele perguntou se ela lideraria o programa de mentoria. Falar da impressora travada não responde a isso."},
+  "examples": {"knowledge transfer": ["Good documentation makes knowledge transfer much easier.", "Uma boa documentação facilita muito a transferência de conhecimento."]}
+ }
+]

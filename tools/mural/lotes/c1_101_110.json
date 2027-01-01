@@ -1,0 +1,362 @@
+[
+ {
+  "n": 101,
+  "listen": {"index": 9, "fact": "Ela apostaria num pouso suave", "distractor": "Ela apostaria num mercado em baixa", "question": "No que a economista aposta, sinceramente?"},
+  "change": {"source": 7, "old": "debt", "new": "crisis", "topic": "O que a austeridade aprofundou"},
+  "grammar": {
+   "quote": "Yet the wage gap shrank even while the deficit grew",
+   "variant": "The wage gap shrank in spite of the growing deficit.",
+   "gap": "Congress approved a fiscal ___ to help workers after the recession.",
+   "right": "stimulus",
+   "wrong": "stimulating",
+   "rule": "Fiscal stimulus é uma colocação fixa: um substantivo que designa gasto público para aquecer a economia. Stimulating é adjetivo (estimulante) e não funciona depois de fiscal nessa posição.",
+   "before": "The committee approved a fiscal stimulus last year.",
+   "after": "The committee approved a fiscal stimulus last week.",
+   "task": "Descreva em duas frases o cenário econômico do seu país hoje, usando pelo menos duas colocações como rate hike, trade deficit, bear market ou soft landing.",
+   "sample": "The central bank announced another rate hike, and the trade deficit keeps widening. Economists still hope for a soft landing rather than a deep recession.",
+   "change": "Reescreva com uma colocação: The government will spend more money to help the economy recover."
+  },
+  "story": "Elena Ruiz had worked in the budget office of a mid-sized Ohio city for eleven years, and she had never seen the mayor so nervous. A settlement with a former chemical company had just delivered a windfall of forty million dollars, and the council had two weeks to decide what to do with it.\n\nHalf the council wanted austerity. The national economy was wobbling, a bear market had shaved the pension fund, and the trade deficit was hurting the port. Spend nothing, they argued, and keep the money for a rainy day. The other half wanted to expand the local safety net: child care, job training, and emergency rent help. Elena's own data showed that the wage gap in the city had widened every year since the plant closed, and that income inequality now shaped who could afford a doctor.\n\nShe did not enjoy taking sides. Nevertheless, her analysis pointed one way. Had the city cut services during the last recession, the damage would have lasted a decade; the neighboring towns that did exactly that were still recovering. Redistribution, she wrote in her memo, is not charity when it keeps a workforce intact. It is maintenance.\n\nAt the council meeting, a skeptical member asked whether she could promise a soft landing. “I can't promise anything,” Elena said. “But I can show you what happened in the towns that waited. Spending a third of the money now and saving the rest seems a reasonable hedge.”\n\nThe council voted seven to five for her compromise. Elena left the chamber exhausted, aware that nobody had won outright, and oddly pleased about it.",
+  "words": "windfall = ganho inesperado · austerity = austeridade · wage gap = diferença salarial · hedge = proteção contra risco",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma analista de orçamento defende um meio-termo entre gastar e poupar um ganho inesperado da cidade.", "wrong": "Uma analista de orçamento convence o conselho a devolver todo o dinheiro à empresa química.", "why": "O texto mostra o dilema entre austeridade e rede de proteção e termina com o conselho aprovando o compromisso proposto por Elena: gastar um terço e guardar o resto."},
+   {"q": "Que evidência Elena usa para apoiar gastos sociais?", "right": "Cidades vizinhas que cortaram serviços na última recessão ainda estavam se recuperando.", "wrong": "Cidades vizinhas que gastaram tudo de uma vez estavam em plena expansão.", "why": "Ela cita os danos nas cidades que adotaram cortes na recessão anterior e diz que o prejuízo duraria uma década."},
+   {"q": "O que a frase final, sobre Elena estar “oddly pleased”, sugere?", "right": "Que ela aceita um resultado imperfeito porque o compromisso é defensável.", "wrong": "Que ela está satisfeita porque a sua proposta original foi aprovada sem alterações.", "why": "O texto diz que ninguém venceu por completo; a satisfação vem de ter produzido uma solução de meio-termo, não de uma vitória total."}
+  ],
+  "mission": {
+   "mission": "Você é analista de um governo local que recebeu um ganho inesperado. Em 4 a 6 frases, argumente como gastar o dinheiro, pesando o risco de uma recessão e a desigualdade de renda.",
+   "hint": "Abra com sua posição, use uma colocação como safety net ou soft landing, reconheça o argumento da austeridade e termine com uma proposta concreta.",
+   "model": "I would spend half of the windfall on the local safety net and save the rest. Austerity sounds prudent, but cutting services during a downturn usually deepens the damage. The wage gap in our city has widened for years, so targeted help is not charity but maintenance. Keeping a reserve, however, is a sensible hedge against a bear market. That balance gives us the best chance of a soft landing.",
+   "surprise": "A council member says: “Forty million is a one-time windfall. If you build programs on it, we will have to raise taxes when it runs out.”",
+   "adapt": "Responda ao contra-argumento: explique como os programas podem ser financiados depois que o dinheiro acabar ou limite o gasto a projetos de prazo fixo.",
+   "reply": "That is a fair concern. I would fund only time-limited projects, such as job training, and use the reserve to cover the transition. Programs that prove effective could then earn a place in the regular budget.",
+   "live": "Com o professor, debata se um governo deve priorizar austeridade ou estímulo fiscal em uma desaceleração, usando colocações de economia."
+  },
+  "turn": {"index": 4, "offTopic": "I usually read the business news on the train.", "why": "O entrevistador trouxe uma objeção sobre o déficit comercial e a viabilidade do programa. Falar do hábito de ler notícias não responde a esse argumento."},
+  "examples": {}
+ },
+ {
+  "n": 102,
+  "listen": {"index": 8, "fact": "Uma dose baixa será administrada hoje", "distractor": "Uma dose alta será administrada amanhã", "question": "O que a médica diz que será feito hoje?"},
+  "change": {"source": 5, "old": "tests", "new": "scans", "topic": "O que a clínica geral pediu"},
+  "grammar": {
+   "quote": "you were referred to us by your GP",
+   "variant": "Your GP referred you to us.",
+   "gap": "A low dose of the drug ___ administered on the first day.",
+   "right": "was",
+   "wrong": "were",
+   "rule": "Na voz passiva o verbo to be concorda com o sujeito: A low dose (singular) was administered. Were exigiria um sujeito plural, como Low doses were administered.",
+   "before": "The patient presented with fatigue in March.",
+   "after": "The patient presented with fatigue in June.",
+   "task": "Relate em duas frases, em estilo clínico, um caso fictício: sintoma principal, encaminhamento e tratamento.",
+   "sample": "The patient presented with severe headaches and was referred to a neurologist. A low dose of medication was administered, and the symptoms gradually resolved.",
+   "change": "Reescreva na voz passiva, em estilo clínico: The doctor gave the patient a low dose on Monday."
+  },
+  "story": "Dr. Daniel Okafor was in his second year of residency, and he hated morning rounds. Every day he had ninety seconds to summarize a patient's case in front of the attending, Dr. Lindqvist, who listened the way a judge listens to a weak alibi.\n\nToday's patient was a fifty-eight-year-old woman. “The patient presented with fatigue and weight gain,” Daniel began. “The onset was gradual, over roughly six months. Her chief complaint was exhaustion. She was referred to endocrinology by her primary care doctor, and the work-up showed an underactive thyroid. Her lab results are consistent with that.” He took a breath. “I would like to start treatment this afternoon.”\n\nDr. Lindqvist said nothing for a moment. Daniel knew the silence. In the hallway, an hour earlier, he had noticed something in her chart: a heart condition listed as a comorbidity, and a medication that might interact with the drug he wanted to prescribe. He had half convinced himself that it was probably fine. Admitting a possible contraindication would look sloppy. Staying quiet would look confident.\n\nHe thought about the woman upstairs, waiting for the answer. “I should add something,” he said. “Her chart mentions a heart condition. I haven't verified whether it is a contraindication, and I don't want a prescription written before I do.”\n\nDr. Lindqvist nodded slowly. “That,” she said, “is the best thing you have said all month.” Then she pulled up the pharmacy database, and together they changed the plan.",
+  "words": "onset = início dos sintomas · chief complaint = queixa principal · comorbidity = comorbidade · contraindication = contraindicação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um residente decide admitir uma dúvida clínica em vez de parecer confiante demais.", "wrong": "Um residente descobre que sua paciente tinha um diagnóstico errado desde o início.", "why": "O centro do texto é a escolha de Daniel entre parecer seguro e revelar uma possível contraindicação. Ele escolhe ser honesto."},
+   {"q": "Qual foi o resultado do work-up da paciente?", "right": "Mostrou uma tireoide pouco ativa, compatível com os resultados de laboratório.", "wrong": "Mostrou uma doença cardíaca grave que impedia qualquer tratamento.", "why": "Daniel relata que o work-up indicou hipotireoidismo; a doença cardíaca aparece só como comorbidade que pode interagir com o remédio."},
+   {"q": "Por que a médica supervisora elogia Daniel?", "right": "Porque ele priorizou a segurança da paciente em vez de proteger a própria imagem.", "wrong": "Porque ele apresentou o caso em menos de noventa segundos.", "why": "Ela diz que é a melhor coisa que ele fez no mês justamente depois que ele admite não ter verificado a contraindicação."}
+  ],
+  "mission": {
+   "mission": "Você é médico(a) e precisa passar um caso ao colega do próximo plantão. Em 4 a 6 frases, em estilo clínico, descreva o paciente, o início dos sintomas, o encaminhamento e uma dúvida que ainda precisa ser verificada.",
+   "hint": "Use a voz passiva e nominalizações: The patient presented with…, The onset was…, was referred to…, has not yet been verified.",
+   "model": "The patient presented with fatigue and a chronic cough. The onset was gradual, over about two months. She was referred to pulmonology by her primary care doctor, and a chest scan was performed this morning. The lab results are pending. A possible contraindication to the antibiotic has not yet been verified, so no dose should be administered until it is.",
+   "surprise": "The colleague says: “The family is asking about the prognosis right now. Should we tell them something before the lab results come back?”",
+   "adapt": "Responda com cautela: explique o que pode ser dito agora, o que ainda é incerto e quando haverá mais informação.",
+   "reply": "I would be honest but careful. We can say that the work-up is in progress and that the early signs are encouraging. A firm prognosis should wait until the lab results are reviewed this evening.",
+   "live": "Com o professor, simule uma passagem de plantão em inglês, usando voz passiva e termos clínicos como onset, work-up e prognosis."
+  },
+  "turn": {"index": 2, "offTopic": "I usually take the bus to get to the clinic.", "why": "A médica perguntou quando os sintomas começaram e se foi repentino. Falar do ônibus não responde a essa pergunta clínica."},
+  "examples": {"insulin": ["The patient's insulin dose was adjusted after the lab results came back.", "A dose de insulina da paciente foi ajustada depois que os resultados de laboratório saíram."]}
+ },
+ {
+  "n": 103,
+  "listen": {"index": 1, "fact": "Ele ainda inventa citações", "distractor": "Ele ainda apaga os arquivos dos usuários", "question": "Por que o modelo ainda não passou na auditoria?"},
+  "change": {"source": 5, "old": "damage", "new": "harm", "topic": "O que a salvaguarda ajuda a limitar"},
+  "grammar": {
+   "quote": "Could we fine-tune it on verified sources, thereby cutting the errors",
+   "variant": "Could we fine-tune it on verified sources, and in that way cut the errors?",
+   "gap": "The team retrained the model, ___ reducing the bias in its answers.",
+   "right": "thereby",
+   "wrong": "however",
+   "rule": "Thereby (ou thus) + verbo em -ing liga uma ação ao seu resultado na mesma frase. However é conector de contraste e não pode introduzir um resultado.",
+   "before": "The team retrained the model, thereby reducing bias.",
+   "after": "The team retrained the model, thereby exposing bias.",
+   "task": "Escreva uma frase ligando uma ação a seu resultado com thereby ou thus + -ing, sobre um projeto de inteligência artificial.",
+   "sample": "We added a guardrail for medical questions, thereby limiting the risk of dangerous advice.",
+   "change": "Reescreva com thereby + -ing: The engineers removed the biased examples, and that reduced the errors."
+  },
+  "story": "Camila Reyes had four days before the audit and one very uncomfortable spreadsheet. Her startup sold a model that ranked job applicants, and an outside auditor had found that it scored résumés from women's colleges lower than identical ones from other schools. The bias came from the training data: ten years of past hiring decisions, which reflected exactly the habits the company claimed to have left behind.\n\nThe easy fix was tempting. A colleague suggested adding a filter that hid the gap in the particular test cases the auditor used. The numbers would look clean, and the launch would stay on schedule. Nobody would notice, he said, at least not for a while.\n\nCamila could not stop thinking about the applicants. Hidden bias is still bias, she told herself, and a model that passes a test it has seen in advance proves nothing. Instead, she asked her team to red-team the system for a full day, trying every jailbreak and trick prompt they could invent. They found three more failures. Then they rebalanced the examples and fine-tuned the model, thereby cutting the gap by more than half.\n\nShe also insisted on keeping an audit trail, a record of every change and every test, so that any future reviewer could check the work. The launch slipped by three weeks, and her manager was not pleased.\n\nWhen the auditor returned, she read the report twice. “This is the first company,” she said, “that showed me its failures before I asked.” Camila did not frame the comment, but she kept it in her notes for a long time.",
+  "words": "training data = dados de treinamento · red-team = testar como um atacante · jailbreak = burlar as restrições de um modelo · audit trail = registro de auditoria",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma engenheira prefere corrigir o viés de um modelo de verdade a apenas disfarçar os resultados do teste.", "wrong": "Uma engenheira descobre que o auditor cometeu um erro e o modelo não tinha viés.", "why": "O texto contrapõe o atalho (filtro que esconde o problema) à correção real. Camila escolhe corrigir, mesmo atrasando o lançamento."},
+   {"q": "De onde vinha o viés do modelo, segundo o texto?", "right": "Dos dados de treinamento, que refletiam dez anos de decisões de contratação do passado.", "wrong": "De um erro de digitação feito pelos engenheiros na última semana.", "why": "O texto afirma que o viés veio dos dados de treinamento baseados em dez anos de contratações anteriores."},
+   {"q": "O que o comentário final do auditor sugere?", "right": "Que a transparência da empresa sobre as próprias falhas foi rara e valorizada.", "wrong": "Que ele desconfiou da empresa por ela ter mostrado tantos erros.", "why": "Ele diz que foi a primeira empresa a mostrar as falhas antes de ser solicitada, o que é um elogio à transparência."}
+  ],
+  "mission": {
+   "mission": "Você lidera a equipe de um modelo de linguagem que falhou numa auditoria. Em 4 a 6 frases, explique ao diretor o problema, a correção que vocês escolheram e por que vale atrasar o lançamento.",
+   "hint": "Use thereby ou thus + -ing pelo menos duas vezes e cite termos como bias, guardrail, fine-tune ou audit trail.",
+   "model": "The audit showed that our model invents citations and favors certain applicants. We will fine-tune it on verified sources, thereby cutting the errors at their root. We are also adding a guardrail for medical questions, thus limiting the harm if someone finds a loophole. Every change will be recorded in an audit trail so that reviewers can check our work. Delaying the launch by three weeks is a small price for a model people can trust.",
+   "surprise": "The director replies: “A competitor ships next week. If we wait, we lose the market. Can't we release now and patch later?”",
+   "adapt": "Responda ao argumento comercial: reconheça o custo de esperar, mas explique o risco de lançar agora.",
+   "reply": "I understand the pressure, but a public failure would cost us far more than three weeks. Releasing a biased model could damage our reputation, thereby handing the market to the competitor anyway.",
+   "live": "Com o professor, debata se uma empresa deve atrasar o lançamento de um modelo de IA para corrigir viés, usando thereby e thus."
+  },
+  "turn": {"index": 4, "offTopic": "I had lunch with the marketing team yesterday.", "why": "Rosa sugeriu acrescentar uma salvaguarda para perguntas médicas e a resposta certa trata disso. Mencionar um almoço não responde à proposta."},
+  "examples": {"audit trail": ["Every change to the model is recorded in an audit trail.", "Cada mudança no modelo é registrada num registro de auditoria."]}
+ },
+ {
+  "n": 104,
+  "listen": {"index": 3, "fact": "Pequenas opções padrão mudam o comportamento mais do que discursos", "distractor": "Discursos mudam o comportamento mais do que pequenas opções padrão", "question": "O que os dados sugerem, segundo o professor?"},
+  "change": {"source": 5, "old": "luck", "new": "others", "topic": "A quem atribuímos a culpa pelas derrotas"},
+  "grammar": {
+   "quote": "The data suggest that small defaults change behavior more than speeches do",
+   "variant": "According to the data, small defaults change behavior more than speeches do.",
+   "gap": "The study ___ that people adjust when they get a nudge.",
+   "right": "reveals",
+   "wrong": "reveal",
+   "rule": "O sujeito The study é singular, então o verbo leva -s no presente: reveals. Em prosa acadêmica, sujeitos inanimados como study, data ou chapter atribuem ação a um texto ou pesquisa.",
+   "before": "The data suggest that memory is reconstructive.",
+   "after": "The data suggest that memory is selective.",
+   "task": "Escreva duas frases em estilo acadêmico atribuindo uma conclusão a um estudo fictício, sem usar I ou we.",
+   "sample": "The study reveals that commuters choose the default route even when a faster one exists. These findings suggest that small changes in design can shift daily habits.",
+   "change": "Reescreva com sujeito inanimado: Researchers found that people prefer defaults."
+  },
+  "story": "Nadia Farouk had been a graduate student for three years, and for most of them she had believed in her thesis: that the framing effect would shrink when people were given time to think. Her experiment ran for eight months. The results arrived on a Tuesday, and they were, to put it politely, ambiguous.\n\nHer advisor, Dr. Whitfield, was delighted anyway. “Drop the outlier group,” he said. “Without them, the pattern is beautiful.” Nadia stared at the screen. The outlier group was forty people, a fifth of the sample, and she had no reason to remove them except that they spoiled the story. She recognized the temptation at once. It was confirmation bias, the habit of keeping the evidence you like, and she had taught it to undergraduates only the previous week.\n\nThere was also the matter of the sunk cost. Eight months and a small grant were already spent, and a weak result felt like wasted time. Nadia noticed that her coping strategy, telling herself the data would be fine, was exactly what the textbooks describe.\n\nShe wrote two versions of her summary. The first said the data confirm the hypothesis. The second said the data suggest that extra time reduces the framing effect only for some participants, and that further work is needed. She sent the second one.\n\nDr. Whitfield grumbled for a day. Then he read the analysis again and asked an unexpected question: what made the forty people different? That question, more than any clean result, turned into her next chapter.",
+  "words": "framing effect = efeito de enquadramento · confirmation bias = viés de confirmação · sunk cost = custo irrecuperável · coping strategy = estratégia de enfrentamento",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma pesquisadora resiste à tentação de excluir dados que atrapalham sua hipótese.", "wrong": "Uma pesquisadora consegue provar sua hipótese ao remover um grupo de participantes.", "why": "O texto trata do dilema ético de Nadia: remover o grupo atípico deixaria o padrão bonito, mas ela reporta os dados com honestidade."},
+   {"q": "Por que o grupo de quarenta pessoas era importante?", "right": "Representava um quinto da amostra e só seria removido por atrapalhar a história.", "wrong": "Era um grupo que tinha participado do experimento por engano.", "why": "O texto diz que o grupo era um quinto da amostra e que ela não tinha motivo para excluí-lo a não ser que ele estragava o resultado esperado."},
+   {"q": "O que o final da história sugere sobre resultados ambíguos?", "right": "Que eles podem abrir novas perguntas de pesquisa, e não apenas atrapalhar.", "wrong": "Que eles devem ser descartados para não prejudicar a carreira do pesquisador.", "why": "A pergunta do orientador sobre o que diferenciava os quarenta participantes virou o capítulo seguinte da tese, ou seja, o resultado ambíguo se tornou produtivo."}
+  ],
+  "mission": {
+   "mission": "Você é pesquisador(a) e seu experimento deu um resultado ambíguo. Em 4 a 6 frases, escreva o resumo para sua banca, atribuindo as conclusões aos dados, sem exagerar o que eles mostram.",
+   "hint": "Use sujeitos inanimados (The data suggest…, The study reveals…) e verbos cautelosos como suggest, indicate, may. Mencione uma limitação.",
+   "model": "The data suggest that people who receive a reminder are somewhat more likely to finish the course. However, the effect appears only in the evening group, and the sample is small. The study does not reveal whether the reminder itself or the time of day matters. These findings should therefore be treated with caution. Further research may clarify which factor drives the result.",
+   "surprise": "A committee member says: “If the effect is so small, why should anyone care? Isn't this just a publication for the sake of publishing?”",
+   "adapt": "Responda com um argumento de relevância: explique por que um efeito pequeno ainda pode importar, sem exagerar.",
+   "reply": "A small effect can matter when it is cheap to produce. The data suggest that a single reminder costs almost nothing and may help thousands of learners, so the finding deserves further testing.",
+   "live": "Com o professor, resuma um estudo que você conhece em estilo acadêmico, usando sujeitos inanimados e linguagem cautelosa."
+  },
+  "turn": {"index": 0, "offTopic": "My laptop battery is almost dead.", "why": "O aluno perguntou se o estudo prova que a primeira impressão sempre vence. Falar da bateria do notebook não responde a essa pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 105,
+  "listen": {"index": 3, "fact": "A gentrificação foi mais rápida do que os modelos previam", "distractor": "A gentrificação foi mais lenta do que os modelos previam", "question": "O que aconteceu com a gentrificação, segundo Tom?"},
+  "change": {"source": 1, "old": "density", "new": "parks", "topic": "O que o plano queria criar"},
+  "grammar": {
+   "quote": "We should rezone those blocks, and our city planner agrees",
+   "variant": "Our city planner agrees that we should rezone those blocks.",
+   "gap": "The plan ___ up displacing local shops.",
+   "right": "ended",
+   "wrong": "stopped",
+   "rule": "End up + -ing indica o resultado final, muitas vezes inesperado: The plan ended up displacing local shops. Stop up não tem esse sentido.",
+   "before": "The plan ended up displacing local shops.",
+   "after": "The plan ended up displacing local families.",
+   "task": "Descreva em duas frases um projeto ou decisão cujo resultado foi diferente do esperado, usando ended up -ing e turned out to be.",
+   "sample": "The new bike lanes ended up reducing traffic on the main street. The change turned out to be more popular than anyone expected.",
+   "change": "Reescreva com ended up: We planned to save money, but in the end we spent twice as much."
+  },
+  "story": "Gloria Mendes had spent nine years as a city planner in Providence, and she still remembered the day her rezoning plan was approved. The idea had been elegant: allow mixed-use buildings along the old industrial waterfront, with apartments above shops, so that fewer people would need a car and urban sprawl would slow down.\n\nThe plan worked, in a way. Cafés opened, and the boarded-up warehouses disappeared. Then the rents began to climb. Within three years, the bakery that had operated on the corner for forty years closed, and so did the laundromat and the hardware store. Several families from the surrounding blocks moved to the suburbs, far from their jobs. The plan had ended up displacing the very people it was meant to help, and gentrification, which her models had predicted as a slow risk, turned out to be the fastest part of the story.\n\nNow the council was asking whether to repeal the whole thing. Gloria felt defensive, as anyone would. She had defended the plan in public for years. Still, she could not pretend the results were neutral.\n\nAt the hearing, she did not ask for the plan to be repealed. Instead, she proposed an amendment: every new building would include rent-stabilized units, and existing small businesses would receive a lease guarantee. “Our original zoning proved to be right about density,” she said, “and wrong about people. I would like to fix the second part without losing the first.”\n\nThe amendment passed by a single vote. Gloria did not celebrate. She went back to her office and began drafting the rules, one careful paragraph at a time.",
+  "words": "rezone = mudar o zoneamento · boarded-up = fechado com tábuas · rent-stabilized = de aluguel controlado · lease = contrato de aluguel",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma urbanista reconhece que seu plano prejudicou moradores e propõe corrigi-lo sem abandoná-lo.", "wrong": "Uma urbanista abandona a profissão depois que seu plano é revogado pelo conselho.", "why": "Gloria não pede a revogação; propõe uma emenda com unidades de aluguel controlado e garantias de contrato, preservando a parte boa do plano."},
+   {"q": "O que aconteceu com os pequenos negócios do bairro?", "right": "Vários fecharam depois que os aluguéis subiram, como a padaria, a lavanderia e a loja de ferragens.", "wrong": "Todos continuaram abertos e passaram a ter mais clientes vindos do subúrbio.", "why": "O texto cita o fechamento da padaria de quarenta anos, da lavanderia e da loja de ferragens como consequência da alta dos aluguéis."},
+   {"q": "O que a frase “right about density, and wrong about people” sugere?", "right": "Que o plano cumpriu o objetivo urbanístico, mas ignorou o impacto social.", "wrong": "Que o plano falhou em aumentar a densidade, mas ajudou os moradores.", "why": "Ela afirma que o zoneamento acertou na densidade e errou quanto às pessoas, o que resume o sucesso técnico e o fracasso social."}
+  ],
+  "mission": {
+   "mission": "Você é urbanista e precisa defender uma emenda a um plano que saiu pela culatra. Em 4 a 6 frases, reconheça o problema, explique o que deu errado e proponha uma correção concreta.",
+   "hint": "Use ended up + -ing, turned out to be ou proved to be, e mencione termos como displace, rezone, rent-stabilized ou gentrification.",
+   "model": "Our zoning plan met its goal of building near transit, but it ended up displacing long-time residents. Gentrification turned out to be far faster than our models predicted. I propose requiring rent-stabilized units in every new building and protecting small shops with longer leases. A similar rule proved to be effective in Portland. This amendment would keep what worked while repairing what failed.",
+   "surprise": "A developer objects: “Mandatory affordable units will kill new construction. Then prices will rise even faster.”",
+   "adapt": "Responda ao contra-argumento: reconheça o risco e proponha uma forma de reduzi-lo, como incentivos ou exigências graduais.",
+   "reply": "That is a real risk, so I would pair the requirement with a density bonus. Builders could add extra floors in exchange for affordable units, which should keep projects profitable.",
+   "live": "Com o professor, debata como uma cidade deve equilibrar crescimento e proteção dos moradores, usando verbos de desfecho."
+  },
+  "turn": {"index": 2, "offTopic": "I usually walk to work on sunny days.", "why": "A pergunta era se alguém previu a gentrificação. Comentar como vai ao trabalho não responde a isso."},
+  "examples": {"displace": ["The new stadium could displace hundreds of families from the neighborhood.", "O novo estádio pode deslocar centenas de famílias do bairro."]}
+ },
+ {
+  "n": 106,
+  "listen": {"index": 3, "fact": "Ela disse “I rest my case” e se sentou", "distractor": "Ela continuou argumentando por mais uma hora", "question": "O que Lia fez ao terminar a sustentação oral?"},
+  "change": {"source": 5, "old": "June", "new": "August", "topic": "Quando a decisão deve sair"},
+  "grammar": {
+   "quote": "I rest my case",
+   "variant": "I have nothing further to add to my argument.",
+   "gap": "I respectfully ___ from the majority opinion.",
+   "right": "dissent",
+   "wrong": "dissident",
+   "rule": "Dissent é o verbo (discordar formalmente) e também o substantivo (voto divergente). Dissident é substantivo ou adjetivo, referente a quem se opõe, e não funciona como verbo.",
+   "before": "We hold that the statute is unconstitutional.",
+   "after": "We hold that the ordinance is unconstitutional.",
+   "task": "Escreva duas frases formais que realizem atos de fala, como I move that… e I respectfully submit that…, sobre uma regra fictícia.",
+   "sample": "I move that the committee adjourn until Friday. I respectfully submit that the new rule exceeds the council's authority.",
+   "change": "Reescreva de forma performativa e formal: I think the court should not accept this evidence."
+  },
+  "story": "Renata Cho had argued before the appeals court for twelve minutes when a judge interrupted her with a question she had been dreading. “Counsel, are you aware of the precedent in Whitaker?” he asked. “It seems to go against your position.”\n\nShe was aware of it. She had read the case a dozen times, and it was, in fact, the strongest authority against her client, a small company that was challenging a state law on data privacy. Her opponent had not mentioned it. Renata could have answered briefly and moved on, and it is quite possible that nobody would have noticed the gap.\n\nBut a lawyer owes the court candor, and Renata had promised herself long ago never to build a case on silence. “I am, Your Honor,” she said. “And I respectfully submit that Whitaker does not control here, for two reasons.” Then she explained, calmly, that the statute in Whitaker had applied only to public agencies, and that the law before the court reached private businesses. The judicial review the court was conducting, she argued, should therefore weigh the constitutional question anew.\n\nThe judge wrote something down. Renata finished, said “I rest my case,” and sat back, her hands cold.\n\nThe ruling came in June. The court split, two to one. The majority opinion held that the statute was unconstitutional as applied to private companies, and the dissent, though sharp, quoted Renata's own distinction with approval. She had not won everything, but the court had decided exactly the question she wanted it to decide, and it had done so with all the facts on the table.",
+  "words": "precedent = precedente · dissent = voto divergente · majority opinion = voto da maioria · judicial review = controle judicial",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma advogada revela um precedente desfavorável e tenta distingui-lo do seu caso.", "wrong": "Uma advogada esconde um precedente desfavorável e vence o caso por isso.", "why": "Renata reconhece que conhece o caso Whitaker, apesar de ele prejudicá-la, e explica por que não se aplica. Ela escolhe a franqueza perante o tribunal."},
+   {"q": "Por que Whitaker não se aplicaria ao caso, segundo Renata?", "right": "Porque a lei daquele caso valia apenas para órgãos públicos, e a lei atual alcança empresas privadas.", "wrong": "Porque a lei daquele caso tinha sido revogada antes do julgamento.", "why": "Ela explica que o estatuto de Whitaker se aplicava só a agências públicas, enquanto a lei em discussão atinge empresas privadas."},
+   {"q": "O que o desfecho sugere sobre a estratégia de Renata?", "right": "Que a honestidade com o tribunal pode gerar uma decisão mais sólida, mesmo sem vitória total.", "wrong": "Que a honestidade com o tribunal a fez perder completamente o caso.", "why": "O tribunal se dividiu, mas decidiu a questão que ela queria e até o voto divergente citou a distinção dela, indicando que a franqueza ajudou."}
+  ],
+  "mission": {
+   "mission": "Você é advogado(a) em uma sustentação oral e o juiz cita um precedente contrário. Em 4 a 6 frases, responda com formalidade, reconheça o precedente e mostre por que ele não se aplica.",
+   "hint": "Use fórmulas como I respectfully submit that…, I move that… e We hold that…, além de palavras como precedent, ruling e judicial review.",
+   "model": "I am aware of that precedent, Your Honor, and I respectfully submit that it does not control here. The statute in that case applied only to public agencies, whereas the law before this Court reaches private businesses. I therefore ask the Court to conduct judicial review on its own terms. I move that the Court find the provision unconstitutional as applied to my client. With that, I rest my case.",
+   "surprise": "The judge replies: “Counsel, if we accept your distinction, doesn't every future case become an exception? Where does it end?”",
+   "adapt": "Responda com uma limitação clara: explique qual critério separa seu caso dos demais, de forma objetiva e formal.",
+   "reply": "With respect, Your Honor, the distinction is narrow. It applies only where a law regulates private businesses without a comparable public interest, and that line can be administered by this Court case by case.",
+   "live": "Com o professor, simule uma breve sustentação oral, usando atos de fala formais e respondendo a uma pergunta difícil de um juiz."
+  },
+  "turn": {"index": 4, "offTopic": "The courthouse cafeteria serves great soup.", "why": "Lia foi perguntada sobre quando sai a decisão. Elogiar a sopa da lanchonete do tribunal não responde à pergunta."},
+  "examples": {"overturn": ["The higher court could overturn the ruling next spring.", "O tribunal superior pode anular a decisão na próxima primavera."]}
+ },
+ {
+  "n": 107,
+  "listen": {"index": 1, "fact": "Quarenta anos-luz", "distractor": "Quatro anos-luz", "question": "A que distância fica a estrela, segundo a Dra. Okoye?"},
+  "change": {"source": 5, "old": "small", "new": "large", "topic": "O que o tamanho do planeta indica sobre sua natureza"},
+  "grammar": {
+   "quote": "The star lies on the order of forty light-years from here",
+   "variant": "The star lies roughly forty light-years from here.",
+   "gap": "The star lies ___ the order of forty light-years from here.",
+   "right": "on",
+   "wrong": "in",
+   "rule": "A expressão fixa é on the order of, que indica uma ordem de grandeza aproximada. Usar in the order of não é a forma padrão no inglês americano.",
+   "before": "The star lies on the order of forty light-years away.",
+   "after": "The star lies on the order of four light-years away.",
+   "task": "Expresse duas grandezas em inglês, uma com on the order of e outra com ten to the power of.",
+   "sample": "The galaxy contains stars on the order of a hundred billion. The number of atoms in a grain of sand is roughly ten to the power of nineteen.",
+   "change": "Reescreva com on the order of: The telescope collects about a million photons every second."
+  },
+  "story": "Hana Sato was twenty-seven, the lowest-ranked member of her team, and the only person awake at three in the morning when the numbers arrived. A faint dip in the light of a distant star, repeating every eleven days, suggested a planet on the order of Earth's size, orbiting inside the habitable zone. An exoplanet like that could be front-page news, and the lab had been waiting years for a result of this kind.\n\nHer supervisor, Dr. Brandt, wanted to announce it within the week. A rival group had posted a similar result, and funding decisions were coming. “We can say candidate,” he told her. “That's honest enough.” But Hana had noticed something in the spectrum: a slight imbalance in the star's luminosity that could mimic a planet's shadow. If she was right, the whole signal might be a trick of the star itself.\n\nShe weighed her options. Speaking up would delay the announcement and might cost the lab the lead. Staying quiet would look loyal. Yet the star lay roughly forty light-years away, and a mistaken claim would echo for decades, long after anyone remembered who had been first.\n\nThe next morning, she showed Dr. Brandt the graph. He studied it for a long time. “You're saying we need a second telescope,” he said. She nodded.\n\nThey waited three weeks. The second instrument confirmed the dip, and the star's irregularity turned out to explain only a small part of it. The planet was real, and their paper, though published second, was the one cited most often. Hana, who had feared being wrong, learned how much weight a careful sentence could carry.",
+  "words": "exoplanet = exoplaneta · habitable zone = zona habitável · spectrum = espectro · luminosity = luminosidade",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma jovem astrônoma defende verificar um resultado antes de anunciar uma descoberta.", "wrong": "Uma jovem astrônoma anuncia sozinha a descoberta antes de qualquer outro grupo.", "why": "O texto mostra o conflito entre anunciar rápido para ganhar a liderança e esperar uma segunda confirmação. Hana escolhe esperar."},
+   {"q": "Que dúvida Hana tinha sobre o sinal?", "right": "A variação na luminosidade da estrela poderia imitar a sombra de um planeta.", "wrong": "O telescópio estava danificado e gravava dados de outra estrela.", "why": "Ela notou um desequilíbrio no espectro e na luminosidade da estrela que poderia simular o sinal de um planeta."},
+   {"q": "O que o desfecho sugere sobre publicar primeiro?", "right": "Que ser o primeiro importa menos do que estar certo e ser bem citado.", "wrong": "Que publicar em segundo lugar sempre impede o reconhecimento científico.", "why": "O artigo saiu depois do rival, mas foi o mais citado, mostrando que a precisão pesou mais do que a ordem de publicação."}
+  ],
+  "mission": {
+   "mission": "Você descobriu um sinal promissor e a pressão para anunciar é grande. Em 4 a 6 frases, explique ao seu chefe por que e quanto tempo esperar, usando números e ordens de grandeza.",
+   "hint": "Use on the order of, roughly, ten to the power of ou billion, e mencione termos como exoplanet, spectrum ou luminosity.",
+   "model": "The signal suggests a planet on the order of Earth's size, but the star's luminosity varies enough to mimic it. A false claim could stay in the literature for decades, and waiting three weeks is a small cost by comparison. We would need a second telescope to rule out the star itself. The odds of a real planet look good, roughly nine in ten. I would rather be second and right than first and wrong.",
+   "surprise": "Your boss says: “The rival lab will publish next week. If we lose the lead, we lose the grant. Is the risk of being wrong really that high?”",
+   "adapt": "Responda com números e cautela: avalie o risco de estar errado e proponha um anúncio intermediário.",
+   "reply": "The risk is real but small. A compromise could be a preprint that calls the signal a candidate and states the limits clearly, so we keep some credit without overclaiming.",
+   "live": "Com o professor, explique uma grandeza enorme (distância, população, dinheiro) usando on the order of e ten to the power of."
+  },
+  "turn": {"index": 0, "offTopic": "I forgot my umbrella at the hotel.", "why": "A pergunta era sobre a distância até o planeta. Falar do guarda-chuva esquecido não responde a isso."},
+  "examples": {"exomoon": ["Astronomers are still searching for a confirmed exomoon.", "Os astrônomos ainda procuram uma exolua confirmada."]}
+ },
+ {
+  "n": 108,
+  "listen": {"index": 1, "fact": "Um príncipe local expulsou os invasores", "distractor": "Um faraó assinou um tratado de paz", "question": "O que aconteceu no início dos anos 1500, segundo o guia?"},
+  "change": {"source": 3, "old": "borders", "new": "ports", "topic": "O que o decreto do faraó fechou"},
+  "grammar": {
+   "quote": "In the wake of the treaty, the pharaoh issued a decree closing the borders",
+   "variant": "After the treaty, the pharaoh issued a decree closing the borders.",
+   "gap": "___ the wake of the war, the empire fragmented.",
+   "right": "In",
+   "wrong": "On",
+   "rule": "A expressão fixa é in the wake of (no rastro de, em consequência de). Com on, a frase não tem sentido nesse contexto.",
+   "before": "In the early 1800s, the empire fragmented.",
+   "after": "In the early 1900s, the empire fragmented.",
+   "task": "Escreva duas frases situando eventos históricos no tempo, usando in the wake of e circa ou the following decade.",
+   "sample": "The temple was built circa 1200 BC. In the wake of the invasion, the region lost much of its wealth over the following decade.",
+   "change": "Reescreva com in the wake of: After the floods, the village was rebuilt on higher ground."
+  },
+  "story": "Amira Hassan had guided visitors through the Valley of the Kings for fourteen years, and she could tell a tourist's mood from the way they climbed the steps. Today's group was cheerful, and one of them, a retired teacher named Walter, had already asked her twice whether aliens built the pyramids.\n\nShe was smiling politely when the site supervisor pulled her aside. Near the entrance of a minor burial chamber, workers had found fresh footprints, and behind a loose stone, a narrow tunnel. Someone, probably a looter, had been digging at night. The sarcophagus inside had not been moved yet, but the marks on the wall were recent.\n\nReporting it meant closing the tomb for weeks while archaeologists examined it, and the village depended on tour income. Her own cousin sold tickets at that gate. Keeping quiet meant the opposite risk: the next night, the looter might finish the job, and a piece of a dynasty's history would disappear into a private collection.\n\nAmira took a breath and made the call. Then she returned to her group and, to her own surprise, told them the truth. “A thief tried to steal from three thousand years of history last night,” she said. “This tomb will close. Please don't be angry with us. It is the reason it will still be here when your grandchildren visit.”\n\nWalter stayed silent for a moment. Then he asked a different question. “Can I donate to the restoration?” By the end of the week, tourists had raised enough money to pay the local workers during the closure. Amira thought of it often, in the wake of every difficult choice since.",
+  "words": "looter = saqueador · burial chamber = câmara funerária · sarcophagus = sarcófago · in the wake of = no rastro de",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma guia decide denunciar uma tentativa de saque, mesmo sabendo que o sítio fechará.", "wrong": "Uma guia decide esconder o saque para proteger a renda da aldeia.", "why": "Amira pesa o prejuízo econômico do fechamento contra o risco de perder parte da história e escolhe avisar as autoridades."},
+   {"q": "Que prova indicava uma tentativa recente de saque?", "right": "Pegadas frescas e um túnel estreito atrás de uma pedra solta, com marcas recentes na parede.", "wrong": "Um sarcófago que tinha sido levado para fora da câmara.", "why": "O texto diz que o sarcófago ainda não tinha sido movido; as provas eram pegadas, um túnel e marcas recentes."},
+   {"q": "O que a pergunta final de Walter sugere?", "right": "Que a honestidade de Amira mudou a atitude do turista, de curioso para solidário.", "wrong": "Que Walter continuava acreditando que alienígenas construíram as pirâmides.", "why": "Depois de ouvir a verdade, Walter oferece ajuda financeira, o que mostra uma mudança de atitude provocada pela franqueza dela."}
+  ],
+  "mission": {
+   "mission": "Você é guia num sítio histórico e precisa explicar ao grupo por que uma área foi fechada. Em 4 a 6 frases, situe os fatos no tempo e convença o grupo de que o fechamento é necessário.",
+   "hint": "Use circa, in the wake of, the following decade ou in the early 1800s, e termos como looter, burial chamber ou archaeologist.",
+   "model": "This tomb dates to circa 1400 BC, and it has survived remarkably well. Last night, in the wake of an attempted theft, we found a tunnel dug by a looter. The archaeologists need several weeks to document the damage and secure the chamber. I understand the disappointment, but closing it now protects what your grandchildren will see. Please consider supporting the restoration fund before you leave.",
+   "surprise": "A tourist says: “I paid a lot for this trip, and this was the only tomb I wanted to see. Can't you make an exception for our group?”",
+   "adapt": "Responda com empatia e firmeza: reconheça a frustração e ofereça uma alternativa, sem ceder ao pedido.",
+   "reply": "I understand how disappointing that is, and I wish I could help. An exception would put the tomb at risk, but I can take you to a nearby chamber that is equally impressive and still open.",
+   "live": "Com o professor, conte em inglês um episódio da história do seu país, situando os eventos no tempo com circa, in the wake of e the following decade."
+  },
+  "turn": {"index": 2, "offTopic": "I'd love a cold drink right now.", "why": "A visitante perguntou sobre o tratado mencionado antes. Pedir uma bebida gelada não responde a essa pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 109,
+  "listen": {"index": 5, "fact": "A paisagem aberta fica à direita", "distractor": "A paisagem aberta fica à esquerda", "question": "Onde aparece a paisagem aberta, segundo Lia?"},
+  "change": {"source": 3, "old": "wealthy", "new": "generous", "topic": "Como era o mecenas do pintor"},
+  "grammar": {
+   "quote": "Look at the chiaroscuro. The shadows are deep, and the face is bathed in light",
+   "variant": "Soft light falls across the face, and the shadows are deep.",
+   "gap": "In the foreground, a woman is bathed ___ soft light.",
+   "right": "in",
+   "wrong": "with",
+   "rule": "O verbo bathe nesse sentido passivo pede a preposição in: bathed in light. Com with a combinação soa estranha no inglês americano.",
+   "before": "In the foreground, a woman is bathed in soft light.",
+   "after": "In the background, a woman is bathed in soft light.",
+   "task": "Descreva uma imagem qualquer em duas frases, usando uma expressão de posição (in the foreground, off to the left, at the heart of) e uma de luz.",
+   "sample": "In the foreground, a child is reading, bathed in warm light. Off to the left, an open window shows a gray morning sky.",
+   "change": "Reescreva com in the foreground: There is a small boat near the viewer, and it is lit by the morning sun."
+  },
+  "story": "Clara Bianchi had restored paintings for twenty years, and she knew the panel on her table better than most of her friends. It was a small Renaissance portrait of a woman, her gaze turned slightly away, her face bathed in a soft, warm light. The whole exhibition had been built around it.\n\nUnder the microscope, something strange appeared. At the heart of the composition, above the woman's head, a faint circle of gold showed through the darker paint. It was a halo. Somebody, at some point, had painted over it, probably centuries ago, turning a saint into an ordinary noblewoman.\n\nThe discovery changed everything. A portrait of a wealthy woman sells for one price; an altarpiece attributed to a famous workshop sells for another. The director, a charming man named Mr. Alvarez, suggested that Clara remove the overpaint quietly and announce the find at the opening. “The patron would be thrilled,” he said, referring to the donor who had funded the exhibition.\n\nClara hesitated. The overpaint was old, and taking it off would destroy a layer of history just as real as the halo. Besides, the brushwork of the halo was uneven, and she could not yet be sure who had painted it or when. One confident decision, she thought, could upset a vanishing point that had held for five hundred years.\n\nShe told the director she would document everything first and remove nothing. It took four months of testing. The final report suggested that both layers were original, painted a few years apart by the same workshop. The museum chose to show the portrait as it was, with an X-ray image of the halo beside it, and visitors stood longer in front of that image than in front of anything else in the room.",
+  "words": "gaze = olhar · halo = auréola · brushwork = pinceladas · vanishing point = ponto de fuga",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma restauradora prefere documentar e preservar a pintura a agir rápido para impressionar o patrocinador.", "wrong": "Uma restauradora remove a tinta sobreposta em segredo para valorizar a obra.", "why": "Clara resiste à pressão do diretor e opta por estudar a obra antes de qualquer intervenção, sem remover nada."},
+   {"q": "O que Clara descobriu sob o microscópio?", "right": "Uma auréola dourada escondida sob a tinta escura acima da cabeça da mulher.", "wrong": "Uma assinatura do pintor no canto inferior esquerdo.", "why": "O texto diz que, acima da cabeça da mulher, um círculo dourado aparecia sob a tinta mais escura: uma auréola."},
+   {"q": "Por que o museu decidiu exibir a obra sem remover a camada superior?", "right": "Porque a análise indicou que ambas as camadas eram originais e a pesquisa valorizou o histórico da obra.", "wrong": "Porque o patrocinador exigiu que a obra continuasse como estava.", "why": "O relatório concluiu que as duas camadas eram da mesma oficina, e o museu preferiu mostrar a obra com a imagem de raios X ao lado."}
+  ],
+  "mission": {
+   "mission": "Você é guia num museu e descreve uma pintura (real ou imaginada) a um grupo. Em 4 a 6 frases, explique a composição com precisão espacial, a luz e uma observação sua sobre o que o artista quis transmitir.",
+   "hint": "Use in the foreground, off to the left, at the heart of, bathed in light, e termos como chiaroscuro, brushwork ou gaze.",
+   "model": "In the foreground, a young woman is bathed in soft light, and her gaze is turned slightly away. At the heart of the composition, her hands hold a letter. Off to the left, a dark window contrasts sharply with the warm chiaroscuro on her face. The brushwork is loose in the background and precise in the hands, which draws the eye exactly where the painter wants it. It seems to me that the painting is about waiting.",
+   "surprise": "A visitor says: “Honestly, it looks like a regular portrait to me. Why do critics make such a fuss about it?”",
+   "adapt": "Responda sem se irritar: explique o que torna a obra especial e aponte um detalhe concreto para o visitante procurar.",
+   "reply": "That is a fair reaction. Look closely at the edge of her sleeve: the brushwork there is almost modern, and it shows how the painter broke with the stiff portraits of his time.",
+   "live": "Com o professor, descreva em inglês uma foto ou imagem que vocês dois possam ver, usando expressões de posição e de luz."
+  },
+  "turn": {"index": 4, "offTopic": "I usually visit the gift shop first.", "why": "Lia perguntou para onde os olhos vão primeiro na composição. Falar da loja do museu não responde a essa pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 110,
+  "listen": {"index": 7, "fact": "Ele tropeçou na ponte levadiça", "distractor": "Ele tropeçou na escada da torre", "question": "Onde o colega se machucou?"},
+  "change": {"source": 1, "old": "forty", "new": "four", "topic": "A distância do planeta mencionado na palestra"},
+  "grammar": {
+   "quote": "The team ended up changing their plan after the neighbors complained",
+   "variant": "In the end, the team changed their plan after the neighbors complained.",
+   "gap": "We planned a short visit, but we ended ___ staying all day.",
+   "right": "up",
+   "wrong": "on",
+   "rule": "A expressão é end up + verbo em -ing, que indica um resultado final, geralmente inesperado. End on não tem esse sentido nessa construção.",
+   "before": "The team ended up changing their plan after the neighbors complained.",
+   "after": "The team ended up changing their route after the neighbors complained.",
+   "task": "Resuma em duas frases uma palestra ou aula de que você gostou, usando ended up -ing e um termo de uma área diferente (economia, saúde, direito, arte etc.).",
+   "sample": "The talk on city zoning ended up changing how I think about rent. The speaker argued that small rules, like a lease guarantee, can protect a whole neighborhood.",
+   "change": "Reescreva com ended up: We meant to stay for an hour, but we stayed until midnight."
+  },
+  "story": "Dr. Inés Moreno had been dreaming of the symposium for a year. It was an interdisciplinary meeting held in a restored medieval castle in the Scottish Highlands, with a moat, a drawbridge, and a turret where, according to the brochure, one could watch the sunrise. She was giving the keynote, and she had rehearsed it until her husband could recite it from memory.\n\nThen, at four o'clock on the first afternoon, a storm knocked out the power. The projectors died, the microphones died, and the organizer, a tired man named Mr. Ferguson, announced that the keynote would have to be canceled. Some guests were already walking to their rooms. Inés felt the familiar sinking sensation of a plan falling apart.\n\nShe thought about the room, the slides, and the dozen charts she would never show. Then she looked at the great hall, with its stone walls and its enormous fireplace, and a different idea appeared. Her talk was about how ideas travel between disciplines. What better proof than to give it with nothing but a voice?\n\nShe asked Mr. Ferguson for candles and a little patience. About sixty people gathered by the fire, many wrapped in coats, and Inés spoke for forty minutes without a single slide. She described the economist who borrowed an idea from biology, the doctor who borrowed one from a poet, and the engineer who ended up solving a problem by reading a history book.\n\nAfterward, nobody asked about the charts. A physicist invited her to visit his lab, and a historian asked her to write a paper. The storm, in the end, had done what no microphone could: it had brought the audience closer, and it had made the talk memorable.",
+  "words": "symposium = simpósio · keynote = palestra principal · interdisciplinary = interdisciplinar · great hall = grande salão",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma palestrante transforma um imprevisto, a falta de luz, em uma apresentação mais marcante.", "wrong": "Uma palestrante cancela sua palestra porque não consegue se adaptar à falta de luz.", "why": "Inés não cancela; ela adapta a palestra, sem slides e à luz de velas, e o resultado é mais memorável."},
+   {"q": "Qual era o tema da palestra de Inés?", "right": "Como as ideias viajam entre disciplinas diferentes.", "wrong": "A história dos castelos medievais escoceses.", "why": "O texto diz que a palestra era sobre a circulação de ideias entre disciplinas, por isso a falta de slides combinava com o tema."},
+   {"q": "O que o desfecho sugere sobre o impacto da tempestade?", "right": "Que a falta de recursos técnicos aproximou o público e fortaleceu a mensagem.", "wrong": "Que a tempestade arruinou o evento e afastou os participantes.", "why": "Depois da palestra, vários convidados fizeram convites e propostas, e o texto afirma que a tempestade aproximou o público e tornou a fala memorável."}
+  ],
+  "mission": {
+   "mission": "Você é organizador(a) ou palestrante de um simpósio e algo deu errado (queda de energia, atraso, ausência de um convidado). Em 4 a 6 frases, proponha um plano alternativo e convença os participantes a aceitá-lo.",
+   "hint": "Combine estruturas do módulo (ended up -ing, thereby + -ing, in the wake of) com termos como keynote, poster session, great hall ou interdisciplinary.",
+   "model": "In the wake of the power outage, I suggest we move the keynote to the great hall and hold it without slides. The poster session can continue tomorrow morning, thereby giving everyone time to prepare. An interdisciplinary meeting should be able to adapt, and some of our best conversations may end up happening by candlelight. I ask for your patience and a little imagination.",
+   "surprise": "A participant says: “Some of us flew in from abroad for the slides and the data. Without them, this session is a waste of our time.”",
+   "adapt": "Responda com empatia e uma alternativa concreta: por exemplo, compartilhar os materiais depois ou abrir uma sessão extra.",
+   "reply": "I understand, and I take that seriously. I will send the slides and data to everyone tonight, and the talk itself will focus on the ideas, so you lose nothing you cannot read later.",
+   "live": "Com o professor, apresente em inglês uma ideia ou estudo de uma área de sua escolha e responda a uma objeção, usando as estruturas do módulo."
+  },
+  "turn": {"index": 8, "offTopic": "My flight to Madrid leaves tomorrow morning.", "why": "Foi feito um convite para se encontrarem no grande salão às seis. Falar do voo para Madri não responde ao convite."},
+  "examples": {}
+ }
+]
