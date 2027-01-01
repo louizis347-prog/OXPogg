@@ -3241,5 +3241,3210 @@
       "Ela perguntou o que fazer se o adversário questionar suas fontes. Falar do ônibus não responde, e a resposta seguinte diz para pensar rápido e responder ao ponto mais fraco."
     ],
     "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "O lift que Callum deve usar fica pela entrada",
+      "O lift que Callum deve usar fica perto do café",
+      "Qual elevador Callum deve usar para levar as caixas?"
+    ],
+    "change": [
+      "0",
+      "boxes",
+      "crates",
+      "O que Callum vai carregar"
+    ],
+    "grammar": [
+      "a garbage can is a rubbish bin",
+      "Back home, we call a garbage can a rubbish bin.",
+      "In the U.S. we say elevator; in Britain they say ___.",
+      "lift",
+      "lifting",
+      "Cada variedade tem seu substantivo: elevator nos EUA e lift na Grã-Bretanha. Depois de they say vem a palavra que eles usam, um substantivo; lifting é uma forma de verbo e não nomeia o aparelho.",
+      "The elevator is by the entrance.",
+      "The lift is by the entrance.",
+      "Escreva duas frases para a placa do estande: um par americano e britânico e uma observação sobre o sentido das palavras.",
+      "In the U.S. we say sidewalk; in Britain they say pavement. Both words name the path beside a street.",
+      "Reescreva para um público britânico: Please take the elevator to the second floor."
+    ],
+    "story": "Noelle Fairbanks had flown from Columbus to Manchester to sell industrial tape, and she expected the trade show to be the easy part. Her counterpart at the host company, a cheerful man named Gareth Pryce, met her at the booth with two coffees and a list of delivery dates. Within ten minutes, they had nearly ruined the contract.\n\n“Just leave the pallets by the pavement,” Gareth said. Noelle pictured a paved road and wondered why anyone would stack tape in traffic. He meant the sidewalk outside the hall, and she had been about to send the driver to a parking lot. Each of them had used perfectly ordinary parlance, and each had heard something strange.\n\nThat evening Noelle considered a tidy solution: print every label in American English and ask Gareth to adapt. It would have been efficient, and it would also have been a little arrogant. Gareth, for his part, could have insisted that only the British terms were proper. Instead, they spent an hour with a sheet of paper, listing every regionalism that might cause trouble. Garbage can sat beside rubbish bin, and elevator beside lift. Some pairs were interchangeable for any reader; others, like pavement, could only mislead.\n\nBy Friday the booth had a laminated chart, and visitors kept stopping to read it. Several asked for copies, and two of them signed orders while they chuckled. On the flight home, Noelle admitted that the misunderstanding had been the best marketing she never planned. Had she insisted on her own vocabulary, she would have lost both the joke and the customers.",
+    "words": "pallet = palete · laminated = plastificado · chuckle = rir baixinho · arrogant = arrogante",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Dois parceiros de negócios transformam um mal-entendido de vocabulário em vantagem ao listar as diferenças em vez de impor uma variedade.",
+        "Dois parceiros de negócios concluem que os contratos devem ser escritos só em inglês americano para evitar confusão.",
+        "Noelle considera impor o inglês americano, mas escolhe listar os regionalismos com Gareth, e isso atrai clientes."
+      ],
+      [
+        "Por que Noelle quase mandou o motorista ao lugar errado?",
+        "Ela entendeu pavement como uma rua pavimentada, e Gareth queria dizer a calçada.",
+        "Ela entendeu pavement como um estacionamento, e Gareth queria dizer o salão de exposições.",
+        "Ela imaginou uma estrada e estranhou deixar paletes no trânsito; Gareth se referia ao sidewalk do lado de fora do pavilhão."
+      ],
+      [
+        "O que a frase final sugere sobre a decisão de Noelle?",
+        "Aceitar as duas formas de falar rendeu mais do que impor a sua, inclusive em vendas.",
+        "Adaptar-se a Gareth custou vendas, mas preservou a amizade entre os dois.",
+        "Ela diz que, se tivesse imposto seu vocabulário, teria perdido a piada e os clientes; logo, a adaptação trouxe ganhos comerciais."
+      ]
+    ],
+    "mission": [
+      "Você vai expor num evento internacional e seu colega de outro país usa palavras diferentes das suas. Escreva de 4 a 6 frases propondo como vocês vão preparar materiais que os dois públicos entendam, com exemplos de pares de palavras.",
+      "Proponha uma lista lado a lado, explique por que não convém impor uma só variedade e dê dois pares concretos.",
+      "I suggest that we build a two-column chart instead of choosing one dialect. In my country we say garbage can, while you say rubbish bin, so both terms go on the sign. Some words are interchangeable, but others, like pavement, could confuse visitors. If we explain the difference, people will remember our booth. The chart also shows that we respect each other's English.",
+      "Your colleague says: “A chart sounds slow. Can't we just print everything in one version?”",
+      "Conceda o ponto sobre o tempo, mas defenda a lista, indicando que ela pode ser curta.",
+      "That's fair, so let's keep it short. Five pairs would take ten minutes, and they would prevent the most expensive mistakes.",
+      "Com o professor, liste cinco pares americano/britânico e diga quais poderiam causar um mal-entendido sério num contrato."
+    ],
+    "turn": [
+      5,
+      "Our hotel is two blocks from the convention center.",
+      "Callum levanta a dúvida se os visitantes notarão os termos. Falar do hotel não responde a isso, e a fala seguinte defende que uma placa engraçada atrai gente."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Ela escreve honor e organize, e ele escreveu honour e organise",
+      "Ela escreve honour e organise, e ele escreveu honor e organize",
+      "Qual diferença de ortografia aparece no contrato?"
+    ],
+    "change": [
+      "0",
+      "invoice",
+      "deposit",
+      "O que vence na cláusula quatro"
+    ],
+    "grammar": [
+      "in American style the period goes inside the quotation marks",
+      "In the U.S., the period belongs inside the quotation marks.",
+      "In American style, the comma goes ___ the quotation marks.",
+      "inside",
+      "insides",
+      "No estilo americano, vírgula e ponto ficam dentro das aspas: “honor,” e não “honor”,. Depois de goes, a preposição inside indica onde a pontuação fica; insides é um substantivo e não cabe aqui.",
+      "We must write the date in one format.",
+      "We must write the date in one style.",
+      "Escreva duas frases ao colega: uma dizendo qual ortografia vocês vão usar no contrato e outra fixando o formato de data.",
+      "Let's use American spelling throughout, so honour becomes honor. Every date will appear with the month written out, as in June 5, 2025.",
+      "Reescreva com ortografia americana: The organisation will honour the colour scheme."
+    ],
+    "story": "Farid Haddad thought the supply agreement was finished. He had negotiated for three weeks with a distributor in Sydney, and the final draft promised delivery “by 08/09/25” under penalty of two percent per week. Farid, based in Chicago, read that as August ninth. His counterpart in Australia read it as September eighth, and neither of them suspected a problem until a shipment sat in a warehouse for a month.\n\nWhen the penalty notice arrived, Farid felt the familiar urge to argue. Technically, the contract had never said which date format applied, and his lawyer suggested he could claim the clause was void. But Farid hesitated. The distributor had been honest and prompt for years, and a courtroom victory would end the partnership. He called the manager in Sydney instead.\n\nAfter an awkward start, they agreed that the fault was shared. Farid offered to pay half of the penalty, and the manager accepted, visibly relieved. Then they did what they should have done in the first place. They rewrote the agreement so that every deadline was spelled out in words, as in “September 8, 2025,” which was unambiguous in both countries. They also stipulated American spelling throughout, so that honour and honor would stop appearing on the same page, and they harmonized the punctuation around the quotation marks.\n\nThe revised template now sits in Farid's files with a red-lined note on top: never trust a slash. It cost him a month of goodwill and a few thousand dollars, but it saved a relationship worth far more.",
+    "words": "penalty = multa contratual · void = nulo · shipment = remessa · relieved = aliviado",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um gestor resolve uma disputa contratual negociando e padronizando datas e grafia em vez de explorar uma brecha jurídica.",
+        "Um gestor ganha uma disputa contratual ao provar que a cláusula da data era nula e evita a multa.",
+        "Farid poderia alegar que a cláusula era nula, mas prefere negociar, dividir a multa e reescrever o contrato."
+      ],
+      [
+        "Qual foi a causa do atraso?",
+        "A data 08/09/25 foi lida como 9 de agosto por Farid e como 8 de setembro pelo distribuidor.",
+        "A data 08/09/25 foi lida como 9 de setembro por Farid e como 8 de agosto pelo distribuidor.",
+        "Em Chicago a data é mês primeiro (agosto); na Austrália é dia primeiro (8 de setembro). O texto diz isso explicitamente."
+      ],
+      [
+        "O que o final sugere sobre o custo da decisão de Farid?",
+        "Ele pagou parte da multa, mas considera que preservar a parceria valeu mais.",
+        "Ele evitou qualquer custo, porque a multa foi cancelada depois da conversa.",
+        "Farid oferece pagar metade da multa, e o texto diz que a solução custou um mês de boa vontade e alguns milhares de dólares."
+      ]
+    ],
+    "mission": [
+      "Você é o gestor de um contrato com um parceiro que escreve datas e ortografia de outro jeito. Escreva de 4 a 6 frases propondo regras claras para o documento e justificando por que isso protege os dois lados.",
+      "Defina um formato de data, escolha uma ortografia e explique o risco de deixar isso implícito, com um exemplo.",
+      "I propose that we stipulate one standard for the whole agreement. Every date will be written with the month spelled out, for example June 5, 2025, so nobody can misread it. We will also use American spelling and American punctuation throughout. The reason is simple: a single slash in a date cost us a month of delays last year. Clear rules now will protect both companies later.",
+      "Your partner replies: “Our legal team prefers British spelling. Why should we give up our style?”",
+      "Mude o registro para diplomático: reconheça a preferência e ofereça uma alternativa justa.",
+      "I understand, and neither style is wrong. How about British spelling for your copy and American for ours, as long as every date is written out in words?",
+      "Com o professor, discuta quando é aceitável misturar variedades num texto e quando isso vira um risco."
+    ],
+    "turn": [
+      5,
+      "I haven't seen the new office in Boston yet.",
+      "Ele pergunta se deve mudar tudo para a ortografia americana. Falar do escritório não responde, e a fala seguinte confirma o pedido e acrescenta a regra das aspas."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "Eles encontraram as duas formas no corpus",
+      "Eles encontraram apenas uma forma no corpus",
+      "O que a professora diz sobre at the weekend e on the weekend?"
+    ],
+    "change": [
+      "0",
+      "essay",
+      "report",
+      "O trabalho que o aluno entregou"
+    ],
+    "grammar": [
+      "gotten is perfectly standard American English",
+      "In American English, gotten is a standard form.",
+      "In the U.S., people say the staff ___ meeting right now.",
+      "is",
+      "be",
+      "Nos EUA, um substantivo coletivo costuma levar verbo no singular: the staff is meeting. O verbo be não tem a forma correta para o presente com este sujeito; a frase fica incorreta.",
+      "The team has gotten better.",
+      "The team has become better.",
+      "Escreva duas frases descrevendo uma forma que varia entre os EUA e a Grã-Bretanha, sem chamar nenhuma delas de erro.",
+      "Americans usually say the team is ready, while many Britons say the team are ready. Both forms are normal in their own variety.",
+      "Reescreva com gotten: The company has become more flexible."
+    ],
+    "story": "Hana Ito had been a teaching assistant for only a month when she realized she was becoming a stickler. Her students wrote essays for an American literature course, and she circled every sentence that sounded odd to her. She felt proud of her red pen until a Scottish exchange student named Fraser handed back a page and asked, politely, what exactly was wrong with “the committee are ready to vote.”\n\nHana wanted to answer immediately, but the truth was that she did not know. She had simply reacted to a deviation from the pattern she expected. That night she opened a grammar reference and discovered that a collective noun often takes a plural verb in Britain, and that nobody in Scotland would blink at Fraser's sentence. She also found that gotten, which she had cheerfully corrected in another paper, was standard in the United States and merely rare elsewhere.\n\nThe discovery embarrassed her, because she had always considered herself a purist. Yet she also felt a kind of relief. Her rules had not been wrong; they had simply been local. The next day she returned to Fraser with an apology and a proposal: she would stop marking variants as mistakes and would instead flag them with a small note, so that the professor could decide.\n\nThe professor, a dedicated scholar of dialect, loved the idea. By the end of the term, Hana had stopped chasing her pet peeves. She still circled true errors, but she no longer mistook unfamiliar for incorrect.",
+    "words": "teaching assistant = monitor de disciplina · circle = circular · flag = sinalizar · dialect = dialeto",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma monitora aprende a distinguir variação regional de erro e passa a sinalizar formas diferentes em vez de puni-las.",
+        "Uma monitora conclui que a gramática britânica é mais correta e passa a exigi-la de todos os alunos.",
+        "Hana descobre que suas correções eram locais e cria a prática de sinalizar variantes, não de marcá-las como erros."
+      ],
+      [
+        "Qual frase do aluno escocês levou Hana a pesquisar?",
+        "“The committee are ready to vote.”",
+        "“The committee has gotten ready to vote.”",
+        "Fraser usou o substantivo coletivo com verbo no plural, forma comum na Grã-Bretanha, e perguntou o que havia de errado."
+      ],
+      [
+        "O que se pode inferir sobre a mudança de atitude de Hana?",
+        "Ela continua corrigindo erros reais, mas deixou de tratar o que é desconhecido como incorreto.",
+        "Ela deixou de corrigir qualquer texto, porque decidiu que nenhuma regra gramatical importa.",
+        "O texto diz que ela ainda circula erros verdadeiros, mas já não confunde o que é novo para ela com o que é incorreto."
+      ]
+    ],
+    "mission": [
+      "Você ajuda a escrever o guia de correção de um curso com alunos de vários países. Escreva de 4 a 6 frases defendendo como tratar formas que variam entre o inglês americano e o britânico.",
+      "Diga o que deve ser tratado como variação, dê um exemplo concreto e explique o benefício para o aluno.",
+      "I recommend that we treat regional variants as choices, not mistakes. For example, the team is ready and the team are ready are both acceptable in their own varieties. Instead of correcting them, we should ask students to stay consistent within one text. This approach respects where students come from. At the same time, it still teaches them what a formal reader expects.",
+      "A colleague objects: “If we never correct anything, won't students think rules don't matter?”",
+      "Reconheça o risco e explique como distinguir variação de erro verdadeiro.",
+      "That's a valid concern, so we'll still mark real errors, like a missing verb. Variants will get a note instead of a penalty, and consistency will count.",
+      "Com o professor, discuta um caso em que você achou que algo era erro e descobriu que era só uma variante regional."
+    ],
+    "turn": [
+      4,
+      "My classmate and I are planning a trip next month.",
+      "O aluno pergunta sobre the team are ready. Falar da viagem não responde, e a fala seguinte explica o plural do substantivo coletivo na Grã-Bretanha."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Ele achou que era futebol americano e quase comprou um capacete",
+      "Ele achou que era futebol americano e quase comprou um cachecol",
+      "Por que ele quase comprou um capacete?"
+    ],
+    "change": [
+      "2",
+      "suit",
+      "jacket",
+      "O que ele vestiu no escritório"
+    ],
+    "grammar": [
+      "never call football soccer",
+      "Don't say soccer when you mean football there.",
+      "In Britain, football refers to the sport Americans ___ soccer.",
+      "call",
+      "calls",
+      "O sujeito Americans é plural, então o verbo fica sem -s: Americans call. A forma calls só combina com sujeito singular, como he calls.",
+      "Marcus wore a jumper to work.",
+      "Marcus wore a sweater to work.",
+      "Escreva duas frases sobre uma palavra que tem sentidos diferentes nos EUA e na Grã-Bretanha e o mal-entendido que ela pode causar.",
+      "In Britain, pants means underwear, but in the U.S. it means trousers. That difference can make a simple compliment sound very awkward.",
+      "Reescreva para um americano: I bought a jumper and some crisps."
+    ],
+    "story": "Yusuf Demir had moved from Seattle to Leeds for a promotion, and he arrived convinced that the biggest challenge would be the weather. His first week taught him otherwise. At lunch he told a colleague, Priya, that he was looking for a public school for his daughter, and she looked taken aback. In Britain, a public school is an expensive private one, and Priya assumed that Yusuf was far wealthier than he appeared.\n\nHe said nothing, smiled, and ordered chips with his sandwich. The waiter brought thick fries, which confused him again, because he had expected what he called chips. By the afternoon Yusuf was tempted to stop speaking altogether. He knew that pretending to understand would be easier than asking questions, and asking might make him look foolish.\n\nThen a message arrived from Priya: “I think we've had some cross wires. Can I explain a few things?” She did, over coffee, and Yusuf laughed until he was red-faced. Her explanation turned every innuendo he had misconstrued into a lesson, and by Friday the whole team was offering him their own examples. Someone taught him that pants means underwear. Someone else warned him never to say he felt fine in his new trousers.\n\nYusuf realized that the double meaning of certain words was not a flaw in him. It was part of moving anywhere. He kept a small notebook where he wrote every new pair, and he shared the funniest ones at the next staff meeting. The hilarity made him feel, for the first time, like one of the team rather than a visitor.",
+    "words": "promotion = promoção · wealthy = rico · waiter = garçom · trousers = calça (britânico)",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um recém-chegado supera o constrangimento de mal-entendidos de vocabulário ao perguntar e transformá-los em aprendizado coletivo.",
+        "Um recém-chegado decide evitar conversas com colegas britânicos até dominar o vocabulário local.",
+        "Yusuf quase se cala, mas Priya explica as diferenças e ele passa a anotar e compartilhar os pares com a equipe."
+      ],
+      [
+        "Por que Priya ficou surpresa com o pedido de Yusuf?",
+        "Na Grã-Bretanha, public school é uma escola particular cara, e ela imaginou que ele tivesse muito dinheiro.",
+        "Na Grã-Bretanha, public school é uma escola gratuita, e ela achou estranho ele ter de procurar uma.",
+        "O texto diz que uma public school britânica é cara e privada, o que a fez supor que Yusuf era mais rico do que parecia."
+      ],
+      [
+        "O que se pode inferir da frase final do texto?",
+        "Rir dos mal-entendidos junto com os colegas o ajudou a se sentir parte do grupo.",
+        "Rir dos mal-entendidos o convenceu a voltar para Seattle assim que pudesse.",
+        "O texto afirma que a hilaridade o fez sentir-se parte da equipe, não um visitante."
+      ]
+    ],
+    "mission": [
+      "Um amigo americano vai trabalhar em Londres e pediu conselhos para evitar mal-entendidos. Escreva de 4 a 6 frases com dois exemplos de palavras perigosas e uma sugestão de como lidar com a situação.",
+      "Escolha duas palavras com sentidos diferentes, explique o risco e sugira perguntar em vez de presumir.",
+      "My advice is to ask whenever a word sounds odd. For example, pants means underwear in Britain, so saying that you love your new pants could be awkward. Likewise, football there means what we call soccer. Nobody expects you to know everything in your first month. If you laugh along with your colleagues, the mistakes will become good stories.",
+      "Your friend says: “I'd feel embarrassed asking all the time. Isn't it better to guess?”",
+      "Mude a estratégia: convença-o de que perguntar é melhor, usando um exemplo do custo de adivinhar.",
+      "I get that, but guessing can backfire. If you say you're looking for a public school, people may assume something completely different.",
+      "Com o professor, compartilhe uma palavra que já causou um mal-entendido com você e diga como o resolveu."
+    ],
+    "turn": [
+      3,
+      "The new printer on the second floor is jammed again.",
+      "Ela pergunta se ele vai ao football no sábado. Falar da impressora não responde, e a fala seguinte diz que ele foi com prazer mas achou que era futebol americano."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "O loonie é uma moeda de um dólar com uma ave",
+      "O loonie é uma nota de um dólar com uma ave",
+      "O que é um loonie, segundo Brett?"
+    ],
+    "change": [
+      "4",
+      "coin",
+      "bill",
+      "Como ele descreve o loonie"
+    ],
+    "grammar": [
+      "I still say uni for university",
+      "I still use uni as short for university.",
+      "In Australia, people often shorten afternoon ___ arvo.",
+      "to",
+      "at",
+      "A estrutura shorten X to Y indica o resultado do encurtamento: afternoon to arvo. A preposição at não marca transformação e a frase fica incorreta.",
+      "Brett goes to uni in Sydney.",
+      "Brett studies at uni in Sydney.",
+      "Escreva duas frases sobre uma abreviação ou gíria regional que você entendeu e como ela soa para quem a usa.",
+      "In Sydney, people say arvo instead of afternoon. It sounds friendly and relaxed, not careless.",
+      "Reescreva com a forma australiana: I'll see you this afternoon after university."
+    ],
+    "story": "When Owen Tremblay arrived in Melbourne for his exchange year, he decided that the fastest way to make friends was to sound like a local. He had watched dozens of videos, and by the second week he could say arvo, brekkie, and servo without a pause. He was especially proud of good on you, which he dropped into every conversation, whether or not it suited the moment.\n\nHis classmate Jess found it amusing at first. Then, one evening, she noticed that Owen had stopped saying things he actually meant. Instead of describing how homesick he felt, he replied “no worries” to everything, and he truncated words so aggressively that sentences became puzzles. When she asked him about Toronto, he mentioned only the loonie and his tuque, and he did not say a word about the family he missed.\n\nJess considered keeping quiet, but she decided honesty was kinder. “You're lovely, Owen,” she said. “But I think you're hiding behind the slang.” He bristled, because the comment stung, and for a day he avoided her. Yet the remark stayed with him. Each colloquialism had been a costume, and the costume had been keeping people at a distance.\n\nThe next time they met, he ordered a double-double the way he always had at home and told her, in plain Canadian, that he was a little lonely. Jess grinned. She taught him a few diminutives he could use naturally, and he taught her to say eh without laughing. They both agreed that shorthand works best when it expresses who you are, not who you wish to seem.",
+    "words": "homesick = com saudade de casa · bristle = se eriçar, ficar na defensiva · costume = fantasia · plain = simples, direto",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um estudante percebe que imitar gírias o afastava das pessoas e passa a falar de forma mais autêntica.",
+        "Um estudante percebe que quanto mais gírias locais usa, mais rápido faz amigos.",
+        "Jess mostra que as gírias eram uma fantasia que mantinha as pessoas à distância; ele volta a falar como ele mesmo."
+      ],
+      [
+        "O que Jess percebeu no comportamento de Owen?",
+        "Ele usava gírias para evitar falar de sentimentos reais, como a saudade da família.",
+        "Ele usava gírias porque não entendia o inglês australiano e imitava sem saber o sentido.",
+        "O texto diz que ele respondia “no worries” a tudo e deixava de falar da família que deixou em Toronto."
+      ],
+      [
+        "O que a última frase do texto sugere?",
+        "A linguagem informal só funciona bem quando expressa a identidade de quem fala.",
+        "A linguagem informal deve ser evitada até o falante dominar completamente a variedade local.",
+        "A conclusão é que abreviações funcionam melhor quando mostram quem você é, não quem você gostaria de parecer."
+      ]
+    ],
+    "mission": [
+      "Um amigo que se mudou para outro país quer imitar as gírias dos nativos. Escreva de 4 a 6 frases aconselhando como usar expressões informais sem soar artificial.",
+      "Fale de autenticidade, dê um exemplo de gíria e explique quando ela soa natural.",
+      "I'd suggest that you pick up a few expressions gradually instead of using them all at once. If you say no worries because you really mean it, people will hear a friendly person. If you use shorthand to hide what you feel, the effect can backfire. Listen to how locals use each word before you try it. Above all, stay yourself, because people will trust you more.",
+      "Your friend asks: “But locals do love it when foreigners use their slang, don't they?”",
+      "Ponderar: concorde em parte e explique a diferença entre simpatia e imitação exagerada.",
+      "Partly, yes. A few well-placed words show respect, but copying everything can feel like mockery, so I would stay selective.",
+      "Com o professor, escolha uma gíria ou abreviação de uma variedade do inglês e explique quando soaria natural ou forçada."
+    ],
+    "turn": [
+      5,
+      "The podcast studio is on the third floor of the building.",
+      "Mei-Ling e Brett trocam gírias, e ele diz que ainda fala uni. Falar do estúdio não responde ao comentário, e a fala seguinte conta que ela não consegue parar de dizer eh."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "O patch sai na quinta e sexta é para testes",
+      "O patch sai na sexta e quinta é para testes",
+      "Quando o patch será lançado e para que serve sexta?"
+    ],
+    "change": [
+      "5",
+      "overnight",
+      "weekend",
+      "Quando a equipe vai acompanhar a fila"
+    ],
+    "grammar": [
+      "Could we prepone tomorrow's review to this afternoon",
+      "Could we move tomorrow's review earlier, to this afternoon?",
+      "In Indian English, people say prepone ___ move something earlier.",
+      "to",
+      "for",
+      "Aqui usamos o infinitivo de finalidade: prepone to move something earlier. A preposição for exigiria um substantivo ou gerúndio e deixa a frase sem sentido natural.",
+      "Could we prepone the review?",
+      "Could we reschedule the review?",
+      "Escreva duas frases pedindo para antecipar uma reunião e explicando o motivo, de forma compreensível para uma equipe internacional.",
+      "Could we move tomorrow's meeting earlier, to ten o'clock? The client wants an answer before lunch.",
+      "Reescreva de forma neutra, sem prepone: Please prepone the demo to Tuesday."
+    ],
+    "story": "Anjali Desai had managed software teams in Pune for eight years, and she considered her English excellent. Then her company won a contract with a Johannesburg client, and the first week produced two small crises. In her kickoff email, she wrote, “Kindly do the needful and revert back by Monday.” To her, the sentence was polite and efficient. To Pieter Botha, the client's project lead, it sounded like an order from someone who did not trust him.\n\nPieter did not complain. He simply answered with shorter and colder messages, and the friendliness of the early calls disappeared. Anjali noticed the change and felt puzzled. Their ticket backlog was shrinking, the resolution time had fallen by a third, and yet something was wrong. She considered rewriting her style completely, but that felt like erasing a part of herself.\n\nFinally she did the sensible thing and asked. Pieter hesitated, then explained that “do the needful” felt vague and slightly bossy in his part of the world. Anjali laughed with relief and explained that in India it was ordinary office language. Then she sent a second message: “Here is what I mean, in plain words. Please answer the three questions by Monday.” Pieter replied with a smiley face and, in return, taught her that lekker means great and that nothing beats a braai.\n\nThey never stopped using their own expressions. What changed was their habit of pausing to translate when a phrase might land badly. The project finished early, and the team in Johannesburg invited her to visit and taste the food she had been hearing about.",
+    "words": "kickoff = início de projeto · bossy = mandão · erase = apagar · land badly = cair mal",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Duas profissionais e clientes de países diferentes resolvem um atrito ao explicar suas expressões em vez de abandoná-las.",
+        "Uma gerente decide abandonar sua variedade de inglês para que o cliente sul-africano volte a confiar nela.",
+        "Anjali não apaga seu estilo; ela pergunta, explica e passa a traduzir quando necessário, e a relação melhora."
+      ],
+      [
+        "Por que Pieter respondeu com mensagens mais curtas e frias?",
+        "Ele considerou do the needful vago e mandão, como uma ordem de alguém que desconfiava dele.",
+        "Ele considerou do the needful educado demais e achou que a gerente estava sendo irônica.",
+        "Pieter explicou que a expressão parecia vaga e um pouco autoritária na sua região."
+      ],
+      [
+        "O que a última frase do texto sugere sobre o resultado da mudança de hábito?",
+        "Pausar para esclarecer frases ambíguas melhorou a relação e o andamento do projeto.",
+        "Eliminar todas as expressões regionais foi o que permitiu que o projeto terminasse cedo.",
+        "O texto diz que eles mantiveram suas expressões e apenas passaram a esclarecê-las quando necessário."
+      ]
+    ],
+    "mission": [
+      "Você lidera uma equipe distribuída entre dois países e notou que uma expressão sua causou irritação. Escreva de 4 a 6 frases para o colega, explicando a intenção da expressão e propondo uma forma clara de trabalharem juntos.",
+      "Explique o que você quis dizer, reconheça o efeito que teve e sugira uma regra simples para evitar novos atritos.",
+      "I'd like to clear something up. When I wrote do the needful, I only meant that I trusted you to handle it. In my office that phrase sounds polite, but I see that it came across as vague. From now on, I'll state the task and the deadline in plain words. If you notice another phrase that feels odd, please tell me, and I'll do the same.",
+      "Your colleague replies: “It's fine, but I still think this slows us down. Can't we all just use simple English?”",
+      "Contra-argumente: defenda que explicar é melhor do que eliminar, mas aceite simplificar nas tarefas críticas.",
+      "For critical tasks, yes, plain English is best. In casual chats, though, our own expressions make the team feel human, so I'd keep them.",
+      "Com o professor, escolha duas expressões do seu trabalho que um colega de outro país poderia entender mal e reescreva-as de forma mais clara."
+    ],
+    "turn": [
+      3,
+      "I think the new cafeteria menu is better than before.",
+      "Ela pergunta se o patch sai na quinta ou se a data está aberta. Falar do cardápio não responde, e a fala seguinte confirma que a data é fixa."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "O sotaque texano alongava cada vogal",
+      "O sotaque texano engolia cada vogal",
+      "O que dificultou a compreensão do caubói texano?"
+    ],
+    "change": [
+      "0",
+      "waitress",
+      "bartender",
+      "Quem fala no final da cena"
+    ],
+    "grammar": [
+      "Don't try to catch every word",
+      "You don't need to catch every word.",
+      "Don't try ___ every sound; focus on the stressed words.",
+      "to catch",
+      "catch",
+      "Depois de try no sentido de tentar, usamos o infinitivo com to: try to catch. A forma sem to, try catch, é incorreta.",
+      "Just tune your ear to the stressed words.",
+      "Just tune your ear to the important words.",
+      "Escreva duas frases aconselhando um colega a entender um sotaque difícil, sem tentar entender cada som.",
+      "Don't try to catch every word. Listen for the stressed ones, and let the melody carry the meaning.",
+      "Reescreva em forma negativa: You should try to understand every sound."
+    ],
+    "story": "Beatriz Santos had practiced English for ten years, and she passed the nursing exam in Houston with the highest score in her group. On her first night shift, however, she discovered that an exam does not prepare you for a patient named Mr. Whitlock. He was seventy-eight, a retired rancher, and his slow Texan drawl made her feel as though she had never studied the language at all.\n\nHe asked for something twice, and she understood neither time. She was embarrassed and tempted to nod and leave the room. That would have been a mistake, because the request turned out to be his medication. Instead, she took a breath and did what her teacher in Brazil had once recommended: she stopped trying to decipher every syllable and listened only for the stressed words. “Water,” she caught. “Pill.” “Little later.” The meaning came together like a puzzle, and the sounds she had missed no longer mattered.\n\nAfterward, Beatriz stayed late and recorded short voice notes of the patients who spoke in different accents. She played them back on her way home, rewinding the parts that sounded unintelligible, and she marked where reduced forms and linking swallowed whole words. Within a month, she recognized what sounded like wanna and gonna in three varieties of English.\n\nMr. Whitlock left the hospital a week later and gave her a card that said, in careful handwriting, “You listen well.” She kept it in her locker, a reminder that understanding often begins with humility rather than perfect ears.",
+    "words": "rancher = fazendeiro · syllable = sílaba · locker = armário individual · humility = humildade",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma enfermeira aprende a entender sotaques difíceis ouvindo as palavras acentuadas e treinando o ouvido com gravações.",
+        "Uma enfermeira aprende que só um curso avançado de pronúncia permite entender pacientes com sotaques regionais.",
+        "Beatriz supera a dificuldade deixando de decifrar cada sílaba e praticando com áudios, não com um curso de pronúncia."
+      ],
+      [
+        "O que Beatriz conseguiu perceber na fala do Sr. Whitlock?",
+        "As palavras acentuadas, como water, pill e little later, que revelaram o pedido de remédio.",
+        "Todas as sílabas da frase, depois de pedir que o paciente repetisse três vezes.",
+        "O texto diz que ela ouviu só as palavras acentuadas e, com elas, entendeu que ele pedia a medicação."
+      ],
+      [
+        "O que o cartão do paciente sugere?",
+        "Ouvir com paciência e humildade pode ser mais importante do que ouvir perfeitamente.",
+        "Ouvir com perfeição é o que mais agrada pacientes idosos em hospitais.",
+        "A conclusão é que entender começa com humildade, não com ouvidos perfeitos."
+      ]
+    ],
+    "mission": [
+      "Um amigo tem dificuldade para entender vídeos com sotaques diferentes. Escreva de 4 a 6 frases com um plano de estudo realista para treinar o ouvido, explicando por que ele funciona.",
+      "Fale de palavras acentuadas, de formas reduzidas e de repetir trechos curtos, com um exemplo.",
+      "I'd start with short clips of about thirty seconds, and I'd listen to each one three times. The first time, just follow the general idea. The second time, notice the stressed words and the reduced forms, like whaddaya for what do you want. This works because your brain learns patterns, not individual sounds. After a month, you will notice that accents that once sounded unintelligible now feel familiar.",
+      "Your friend says: “But I'd rather watch full episodes. Short clips feel boring.”",
+      "Negocie: aceite episódios inteiros, mas mantenha o método de repetição em trechos curtos.",
+      "Fair enough. Watch the whole episode for fun, then choose one scene and rewind it until you catch the stressed words.",
+      "Com o professor, ouça um trecho curto e anote apenas as palavras acentuadas; depois compare com a transcrição."
+    ],
+    "turn": [
+      5,
+      "The scene was filmed in a small town in New Mexico.",
+      "Ele diz que o drawl do caubói o fez perder o fio. Falar do local de filmagem não responde, e a fala seguinte aconselha não tentar entender cada palavra."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Ela vai evitar expressões idiomáticas, explicitar siglas e checar a compreensão",
+      "Ela vai usar mais expressões idiomáticas, cortar siglas e checar o orçamento",
+      "O que Ingrid promete fazer nas próximas reuniões?"
+    ],
+    "change": [
+      "4",
+      "postpone",
+      "cancel",
+      "A alternativa mais clara que ele sugere"
+    ],
+    "grammar": [
+      "I'll avoid idioms, spell out acronyms, and check understanding after each point",
+      "I'll steer clear of idioms and explain acronyms clearly.",
+      "She decided to avoid ___ idioms in the meeting.",
+      "using",
+      "to use",
+      "O verbo avoid é seguido de gerúndio: avoid using. A forma to use não é aceita depois de avoid.",
+      "I'll avoid idioms in the meeting.",
+      "I'll avoid acronyms in the meeting.",
+      "Escreva duas frases prometendo à equipe como vai falar para que todos entendam, usando avoid + -ing.",
+      "I'll avoid using idioms and I'll spell out every acronym. After each point, I'll ask whether everything is clear.",
+      "Reescreva com avoid + -ing: Please don't use slang in the report."
+    ],
+    "story": "Meredith Cole ran a software team in Denver, and she was famous for her energy. In meetings she spoke fast, and she loved sports metaphors: “We need to hit this out of the park,” she would say, or “Let's not drop the ball.” For years, nobody complained, so she assumed that her style worked. Then the company merged with firms in Poland, Brazil, and Korea, and English became the lingua franca of a team of thirty people.\n\nIn her first global call, Meredith noticed blank faces on the screen. Afterward, a colleague from Warsaw, Tomasz, sent her a private message. He explained that several of his teammates had spent the whole call translating her phrases in their heads, and many of them had missed the decisions. Meredith felt a flash of defensiveness. She did not want to water down her ideas or sound like a textbook. Her first instinct was to say that the others simply needed to keep up.\n\nBut she paused and thought about what the meeting was for. Its purpose was to produce decisions everyone understood, not to display her vocabulary. She decided to pare down the language rather than the content. The next call, she avoided idioms, wrote key terms on the slides, and stopped after every main point to check understanding. Her ideas stayed just as ambitious, but the sentences were shorter, and people began to ask questions for the first time.\n\nWithin a month, the quiet members were making suggestions, and one of them, a Korean engineer, proposed the design that the team eventually shipped. Meredith admitted that clarity, far from limiting her, had made her team smarter.",
+    "words": "metaphor = metáfora · merge = fundir-se · defensiveness = postura defensiva · ambitious = ambicioso",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma gerente aprende que falar com clareza para uma equipe internacional melhora a participação sem diminuir suas ideias.",
+        "Uma gerente aprende que reduzir a ambição de suas ideias é o que permite que equipes internacionais a entendam.",
+        "Meredith simplifica a linguagem, não o conteúdo, e a participação aumenta."
+      ],
+      [
+        "O que Tomasz revelou a Meredith?",
+        "Vários colegas passaram a chamada traduzindo suas frases e perderam decisões importantes.",
+        "Vários colegas acharam a chamada longa demais e queriam que ela fosse mais curta.",
+        "Ele explicou que a equipe gastava a reunião traduzindo as metáforas de Meredith em vez de acompanhar as decisões."
+      ],
+      [
+        "O que o sucesso do engenheiro coreano sugere?",
+        "Pessoas que antes ficavam em silêncio podem contribuir muito quando a comunicação é clara.",
+        "Engenheiros estrangeiros sempre têm as melhores ideias quando trabalham sozinhos.",
+        "O texto mostra que, depois da mudança, os membros silenciosos passaram a sugerir ideias, e uma delas virou o produto final."
+      ]
+    ],
+    "mission": [
+      "Você preside uma reunião com participantes de vários países e percebeu que algumas pessoas não acompanham. Escreva de 4 a 6 frases anunciando como vai mudar o jeito de falar e por que isso ajudará todos.",
+      "Reconheça o problema, prometa três ações concretas (evitar, explicar, verificar) e diga o benefício.",
+      "Before we continue, I'd like to change how I speak. I'll avoid using idioms, and I'll spell out every acronym the first time. After each main point, I'll pause to check understanding. The reason is that we have six countries here, and nobody should miss a decision because of vocabulary. If anything is unclear, please interrupt me at any time.",
+      "A participant says: “Isn't this a bit patronizing? We're all professionals.”",
+      "Mude o registro para respeitoso: explique que o objetivo é eficiência, não julgamento.",
+      "I see why it might sound that way, and that's not my intention. Clear language is simply faster for everyone, including native speakers, so I'd like to try it for a month.",
+      "Com o professor, pegue uma frase cheia de idiomas e reescreva-a em inglês simples sem perder a ideia."
+    ],
+    "turn": [
+      2,
+      "I'm flying to Seoul on Thursday for another conference.",
+      "Ele conta que let's table this confundiu três pessoas. Falar da viagem não responde, e a fala seguinte explica o sentido diferente de table nos EUA e na Grã-Bretanha."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Ele deve escrever que o tempo estará muito quente e pedir que bebam água",
+      "Ele deve escrever que o tempo estará muito frio e pedir que vistam casaco",
+      "Como Kenji sugere reescrever o aviso de calor?"
+    ],
+    "change": [
+      "7",
+      "emergency",
+      "hospital",
+      "O que o segundo pictograma indica"
+    ],
+    "grammar": [
+      "keep each warning to one line",
+      "Put each warning on a single line.",
+      "Short sentences are easier ___ translate than long ones.",
+      "to",
+      "for to",
+      "Com easier, usamos o infinitivo com to: easier to translate. A forma for to é incorreta em inglês padrão.",
+      "Write short sentences.",
+      "Write clear sentences.",
+      "Escreva duas frases de aviso para turistas sobre um risco (calor, golpe ou trânsito), curtas e sem expressões idiomáticas.",
+      "The weather will be very hot. Drink water often and rest in the shade.",
+      "Reescreva de forma simples para turistas: It's going to be a scorcher, so don't forget to stay hydrated."
+    ],
+    "story": "Amara Okafor had been an intern at the Lisbon tourism office for three weeks when her supervisor gave her a serious assignment: write the summer safety advisory for visitors. She was thrilled, and she spent a weekend drafting a lively text. It included phrases such as “Don't let the sun get the better of you” and “Keep your wits about you in crowds.” She thought it sounded warm and human.\n\nThe translator, a soft-spoken man named Kenji, returned the draft with many yellow highlights and a short note: “These will not survive translation.” He explained that each idiom would become nonsense in Japanese, Korean, or Arabic, and the visitors who needed the warning most were the ones least likely to guess the meaning. Amara was stung. She had worked hard, and her writing style was something she valued.\n\nStill, she reread the note and decided to try his approach on one paragraph. She wrote, “The weather will be very hot. Drink water often.” The second version was less charming, but it could be understood by anyone. Then she paired each warning with a pictogram: a sun, a bottle, a wallet with a lock. For the heat exhaustion warning, she added a cautionary line in bold and asked a friend from Brazil to test it.\n\nThe revised advisory went to print the following month. In August, the office reported fewer visits to the clinic than in any recent summer. Amara kept her colorful style for the blog she wrote on weekends, but she never again confused writing beautifully with writing clearly.",
+    "words": "intern = estagiária · highlight = trecho marcado · stung = magoada · clinic = clínica",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma estagiária aprende que um aviso para turistas deve ser simples e traduzível, mesmo que perca parte do charme do texto.",
+        "Uma estagiária aprende que um aviso para turistas deve ser caloroso e cheio de expressões locais para chamar atenção.",
+        "Kenji mostra que os idiomas não sobrevivem à tradução; Amara adota frases simples e pictogramas."
+      ],
+      [
+        "Por que Kenji marcou as expressões do rascunho?",
+        "Elas virariam absurdos em outras línguas, e os turistas que mais precisavam do aviso não as entenderiam.",
+        "Elas eram formais demais para o tom do escritório de turismo e precisavam ser descontraídas.",
+        "O texto explica que cada expressão perderia o sentido ao ser traduzida e os leitores-alvo não adivinhariam o significado."
+      ],
+      [
+        "O que se pode inferir do relatório de agosto?",
+        "O aviso mais claro provavelmente ajudou os turistas a se proteger.",
+        "O aviso mais claro impediu que turistas viessem a Lisboa no verão.",
+        "O texto diz que houve menos visitas à clínica do que em verões recentes, sugerindo que o aviso cumpriu sua função."
+      ]
+    ],
+    "mission": [
+      "Você escreve um aviso de segurança para visitantes de vários países. Escreva de 4 a 6 frases explicando a um colega por que vai trocar uma frase idiomática por uma mais simples e como vai usar imagens.",
+      "Cite o problema do idioma, mostre a versão simples e diga o que o pictograma acrescenta.",
+      "I'm going to replace this sentence with a simpler one. The original idiom is charming, but it will not survive translation, and tourists may not understand the warning. The new version says, “The weather will be very hot. Drink water often.” I'll also add a pictogram of a bottle and a sun, because an image can be understood at a glance. The goal is safety, not style.",
+      "Your colleague replies: “If we simplify everything, won't the text sound cold and boring?”",
+      "Contra-argumente: proponha manter o tom caloroso em partes não críticas e defender a simplicidade nos avisos.",
+      "Good point. We can keep a warm greeting at the top, but the safety lines should stay simple, because those are the ones people must understand immediately.",
+      "Com o professor, reescreva um aviso de trânsito ou de praia em frases curtas e escolha um pictograma para cada risco."
+    ],
+    "turn": [
+      1,
+      "I've never been to Japan, but I'd like to go someday.",
+      "Ele explicou que o idioma não será traduzível, e a pergunta seguinte é sobre a palavra advisory. Falar sobre o Japão não responde a essa dúvida sobre o título."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Ela diz que o importante é ser entendido",
+      "Ela diz que o importante é falar como um nativo",
+      "O que a Dra. Tan diz sobre misturar sotaques?"
+    ],
+    "change": [
+      "9",
+      "worksheet",
+      "handout",
+      "O material que será compartilhado com os professores"
+    ],
+    "grammar": [
+      "what matters is being understood",
+      "The key is that people understand you.",
+      "Americans say on the weekend, ___ Britons say at the weekend.",
+      "while",
+      "because",
+      "While aqui marca contraste entre duas frases: Americans say X, while Britons say Y. Because indicaria causa, e a frase perde o sentido.",
+      "Accents blend all the time.",
+      "Accents mix all the time.",
+      "Escreva duas frases defendendo que alunos podem usar uma variedade regional sem que ela seja tratada como erro.",
+      "Singlish is a legitimate variety, and it shouldn't carry a stigma. What matters is that students know when a formal reader expects something different.",
+      "Reescreva com while: Americans say sidewalk. Britons say pavement."
+    ],
+    "story": "Leila Mansour flew fifteen hours from Detroit to Singapore to present a paper at an international conference on teaching English. Her title was “Toward a Single Standard,” and she had polished every slide. Her argument was simple: learners need one clear model, and teachers who accept too much variation only confuse them.\n\nDuring the question session, a young teacher from Singapore raised her hand. She explained, politely, that her students spoke Singlish at home and standard English at school, and that the second had never erased the first. “When you say a standard is essential,” she asked, “whose standard do you mean?” Leila started to answer, then stopped. She realized that her own examples, colour and elevator among them, came from two different standards, and she had never considered that contradiction.\n\nThat evening she reread her slides with a sinking feeling. Her position suddenly looked monolithic, a view of English as a single fixed object, when the conference itself had been full of proof that English belongs to many communities. She also recalled that the intelligibility of a speaker, not the variety, had always mattered most to her own students.\n\nThe next morning, Leila asked the organizers for five minutes at the closing session. She did not abandon her belief in clear models, but she rephrased it: learners need to understand that each variety has legitimacy, and they should know which one a particular reader expects. She thanked the young teacher by name. Later, the teacher told her that the willingness to revise in public was the most convincing part of the whole talk.",
+    "words": "polished = aprimorado · fixed = fixo · abandon = abandonar · rephrase = reformular",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma pesquisadora revê em público sua defesa de um padrão único ao perceber que o inglês pertence a várias comunidades.",
+        "Uma pesquisadora mantém sua defesa de um padrão único e convence o público de que a variação atrapalha os alunos.",
+        "Leila reformula a tese depois da pergunta da professora e reconhece a legitimidade de cada variedade."
+      ],
+      [
+        "O que a pergunta “whose standard do you mean?” revelou a Leila?",
+        "Seus próprios exemplos vinham de dois padrões diferentes, o que contradizia a defesa de um padrão único.",
+        "Seus próprios exemplos eram todos britânicos, o que enfraquecia sua defesa de um padrão americano.",
+        "O texto diz que colour e elevator, exemplos dela, pertencem a padrões diferentes."
+      ],
+      [
+        "O que a observação final da professora sugere?",
+        "Aceitar publicamente uma revisão pode ser mais persuasivo do que defender uma posição a qualquer custo.",
+        "Mudar de opinião em público costuma ser visto como sinal de que a pesquisa é fraca.",
+        "A professora diz que a disposição de revisar em público foi a parte mais convincente da palestra."
+      ]
+    ],
+    "mission": [
+      "Você apresenta num congresso e alguém questiona seu ponto de vista sobre qual variedade ensinar. Escreva de 4 a 6 frases respondendo: reconheça a crítica, ajuste sua posição e explique o critério que vai usar.",
+      "Use a ideia de inteligibilidade, cite duas variedades e mostre o que muda na sua posição inicial.",
+      "That's an important question, and I'd like to revise my position. I used to argue for one standard, but I now think that intelligibility matters more than any single model. Americans say on the weekend, while Britons say at the weekend, and neither form is wrong. What students need is awareness of what their reader expects. So I would teach one variety as a base and explain the others openly.",
+      "The questioner responds: “Doesn't that confuse beginners? They need simple rules.”",
+      "Conceda o ponto e proponha como introduzir a variação de forma gradual.",
+      "You're right that beginners need simplicity, so I'd introduce variation gradually. First one clear model, then comparisons once they feel confident.",
+      "Com o professor, discuta uma variedade do inglês que você considera mal vista e por que ela deveria ou não ter legitimidade."
+    ],
+    "turn": [
+      1,
+      "I'd love to visit the botanical garden before my flight.",
+      "A Dra. Tan pergunta a quais erros ele se refere. Falar do jardim botânico não responde, e a fala seguinte descreve o aluno que escreveu colour e elevator no mesmo ensaio."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "9",
+      "Ele vai ligar para a candidata amanhã às nove",
+      "Ele vai ligar para a candidata hoje às nove",
+      "Quando ele vai ligar para a candidata escolhida?"
+    ],
+    "change": [
+      "9",
+      "tomorrow",
+      "Monday",
+      "Quando a candidata receberá a ligação"
+    ],
+    "grammar": [
+      "Lucas is reserved, but not aloof",
+      "Lucas is reserved, though he isn't aloof.",
+      "Priya came across as assertive ___ being pushy.",
+      "without",
+      "for",
+      "Para dizer que alguém tem uma qualidade sem o excesso dela, use without + -ing: assertive without being pushy. Com for, a frase não fecha em inglês.",
+      "Priya is assertive without being pushy.",
+      "Priya is direct without being pushy.",
+      "Descreva uma pessoa que você conhece com nuance: uma qualidade positiva sem o excesso correspondente (use without being...).",
+      "My manager is confident without being arrogant. She listens before she decides.",
+      "Reescreva destacando o contraste com but not: Lucas is quiet, though he isn't cold."
+    ],
+    "story": "Nadia Farouk had forty minutes to decide who would run the night pharmacy at St. Brigid's, and the three résumés on her desk told her almost nothing. What mattered was how each candidate treated people when no one important was watching.\n\nDaniel was gregarious and charismatic, the kind of man who remembered every technician's birthday. Unfortunately, two former coworkers had warned her that his domineering style could rub people the wrong way once the stress began. Imani, by contrast, seemed aloof in the interview, yet her references described her as shy, not cold, and entirely easy to work with. Her quiet manner worried Nadia until she noticed that Imani had written a thank-you note to the receptionist.\n\nThe third candidate, Owen, had a remarkable history of catching dosage errors, and he was meticulous to a fault. He was also abrasive in emails. Nadia had read one aloud to herself and winced. \"A detail-oriented person is a gift,\" she told her assistant, \"but not if the whole floor is afraid of him.\"\n\nIn the end, she offered the job to Imani, with a clear request: be assertive about safety without becoming rigid. Imani accepted the next morning. Three months later, the night shift had fewer errors, and two technicians who had nearly quit asked to stay. Daniel sent Nadia a gracious message, and Owen enrolled in a communication course. Nadia kept both notes in her drawer, a reminder that a track record means little if no one wants to follow you.",
+    "words": "domineering = mandão, autoritário · meticulous = meticuloso · winced = fez uma careta · gracious = cordial",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma gerente escolhe a candidata observando como cada finalista trata as pessoas, e não só o currículo.",
+        "Uma gerente contrata o candidato que mais corrigiu erros, porque a precisão vale mais que o clima da equipe.",
+        "Nadia pondera a sociabilidade de Daniel, a precisão de Owen e a reserva de Imani, e escolhe a candidata de quem a equipe gostaria de seguir a liderança."
+      ],
+      [
+        "Por que Nadia hesitou em escolher Owen?",
+        "Porque ele era meticuloso, mas escrevia e-mails ásperos que podiam intimidar o andar inteiro.",
+        "Porque ele tinha pouca experiência em identificar erros de dosagem.",
+        "O texto diz que Owen era ótimo em pegar erros de dosagem, mas abrasivo nos e-mails."
+      ],
+      [
+        "O que a nota de agradecimento à recepcionista sugere sobre Imani?",
+        "Que a reserva dela não era frieza: ela valoriza as pessoas ao redor.",
+        "Que ela prefere agradar apenas quem tem cargos mais altos.",
+        "O gesto tranquiliza Nadia: Imani parecia distante na entrevista, mas tratava bem até quem não podia ajudá-la."
+      ]
+    ],
+    "mission": [
+      "Você precisa recomendar um entre dois candidatos para chefiar uma equipe: um é carismático e mandão, o outro é reservado e cuidadoso. Escreva de 4 a 6 frases comparando os dois com nuance e justificando sua escolha.",
+      "Use contrastes como reserved, but not aloof e assertive without being pushy. Reconheça um ponto forte de cada um antes de recomendar.",
+      "Both finalists have real strengths. Marco is charismatic, but his domineering style could rub people the wrong way on a tense team. Elise is reserved, yet she is never aloof, and her references say she is easy to work with. Her track record in process improvement is also stronger. For these reasons, I would offer the position to Elise, with Marco as a mentor for public speaking.",
+      "The director replies: \"I'd still pick Marco. A quiet leader won't inspire anyone when the pressure rises.\"",
+      "Reconheça o valor do carisma, mas defenda sua escolha com um contra-argumento sobre confiança e escuta.",
+      "That's a fair concern, and charisma does matter. However, people follow leaders they trust, and trust comes from listening. Elise can inspire through consistency rather than speeches.",
+      "Com o professor, descreva três colegas ou personagens famosos usando pares como assertive/pushy e meticulous/fussy."
+    ],
+    "turn": [
+      4,
+      "The warehouse opens at six o'clock on Mondays.",
+      "Ele pergunta sobre o Marcus, e a resposta seguinte trata do estilo mandão dele. Falar do horário do armazém não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Ela estudou vinte minutos todos os dias, até no sábado",
+      "Ela estudou trinta minutos, mas só nos dias úteis",
+      "Como foi a semana de estudos dela?"
+    ],
+    "change": [
+      "1",
+      "twenty",
+      "forty",
+      "Quantos minutos ela estudou por dia"
+    ],
+    "grammar": [
+      "Small wins like that create momentum",
+      "Small wins like these build momentum.",
+      "Inertia is the hardest part, so get the ball ___ early in the day.",
+      "rolling",
+      "rolled",
+      "A expressão é get the ball rolling, com o gerúndio depois de ball (o objeto faz a ação). Rolled não funciona nessa colocação fixa.",
+      "Small wins create momentum.",
+      "Small wins destroy momentum.",
+      "Explique em duas frases por que um hábito pequeno funciona, usando momentum ou small wins.",
+      "Small wins create momentum. When you finish one easy task, the next one feels less heavy.",
+      "Reescreva com build: Small wins create momentum."
+    ],
+    "story": "Dale Whitaker had been saying for ten years that he would finish his degree. Every January he bought a textbook, and every February it gathered dust on the dashboard of his truck. His daughter, Renata, finally asked him a blunt question: \"Do you want the diploma, or do you just like the idea of it?\"\n\nDale thought about it on a long drive through Nebraska. The truth was that his motivation had always been extrinsic. He wanted a raise, a certificate for the wall, and a little respect from his brother-in-law. None of that had ever been enough to overcome inertia on a tired Tuesday night. What he actually missed was the feeling of solving a problem, a purely intrinsic pleasure he remembered from high school math.\n\nSo he changed his approach. Instead of promising a chapter a day, he promised ten minutes, and he did not let himself slack off even at truck stops. He wrote each session on a calendar, because small wins are easier to count when you can see them. Within three weeks the ten minutes had become thirty, and the momentum surprised him.\n\nIt was not perfect. In March he began to lose steam after a bad week, but Renata called and simply asked what he had learned that day. That was enough to get the ball rolling again. By summer, Dale was trying to build a habit rather than a heroic streak, and he finally understood that the ability to follow through is less about willpower than about making the first step ridiculously small.",
+    "words": "blunt = direto, sem rodeios · dashboard = painel do carro · streak = sequência · willpower = força de vontade",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um motorista retoma os estudos ao trocar metas grandes por passos pequenos e uma motivação mais pessoal.",
+        "Um motorista termina o curso porque a promessa de um aumento o motiva mais do que qualquer outra coisa.",
+        "Dale percebe que a motivação extrínseca nunca bastou e passa a apostar em dez minutos diários e no prazer de resolver problemas."
+      ],
+      [
+        "O que Renata fez em março que ajudou o pai?",
+        "Ligou e perguntou o que ele tinha aprendido naquele dia.",
+        "Comprou um novo livro e o deixou no painel do caminhão.",
+        "O texto diz que a simples pergunta dela bastou para recolocar Dale em movimento depois de uma semana ruim."
+      ],
+      [
+        "O que o final da história sugere sobre força de vontade?",
+        "Que ela importa menos do que tornar o primeiro passo tão pequeno que fique fácil de dar.",
+        "Que ela é a única coisa que separa quem termina um curso de quem desiste.",
+        "Dale conclui que seguir em frente depende menos de força de vontade e mais de um primeiro passo ridiculamente pequeno."
+      ]
+    ],
+    "mission": [
+      "Um amigo diz que sempre perde o ritmo quando começa um projeto novo (academia, idioma, escrita). Escreva de 4 a 6 frases aconselhando-o sobre motivação e hábito, incluindo um contra-argumento que ele poderia levantar.",
+      "Compare motivação intrinsic e extrinsic, proponha um passo muito pequeno e explique como small wins geram momentum.",
+      "Extrinsic rewards rarely last, so I'd start with what you genuinely enjoy about the project. Commit to ten minutes a day, because inertia is strongest at the beginning. Those small wins will build momentum before you even notice. If you lose steam, don't quit; just get the ball rolling again with the smallest possible step. The goal isn't perfection, it's follow-through.",
+      "Your friend says: \"Ten minutes feels pointless. I'd rather do two hours on Sunday and be done with it.\"",
+      "Responda ao contra-argumento explicando por que um bloco longo e raro costuma falhar.",
+      "I understand the appeal, but two hours on Sunday is easy to skip when you're tired. Ten daily minutes build a habit, and you can always do more once the momentum is there.",
+      "Com o professor, conte sobre um hábito que você tentou criar e explique o que fez você perder o ritmo ou seguir em frente."
+    ],
+    "turn": [
+      6,
+      "Saturday is the day the library closes early.",
+      "Ela sugere dar a largada cedo no dia, e a fala seguinte mostra o truque do livro no travesseiro. Falar da biblioteca não responde ao conselho."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "A tia vendeu todas as ações de companhias aéreas",
+      "A tia vendeu todas as ações de bancos",
+      "O que a tia fez depois da manchete?"
+    ],
+    "change": [
+      "1",
+      "airline",
+      "bank",
+      "O tipo de ação que a tia vendeu"
+    ],
+    "grammar": [
+      "my brother rationalizes every loss as bad luck",
+      "My brother explains away every loss as bad luck.",
+      "Okafor says never throw good money ___ bad.",
+      "after",
+      "at",
+      "A expressão fixa é throw good money after bad: gastar mais dinheiro num investimento que já deu prejuízo. A preposição é after.",
+      "He will double down on the same stock.",
+      "He will sell the same stock.",
+      "Explique em duas frases um viés de decisão (overconfidence, availability heuristic ou double down) com um exemplo curto.",
+      "Overconfidence makes investors ignore warnings. A trader who won twice may believe she cannot lose.",
+      "Reescreva sem rationalize: My brother rationalizes every loss as bad luck."
+    ],
+    "story": "Priscilla Lang opened her second restaurant in a neighborhood she had visited exactly twice. Her first location had been a huge success, and she took that as proof of her talent. Looking back, she would call it overconfidence, but at the time it felt like a gut feeling that could not possibly be wrong.\n\nWithin six months, the new place was losing eleven thousand dollars a month. Priscilla rationalized every loss: the weather was bad, the street construction scared off customers, and the critics simply did not understand her menu. When her accountant suggested closing, she did the opposite and decided to double down with a costly renovation. \"I've already put in two hundred thousand,\" she said. \"I can't quit now.\"\n\nHer friend Mateo, a professor who taught behavioral economics, listened without interrupting. Then he explained that the cognitive trap she was in was a famous one. \"You are about to throw good money after bad,\" he said gently, \"because walking away feels like admitting defeat.\" He also pointed out that she remembered the three packed Saturdays vividly and forgot the forty empty weeknights, a small example of the availability heuristic.\n\nThat conversation stung, yet Priscilla admitted that hubris had driven most of her choices. She made a rule: before any big investment, she would write down her reasons and the numbers, and Mateo would read them to keep her honest. Two weeks later, she closed the second restaurant, paid her staff generously, and moved the best cook to the original kitchen. It was a painful decision, but the first location has thrived ever since.",
+    "words": "renovation = reforma · behavioral economics = economia comportamental · stung = doeu, incomodou · thrived = prosperou",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma dona de restaurante percebe que o excesso de confiança e a teimosia a levaram a perder dinheiro, e muda a forma de decidir.",
+        "Uma dona de restaurante consegue salvar o segundo negócio porque investe ainda mais nele.",
+        "Priscilla fecha o segundo restaurante e cria uma regra de anotar motivos e números antes de investir."
+      ],
+      [
+        "O que Mateo quis mostrar quando falou dos sábados lotados e das noites vazias?",
+        "Que ela lembrava dos momentos de sucesso com mais força e esquecia os dados ruins.",
+        "Que os sábados lotados provavam que o restaurante precisava de uma reforma.",
+        "Ele usa o exemplo para ilustrar a heurística da disponibilidade: os fatos vívidos pesam mais que os números."
+      ],
+      [
+        "Por que Priscilla pediu que Mateo lesse suas anotações antes de grandes investimentos?",
+        "Para ter alguém que a ajude a ser honesta sobre suas razões e evitar decisões movidas pelo orgulho.",
+        "Para que ele assumisse a responsabilidade financeira de qualquer decisão futura.",
+        "A regra serve para mantê-la honesta: a ideia é confrontar o palpite com razões escritas e números."
+      ]
+    ],
+    "mission": [
+      "Um colega quer investir mais dinheiro num projeto que já deu prejuízo, porque \"já gastou demais para desistir\". Escreva de 4 a 6 frases explicando o viés envolvido e propondo um critério racional de decisão.",
+      "Use throw good money after bad e double down, e sugira escrever as razões antes de decidir para manter a honestidade.",
+      "I understand why you want to keep going, but you may be about to throw good money after bad. The money already spent is gone, and it shouldn't drive the next decision. Overconfidence can make a weak project feel like a sure thing, so let's write down the numbers first. If the evidence doesn't support doubling down, we should stop and learn from it. That isn't failure; it's discipline.",
+      "Your colleague answers: \"But if we quit now, everything we've done will have been for nothing.\"",
+      "Responda com empatia, mas mostre que o que já foi gasto não deve decidir o que vem a seguir.",
+      "I get that it feels wasteful, and the work wasn't for nothing because we learned a lot. Still, the only question that matters is whether the next dollar will bring a return.",
+      "Com o professor, discuta um exemplo de availability heuristic que você já viu no noticiário."
+    ],
+    "turn": [
+      4,
+      "My aunt lives near the airport in Denver.",
+      "Ele diz que o irmão vai dobrar a aposta na mesma ação, e a resposta natural comenta a soberba e o custo disso. Falar da casa da tia não tem relação com o assunto."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Ele esperou dez minutos antes de pedir detalhes",
+      "Ele esperou vinte minutos antes de pedir detalhes",
+      "Quanto tempo ele esperou antes de pedir detalhes?"
+    ],
+    "change": [
+      "5",
+      "ten",
+      "twenty",
+      "Quantos minutos ele esperou"
+    ],
+    "grammar": [
+      "I managed to bite my tongue",
+      "I managed to keep quiet.",
+      "I wanted to snap back, but I managed ___ my tongue.",
+      "to bite",
+      "biting",
+      "Manage é seguido de infinitivo com to: I managed to bite my tongue. Manage + -ing não é usado com esse sentido de conseguir fazer algo.",
+      "I used to take it personally.",
+      "I used to take it seriously.",
+      "Conte em duas frases uma situação em que você controlou uma reação impulsiva, usando managed to.",
+      "I was angry about the comment, but I managed to stay calm. I asked a question instead of arguing.",
+      "Reescreva com managed to: I didn't react, even though I wanted to."
+    ],
+    "story": "Lena Hoffmann was the fastest sous-chef in Portland, and she knew it. That was exactly the problem. When Chef Okoro told her during a Friday debrief that her plating was beautiful but her tone with the line cooks was sharp, Lena's first reaction was a knee-jerk one: she wanted to list every mistake the cooks had made that week.\n\nInstead, she looked at Chef Okoro's tired face and remembered a phrase from a workshop: read the room. The kitchen was quiet, the dinner rush had drained everyone, and this was not the moment for a debate. \"Bite my tongue,\" she whispered to herself, then said only, \"Can you give me an example?\"\n\nThe example stung. Two nights earlier, she had corrected a young cook, Felipe, in front of the whole line, and he had gone pale. Lena had not even noticed. It was, she realized, a real blind spot, and it had nothing to do with talent. Her self-awareness had always been strong when it came to food and surprisingly weak when it came to people.\n\nOver the next month, she practiced being more perceptive, and she stopped trying to take it personally whenever a note arrived. She asked Felipe privately how she could be clearer, and he admitted that he had nearly quit. Empathy, Lena discovered, was not a soft skill at all. It made the kitchen calmer, the food faster, and the mood attuned to the needs of the night. When Chef Okoro offered her the head position in spring, Lena accepted, and the first thing she did was thank Felipe.",
+    "words": "debrief = reunião de avaliação · plating = empratamento · line cooks = cozinheiros da linha · pale = pálido",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma cozinheira talentosa aprende a receber críticas com calma e a perceber como trata os colegas.",
+        "Uma cozinheira descobre que a chefe a critica por inveja e decide se defender em público.",
+        "Lena reage sem defensividade, reconhece o ponto cego e passa a tratar a equipe com mais empatia."
+      ],
+      [
+        "Por que Lena não listou os erros dos cozinheiros na conversa de sexta?",
+        "Porque percebeu o cansaço da chefe e o clima da cozinha, e escolheu pedir um exemplo.",
+        "Porque a chefe a proibiu de falar durante a reunião.",
+        "O texto mostra que ela leu o ambiente (read the room) e segurou o impulso."
+      ],
+      [
+        "O que o final sugere sobre empatia no trabalho?",
+        "Que ela melhora o clima e também os resultados, inclusive a velocidade da cozinha.",
+        "Que ela só é útil para quem já tem cargo de chefia.",
+        "Lena conclui que a empatia deixou a cozinha mais calma e mais rápida, e isso ajudou a promovê-la."
+      ]
+    ],
+    "mission": [
+      "Um colega recebeu uma crítica dura e quer responder por e-mail na hora, com raiva. Escreva de 4 a 6 frases orientando-o a lidar com o feedback, incluindo o que ele pode fazer antes de responder.",
+      "Use take it personally, bite your tongue, read the room e blind spot. Sugira esperar e pedir exemplos concretos.",
+      "I know it stings, but a knee-jerk reply rarely helps. Try not to take it personally; the comment is about the report, not about you. Wait an hour, and then ask for a specific example so you can see whether there's a blind spot. If you still disagree, you can explain calmly. Being defensive now would only make the conversation harder.",
+      "Your colleague says: \"But if I stay silent, everyone will think I agree with all of it.\"",
+      "Explique que esperar não é concordar: responda com calma e registre seu ponto de vista depois.",
+      "Waiting isn't agreeing. You can thank her for the feedback, ask for examples, and then share your view clearly. That way she will actually listen.",
+      "Com o professor, encene um feedback em que uma pessoa critica e a outra responde sem ficar na defensiva."
+    ],
+    "turn": [
+      3,
+      "The report is due on Friday at five o'clock.",
+      "Ele diz que levava tudo para o lado pessoal, e a resposta natural comenta o ponto cego e pergunta se leu o clima. Falar do prazo do relatório não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "6",
+      "Ela propõe dez horas nos dias úteis",
+      "Ela propõe nove horas nos dias úteis",
+      "Que horário ele sugere para os dias úteis?"
+    ],
+    "change": [
+      "5",
+      "eleven",
+      "nine",
+      "Até que horas ela costuma praticar nos dias úteis"
+    ],
+    "grammar": [
+      "a conciliatory offer might de-escalate things",
+      "A conciliatory offer could calm things down.",
+      "Let's step ___ and look at the facts.",
+      "back",
+      "forward",
+      "Step back é dar um passo atrás para ver a situação com distanciamento. Step forward significa apresentar-se ou avançar, e não combina com a ideia.",
+      "A conciliatory offer might de-escalate things.",
+      "A conciliatory offer might improve things.",
+      "Proponha em duas frases um gesto conciliador para reduzir a tensão numa discussão, usando might ou could.",
+      "A short apology might de-escalate the argument. We could also agree on a quiet hour each night.",
+      "Reescreva com could: A conciliatory offer might de-escalate things."
+    ],
+    "story": "Rosalind Park had mediated over two hundred disputes, but the Brandt brothers worried her. Gus and Theo had inherited a hardware store from their father, and for a year they had communicated only through sticky notes. When they arrived for mediation, each sat at the far end of the table, arms crossed.\n\nGus opened with an adversarial speech about Theo's online orders, which he said were destroying the old customers. Theo answered that Gus only wanted to hold his ground because he feared change. Rosalind saw the temperature rising and tried to de-escalate. She asked both men to step back and describe what their father would want, not what they wanted.\n\nThe silence lasted nearly a minute. Then Theo admitted that he was not trying to antagonize anyone; he was afraid the store would close. Gus, visibly surprised, said he had no wish to appease Theo, but he had never heard that fear before. That small honesty changed the room.\n\nRosalind suggested a conciliatory compromise: Theo would run the online side, Gus would keep the counter, and a monthly meeting would review the numbers. Neither brother was thrilled, yet both could live with it. \"Nobody wins everything,\" she said, \"but nobody has to lose the store.\"\n\nBy the end of the afternoon, they signed an amicable agreement and shook hands, awkwardly. Months later, Rosalind received a box of nails with a note: \"Thanks for the mediation. Now we argue only about inventory.\" She kept it on her shelf, a reminder that even stubborn people will soften when they feel heard.",
+    "words": "hardware store = loja de ferragens · inherited = herdaram · sticky notes = bilhetes adesivos · inventory = estoque",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma mediadora ajuda dois irmãos a reduzir a tensão ao levá-los a expressar o medo que havia por trás da briga.",
+        "Uma mediadora decide quem tem razão e obriga um dos irmãos a aceitar a vontade do outro.",
+        "Rosalind não julga; ela cria espaço para que cada irmão ouça o medo do outro e proponham um acordo."
+      ],
+      [
+        "Qual era o medo de Theo?",
+        "Que a loja fechasse se não mudasse a forma de vender.",
+        "Que Gus vendesse a loja para um concorrente.",
+        "Theo diz que não queria provocar ninguém, apenas temia o fechamento da loja."
+      ],
+      [
+        "O que o bilhete sobre o estoque sugere sobre os irmãos?",
+        "Que eles ainda discutem, mas agora sobre questões práticas e com humor.",
+        "Que eles voltaram a se comunicar só por bilhetes adesivos.",
+        "O tom bem-humorado indica que o conflito passou de pessoal para prático."
+      ]
+    ],
+    "mission": [
+      "Dois colegas de equipe discutem sobre quem deve assumir uma tarefa chata, e a conversa está esquentando. Escreva de 4 a 6 frases como mediador, propondo uma saída conciliadora e reconhecendo a posição de cada um.",
+      "Use step back, de-escalate, conciliatory e amicable. Reconheça o ponto de vista de cada pessoa antes de propor algo.",
+      "I'd like us to step back for a moment and look at the facts. Sam, you feel you already carry too much, and Jo, you believe this task fits your skills. A conciliatory solution might be to rotate it every month. That would de-escalate the tension and keep things fair for both of you. If you agree, we can write it down and aim for an amicable arrangement today.",
+      "Jo says: \"Rotating is fine for me, but Sam will just complain every time it's his turn.\"",
+      "Responda sem provocar: peça a Jo que evite generalizar e proponha uma regra simples para o rodízio.",
+      "Let's not assume that, Jo. If the rule is clear and written down, there's less to complain about. Sam, can you commit to following it?",
+      "Com o professor, simule uma mediação entre dois vizinhos ou colegas com estilos de conflito diferentes."
+    ],
+    "turn": [
+      4,
+      "I parked my car behind the mediation office.",
+      "A mediadora pergunta quando ela pratica, e a resposta natural informa os horários. Falar do estacionamento não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "0",
+      "O gerente escreveu às onze da noite sobre o orçamento",
+      "O gerente escreveu às nove da noite sobre o orçamento",
+      "Quando o gerente mandou o e-mail mais recente?"
+    ],
+    "change": [
+      "0",
+      "budget",
+      "schedule",
+      "O assunto do e-mail do gerente"
+    ],
+    "grammar": [
+      "Draw the line at six",
+      "Set a firm limit at six o'clock.",
+      "If we ___, quality drops, and that's unsustainable.",
+      "overcommit",
+      "overcommitting",
+      "Depois de if, o presente simples do verbo vem sem -ing: If we overcommit, quality drops. A forma com -ing não forma uma condicional correta aqui.",
+      "Draw the line at six.",
+      "Draw the line at seven.",
+      "Escreva em duas frases como você recusaria com elegância um pedido fora do expediente, usando I'm not comfortable...",
+      "I'm not comfortable replying after hours. I'll send you a full answer first thing tomorrow morning.",
+      "Reescreva com say no gracefully: Tell her politely that you can't do it."
+    ],
+    "story": "Gideon Mbeki had built a freelance design business on one promise: he always said yes. A client wanted a logo at midnight? Yes. A weekend revision? Of course. By his third year, he was earning well and sleeping badly, and his phone buzzed at dinner like an impatient guest.\n\nThe breaking point came on his sister's birthday. A client, Ms. Carver, texted him three times after hours about a font, and Gideon left the party to answer. His sister said nothing, but her face did. On the drive home he realized that work had begun to encroach on every corner of his life, and that his schedule had become unsustainable.\n\nHis mentor, Ada, suggested that he did not need to quit; he needed boundaries. \"Assertiveness isn't rudeness,\" she said. \"You can say no gracefully and still be helpful.\" Together they wrote a short message: he would reply to clients between nine and six, and urgent requests outside those hours would carry a fee.\n\nGideon was terrified that clients would leave. He worried he might overcommit to new work just to compensate. Still, he chose to draw the line, and he sent the message on a Monday morning. Ms. Carver tried to push back at first, asking whether he was still \"committed.\" Gideon answered politely that he was, and that the fee protected quality.\n\nShe accepted, and two other clients thanked him for the clarity. A month later, Gideon was finally rested, and he actually finished his sister's next birthday dinner.",
+    "words": "freelance = autônomo, por conta própria · revision = revisão, alteração · fee = taxa · rested = descansado",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um designer que dizia sim a tudo aprende a impor limites e descobre que os clientes aceitam.",
+        "Um designer perde vários clientes ao impor limites e decide voltar a aceitar qualquer pedido.",
+        "Gideon estabelece horários e uma taxa para urgências, e os clientes reagem com respeito."
+      ],
+      [
+        "O que levou Gideon a mudar de atitude?",
+        "Ele saiu da festa de aniversário da irmã para responder a uma cliente e percebeu o custo disso.",
+        "Ele perdeu um cliente importante por demorar para responder.",
+        "O texto mostra o ponto de ruptura: a mensagem da cliente o fez deixar a festa e ele viu que o trabalho invadia tudo."
+      ],
+      [
+        "Por que Ada sugeriu cobrar uma taxa por pedidos urgentes fora do horário?",
+        "Porque isso protege o tempo dele sem recusar totalmente o trabalho, e mantém a qualidade.",
+        "Porque ela queria que Gideon ganhasse mais dinheiro, mesmo que perdesse clientes.",
+        "A taxa é uma forma de dizer não com elegância: o cliente escolhe se a urgência vale o custo."
+      ]
+    ],
+    "mission": [
+      "Seu chefe manda mensagens de trabalho toda noite e espera resposta imediata. Escreva de 4 a 6 frases para propor um limite de horário com elegância, oferecendo uma solução e antecipando uma objeção.",
+      "Use I'm not comfortable..., after hours e draw the line. Ofereça uma alternativa concreta, como responder às 8h do dia seguinte.",
+      "I'm grateful for the trust you place in me, but I'm not comfortable replying after hours. Responding at midnight makes me less sharp the next day, which is unsustainable. Could we agree that messages after six will be answered by nine the next morning? For real emergencies, you can call me, and I'll respond immediately. I believe this will improve the quality of my work.",
+      "Your boss says: \"Our competitors answer clients at any hour. Why shouldn't we?\"",
+      "Responda ao argumento mostrando que a qualidade e o cansaço também afetam os clientes.",
+      "That's true, but a tired team makes more mistakes, and clients notice those too. If we stretch people too thin, we lose more than we gain.",
+      "Com o professor, ensaie como dizer não a um pedido fora do horário sem parecer rude."
+    ],
+    "turn": [
+      5,
+      "I usually have coffee around three o'clock.",
+      "Ele sugere o que dizer fora do expediente, e a resposta natural levanta o que fazer se o gerente argumentar. Falar do café não tem relação com isso."
+    ],
+    "examples": {
+      "stretch thin": [
+        "Two part-time jobs left her stretched thin.",
+        "Dois empregos de meio período a deixaram sobrecarregada."
+      ]
+    }
+  },
+  {
+    "listen": [
+      "6",
+      "A médica recomenda uma semana de folga em dezembro",
+      "A médica recomenda uma semana de folga em janeiro",
+      "Quando a médica recomenda a semana de folga?"
+    ],
+    "change": [
+      "7",
+      "August",
+      "June",
+      "Desde quando ela não tira um dia de folga"
+    ],
+    "grammar": [
+      "I was running on empty again last Friday",
+      "I had run out of energy again last Friday.",
+      "I'd recommend a week ___ in December.",
+      "off",
+      "out",
+      "Take a week off é a colocação natural para folga do trabalho. Week out não é usada nesse sentido.",
+      "A walk by the river helped me rejuvenate.",
+      "A walk by the river helped me relax.",
+      "Descreva em duas frases como você recupera a energia depois de uma semana difícil, usando recuperate ou rejuvenate.",
+      "After a hard week, I need two quiet days to recuperate. A long walk helps me rejuvenate.",
+      "Reescreva com running on empty: I had no energy left on Friday."
+    ],
+    "story": "Elena Ruiz had defended clients for fourteen years, and she could not remember her last real vacation. Her caseload had doubled, and the long hours began to take a toll on everything she once loved. She was running on empty, drinking coffee at four in the afternoon and sleeping badly at night.\n\nOne Thursday in court she hit a wall. Her client's case was simple, yet she could not find the words, and she stood there silent while the judge waited. She left the courtroom feeling emotionally spent and, worse, strangely indifferent. The cynicism that had crept into her thoughts frightened her more than the fatigue itself.\n\nHer doctor did not prescribe pills. Instead, she said that Elena was depleted and needed real respite, not just a free weekend. \"You cannot recuperate while checking email,\" she said. She recommended restorative habits: walking, cooking, and ten days off.\n\nElena resisted for a week, arguing that her clients needed her. Then her supervisor, Mr. Adler, quietly reassigned three cases without asking. \"Go,\" he said. \"The cases will survive, and you might not if you don't.\"\n\nShe spent ten days at her grandmother's farm in Vermont, where the phone barely worked. By the fourth day, she was sleeping eight hours. By the seventh, she caught herself humming in the kitchen. The time away did rejuvenate her, though she knew it was only a start. When she returned, she negotiated a smaller caseload, and she kept one rule: no email after seven.",
+    "words": "caseload = carga de processos · indifferent = indiferente · reassigned = redistribuiu · humming = cantarolando",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma advogada esgotada só começa a se recuperar quando aceita parar de trabalhar e mudar sua rotina.",
+        "Uma advogada vence o cansaço aumentando ainda mais o ritmo de trabalho.",
+        "Elena chega ao limite, se afasta do trabalho por dez dias e volta com uma carga menor e uma regra sobre e-mails."
+      ],
+      [
+        "O que aconteceu no tribunal que mostrou o esgotamento dela?",
+        "Ela ficou em silêncio, sem conseguir achar as palavras, enquanto o juiz esperava.",
+        "Ela perdeu o caso por não ter estudado os documentos.",
+        "O texto diz que ela \"bateu numa parede\": o caso era simples, mas ela não conseguiu falar."
+      ],
+      [
+        "Por que a médica disse que um fim de semana livre não bastaria?",
+        "Porque o esgotamento exige um descanso real, sem a interferência do trabalho.",
+        "Porque Elena precisava viajar para outro estado.",
+        "Ela afirma que Elena precisava de um respiro de verdade e que não dá para se recuperar enquanto se checa e-mail."
+      ]
+    ],
+    "mission": [
+      "Uma colega de trabalho parece exausta e diz que não pode tirar folga porque \"tudo vai desmoronar\". Escreva de 4 a 6 frases para convencê-la a descansar, ponderando os riscos de continuar e o que ela pode delegar.",
+      "Use take a toll, running on empty, respite e recuperate. Proponha um plano concreto de delegação.",
+      "I'm worried that the long hours are taking a toll on you. You seem to be running on empty, and that's not good for you or for the team. A few days of real respite would help you recuperate, and it would protect the quality of your work. We can split your urgent tasks this week, so nothing falls apart. Please think about it; I'll cover the Friday meeting myself.",
+      "She replies: \"If I disappear for a week, my manager will think I'm not committed.\"",
+      "Responda ao medo dela mostrando que o descanso melhora o desempenho e oferecendo uma forma de comunicar isso ao gerente.",
+      "I understand the worry, but a burned-out employee is less useful than a rested one. Let's tell him that this break will help you return sharper and more focused.",
+      "Com o professor, converse sobre sinais de esgotamento e o que realmente ajuda a se recuperar."
+    ],
+    "turn": [
+      4,
+      "The pharmacy closes at eight o'clock tonight.",
+      "A médica pergunta se Ingrid ainda se sente esgotada, e a resposta natural diz que está melhor e que o cinismo diminui. Falar da farmácia não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "8",
+      "Quinze colegas já disseram que podem mudar",
+      "Cinquenta colegas já disseram que podem mudar",
+      "Quantos colegas já disseram que podem mudar?"
+    ],
+    "change": [
+      "8",
+      "Fifteen",
+      "Twelve",
+      "Quantos colegas aceitariam a mudança"
+    ],
+    "grammar": [
+      "I'd just rather buck the trend with a silver cap",
+      "I'd prefer to go against the trend with a silver cap.",
+      "Even if most people follow the crowd, you can still swim ___ the tide quietly.",
+      "against",
+      "with",
+      "Swim against the tide significa ir contra a corrente dominante. Com with, o sentido se inverte e deixa de ser a expressão.",
+      "Lucía is the trendsetter here.",
+      "Lucía is the organizer here.",
+      "Escreva em duas frases sobre uma situação em que você foi contra a maioria (ou gostaria de ir), usando buck the trend ou swim against the tide.",
+      "Everyone on my team uses the same app, but I decided to buck the trend. I prefer a paper planner.",
+      "Reescreva com follow the crowd: Most people do the same thing."
+    ],
+    "story": "Odalys Pereira opened her bakery in a strip mall where every shop looked the same: white walls, gray signs, and a chalkboard with a cute slogan. The leasing agent called it a winning formula. \"Just follow the crowd,\" he told her. \"Customers trust what looks familiar. It's social proof.\"\n\nOdalys was not a natural nonconformist; in fact, she had spent most of her life trying to go with the flow. But the white walls made her feel invisible. She had grown up in a house full of painted tiles, and her grandmother's kitchen was a riot of orange and blue. Choosing the gray sign would have been easy, and she suspected it would also be a small betrayal.\n\nSo she decided to buck the trend. She painted her storefront in deep teal, hung her grandmother's tiles over the counter, and put a single hand-lettered sign above the door. Her landlord warned that herd mentality was powerful and that people rarely trust what looks unusual. Her neighbors stared and whispered.\n\nFor three weeks, business was slow, and Odalys wondered whether she had made a costly mistake. Then a food blogger stopped in, photographed the tiles, and wrote two glowing paragraphs. The next Saturday, the line reached the parking lot.\n\nBy the following spring, two of the neighboring shops had repainted their walls, and the landlord asked Odalys, a little sheepishly, to recommend her painter. She laughed, because the trendsetter had never intended to lead anyone. She had only refused to conform, and that turned out to be the most persuasive marketing she could have bought.",
+    "words": "strip mall = centro comercial de rua · leasing agent = corretor de locação · betrayal = traição · sheepishly = meio sem graça",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma confeiteira recusa o visual padrão do shopping e descobre que ser diferente atrai clientes.",
+        "Uma confeiteira segue o padrão dos vizinhos para evitar riscos e acaba com um negócio bem-sucedido.",
+        "Odalys contraria o conselho do corretor, pinta a loja de verde-azulado e é recompensada quando a loja atrai filas."
+      ],
+      [
+        "Por que Odalys hesitou em escolher a placa cinza?",
+        "Porque sentia que seria uma pequena traição à memória da cozinha colorida da avó.",
+        "Porque a placa cinza era mais cara do que as outras opções.",
+        "O texto diz que escolher a placa cinza seria fácil, mas ela o via como uma traição às suas origens."
+      ],
+      [
+        "O que a reação final do proprietário sugere?",
+        "Que a ousadia de Odalys passou a inspirar os vizinhos, mesmo sem que ela quisesse liderar.",
+        "Que o proprietário pretendia aumentar o aluguel das lojas mais coloridas.",
+        "Duas lojas repintaram as paredes, e o proprietário pede o contato do pintor, prova de que a tendência mudou."
+      ]
+    ],
+    "mission": [
+      "Seus colegas de turma vão todos adotar o mesmo uniforme, mas você prefere algo diferente. Escreva de 4 a 6 frases defendendo sua ideia com respeito, considerando o valor da tradição e antecipando a pressão do grupo.",
+      "Use buck the trend, follow the crowd e social proof. Reconheça o valor da tradição antes de propor a alternativa.",
+      "I respect the tradition, and I understand why most people want to follow the crowd. However, I'd like to propose a small change: a simple silver stripe on the uniform. It keeps the look unified while letting us stand out. I know the idea might feel risky, but fifteen classmates have already shown interest. Sometimes one person going first is all it takes to start a new tradition.",
+      "A classmate says: \"If we all wear the same thing, nobody feels left out. Why risk that for a stripe?\"",
+      "Reconheça a preocupação com inclusão e proponha um modo de garantir que ninguém se sinta excluído.",
+      "That's a fair point, and inclusion matters. We could offer the stripe as an option and let each person decide, so nobody feels pressured either way.",
+      "Com o professor, discuta um momento em que você seguiu a maioria e outro em que foi contra o grupo."
+    ],
+    "turn": [
+      0,
+      "The gym closes early on Fridays.",
+      "Ela diz que não quer usar o capelo dourado, e a resposta natural questiona a decisão lembrando que todo mundo vai usar. Falar da academia não responde à fala."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "O cronômetro reinicia sempre que a página é recarregada",
+      "O cronômetro para quando a página é recarregada",
+      "O que acontece com o cronômetro do app?"
+    ],
+    "change": [
+      "5",
+      "gray",
+      "blue",
+      "A cor do link escondido"
+    ],
+    "grammar": [
+      "Design like that is manipulative",
+      "That kind of design is manipulative.",
+      "They want users to feel rushed, not to make an informed ___.",
+      "choice",
+      "choose",
+      "Depois do adjetivo informed vem um substantivo: an informed choice. Choose é verbo e não se encaixa nessa posição.",
+      "That design will undermine the company's credibility.",
+      "That design will damage the company's credibility.",
+      "Critique em duas frases uma técnica de influência (timer falso, opção padrão escondida), explicando o efeito sobre o usuário.",
+      "A fake countdown creates false urgency. Users stop thinking and click before they understand the price.",
+      "Reescreva com coerce: The app forces people to pay."
+    ],
+    "story": "Nilufar Rahimova had designed buttons for eight years, and she had never hesitated over one until a Tuesday meeting at Brightcart. Her director, Gavin, wanted to add a countdown clock to the checkout screen: \"Only 9 minutes left!\" The clock would reset whenever the customer returned to the page.\n\n\"That's a dark pattern,\" Nilufar said quietly. Gavin laughed and called it motivation. He pointed out that every store uses subtle pressure, from sale signs to candy by the register. But Nilufar argued that a sale sign is honest, while a fake timer creates false urgency that prevents an informed choice. She added that the premium trial was already the default option, buried under a tiny gray link, and the timer would coerce people into paying for something they did not want.\n\nGavin countered that the numbers spoke for themselves: conversion would rise twelve percent. Nilufar did not deny it, yet she wondered what the number would look like after customers noticed the trick. Manipulative design might win a quarter, she said, but it would undermine the brand for years. She also mentioned a news story about an exploitative app that had been fined for targeting teenagers with addictive rewards.\n\nThe room went quiet. Gavin said he would think about it, which Nilufar took as a polite no. Two days later, he canceled the timer but asked her to test a gentler alternative: an honest banner showing real stock levels. It was less dramatic, and it still raised sales by four percent. Nilufar printed the chart and pinned it above her desk, because sometimes principle and profit turn out to be on the same side.",
+    "words": "checkout = finalização da compra · conversion = taxa de conversão · fined = multado · stock levels = nível de estoque",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma designer questiona o uso de pressão enganosa e mostra que uma alternativa honesta também vende.",
+        "Uma designer aceita um cronômetro falso porque o diretor prova que ele aumenta as vendas.",
+        "Nilufar argumenta contra o design manipulador, e a alternativa honesta de estoque real aumenta as vendas em quatro por cento."
+      ],
+      [
+        "Qual é a diferença que Nilufar vê entre uma placa de promoção e o cronômetro falso?",
+        "A placa é honesta, enquanto o cronômetro cria uma urgência que não existe.",
+        "A placa de promoção custa mais caro para a loja do que o cronômetro.",
+        "Ela diz que a placa é honesta e que o cronômetro cria falsa urgência, prejudicando a escolha informada."
+      ],
+      [
+        "O que o final da história sugere sobre princípios e lucro?",
+        "Que eles nem sempre estão em conflito: uma prática ética pode dar bons resultados.",
+        "Que os princípios sempre reduzem o lucro, mas valem a pena.",
+        "O banner honesto ainda elevou as vendas, o que leva Nilufar a concluir que princípio e lucro podem andar juntos."
+      ]
+    ],
+    "mission": [
+      "Uma equipe de produto quer esconder o botão de cancelar assinatura para reduzir cancelamentos. Escreva de 4 a 6 frases para o comitê ponderando prós e contras e recomendando uma alternativa ética.",
+      "Use dark pattern, informed choice, undermine e default option. Reconheça o interesse da empresa antes de argumentar.",
+      "I understand the company wants to reduce cancellations, but hiding the button is a classic dark pattern. It may help in the short term, yet it will undermine trust and invite complaints. Customers deserve an informed choice, not a maze. Instead, we could ask why people leave and offer a pause option. That approach protects both revenue and reputation.",
+      "A manager says: \"Our competitors do it too. If we change, we'll lose money while they keep theirs.\"",
+      "Responda mostrando que a prática pode sair cara (multas, reputação) e que a transparência pode virar vantagem.",
+      "That may be true, but regulators are paying closer attention, and fines are expensive. If we are transparent, we can turn trust into a competitive advantage.",
+      "Com o professor, analise um app que você usa e identifique um recurso que pode ser manipulador."
+    ],
+    "turn": [
+      2,
+      "The shopping app is only available on Android phones.",
+      "Ele chamou o cronômetro de falsa urgência, e a resposta natural defende que toda loja usa alguma pressão sutil. Falar da plataforma do app não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "A esposa dele acha que ninguém mudou mais que ele",
+      "A esposa dele acha que ele não mudou nada",
+      "O que a esposa dele acha?"
+    ],
+    "change": [
+      "8",
+      "six",
+      "four",
+      "O número da mesa de todos"
+    ],
+    "grammar": [
+      "It's water under the bridge",
+      "It's all in the past now.",
+      "I did ___ a grudge for years, I admit.",
+      "hold",
+      "take",
+      "A colocação fixa é hold a grudge: guardar rancor. Take a grudge não é natural nessa frase.",
+      "You seem so unpretentious now.",
+      "You seem so relaxed now.",
+      "Escreva em duas frases como você reagiria a um pedido de desculpas de um antigo colega, usando water under the bridge.",
+      "Thank you for apologizing. It's water under the bridge, and I'm glad we got to talk.",
+      "Reescreva com hold a grudge: I'm still angry about what he said years ago."
+    ],
+    "story": "Sabine Moreau almost skipped her twenty-fifth high school reunion. She had become jaded about nostalgia, and she suspected the evening would be a parade of bragging and small talk. Her husband, however, insisted she go. \"You might be surprised,\" he said, handing her the car keys.\n\nThe gym smelled exactly as she remembered. At the entrance stood Tyler Brandt, once the life of the party, now thinner and grayer, holding a paper cup like a shield. Years ago, he had embarrassed her at a talent show, and she had been ready to hold a grudge forever. Now a long awkward silence stretched between them, and she realized he was waiting for her to speak.\n\n\"A blast from the past,\" she finally said, and he laughed with relief. Tyler apologized before she asked. He admitted he had been complacent back then, so sure of his popularity that he never noticed whom he hurt. Sabine, to her own surprise, felt magnanimous rather than bitter. \"It's water under the bridge,\" she told him, and she meant it.\n\nThey spent an hour talking about jobs, children, and the band teacher who had believed in both of them. Tyler was unpretentious now, running a small auto shop, and he spoke about his daughter with open pride. Sabine noticed that he listened more than he talked, which was the biggest change of all.\n\nLater, a classmate joked that no one has changed, but Sabine thought the opposite was true. Several people had changed quite a lot, and the gym, though familiar, was full of new stories. She drove home with a program from the event and a strange lightness. The reunion she had nearly skipped had turned out to be the best night she'd had in years.",
+    "words": "nostalgia = saudade, nostalgia · bragging = gabação · shield = escudo · bitter = amargurada",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma mulher desiludida com reencontros perdoa um antigo colega e descobre que as pessoas podem mudar.",
+        "Uma mulher confirma que reencontros de turma são sempre cansativos e decide não voltar a nenhum.",
+        "Sabine aceita o pedido de desculpas de Tyler e sai do reencontro surpresa com a mudança dele."
+      ],
+      [
+        "O que Tyler fez antes de Sabine pedir qualquer coisa?",
+        "Pediu desculpas e admitiu que tinha sido complacente.",
+        "Tentou provar que ele já era muito mais bem-sucedido que ela.",
+        "O texto diz que Tyler se desculpou antes de ela pedir e reconheceu que nunca percebeu quem magoava."
+      ],
+      [
+        "O que a última parte do texto sugere sobre a frase \"ninguém mudou\"?",
+        "Que ela é uma simplificação: muita gente mudou bastante, apesar de o ambiente parecer o mesmo.",
+        "Que ela é literalmente verdadeira, pois a escola continuava igual.",
+        "Sabine pensa o oposto: várias pessoas tinham mudado bastante, embora o ginásio fosse familiar."
+      ]
+    ],
+    "mission": [
+      "Você reencontra alguém que o magoou no passado e essa pessoa se aproxima para pedir desculpas. Escreva de 4 a 6 frases respondendo com honestidade, sem falsa cortesia, e explicando como você se sente hoje.",
+      "Use water under the bridge, hold a grudge e awkward silence. Seja sincero: você pode perdoar sem fingir que nada aconteceu.",
+      "Thank you for saying that; I know it wasn't easy. I'll be honest: it hurt at the time, and I did hold a grudge for a while. But it's water under the bridge now, and I'd rather focus on who we are today. It means a lot that you took the first step. Let's have dinner and catch up properly.",
+      "The person replies: \"I appreciate it, but I feel I don't deserve such a generous answer.\"",
+      "Responda com elegância, reconhecendo a autocrítica e reforçando que a mudança da outra pessoa foi percebida.",
+      "Everyone makes mistakes, and what matters is that you noticed yours. You seem like a different person now, and that's what I choose to remember.",
+      "Com o professor, retome o vocabulário do bloco numa conversa de reencontro de turma, descrevendo quem mudou e quem não mudou."
+    ],
+    "turn": [
+      5,
+      "The photos from graduation night are in the attic.",
+      "Ele diz que era exibido e barulhento, e a resposta natural o tranquiliza com water under the bridge. Falar das fotos no sótão não responde ao que ele disse."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "6",
+      "Dezoito meses em carvalho francês novo",
+      "Dezoito meses em tanques de aço inox",
+      "O que deixa o vinho com sabor amadeirado?"
+    ],
+    "change": [
+      "6",
+      "Eighteen",
+      "Twelve",
+      "Quantos meses o vinho ficou nos barris"
+    ],
+    "grammar": [
+      "Our 2016 is velvety, with notes of dark cherry",
+      "Our 2016 tastes velvety and has hints of dark cherry.",
+      "This Chardonnay has ___ green apple and a crisp finish.",
+      "notes of",
+      "notes about",
+      "Para descrever aroma ou sabor, usa-se notes of + ingrediente: notes of green apple. Com about, a expressão deixa de ser a fórmula natural dos roteiros de degustação.",
+      "It has notes of cherry and a lingering finish.",
+      "It has notes of plum and a lingering finish.",
+      "Descreva um vinho ou outra bebida em duas frases, usando notes of e uma palavra como tannic, oaky ou velvety.",
+      "This red has notes of blackberry and cedar. It is a little tannic, but the finish is long and velvety.",
+      "Reescreva com notes of: It smells like dark cherry and cedar."
+    ],
+    "story": "Hector Salinas had six weeks to rebuild the wine list at his family's steakhouse in Tulsa, and his father had already given him an order. \"Big, oaky reds,\" the old man said. \"That is what steak people want.\"\n\nOn a Tuesday in Napa, Hector stood in a cool cellar while a winemaker named Dana Whitfield poured a young Cabernet. He swirled the glass, as she had shown him, and noticed notes of blackberry and cedar. Then his mouth dried out. The wine was tannic, even a little astringent, and he could not imagine a diner finishing a whole glass of it.\n\nDana smiled and opened an older bottle. It was velvety, with notes of dark cherry and a lingering finish that lasted nearly half a minute. Hector felt torn. The older wine was clearly better, yet it cost twice as much, and his father would call it a fussy choice. She also offered a white from a cooler corner of the valley. It had a crisp finish and, she promised, paired well with grilled trout, a dish the menu had never matched with anything but beer.\n\nHector ordered two cases of the velvety red and one of the white. Back in Tulsa, his father grumbled at the invoice. Then a regular, who had ordered the same oaky bottle for a decade, tasted the new red and went quiet. \"What is this?\" he asked. \"It tastes like the place it came from.\" Hector, who had learned the word terroir only that week, grinned and poured him a second glass.",
+    "words": "astringent = adstringente · lingering finish = final longo · terroir = terroir, efeito do solo e do clima · swirled = girou a taça",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um comprador de vinhos desafia a preferência do pai e descobre que vinhos mais sutis também agradam aos clientes.",
+        "Um comprador de vinhos aprende que vinhos jovens e tânicos são sempre os melhores para acompanhar carne.",
+        "Hector hesita diante do pedido do pai, escolhe um tinto aveludado e um branco fresco, e o cliente antigo aprova o novo tinto."
+      ],
+      [
+        "Por que Hector ficou dividido diante do vinho mais velho?",
+        "Porque era claramente melhor, mas custava o dobro e o pai acharia a escolha fresca demais.",
+        "Porque tinha gosto de carvalho e combinava mal com a truta grelhada.",
+        "O texto diz que o vinho mais velho era melhor, porém custava o dobro, e o pai o chamaria de escolha cheia de frescuras."
+      ],
+      [
+        "O que a reação do cliente antigo sugere?",
+        "Que o estilo novo tem personalidade suficiente para conquistar até quem sempre pediu o mesmo vinho amadeirado.",
+        "Que o cliente odiou o novo tinto e vai voltar a pedir o vinho de sempre.",
+        "Ele ficou em silêncio, comentou que o vinho tem gosto do lugar de origem e ganhou uma segunda taça, sinal de aprovação."
+      ]
+    ],
+    "mission": [
+      "Você trabalha numa adega e um cliente indeciso precisa escolher entre um tinto jovem e tânico e um tinto mais velho e aveludado. Escreva de 4 a 6 frases descrevendo os dois vinhos e recomendando um, com justificativa.",
+      "Use notes of, tannic, velvety e lingering finish, e feche com a sua recomendação explicando por quê.",
+      "The young red has notes of blackberry and cedar, but it is quite tannic and a little astringent. The older bottle is velvety, with notes of dark cherry and a lingering finish. If you plan to drink it tonight, I would recommend the older one, because the tannins are much softer. The younger wine will improve with time, so it makes more sense as a gift to keep.",
+      "The customer says: \"The older bottle costs twice as much. Is it really worth it for a casual dinner?\"",
+      "Reconheça que o preço é um argumento válido e ofereça uma alternativa mais barata, ainda justificando.",
+      "That's a fair concern. For a casual dinner, the crisp Chardonnay pairs well with most dishes and costs far less.",
+      "Com o professor, descreva em voz alta um alimento ou bebida do seu dia com pelo menos duas expressões de sabor ou aroma."
+    ],
+    "turn": [
+      0,
+      "Do you sell gift certificates for the tasting room?",
+      "A guia pergunta o que o visitante percebe primeiro no gole. Falar de vale-presente não responde a isso, e a fala seguinte descreve que o vinho seca a boca."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Uma parte de café para dezesseis de água",
+      "Uma parte de café para seis de água",
+      "Que proporção o barista sugere para começar?"
+    ],
+    "change": [
+      "7",
+      "tea",
+      "milk",
+      "Com que bebida a sensação na boca se parece"
+    ],
+    "grammar": [
+      "A grind that fine is over-extracted",
+      "Grinding it that finely over-extracts the coffee.",
+      "A grind ___ fine will make the coffee taste harsh.",
+      "that",
+      "which",
+      "Em A grind that fine, that funciona como advérbio de grau e significa tão: uma moagem tão fina. Which não pode ocupar esse lugar antes de um adjetivo.",
+      "Start with a brew ratio of one to sixteen.",
+      "Start with a brew ratio of one to fifteen.",
+      "Explique em duas frases por que um café ficou amargo ou ralo, usando over-extracted, grind size ou brew ratio.",
+      "Your grind size is too fine, so the coffee is over-extracted. Try a coarser setting and a brew ratio of one to sixteen.",
+      "Reescreva com that fine: The grind is so fine that the coffee tastes bitter."
+    ],
+    "story": "Noor Haddad opened her café in Spokane with a loan, an espresso machine, and a strong opinion about coffee. By March, the opinion was in trouble. Customers who ordered her house espresso made a face at the first sip, and one of them left a note on the counter: \"Lovely room. Why is everything so bitter?\"\n\nNoor blamed the beans. She was ready to switch to a dark roast from a big supplier, which was cheaper and would at least taste consistent. Her part-time barista, Kofi, begged her to wait a week. He had taken a class at a small roastery in Portland and kept muttering about grind size.\n\nShe agreed, reluctantly, and together they tried a single-origin Ethiopian light roast. Kofi made the grind coarser, weighed every dose, and adjusted the brew ratio by small steps. The first shot was sour. The second was flat. Noor almost gave up. On the fifth, the bitterness vanished, and what remained was bright acidity and a smooth mouthfeel that felt almost like tea.\n\nNoor stared at the cup. The beans had never been the problem; her grinder had been set too fine, so every shot was over-extracted. She kept her supplier and gave Kofi a raise. By summer, the note on the counter had a reply, written by the same customer: \"Now I understand the hype.\"",
+    "words": "bitterness = amargor · over-extracted = extraído em excesso · dial in = ajustar até acertar · mouthfeel = sensação na boca",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "A dona de um café descobre que o amargor vinha do preparo, não do grão, e corrige o problema com ajustes pacientes.",
+        "A dona de um café descobre que só uma torra escura de fornecedor grande resolve o sabor amargo.",
+        "Noor pensava em trocar de fornecedor, mas Kofi mostrou que a moagem fina demais causava o amargor."
+      ],
+      [
+        "O que Kofi fez para melhorar o café?",
+        "Tornou a moagem mais grossa, pesou cada dose e ajustou a proporção aos poucos.",
+        "Comprou uma máquina de espresso mais cara e trocou o grão por um mais escuro.",
+        "O texto lista moagem mais grossa, doses pesadas e pequenos ajustes na proporção, sem novos equipamentos."
+      ],
+      [
+        "Por que a nota final do cliente é significativa?",
+        "Ela mostra que o mesmo cliente que reclamou agora reconhece a melhora no sabor.",
+        "Ela mostra que o cliente continua insatisfeito, mas agora reclama do preço.",
+        "A resposta, 'Agora entendo a fama', vem do mesmo cliente e indica que ele aprovou o novo café."
+      ]
+    ],
+    "mission": [
+      "Um amigo reclama que o café que ele faz em casa fica amargo e ralo. Escreva de 4 a 6 frases explicando a causa provável e sugerindo mudanças.",
+      "Fale da moagem, da proporção entre café e água e use over-extracted ou bitterness; feche com um conselho prático.",
+      "Your coffee is probably over-extracted, because the grind size is too fine. That would explain the bitterness. Make the grind coarser and try a brew ratio of one to sixteen. It may take a few days to dial in the taste, but the mouthfeel should get smoother.",
+      "Your friend answers: \"But a coarser grind tastes weak to me. What if I want it stronger?\"",
+      "Explique como deixar o café mais forte sem voltar ao amargor.",
+      "Then use a little more coffee instead of grinding finer. That gives you body without the harsh bitterness.",
+      "Com o professor, explique como você prepara seu café ou chá e o que mudaria para melhorar o sabor."
+    ],
+    "turn": [
+      0,
+      "I'd like a pound of the decaf, please.",
+      "O cliente pede ajuda para entender por que o café sai amargo e ralo. Pedir um pacote de descafeinado não responde a isso, e a fala seguinte começa a diagnosticar o problema."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Cento e dez dólares por pessoa",
+      "Duzentos e dez dólares por pessoa",
+      "Quanto custa o jantar por pessoa no restaurante resenhado?"
+    ],
+    "change": [
+      "0",
+      "two",
+      "five",
+      "Quantas centenas de palavras a resenha passou do limite"
+    ],
+    "grammar": [
+      "The sauce was a touch heavy-handed",
+      "The sauce was slightly too strong.",
+      "The soup was ___ salty, but the bread was impeccable.",
+      "a touch",
+      "a touch of",
+      "A touch + adjetivo suaviza uma crítica: a touch salty significa um pouquinho salgado. A touch of exige substantivo (a touch of salt), então não combina com o adjetivo salty.",
+      "The sauce was a touch heavy-handed, but the fish was well-executed.",
+      "The sauce was a touch heavy-handed, but the pasta was well-executed.",
+      "Escreva uma crítica de duas frases sobre um prato ou lugar, com uma crítica suave usando a touch e um elogio.",
+      "The risotto was a touch over-seasoned. Even so, the service was impeccable and left a lasting impression.",
+      "Reescreva com a touch: The sauce was a little too rich."
+    ],
+    "story": "Marcus Bell had written about food for three years, but only on a blog read by his mother and a few classmates. So when the Sunday paper offered him a one-time review, he nearly fainted. Then he saw the assignment: Lucia's, a new restaurant owned by Lucia Ferrante, his friend since high school.\n\nHe went twice, once under a fake name, as the paper insisted. The first dinner was wonderful. The risotto was well-executed, creamy without being heavy, and the waiter was impeccable. The second visit was a different story. The lamb was over-seasoned, the dessert was forgettable, and the pasta tasted uninspired. The kitchen was clearly hit or miss.\n\nMarcus wrote three versions of the review. The first was generous to the point of dishonesty. The second was harsh enough to end a friendship. He threw both away at midnight and stared at the empty screen. His editor had told him that readers trust critics who praise precisely and criticize fairly, and Lucia deserved the same respect as any stranger.\n\nHis final draft opened with the risotto and the warm service, admitted that the second dinner disappointed him, and ended with a line he was proud of: \"A new restaurant with this much talent will be worth the splurge once it learns consistency.\"\n\nLucia called him on Sunday morning. He expected anger. Instead she said, \"You noticed the lamb before I did. Thank you.\"",
+    "words": "well-executed = bem executado · over-seasoned = temperado demais · hit or miss = irregular · worth the splurge = vale o gasto extra",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um crítico iniciante escolhe ser honesto e justo ao resenhar o restaurante de uma amiga.",
+        "Um crítico iniciante decide escrever só elogios para não perder a amizade com a dona do restaurante.",
+        "Marcus descarta a versão generosa demais e a dura demais, e escreve uma resenha equilibrada."
+      ],
+      [
+        "O que aconteceu no segundo jantar?",
+        "O cordeiro estava temperado demais e a sobremesa foi esquecível.",
+        "O risotto estava cremoso, mas o garçom foi grosseiro.",
+        "O texto descreve o cordeiro temperado demais, a sobremesa esquecível e o macarrão sem inspiração na segunda visita."
+      ],
+      [
+        "O que a reação final de Lucia revela?",
+        "Que ela valoriza uma crítica franca e reconhece o problema da cozinha.",
+        "Que ela está irritada, mas prefere esconder isso para não perder um cliente.",
+        "Ela diz que Marcus notou o problema do cordeiro antes dela e agradece, em vez de reagir com raiva."
+      ]
+    ],
+    "mission": [
+      "Você precisa escrever a crítica de um restaurante em que jantou: a comida foi irregular, mas o atendimento foi excelente. Escreva de 4 a 6 frases de resenha, com elogios, uma crítica suave e um veredito final.",
+      "Use well-executed, a touch, over-seasoned ou forgettable, além de impeccable para o atendimento; feche com a sua avaliação.",
+      "The appetizer was well-executed, with a golden crust and a clean flavor. The main course, however, was a touch over-seasoned, and dessert was forgettable. The service was impeccable, though, and the staff made us feel welcome. Overall, it is a promising place that is still hit or miss.",
+      "The editor says: \"Your review is too polite. Readers want a clear verdict: is it worth the splurge or not?\"",
+      "Mude o registro e dê um veredito claro, com condição, em uma ou duas frases.",
+      "For a special occasion, yes, because the service alone is worth it. For a casual dinner, I would wait until the kitchen is more consistent.",
+      "Com o professor, faça uma crítica oral de um filme, livro ou restaurante, com um elogio e uma ressalva."
+    ],
+    "turn": [
+      1,
+      "I'll send the photos of the dining room tomorrow.",
+      "O editor pergunta se o jantar vale o gasto extra. Falar das fotos não responde a isso, e a fala seguinte dá um veredito com ressalva."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "6",
+      "Tirar o salmão do cardápio e sugerir a truta",
+      "Tirar a truta do cardápio e sugerir o salmão",
+      "Qual é a ordem da chef sobre os peixes?"
+    ],
+    "change": [
+      "5",
+      "salmon",
+      "trout",
+      "Qual peixe acabou na cozinha"
+    ],
+    "grammar": [
+      "Fire table six, heard.",
+      "I understand. I'm starting table six now.",
+      "The cook said, \"Fire table six, ___!\" to show he understood.",
+      "heard",
+      "hear",
+      "Heard é a resposta curta usada nas cozinhas para confirmar uma ordem: ouvi e entendi. A forma hear não é usada como confirmação nesse contexto.",
+      "Fire table six, heard.",
+      "Fire table nine, heard.",
+      "Escreva duas falas de cozinha: uma ordem da chef e a confirmação do cozinheiro, usando Heard.",
+      "Fire table four, and 86 the halibut! Heard, Chef. Table four is two minutes out.",
+      "Reescreva como uma ordem de cozinha: Please start cooking the food for table six."
+    ],
+    "story": "Camille Osei had cooked at home for years, but her first night on the line at the Harbor Hotel felt like stepping into a storm. Two hundred guests were seated for a wedding, the brigade was already in a frenzy, and Chef Dmitri stood at the pass, calling orders in a voice that carried across the kitchen.\n\nShe had been told one rule: answer every call. \"Fire table twelve!\" Dmitri shouted. Camille froze. She knew what the words meant, but her mouth refused to say \"heard.\" Her silence cost thirty seconds, and the plates for table twelve slid out of order, which left her in the weeds.\n\nThen the oven failed. Short ribs for sixty guests were stuck at half temperature, and the whole line went quiet. Dmitri could have blamed the new cook, or he could have done the practical thing. He chose the practical thing. \"Eighty-six the short rib,\" he announced. \"Push the chicken. Camille, fire table twelve again.\"\n\n\"Heard, Chef,\" she said, louder than she expected.\n\nThe rest of the night came down to the wire. Camille called every time she plated, and the words stopped feeling like a script. By eleven, the last dessert left the kitchen, and the cooks shared a cold soda behind the walk-in.\n\n\"You froze once,\" Dmitri said, handing her a cup. \"Nobody who freezes once and answers forever after is a problem.\"",
+    "words": "frenzy = correria frenética · brigade = brigada de cozinha · 86 = tirar do cardápio · down to the wire = decidido no último minuto",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma cozinheira novata aprende a responder às ordens e a trabalhar sob pressão numa noite difícil.",
+        "Uma cozinheira novata é demitida depois de errar um pedido durante um casamento.",
+        "Camille trava no início, mas passa a confirmar as ordens e termina a noite aprovada pelo chef."
+      ],
+      [
+        "Qual problema obrigou o chef a tirar o prato de costela do cardápio?",
+        "O forno falhou e as costelas para sessenta pessoas ficaram em meia temperatura.",
+        "Os garçons anunciaram que os convidados não gostaram do prato.",
+        "O texto diz que o forno falhou e as costelas não cozinharam, por isso Dmitri mandou tirar o prato e sugerir o frango."
+      ],
+      [
+        "O que a frase final do chef sugere sobre sua atitude?",
+        "Que ele aceita erros iniciais se a pessoa aprende e responde com firmeza depois.",
+        "Que ele está decepcionado e acha que Camille não deveria voltar à cozinha.",
+        "Ele entrega um copo a ela e diz que quem trava uma vez e responde sempre depois não é um problema, uma aprovação indireta."
+      ]
+    ],
+    "mission": [
+      "Você é o chef de uma cozinha movimentada. O linguado acabou e uma mesa está esperando há vinte minutos. Escreva de 4 a 6 frases de ordens e explicações curtas para a equipe e para o salão.",
+      "Use 86, Fire table ..., two minutes out e Hot behind; inclua uma instrução para os garçons.",
+      "Eighty-six the halibut, and tell the servers to push the chicken instead. Fire table nine right now. Andre, table six is two minutes out, so call it the second it is plated. Hot behind! Keep the walkway clear, everyone.",
+      "A cook replies: \"Chef, table nine wants the halibut. They already ordered it. What do we tell them?\"",
+      "Mude o registro de ordem curta para uma explicação educada ao cliente, oferecendo uma alternativa.",
+      "Tell them we are very sorry, but the halibut is sold out, and offer the chicken or the trout with a dessert on the house.",
+      "Com o professor, simule uma cozinha movimentada: você dá as ordens e ele confirma com Heard."
+    ],
+    "turn": [
+      4,
+      "The walk-in freezer needs a new lock.",
+      "A chef pergunta em quais comandas Peter está atrasado. Falar do freezer não responde a isso, e a fala seguinte lista as mesas atrasadas."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Acima de 350 graus Fahrenheit o açúcar começa a queimar",
+      "Acima de 250 graus Fahrenheit o açúcar começa a queimar",
+      "A partir de que temperatura o açúcar começa a queimar?"
+    ],
+    "change": [
+      "5",
+      "oil",
+      "butter",
+      "O que foi adicionado rápido demais na maionese"
+    ],
+    "grammar": [
+      "You probably let it caramelize too long",
+      "You probably let it caramelize for too long.",
+      "Add the oil slowly, or the sauce won't ___ properly.",
+      "emulsify",
+      "emulsified",
+      "Depois de won't, usa-se o verbo na forma base: the sauce won't emulsify. A forma emulsified é passado ou particípio e não cabe aqui.",
+      "Heat can denature proteins, so egg whites coagulate.",
+      "Heat can denature proteins, so egg whites harden.",
+      "Explique em duas frases um processo da cozinha, como caramelizar, fermentar ou emulsionar, usando um verbo científico.",
+      "When you heat sugar past 350 degrees, it will caramelize and then burn. That is why you should watch the pan closely.",
+      "Reescreva com let it + verbo: Maybe you kept it on the heat for too long."
+    ],
+    "story": "Lucía Ferreira left a desk job in Boston to run a tiny dairy farm in Vermont, and for two years her neighbors loved her fresh cheese. Then the state inspector visited and handed her a polite letter about raw milk.\n\nLucía was torn. Raw milk cheese had a richer flavor, and her customers cherished it. Yet pasteurizing the milk would kill bacteria that could cause spoilage, or worse, sickness. Unsure of the science, she called her old classmate Dr. Vikram Patel, a food chemist. He listened to her worries and explained the basics. Heat can denature proteins, so the milk would still coagulate, and the right starter culture would ferment the lactose into the tangy flavors she loved.\n\n\"The flavor won't vanish,\" he said. \"It just needs the right recipe.\"\n\nShe spent the winter testing batches. The first cheese was rubbery because she overheated the milk. The second was soft and bland. The third, made with gentler heat and a longer aging period, surprised her. It was nutty and sharp, and the brine she used to wash the rind gave it a deep orange color.\n\nWhen the inspector returned in spring, Lucía offered him a slice. He chewed slowly and smiled. \"You made something safe and delicious,\" he said. Her neighbors agreed, and nobody complained about the change.",
+    "words": "pasteurize = pasteurizar · spoilage = deterioração · coagulate = coagular · ferment = fermentar · brine = salmoura",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma produtora de queijo aprende a pasteurizar o leite sem perder o sabor que os clientes valorizam.",
+        "Uma produtora de queijo desiste de fazer queijo depois que o inspetor proíbe o leite cru.",
+        "Lucía testa receitas com leite pasteurizado até obter um queijo seguro e saboroso, aprovado pelo inspetor."
+      ],
+      [
+        "Por que o primeiro queijo saiu borrachudo?",
+        "Porque ela aqueceu demais o leite.",
+        "Porque ela esqueceu de usar a cultura de fermentação.",
+        "O texto diz que o primeiro queijo ficou borrachudo porque o leite foi superaquecido."
+      ],
+      [
+        "O que a reação do inspetor no final sugere?",
+        "Que o queijo pasteurizado atendeu tanto à segurança quanto ao sabor.",
+        "Que ele continua preocupado com o leite cru, apesar de gostar do queijo.",
+        "Ele sorri e diz que ela fez algo seguro e delicioso, o que indica aprovação das duas exigências."
+      ]
+    ],
+    "mission": [
+      "Um amigo quer fazer picles em casa e pergunta como funciona. Escreva de 4 a 6 frases explicando o processo e os cuidados, com verbos de ciência dos alimentos.",
+      "Use brine, ferment, spoilage ou preservative e explique por que o sal ajuda; termine com um cuidado de segurança.",
+      "The brine works as a preservative because salt slows spoilage. If you leave the vegetables out, they will also ferment and become tangy. Keep them submerged, or mold may grow. If anything smells wrong, throw it out.",
+      "Your friend asks: \"Can't I just skip the salt? I'm trying to eat less of it.\"",
+      "Discorde com cuidado, explicando o risco, e sugira uma alternativa.",
+      "I'd be careful, because without enough salt the vegetables could spoil instead of ferment. You could use less salt and keep them in the fridge.",
+      "Com o professor, explique em poucas frases um processo simples da cozinha, como por que o pão cresce ou por que a clara endurece."
+    ],
+    "turn": [
+      2,
+      "I think the lab report is due on Friday.",
+      "A aluna pergunta se a crosta marrom do bife é o mesmo processo do caramelo. Falar do prazo do relatório não responde a isso, e a fala seguinte explica a reação de Maillard."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "A fazenda fica a 32 milhas da cozinha",
+      "A fazenda fica a 52 milhas da cozinha",
+      "A que distância fica a fazenda da cozinha do chef?"
+    ],
+    "change": [
+      "1",
+      "six",
+      "ten",
+      "Tamanho da fazenda, em acres"
+    ],
+    "grammar": [
+      "Can you trace the eggs back to a specific flock?",
+      "Can you tell me which flock the eggs came from?",
+      "I'm trying to keep food miles ___ fifty.",
+      "under",
+      "by",
+      "Para indicar um limite máximo, usa-se under: keep food miles under fifty. A preposição by não expressa limite nesse contexto.",
+      "Every carton is traceable by date and coop.",
+      "Every carton is traceable by date and farm.",
+      "Escreva duas perguntas a um fornecedor sobre a origem de um ingrediente, usando traceable ou food miles.",
+      "Is this honey traceable to a single farm? And how many food miles does it travel before it reaches us?",
+      "Reescreva com trace back to: Where did these eggs come from?"
+    ],
+    "story": "Grace Tanaka managed the cafeterias for a school district in Oregon, and she had a reputation for asking awkward questions. When the district promised \"locally sourced\" lunches, she was the only person who asked how local was local.\n\nThe answer was uncomfortable. Their main supplier trucked in vegetables from four states away, and the paperwork was too vague to trace any of it. Grace drove out to visit a grower named Henrik Lund, a smallholder who farmed twelve acres just outside town. His carrots were smaller and more irregular than the ones in the supplier's catalog, and they cost nearly forty percent more.\n\nShe faced a real dilemma. The district's budget was tight, and parents complained about prices. But Henrik could tell her the exact field, the exact week, and even the exact row where each crate had grown. The food miles were almost nothing, and a student could literally visit the farm.\n\nGrace made a compromise. She kept the big supplier for staples, such as rice and flour, and moved carrots, apples and eggs to Henrik and two other nearby farms. She also put a map on the cafeteria wall showing where each ingredient came from.\n\nIn October, a fifth grader asked if he could pick apples at the farm, and Henrik invited the whole class. Grace had planned the program for the budget and the paperwork. She had not expected it to become a field trip.",
+    "words": "locally sourced = de origem local · smallholder = pequeno produtor · food miles = distância percorrida pelo alimento · grower = produtor",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma gestora de refeitórios transforma uma promessa vaga de produtos locais em compras rastreáveis, com um compromisso realista.",
+        "Uma gestora de refeitórios troca todos os fornecedores por fazendas locais, ignorando o orçamento.",
+        "Grace mantém o grande fornecedor para itens básicos e leva só alguns produtos para fazendas próximas."
+      ],
+      [
+        "Por que Grace se preocupou com a promessa do distrito?",
+        "Porque os vegetais vinham de quatro estados de distância e a documentação era vaga demais.",
+        "Porque o fornecedor principal cobrava preços muito baixos e oferecia produtos frescos.",
+        "O texto diz que a papelada era vaga demais para rastrear a origem e que o transporte era longo."
+      ],
+      [
+        "O que o convite de Henrik no final sugere?",
+        "Que a rastreabilidade trouxe benefícios educativos que a gestora não havia previsto.",
+        "Que o programa foi cancelado porque os alunos preferiam frutas do supermercado.",
+        "O convite à turma mostra que a compra local virou uma experiência educativa, algo que ela não havia planejado."
+      ]
+    ],
+    "mission": [
+      "Você quer comprar ovos e queijo diretamente de uma pequena fazenda para o seu restaurante. Escreva de 4 a 6 frases com perguntas sobre a origem dos produtos e o motivo dessas perguntas.",
+      "Use traceable, food miles, pasture-raised ou artisanal, e explique por que a origem importa para os seus clientes.",
+      "Could you tell me whether these eggs are pasture-raised and traceable to a specific flock? My customers care about where their food comes from. I'm also trying to keep food miles low, so I'd like to know how far your farm is from my kitchen. If the cheese is artisanal, I'd love to see how it's made.",
+      "The farmer says: \"My prices are higher than the supermarket's. Why should you pay more?\"",
+      "Responda com um argumento de valor, sem desvalorizar o preço do produtor.",
+      "Your price reflects the quality and the transparency. My customers will pay more for a product they can trace to a single farm.",
+      "Com o professor, explique de onde vêm os alimentos que você compra com mais frequência e se você consegue rastreá-los."
+    ],
+    "turn": [
+      6,
+      "I'll take two dozen eggs and a jar of honey.",
+      "O chef pergunta a distância entre a fazenda e a cozinha. Fazer um pedido de compra não responde a isso, e a fala seguinte informa a distância em milhas."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "6",
+      "A cozinha tem uma fritadeira exclusiva, então as batatas são seguras para celíacos",
+      "A cozinha usa a mesma fritadeira para tudo, mas troca o óleo todo dia",
+      "O que a cozinha faz com a fritadeira?"
+    ],
+    "change": [
+      "7",
+      "gluten",
+      "lactose",
+      "A que o primo tem intolerância"
+    ],
+    "grammar": [
+      "Does the pad thai sauce label say it may contain traces of peanuts?",
+      "Does the label warn that the sauce could have a little peanut in it?",
+      "The label says it may contain traces ___ peanuts.",
+      "of",
+      "from",
+      "A expressão fixa é traces of + ingrediente: traces of peanuts. Com from, a frase muda de sentido e deixa de ser a fórmula usada em rótulos.",
+      "The label says it may contain traces of peanuts.",
+      "The label says it may contain traces of walnuts.",
+      "Escreva duas frases para informar um garçom sobre uma restrição alimentar e pedir uma confirmação sobre contaminação cruzada.",
+      "I have a severe shellfish allergy. Could you confirm that my dish won't be prepared on the same surface as shrimp?",
+      "Reescreva com may contain: Possibly there is a little soy in this sauce."
+    ],
+    "story": "Jun Park ran a food truck called Sizzle & Pop, and his fried chicken had a line every Friday. So he was unprepared for the customer who did not order anything.\n\nA young woman named Tessa stood in front of the window, reading his menu twice. \"I have celiac disease,\" she said quietly. \"Does your fryer handle only chicken, or do you fry other things in it, too?\" Jun opened his mouth to say yes, it was fine, and then stopped. His fries were cooked in the same oil as his breaded chicken. Every basket could carry traces of wheat.\n\nHe had always considered allergen questions a nuisance. A dietary restriction seemed like a fussy preference, not a medical condition. Tessa's calm politeness changed his mind. She was not asking for special treatment; she was asking whether the food could make her sick.\n\nJun told her the truth. Then he did something unexpected: that weekend he bought a small second fryer, labeled it for gluten-free food only, and kept a separate prep area at the back of the truck. He wrote \"celiac-safe fries\" on the board.\n\nIt cost him three hundred dollars and a full day of cleaning. But the next Friday, Tessa returned with five friends, and all of them ordered fries. Jun watched her eat the first one with a relieved smile, and for once he did not mind that the line was long.",
+    "words": "celiac = celíaco · dietary restriction = restrição alimentar · separate prep area = área de preparo separada · traces = traços",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um dono de food truck passa a levar a sério uma restrição alimentar e adapta sua cozinha para atender um cliente.",
+        "Um dono de food truck decide parar de atender clientes com restrições para não complicar a operação.",
+        "Jun compra uma segunda fritadeira e cria uma área separada para oferecer batatas seguras para celíacos."
+      ],
+      [
+        "Por que Jun hesitou antes de responder a Tessa?",
+        "Porque percebeu que as batatas eram fritas no mesmo óleo do frango empanado.",
+        "Porque não entendeu a pergunta e esperava que ela pedisse o frango.",
+        "O texto diz que ele ia dizer que estava tudo bem, mas lembrou que as batatas e o frango empanado usavam o mesmo óleo."
+      ],
+      [
+        "O que o retorno de Tessa com cinco amigos sugere?",
+        "Que a decisão de Jun conquistou a confiança dela e gerou novos clientes.",
+        "Que Tessa voltou para reclamar do preço das batatas.",
+        "Ela voltou acompanhada e todos pediram batatas, sinal de que a mudança trouxe confiança e novos clientes."
+      ]
+    ],
+    "mission": [
+      "Você vai a um restaurante com um amigo que tem alergia grave a castanhas. Escreva de 4 a 6 frases para avisar o garçom e perguntar sobre os riscos da cozinha.",
+      "Use allergen, cross-contamination ou may contain traces e peça uma confirmação de que haverá um cuidado especial.",
+      "My friend has a severe nut allergy, so I'd like to check a few things. Does the label say the sauce may contain traces of nuts? Is there a risk of cross-contamination in the kitchen? Could the chef prepare his meal in a separate prep area with clean pans? Please let us know if we should choose a different dish.",
+      "The server says: \"The chef isn't available to answer that right now. Would you like to order anyway?\"",
+      "Diga que não vai pedir sem a confirmação e proponha uma alternativa segura.",
+      "I'm afraid we would rather wait until the chef confirms it. In the meantime, could you bring us the ingredient list for the simplest dishes?",
+      "Com o professor, simule um diálogo em que você informa uma restrição alimentar e pede uma confirmação de segurança."
+    ],
+    "turn": [
+      5,
+      "I'd like a table by the window next time.",
+      "O cliente pergunta se a cozinha pode usar uma área separada e panelas limpas. Falar de mesa na janela não responde a isso, e a fala seguinte confirma a fritadeira exclusiva."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Passeio de carruagem particular às dez horas",
+      "Passeio de carruagem particular às duas horas",
+      "O que o concierge oferece para o dia seguinte?"
+    ],
+    "change": [
+      "4",
+      "champagne",
+      "wine",
+      "Bebida oferecida com os cumprimentos da casa"
+    ],
+    "grammar": [
+      "Allow me to arrange a private carriage ride.",
+      "Let me arrange a private carriage ride.",
+      "Allow me ___ a table for you.",
+      "to book",
+      "booking",
+      "Depois de Allow me, vem to + verbo na forma base: Allow me to book. A forma booking não se encaixa nessa fórmula de cortesia.",
+      "Allow me to arrange a private carriage ride.",
+      "Allow me to arrange a private boat ride.",
+      "Escreva duas frases de um concierge atendendo um hóspede, usando Allow me to e at your convenience.",
+      "Allow me to arrange a car for the airport. I'd be delighted to confirm the time at your convenience.",
+      "Reescreva com uma fórmula de cortesia: I will book a taxi for you."
+    ],
+    "story": "On his first week as night concierge at the Magnolia Inn in Charleston, Daniel Okoye learned that the hotel prized two things: discretion and impeccable manners. His manager, Mrs. Hale, had given him a single piece of advice. \"Never say no. Say what we can do.\"\n\nOn Thursday evening, a guest named Mrs. Whitlock approached the concierge desk with an impossible request. She wanted a table for eight at the city's most popular restaurant, tonight, at eight. Daniel called, and the answer was clear: fully booked until Saturday. He swallowed the word \"no.\"\n\nInstead, he said, \"Allow me to make a few calls, and I'd be delighted to find something special.\" He called a friend who ran a small supper club in the old market, and the chef agreed to cook a tailor-made menu for the group in a private room. It was not the restaurant Mrs. Whitlock had wanted, but it was bespoke.\n\nHe returned with the news, hoping she would not be offended. She looked surprised and then pleased. \"You're telling me I get a private chef instead of a crowded dining room?\"\n\n\"With our compliments, a bottle of local wine is included,\" Daniel added, and the turndown service would be delayed until the family returned, at their convenience.\n\nThe next morning, Mrs. Whitlock left a note on the desk. It said only, \"Please keep the hotel unchanged. It was perfect.\"",
+    "words": "concierge desk = mesa do concierge · bespoke = sob medida · tailor-made = feito sob medida · with our compliments = com os cumprimentos da casa",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um concierge iniciante transforma um pedido impossível em uma solução atraente, sem dizer não ao hóspede.",
+        "Um concierge iniciante recusa um pedido impossível e perde a confiança de uma hóspede importante.",
+        "Daniel segue a regra de oferecer o que é possível e propõe um jantar particular que agrada à hóspede."
+      ],
+      [
+        "Por que Daniel não conseguiu a mesa no restaurante mais popular?",
+        "Porque o restaurante estava lotado até sábado.",
+        "Porque o restaurante só aceitava reservas para quatro pessoas.",
+        "O texto diz que o restaurante estava totalmente reservado até sábado."
+      ],
+      [
+        "O que o bilhete final de Mrs. Whitlock sugere?",
+        "Que ela ficou muito satisfeita e quer que o hotel continue como está.",
+        "Que ela ainda está irritada e pretende procurar outro hotel na cidade.",
+        "O bilhete pede que o hotel continue igual e diz que foi perfeito, sinal claro de aprovação."
+      ]
+    ],
+    "mission": [
+      "Você é concierge e uma hóspede pede um restaurante tranquilo para um aniversário de casamento, mas a reserva desejada está esgotada. Escreva de 4 a 6 frases oferecendo uma alternativa com elegância.",
+      "Use Allow me to, I'd be delighted to, with our compliments ou at your convenience, sem dizer não de forma seca.",
+      "I'm afraid the restaurant you mentioned is fully booked this evening. Allow me to suggest a quieter place nearby, where I'd be delighted to reserve a corner table. With our compliments, a bottle of champagne will be waiting at your table. I can confirm the reservation at your convenience.",
+      "The guest says: \"We would rather have a table at the first restaurant. Can't you get us in tomorrow?\"",
+      "Aceite o novo pedido com cortesia e proponha um plano para o dia seguinte.",
+      "Of course. Allow me to place you on the waiting list for tomorrow, and I'll call you the moment a table opens.",
+      "Com o professor, simule um atendimento de hotel: você recebe um pedido e responde com fórmulas de cortesia."
+    ],
+    "turn": [
+      7,
+      "The carriage ride was the highlight of our trip yesterday.",
+      "O hóspede pede ao concierge que providencie passagens do transporte. Comentar o passeio de ontem não responde a isso, e a fala seguinte oferece uma chamada de despertar."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Limitar novas construções para proteger a frota pesqueira",
+      "Limitar o número de barcos para proteger a praia",
+      "O que a prefeitura faz para preservar a cidade?"
+    ],
+    "change": [
+      "8",
+      "two",
+      "three",
+      "Quantas noites a escritora quer estender a estadia"
+    ],
+    "grammar": [
+      "The beach is unspoilt",
+      "The beach has not been ruined by tourism.",
+      "Your inn is only a stone's throw ___ the docks.",
+      "from",
+      "of",
+      "A expressão natural é a stone's throw from + lugar: a um passo de. Com of, a frase perde a colocação usual.",
+      "Tucked away on the coast, it's a hidden gem.",
+      "Tucked away on the coast, it's a quiet gem.",
+      "Escreva duas frases de um texto de viagem descrevendo um lugar charmoso, com tucked away e hidden gem.",
+      "Tucked away in the hills, this village is a hidden gem. The quaint shops and unhurried pace make it unforgettable.",
+      "Reescreva com um estilo de blog: The village is far from the main road and very pretty."
+    ],
+    "story": "Jess Moreno had written for the travel section of a big magazine for twelve years, and she knew every travel-writing trick. Her editor wanted \"hidden gem\" in the headline of her next article. Jess wanted to write the truth instead, which was more complicated.\n\nShe had found Pelham Cove by accident, after a wrong turn off the coastal highway in Maine. Tucked away behind a ridge of pines, it was a village of cobbled lanes, quaint shops and a small fishing fleet that left the harbor at dawn. The beach was unspoilt, with no hotels and no souvenir stands. Her room at the inn was a stone's throw from the water, and she woke each morning to the sound of engines and gulls.\n\nThe town was steeped in history, and nobody seemed in a hurry. A woman at the bakery told her, proudly, that the council had voted down a resort twice.\n\nJess faced a dilemma. A glowing feature would bring readers, and readers would bring crowds. The very things she loved, the silence and the unhurried pace, would disappear. But her editor expected a story, and the locals could use the business.\n\nShe wrote it carefully. The article described the village honestly, praised its charm, and asked visitors to respect it, to arrive by the morning ferry, stay in small inns, and leave no trace. Whether readers would listen, she could not say, but she ended the piece with a promise to return.",
+    "words": "tucked away = escondido · unspoilt = intocado, preservado · quaint = pitoresco · a stone's throw = a um passo · steeped in = cheio de",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma jornalista de viagem hesita em divulgar um vilarejo preservado e decide escrever de forma honesta e respeitosa.",
+        "Uma jornalista de viagem decide esconder o vilarejo dos leitores para que ninguém descubra o lugar.",
+        "Jess publica o artigo, mas pede aos visitantes que respeitem o lugar, em vez de escondê-lo ou explorá-lo."
+      ],
+      [
+        "Por que Jess se preocupa com um artigo muito elogioso?",
+        "Porque mais leitores trariam multidões e ameaçariam a tranquilidade do lugar.",
+        "Porque o editor proibiu o uso da expressão hidden gem no título.",
+        "O texto diz que leitores trazem multidões, e o silêncio e o ritmo calmo desapareceriam."
+      ],
+      [
+        "O que a promessa final de Jess sugere sobre ela?",
+        "Que ela se apegou ao vilarejo e quer apoiá-lo com respeito.",
+        "Que ela se arrependeu do artigo e pretende retirá-lo da revista.",
+        "Ela termina o artigo com a promessa de voltar, o que mostra afeto pelo lugar e desejo de visitá-lo com respeito."
+      ]
+    ],
+    "mission": [
+      "Você escreve um blog de viagem e quer descrever uma cidade pequena que visitou, sem soar como clichê. Escreva de 4 a 6 frases com descrição, um ponto forte e um conselho aos visitantes.",
+      "Use tucked away, quaint, a hidden gem, steeped in ou a stone's throw, e termine com um pedido de respeito ao lugar.",
+      "Tucked away in the hills, this village is a hidden gem. The cobbled lanes are lined with quaint shops, and the old church is steeped in history. My room was a stone's throw from the market square. If you visit, please support the small businesses and keep the place as peaceful as you found it.",
+      "Your editor says: \"Readers will want more details. Where exactly is it, and how do they get there?\"",
+      "Explique que prefere dar algumas informações sem expor demais o lugar e justifique.",
+      "I'd rather give the region than the exact address. A crowd could spoil what makes the place special.",
+      "Com o professor, descreva uma cidade ou bairro que você conhece como se estivesse escrevendo um texto de viagem."
+    ],
+    "turn": [
+      8,
+      "The bakery opens at seven on Sundays.",
+      "A escritora pergunta se pode estender a estadia por duas noites. Informar o horário da padaria não responde a isso, e a fala seguinte aceita o pedido e reserva o quarto."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Ela levou sessenta tortas",
+      "Ela levou cento e sessenta tortas",
+      "Quantas tortas a padeira levou ao festival?"
+    ],
+    "change": [
+      "0",
+      "three",
+      "five",
+      "Quantas centenas de pessoas havia na fila"
+    ],
+    "grammar": [
+      "Two weeks went into this recipe; it's a labor of love.",
+      "I spent two weeks on this recipe because I truly care about it.",
+      "Two weeks went ___ this recipe.",
+      "into",
+      "onto",
+      "Go into indica o tempo e o esforço investidos em algo: two weeks went into this recipe. Onto não expressa investimento de esforço.",
+      "The mayor called the tart her favorite signature dish.",
+      "The mayor called the tart her favorite crowd-pleaser.",
+      "Escreva duas frases sobre um evento gastronômico, usando signature dish ou labor of love.",
+      "Her signature dish drew a line around the block. It was clearly a labor of love, and everyone could taste it.",
+      "Reescreva com go into: I put two weeks of work into this recipe."
+    ],
+    "story": "Omar Reyes had directed the Alder Falls Food Festival for six years, and he knew that every disaster announces itself politely. This year it arrived as a text message from the head judge of the bake-off: \"Stuck in a snowstorm two states away. Sorry.\"\n\nHe had four hours. Thousands of visitors were already strolling through the tents, and a line around the block had formed at the booth of a cheese maker who had appeared in a magazine. The bake-off was the heart of the festival, and without a respected judge, the prize would feel hollow. Omar considered canceling the contest and handing out ribbons instead. It would have been safe, and deeply disappointing.\n\nInstead, he did something bolder. He asked the bakers themselves to vote, but not for their own entries. Each baker tasted and ranked every other dish, and the public could add a sticker to their favorite. It was messy, and it took twice as long, but the tent filled with neighbors arguing happily about pastry.\n\nThe winner was a grandmother's apple pie, a labor of love that had been in her family for decades. By six o'clock, the communal dinner began on long tables under strings of lights, and the conversation was warmer than it had ever been.\n\nOmar sat down with a plate of food and finally relaxed. Tomorrow he would write a thank-you note to the judge. It would begin, \"Next year, please check the weather.\"",
+    "words": "food festival = festival gastronômico · bake-off = concurso de confeitaria · a line around the block = fila que dá a volta no quarteirão · labor of love = trabalho feito com carinho · communal = comunitário",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um organizador de festival transforma a ausência do jurado principal em uma solução criativa que envolve toda a comunidade.",
+        "Um organizador de festival encerra o concurso de confeitaria porque o jurado principal não chegou.",
+        "Omar substitui o jurado por uma votação entre os próprios confeiteiros e o público, e o concurso continua."
+      ],
+      [
+        "Por que Omar hesitou em manter o concurso?",
+        "Porque sem um jurado respeitado o prêmio pareceria vazio.",
+        "Porque não havia confeiteiros suficientes inscritos no festival.",
+        "O texto diz que o concurso era o coração do festival e que, sem um jurado respeitado, o prêmio perderia o valor."
+      ],
+      [
+        "O que o fim da história sugere sobre o clima do festival?",
+        "Que a solução improvisada criou um ambiente mais caloroso e participativo do que nos anos anteriores.",
+        "Que o festival ficou tenso e os visitantes reclamaram da demora.",
+        "A votação bagunçada e o jantar comunitário deixaram a conversa mais calorosa do que nunca, segundo o texto."
+      ]
+    ],
+    "mission": [
+      "Você organiza um pequeno festival de comida e um imprevisto pode atrapalhar o evento. Escreva de 4 a 6 frases explicando o problema, a sua decisão e como ela beneficia os visitantes.",
+      "Use food festival, bake-off, crowd-pleaser, communal ou labor of love, e explique por que a sua decisão é a melhor.",
+      "A storm is coming, so we will move the bake-off into the firehouse. It is less spacious, but the contestants' labor of love deserves a proper audience. We will also serve the communal dinner indoors, with long tables and plenty of room to savor the food. The festival will feel cozier, and nobody will go home disappointed.",
+      "A vendor says: \"My stand is too big for the firehouse. Are you asking me to shut down?\"",
+      "Mude para um tom mais diplomático e ofereça uma alternativa concreta ao vendedor.",
+      "Not at all. You can serve from a smaller table inside, and we'll put a sign outside so that everyone knows where to find you.",
+      "Com o professor, recapitule o bloco: descreva em voz alta um evento gastronômico usando pelo menos cinco palavras das aulas 271 a 279."
+    ],
+    "turn": [
+      6,
+      "I'd like to buy a T-shirt from the souvenir tent.",
+      "A padeira pergunta se os jurados ainda decidirão o vencedor até as três. Falar de uma camiseta não responde a isso, e a fala seguinte confirma o horário e o jantar comunitário."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Carregamento às dez e horário limite às 11h30",
+      "Carregamento às 11h30 e horário limite às dez",
+      "Quando os estivadores começam e qual é o horário limite?"
+    ],
+    "change": [
+      "1",
+      "weight",
+      "address",
+      "O que está errado no conhecimento de embarque"
+    ],
+    "grammar": [
+      "Goods in transit cannot be loaded without matching paperwork.",
+      "Goods in transit may not be loaded unless the paperwork matches.",
+      "No container can be loaded ___ a matching bill of lading.",
+      "without",
+      "despite",
+      "Without significa sem: a carga não pode ser embarcada sem o documento compatível. Despite indica contraste (apesar de) e inverteria o sentido da regra.",
+      "The cut-off time is 11:30.",
+      "The cut-off time is 10:30.",
+      "Escreva duas frases explicando a um cliente o que acontece com uma carga que perde o horário limite, usando without ou unless.",
+      "Nothing ships without a matching bill of lading. If the container misses the cut-off time, the owner pays demurrage.",
+      "Reescreva com unless: Goods in transit cannot be loaded without matching paperwork."
+    ],
+    "story": "Marguerite Dufresne had supervised the night shift at the Savannah terminal for six years, and she trusted her instincts about paperwork. At 9:40 p.m., a clerk slid a bill of lading across her desk. Container 48, bound for Hamburg, listed nine tons of machine parts, but the scale at the gate had read eleven.\n\nThe error looked small, yet Marguerite knew how small errors grow. The cut-off time was midnight, and the stevedores were already lifting boxes in the container yard. If the container missed the vessel, the shipper would owe demurrage and extra dock fees, and the client, an impatient engineer named Bram, had already called twice. \"Just ship it,\" he said. \"Nobody checks the weight.\"\n\nMarguerite hesitated. Were she to let it go, the paper would contradict the freight, and a customs officer in Hamburg could hold the whole lot for weeks. Were she to pull it, she would disappoint a client and explain a costly delay to her manager. Not once in six years had she signed a document she knew to be wrong.\n\nShe pulled the container, called the shipper, and waited. A corrected copy arrived at 11:20, ten minutes before the cut-off time, and the stevedores loaded the box last. Bram never thanked her. Still, when the vessel cleared the harbor, Marguerite allowed herself a quiet cup of coffee, satisfied that the cargo and the paper finally told the same story.",
+    "words": "bill of lading = conhecimento de embarque · stevedore = estivador · demurrage = sobreestadia · cut-off time = horário limite",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma supervisora recusa embarcar um contêiner com documento errado, mesmo sob pressão do cliente.",
+        "Uma supervisora consegue economizar taxas portuárias ao embarcar um contêiner mais cedo.",
+        "O texto gira em torno da decisão de Marguerite de retirar o contêiner 48 até que o documento fosse corrigido."
+      ],
+      [
+        "Qual era o problema no contêiner 48?",
+        "O peso no documento era diferente do peso medido na balança.",
+        "O destino do contêiner estava escrito com o nome de outro porto.",
+        "O documento indicava nove toneladas, mas a balança do portão marcou onze."
+      ],
+      [
+        "O que a última frase sugere sobre Marguerite?",
+        "Ela valoriza mais a coerência entre carga e documento do que o agradecimento do cliente.",
+        "Ela se arrependeu da decisão e esperava que o cliente a perdoasse.",
+        "Mesmo sem gratidão de Bram, ela fica satisfeita porque o frete e o papel finalmente contavam a mesma história."
+      ]
+    ],
+    "mission": [
+      "Você supervisiona um cais e um cliente pressiona para embarcar uma carga com documentação incorreta. Escreva de 4 a 6 frases recusando o embarque, explicando o risco e propondo uma alternativa.",
+      "Use without ou unless para dar a regra, cite o risco (customs, demurrage) e ofereça um prazo realista para a correção.",
+      "I understand the pressure, but I cannot load container 48 without a matching bill of lading. If the weight is wrong, customs could hold the whole shipment for weeks. Please ask the shipper for a corrected copy. Unless it arrives before the cut-off time, we will have to leave the box behind and accept the demurrage. I would rather pay that than risk a far bigger fine.",
+      "The client says: \"If I sign a letter taking full responsibility, will you load it anyway?\"",
+      "Responda mantendo a recusa, mas em tom cortês e explicando por que uma carta não resolve o problema.",
+      "I appreciate the offer, but a letter will not change what customs sees on the paper. The safest route is a corrected document, and I will help you get it.",
+      "Com o professor, discuta: quando é razoável seguir uma regra à risca e quando um supervisor deve ter flexibilidade?"
+    ],
+    "turn": [
+      5,
+      "I think the forklift needs new tires before the winter.",
+      "A pergunta era o que acontece se o caixote perder o prazo. Falar dos pneus da empilhadeira não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Tempestades em Ohio",
+      "Um erro no endereço de entrega",
+      "Segundo a atendente, por que a remessa atrasou?"
+    ],
+    "change": [
+      "1",
+      "Monday",
+      "Friday",
+      "Dia em que o pedido era esperado"
+    ],
+    "grammar": [
+      "Your shipment was held up by the storms in Ohio.",
+      "The storms in Ohio held up your shipment.",
+      "Several trucks were held up ___ the storm.",
+      "by",
+      "of",
+      "Na voz passiva, o agente que causa a ação vem com by: held up by the storm. A preposição of não marca o agente da passiva.",
+      "This is beyond our control.",
+      "This is within our control.",
+      "Escreva duas frases de um aviso de atraso a clientes, explicando a causa com a voz passiva e pedindo paciência.",
+      "Your order was held up by inclement weather. Please bear with us while we reroute the trucks.",
+      "Reescreva na voz passiva: The storms in Ohio held up your shipment."
+    ],
+    "story": "Hadiya Bekele had written hundreds of delay notices for Northline Freight, and she disliked every one. On Tuesday morning, a winter storm dropped ice across Ohio, and by noon the Dayton hub had ground to a halt. Forty thousand parcels were held up, several trucks were tied up behind a closed highway, and her inbox was filling with angry customers.\n\nHer supervisor wanted a reassuring message: \"Your delivery will arrive Thursday.\" Hadiya doubted it. The snarl was severe, and a single hiccup on the rerouted roads could push everything back another two days. Yet an honest window sounded weak, and customers hate vague answers almost as much as bad news.\n\nShe drafted two versions. The first promised Thursday. The second explained that inclement weather had caused the delay, that the situation was beyond their control, and that a revised estimate would follow by email at six. It closed simply: \"Please bear with us.\"\n\nAfter some thought, she sent the second one. Had she promised Thursday, she would have broken that promise by Friday, and trust is hard to rebuild. By evening, replies arrived. Some were curt, but many said, in effect, thanks for being straight with us. One furniture-store owner even offered to rearrange his crew's schedule. Hadiya read that note twice before going home.",
+    "words": "held up = retido, atrasado · snarl = congestionamento · revised estimate = estimativa revisada · bear with us = tenha paciência conosco",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma funcionária escolhe avisar os clientes com honestidade, em vez de prometer uma data improvável.",
+        "Uma funcionária consegue resolver o congestionamento do centro de distribuição em um dia.",
+        "O foco é a escolha entre uma promessa otimista e uma mensagem honesta sobre o atraso."
+      ],
+      [
+        "O que a segunda versão do aviso prometia aos clientes?",
+        "Uma estimativa revisada por e-mail às seis da tarde.",
+        "A entrega garantida na quinta-feira.",
+        "Foi a primeira versão que prometia quinta; a segunda falava de uma estimativa revisada às seis."
+      ],
+      [
+        "Por que Hadiya rejeitou a mensagem que seu supervisor queria?",
+        "Porque achava que uma promessa quebrada destruiria a confiança dos clientes.",
+        "Porque a empresa era proibida de informar datas de entrega.",
+        "Ela diz que, se prometesse quinta, quebraria a promessa até sexta, e a confiança é difícil de reconstruir."
+      ]
+    ],
+    "mission": [
+      "Você trabalha no atendimento de uma transportadora e uma tempestade atrasou centenas de entregas. Escreva de 4 a 6 frases explicando a causa, pedindo paciência e oferecendo uma nova estimativa sem prometer demais.",
+      "Use a voz passiva (was held up by), um conector formal (however, although) e uma expressão como beyond our control.",
+      "Your shipment was held up by the storms in Ohio, and we sincerely apologize. Several trucks were tied up behind a closed highway, which is beyond our control. Although we cannot promise a date yet, you will receive a revised estimate by email tonight. Please bear with us while we reroute your order. We will also notify you the moment the truck leaves the hub.",
+      "A customer writes: \"I have a crew waiting on Thursday. Can you guarantee the delivery?\"",
+      "Responda sem garantir a data, mas ofereça uma alternativa concreta para o cliente se organizar.",
+      "I cannot guarantee Thursday, but I can tell you the truck should arrive between Thursday and Friday morning. I suggest rescheduling your crew for Friday, and I will confirm as soon as the route is clear.",
+      "Com o professor, debata: em uma crise, é melhor dar uma data otimista ou uma janela honesta e mais longa? Por quê?"
+    ],
+    "turn": [
+      3,
+      "My daughter starts piano lessons on Wednesday afternoon.",
+      "O cliente perguntou se era um contratempo ou algo mais sério. As aulas de piano da filha não respondem a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Na página três, carimbado em Tashkent",
+      "Na página dois, carimbado em Istambul",
+      "Onde está o comprovante de origem no dossiê?"
+    ],
+    "change": [
+      "4",
+      "porcelain",
+      "glass",
+      "Material que o código tarifário cobre"
+    ],
+    "grammar": [
+      "Anything I find that is contraband gets seized, but so far everything matches.",
+      "Anything I find that is contraband is seized, but so far everything matches.",
+      "Anything that is contraband ___ seized at the border.",
+      "gets",
+      "does",
+      "O get-passive (gets seized) é comum no inglês falado para eventos, especialmente os inesperados. Does não forma a passiva: does seized é incorreto.",
+      "Nothing here is restricted.",
+      "Nothing here is expensive.",
+      "Escreva duas frases sobre uma inspeção aduaneira, usando gets seized ou gets held para descrever o que acontece sem documentos.",
+      "Any crate without a proof of origin gets held at customs. If something is contraband, it gets seized immediately.",
+      "Reescreva com gets: Anything I find that is contraband is seized."
+    ],
+    "story": "Camille Laurent had spent two years building a tiny shop in Portland that sold hand-carved olive-wood spoons, and her first full container from Tunisia was finally in the port. Then came the call: the shipment had been held at customs for a spot check, and nothing would move until an officer was satisfied.\n\nHer customs broker, Anders, offered a shortcut. \"There is a cheaper tariff code for plain wooden utensils,\" he said. \"Use it, and the import duty drops by half.\" The spoons were painted with a decorative finish, which placed them under a different heading, but Anders shrugged. \"Nobody will notice, and the savings are real.\" Camille, who was nearly out of cash, felt tempted.\n\nShe imagined the alternative: a seized container, a fine, and a reputation as an importer who cuts corners. Worse, the consignee named on the papers was her, so the responsibility was hers alone. Were the officer to find the mismatch, no apology would undo it. Still, paying the full duty meant she could not restock her window display.\n\nShe told Anders to use the correct code and to attach the proof of origin stamped in Sfax. The inspection took two days, and the officer opened three crates before nodding. Nothing was contraband, nothing was missing, and the file was clean. Camille paid the higher duties with a sigh, but she slept well that night, and the officer's parting remark stayed with her: \"Honest paperwork is the fastest route through here.\"",
+    "words": "consignee = destinatário da carga · tariff code = código tarifário · import duty = imposto de importação · proof of origin = comprovante de origem",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma importadora resiste a uma declaração falsa e enfrenta a inspeção com documentos corretos.",
+        "Uma importadora descobre que sua carga foi apreendida por conter contrabando.",
+        "Camille recusa o código tarifário mais barato e a carga passa limpa pela inspeção."
+      ],
+      [
+        "Por que o despachante sugeriu outro código tarifário?",
+        "Porque o imposto de importação cairia pela metade.",
+        "Porque o código original não existia no sistema da alfândega.",
+        "Anders diz que, com o código mais barato, o import duty cai à metade."
+      ],
+      [
+        "O que a frase final do oficial sugere?",
+        "Que documentos honestos costumam agilizar a liberação da carga.",
+        "Que a inspeção foi longa por ser uma exigência da alfândega dos Estados Unidos.",
+        "Ele diz que papéis honestos são o caminho mais rápido, reforçando a escolha de Camille."
+      ]
+    ],
+    "mission": [
+      "Você é despachante e um cliente sugere declarar um código tarifário mais barato para economizar impostos. Escreva de 4 a 6 frases recusando, explicando os riscos e propondo uma forma legítima de reduzir custos.",
+      "Mencione seized, proof of origin e import duty, e use um conector formal (nevertheless, even so) para equilibrar o desejo de economizar e o risco.",
+      "I understand that the import duty is a heavy burden, but I cannot use a code that does not match your goods. If the officer finds the mismatch, the whole container could be seized. Nevertheless, there are legitimate options: we can check whether a trade agreement lowers the rate, provided you have a valid proof of origin. I will review the file today and send you a full estimate.",
+      "The client says: \"Other importers do it all the time, and nobody ever checks.\"",
+      "Responda ao argumento do cliente de forma firme, sem acusar ninguém, e reforce a alternativa legal.",
+      "That may be true for some shipments, but a spot check can happen to anyone, and the consequences fall on you as the consignee. I would rather protect your business.",
+      "Com o professor, discuta: por que regras aduaneiras existem e quando atalhos podem sair caros?"
+    ],
+    "turn": [
+      2,
+      "Our flight lands at nine, so I will take a taxi downtown.",
+      "O oficial pediu o comprovante de origem antes de aprovar os impostos. Falar de voo e táxi não responde a esse pedido."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Duas horas, por causa do degelo das asas",
+      "Vinte minutos, por causa de uma falha no motor",
+      "Quanto tempo deve durar a paralisação e por quê?"
+    ],
+    "change": [
+      "3",
+      "wings",
+      "engines",
+      "Parte do avião que as equipes precisam degelar"
+    ],
+    "grammar": [
+      "It has been delayed, ma'am.",
+      "They have delayed it, ma'am.",
+      "The flight ___ delayed until the airspace reopens.",
+      "has been",
+      "has",
+      "Has been delayed é o present perfect passivo: o voo sofre o atraso. Has delayed, sem been, daria ao voo o papel de quem atrasa algo.",
+      "Stay close to the gate.",
+      "Stay close to the desk.",
+      "Escreva duas frases anunciando aos passageiros um atraso e uma mudança de portão, usando has been.",
+      "Flight 418 has been delayed due to the ground stop. The departure gate has been changed from B4 to B12.",
+      "Passe para a voz passiva: They have delayed the flight."
+    ],
+    "story": "Daniela Reyes had one job that Friday: reach Seattle by nine p.m. for her sister's wedding rehearsal. At Denver International, however, a ground stop had frozen every departure, and the board showed Flight 418 as delayed in red letters. Crews were still trying to de-ice the wings, while air traffic control kept the airspace closed.\n\nHours passed. A gate change sent passengers hurrying from B4 to B12, and a long tarmac delay for another plane made the crowd more anxious. Then an agent offered her two options: a confirmed seat on the next morning's flight, or a spot on standby for a late departure that might never happen. Were the airspace to reopen, the plane would leave within minutes, and the final call would be brief.\n\nDaniela weighed it carefully. The wedding was Saturday at noon, so the morning flight would still get her there, though she would miss the rehearsal and the dinner. Standby offered hope, but also the risk of spending the night in a plastic chair and arriving later than if she had simply rebooked. Her sister, on the phone, said, \"Do whatever keeps you sane.\"\n\nShe chose the sure seat. The next morning she landed at ten, tired but steady, and arrived in time to zip up her bridesmaid dress. In the end, the plane she had waited for sat at the gate until dawn.",
+    "words": "ground stop = suspensão de decolagens · on standby = em lista de espera · gate change = mudança de portão · de-ice = remover o gelo",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma passageira escolhe a opção segura em vez da lista de espera depois de um fechamento do aeroporto.",
+        "Uma passageira perde o casamento da irmã porque o voo foi cancelado.",
+        "Daniela escolhe o assento confirmado na manhã seguinte e chega a tempo ao casamento."
+      ],
+      [
+        "O que deixou a passageira ansiosa além do atraso?",
+        "A dúvida entre reservar um assento para a manhã e ficar em lista de espera.",
+        "A impossibilidade de falar com a irmã por telefone.",
+        "O agente ofereceu duas opções e ela teve de ponderar os riscos de cada uma."
+      ],
+      [
+        "O que o último parágrafo sugere sobre a decisão dela?",
+        "Foi acertada, pois o voo da lista de espera ficou parado até o amanhecer.",
+        "Foi um erro, pois o voo partiu poucos minutos depois.",
+        "O texto diz que o avião em que ela esperaria ficou no portão até de madrugada."
+      ]
+    ],
+    "mission": [
+      "Você está preso em um aeroporto com uma conexão em risco. Escreva de 4 a 6 frases ao agente do balcão, descrevendo o problema, comparando duas opções e pedindo a que prefere.",
+      "Use has been delayed, on standby e um conector formal (although, whereas) para comparar as opções.",
+      "My flight has been delayed by the ground stop, and I will miss my connection in Seattle. Although standby might get me there tonight, it is uncertain, whereas the morning flight is guaranteed. I would like to book the confirmed seat, please. Could you also tell me whether the airline covers a hotel for tonight?",
+      "The agent says: \"The morning flight is nearly full. Only a middle seat is left.\"",
+      "Responda aceitando a restrição, mas peça algo que torne a decisão aceitável.",
+      "A middle seat is fine if it gets me there on time. Could you also note my name on the upgrade list, in case a better seat opens up?",
+      "Com o professor, debata: vale a pena arriscar uma lista de espera ou é melhor garantir o pior cenário?"
+    ],
+    "turn": [
+      0,
+      "I would like a window seat and a vegetarian meal, please.",
+      "A passageira perguntou se o voo 418 ainda partiria ou se fora cancelado. Pedir assento e refeição não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Quando terminar a primeira contagem cíclica, na quinta",
+      "Quando os caminhões chegarem, na sexta",
+      "Quando o sistema começa a acompanhar o ponto de reposição?"
+    ],
+    "change": [
+      "3",
+      "small",
+      "huge",
+      "Tamanho da reserva que evita uma ruptura de estoque"
+    ],
+    "grammar": [
+      "As soon as we finish the first cycle count, which should be Thursday.",
+      "We will start once we finish the first cycle count.",
+      "We will reorder ___ stock falls below the reorder point.",
+      "as soon as",
+      "until",
+      "As soon as indica que algo acontece imediatamente depois de outra ação. Until significa até que e criaria a ideia oposta: esperar sem pedir nada enquanto o estoque cai.",
+      "Fulfillment times should drop once we go live.",
+      "Fulfillment times should drop before we go live.",
+      "Escreva duas frases sobre uma regra de reposição, usando as soon as e until.",
+      "We reorder as soon as stock falls below the reorder point. We keep safety stock until the numbers are reliable.",
+      "Reescreva com once: We will start as soon as we finish the cycle count."
+    ],
+    "story": "Tavita Faleolo ran the warehouse of a regional grocery distributor, and every Monday she fought the same enemy: the stock-out. Whenever a popular item vanished from the shelves, stores called her, and she had no good answer. The new system was supposed to change that, and the owner, Mr. Castellano, wanted it running before winter.\n\nThe plan was tidy. As soon as an item fell below its reorder point, the software would place an order. Until the first cycle count was finished, however, no one trusted the numbers. Mr. Castellano wanted to keep safety stock low to cut costs. Tavita argued that perishable goods such as milk and berries would spoil on the loading dock if deliveries bunched up, and that a small buffer would cost far less than an empty shelf.\n\nThey compromised. Safety stock would stay high for fast sellers until stock turnover stabilized, and pick lists would print for perishables the moment a truck arrived. Two weeks later, a blizzard closed the interstate for three days. Tavita's buffer kept most shelves full, while a competitor's stores ran dry of eggs and bread.\n\nMr. Castellano visited the warehouse the following Monday, carrying a tray of coffee. \"I owe you an apology,\" he said. Tavita smiled. \"Keep the coffee,\" she replied, \"and keep the buffer.\" He nodded, as though the decision had been his all along.",
+    "words": "stock-out = ruptura de estoque · safety stock = estoque de segurança · reorder point = ponto de reposição · perishable = perecível",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma gerente defende manter estoque de segurança e é validada quando uma nevasca fecha as estradas.",
+        "Uma gerente convence o dono a abandonar o novo sistema de reposição.",
+        "Tavita defende o estoque de segurança e os fatos posteriores, a nevasca, mostram que ela tinha razão."
+      ],
+      [
+        "Por que Tavita se preocupava com os itens perecíveis?",
+        "Porque estragariam na doca de carga se as entregas se acumulassem.",
+        "Porque o sistema novo não conseguia imprimir listas para eles.",
+        "Ela argumentou que leite e frutas vermelhas estragariam na doca se as entregas se concentrassem."
+      ],
+      [
+        "O que a última cena sugere sobre o Sr. Castellano?",
+        "Ele reconhece o erro, mas prefere agir como se a ideia fosse dele.",
+        "Ele pretende demitir Tavita por ter desobedecido à ordem de economizar.",
+        "Ele pede desculpas e, ao final, acena como se a decisão tivesse sido sempre dele."
+      ]
+    ],
+    "mission": [
+      "Você gerencia um armazém e precisa convencer o dono a manter um estoque de segurança. Escreva de 4 a 6 frases expondo regras de reposição com cláusulas de tempo e justificando o custo.",
+      "Use as soon as, once e until, e compare o custo do estoque extra com o de uma ruptura de estoque.",
+      "We reorder as soon as an item falls below its reorder point, and we keep safety stock until our numbers are reliable. Once the cycle count is done, we can reduce the buffer for slow sellers. I know the extra stock costs money. However, a stock-out costs far more, because customers leave and rarely come back. I would rather have a full shelf than an apology.",
+      "The owner says: \"Storage space is expensive. Can we cut the buffer in half?\"",
+      "Responda com uma contraproposta que reduza custos sem abandonar os itens críticos.",
+      "We could cut it for slow sellers, but not for perishables or fast movers. Once the new data proves stable, we can revisit the numbers together.",
+      "Com o professor, discuta: quanto estoque extra vale o risco? Em que tipo de negócio uma ruptura é mais grave?"
+    ],
+    "turn": [
+      4,
+      "I plan to repaint the break room during the summer.",
+      "A pergunta era sobre itens perecíveis que não podem ficar na doca. Repintar a sala de descanso não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Onze entregas falharam em duzentas",
+      "Duas entregas falharam em onze",
+      "Quantas entregas falharam no centro histórico ontem?"
+    ],
+    "change": [
+      "3",
+      "station",
+      "library",
+      "Onde fica o novo armário de encomendas"
+    ],
+    "grammar": [
+      "We managed to intercept it, and the neighbor handed it over with a smile.",
+      "We succeeded in intercepting it, and the neighbor handed it over with a smile.",
+      "We managed ___ the parcel before it was signed for.",
+      "to intercept",
+      "intercept",
+      "Manage é seguido de infinitivo com to: managed to intercept. Usar o verbo sem to depois de manage é incorreto.",
+      "Anything undeliverable goes back by six.",
+      "Anything undeliverable goes back by eight.",
+      "Escreva duas frases sobre um problema de entrega que você resolveu, usando managed to e o nome de uma ferramenta (parcel locker, cargo bike).",
+      "We managed to reach the customer before the drop-off window closed. The parcel locker saved us a second trip.",
+      "Reescreva com succeeded in: We managed to intercept the package."
+    ],
+    "story": "Pieter de Wit delivered packages by cargo bike in the pedestrianized heart of Ghent, where cobblestones and medieval alleys made vans useless. He liked the work, though not the morning when the tracking app flagged a problem: a box of insulin pens, marked urgent, had been misdelivered to a building two streets away.\n\nThe customer, an elderly woman named Mrs. Claes, had a narrow drop-off window and could not leave home. Pieter pedaled fast, but at number 14 nobody answered. A neighbor, peering from a window, said the residents were away until Sunday. Pieter could have logged a failed delivery and moved on; the policy allowed it. Yet the insulin needed refrigeration, and a parcel locker would not help.\n\nThe neighbor, a retired chemist, offered an idea: the box had been left in the shared mail room, and he had a key. Pieter hesitated, since taking a package from a building he did not serve broke the rules. Still, the alternative was worse. He photographed the label, asked the neighbor to stand beside him, and intercepted the parcel.\n\nMrs. Claes received her insulin within the hour, and Pieter took a clear proof of delivery. Afterward he wrote a full report, expecting a reprimand. Instead, his manager adjusted the policy for medical items. \"Some rules,\" she said, \"are written for the ordinary day.\"",
+    "words": "misdelivered = entregue ao endereço errado · intercept = interceptar · parcel locker = armário de encomendas · proof of delivery = comprovante de entrega",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um entregador quebra uma regra com cuidado para levar um remédio urgente ao cliente certo.",
+        "Um entregador é punido por entregar uma encomenda no endereço errado.",
+        "Pieter recupera uma encomenda extraviada e, em vez de punição, a empresa ajusta a política para itens médicos."
+      ],
+      [
+        "Por que um armário de encomendas não resolvia o problema?",
+        "Porque a insulina precisava de refrigeração e a cliente não podia sair de casa.",
+        "Porque o armário ficava longe do centro histórico.",
+        "O texto diz que a insulina precisava de refrigeração, e a senhora Claes não podia sair de casa."
+      ],
+      [
+        "O que a frase final da gerente sugere?",
+        "Regras funcionam no dia a dia, mas devem ser ajustadas para casos excepcionais.",
+        "Regras devem ser ignoradas sempre que um funcionário discordar delas.",
+        "Ela fala de regras escritas para o dia comum e muda a política para itens médicos."
+      ]
+    ],
+    "mission": [
+      "Você coordena entregas em uma área de pedestres e um pacote urgente foi entregue no endereço errado. Escreva de 4 a 6 frases para o cliente, explicando o erro, o plano de recuperação e o prazo.",
+      "Use misdelivered, managed to ou will manage to, e um conector formal (however, in the meantime).",
+      "I am sorry, but your parcel was misdelivered to number 14. We have already contacted a neighbor who can help us recover it, and we expect to intercept it before noon. In the meantime, I will send a rider with a replacement item, in case the original is delayed. You will receive proof of delivery by email once the box reaches your door. Please accept a full refund for the shipping.",
+      "The customer says: \"I cannot be home during your drop-off window. What now?\"",
+      "Responda oferecendo uma alternativa de entrega sem depender de o cliente estar em casa.",
+      "In that case, we can place the box in a parcel locker near your home and send you the code, or we can deliver it to a neighbor you trust.",
+      "Com o professor, discuta: entregas urbanas devem priorizar velocidade ou segurança? Como equilibrar as duas?"
+    ],
+    "turn": [
+      4,
+      "My brother is thinking of buying a used piano this month.",
+      "Perguntou-se se a bicicleta de carga alcança todas as portas das ruas de pedestres. O piano do irmão não tem relação."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Nove dias, graças ao estoque de reserva",
+      "Três semanas, graças ao estoque de reserva",
+      "Por quanto tempo a fábrica consegue operar sem o fornecedor?"
+    ],
+    "change": [
+      "3",
+      "Portugal",
+      "Poland",
+      "País do segundo fornecedor"
+    ],
+    "grammar": [
+      "We can rely on a second company in Portugal, which is a form of nearshoring.",
+      "We can depend on a second company in Portugal, which is a form of nearshoring.",
+      "We rely ___ a single source for every gear.",
+      "on",
+      "of",
+      "Rely e depend pedem a preposição on: rely on, depend on. A preposição of não é usada com esses verbos.",
+      "It reduces the dependency, but the contract takes a month.",
+      "It reduces the dependency, but the contract takes a week.",
+      "Escreva duas frases sobre a dependência de uma empresa em relação a um fornecedor, usando depend on ou rely on e propondo um plano de reserva.",
+      "We depend on a sole supplier for every part. We need a fallback, so we will rely on a second company as well.",
+      "Reescreva com depend: We rely on a single source."
+    ],
+    "story": "Lucía Ferreira ran a small coffee roastery in Oakland, and for eight years it had depended on a single source for its compostable bags. The arrangement was cheap and convenient, and she rarely thought about it. Then the sole supplier's factory closed after a fire, and she discovered how fragile convenience can be.\n\nHer buffer stock would last nine days. After that, the roasting line would stop, and twenty cafés would go without beans. Her operations manager, Darnell, proposed dual sourcing with a second company in Mexico, a kind of nearshoring that would reduce the dependency over time. The contract, however, would take weeks, and weeks were exactly what she lacked.\n\nLucía considered a quick fix: buying ordinary plastic bags from a distributor. They were available immediately but contradicted everything her brand promised. Were she to use them, customers would notice, and some would leave. Were she to refuse, she risked a line stoppage and angry cafés. Neither fallback was comfortable, and her overreliance on one supplier was now impossible to ignore.\n\nShe chose a middle path. She ordered a small batch of paper bags from a local printer at a steep price, sent an honest note to her customers, and signed with the Mexican company for sixty percent of future volume. The cafés stayed open, and the roastery would weather the storm. \"Never again,\" she told Darnell, \"will one phone call decide our month.\"",
+    "words": "single source = fonte única · buffer stock = estoque de reserva · fallback = plano de reserva · dual sourcing = fornecimento duplo",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma empresária enfrenta a dependência de um único fornecedor e monta um plano de reserva equilibrado.",
+        "Uma empresária encerra a produção depois que o fornecedor fecha a fábrica.",
+        "Lucía reage ao incêndio com medidas de curto e longo prazo para manter a produção."
+      ],
+      [
+        "Quanto tempo o estoque de reserva duraria?",
+        "Nove dias.",
+        "Quarenta dias.",
+        "O texto diz que o estoque de reserva duraria nove dias."
+      ],
+      [
+        "Por que ela rejeitou comprar sacolas plásticas comuns?",
+        "Porque isso contrariaria a promessa de sua marca e poderia afastar clientes.",
+        "Porque o distribuidor não tinha sacolas em estoque.",
+        "As sacolas estavam disponíveis, mas contradiziam o que a marca prometia."
+      ]
+    ],
+    "mission": [
+      "Você é gerente de compras e sua empresa depende de um único fornecedor, que acaba de fechar. Escreva de 4 a 6 frases propondo um plano de reserva e explicando custos e prazos.",
+      "Use depend on ou rely on, single source, fallback e um conector como although ou nevertheless.",
+      "We depend on a single source for our most important part, and that is now a serious risk. I propose a two-step plan. First, we buy a small batch from a distributor as a fallback, although the price will be higher. Second, we sign with a second supplier for forty percent of our volume. Nevertheless, the contract will take a month, so we must protect the line in the meantime.",
+      "The director says: \"The distributor is twenty percent more expensive. Can we just wait?\"",
+      "Responda defendendo o plano de reserva com um argumento sobre o custo de parar a linha.",
+      "Waiting could cost us far more than twenty percent, because a line stoppage means lost orders and unhappy clients. I see the extra cost as insurance.",
+      "Com o professor, debata: quando a eficiência de uma fonte única compensa o risco? Em que setores isso é mais perigoso?"
+    ],
+    "turn": [
+      6,
+      "The new intern seems to enjoy the morning coffee very much.",
+      "Rashid precisava de um plano de reserva e perguntou sobre comprar peças de um distribuidor. Comentar o café do estagiário não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "Primeiro um aviso; descumprimento repetido vai ao comitê",
+      "Demissão imediata; depois um aviso",
+      "O que acontece com quem comete uma infração?"
+    ],
+    "change": [
+      "7",
+      "east",
+      "north",
+      "Onde ficará a placa de piso molhado"
+    ],
+    "grammar": [
+      "Staff are required to adhere to them from the first day.",
+      "Staff must adhere to them from the first day.",
+      "All drivers are required ___ with the new rules.",
+      "to comply",
+      "comply",
+      "Be required é seguido de infinitivo com to: are required to comply. Sem to, a estrutura fica incorreta.",
+      "They receive a warning first.",
+      "They receive a warning later.",
+      "Escreva duas frases sobre regras de segurança no seu local de trabalho, usando be required to e comply with ou adhere to.",
+      "Every visitor is required to wear a helmet. Staff must adhere to the marked walking routes at all times.",
+      "Reescreva com must: Staff are required to adhere to the walking routes."
+    ],
+    "story": "Farid Haddad had been a foreman for twelve years, and he could feel complacency spreading across his site like a slow leak. On Monday, a forklift driver named Walt, a veteran with thirty years behind him, backed up without checking his mirrors and missed a young apprentice by barely a foot. Nobody was hurt, and by lunchtime, everyone was joking about it.\n\nFarid did not laugh. Company policy required supervisors to report every near miss, but Walt begged him to let it go. \"Write me up,\" he said, \"and the committee will treat me like a criminal over nothing.\" Farid understood the fear. An infraction on Walt's record might end his career, and the crew respected him.\n\nStill, Farid knew that silence teaches the wrong lesson. If the incident stayed hidden, the next driver would assume the rules were optional and that non-compliance carried no consequences. Every driver was required to comply with the walking routes, and the crew had to adhere to them, not only when supervisors were watching. He called a toolbox talk that afternoon, described the near miss without naming anyone, and reminded everyone that vigilance is what separates a normal day from a terrible one.\n\nThen he did something harder. He filed the report under Walt's name, with a note recommending a refresher course instead of punishment. Walt was furious for a day and silent for two. By Friday, however, he arrived early, checked every mirror twice, and told the apprentice, \"Thank the boss. I should not still be this lucky.\"",
+    "words": "complacency = acomodação · near miss = quase acidente · non-compliance = descumprimento · toolbox talk = conversa rápida de segurança",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um encarregado registra um quase acidente, mesmo sob pressão de um colega, para preservar a segurança da obra.",
+        "Um encarregado demite um motorista experiente depois de um acidente grave.",
+        "Farid decide relatar o near miss, mas propõe um curso de reciclagem em vez de punição."
+      ],
+      [
+        "O que aconteceu com o aprendiz na segunda-feira?",
+        "Por pouco, não foi atingido por uma empilhadeira que dava ré.",
+        "Foi atingido levemente e levado a uma clínica para exames.",
+        "O texto diz que Walt errou o aprendiz por pouco mais de um pé, e ninguém se feriu."
+      ],
+      [
+        "Por que Farid fez o toolbox talk sem citar nomes?",
+        "Para lembrar a equipe da importância da atenção sem expor Walt.",
+        "Para esconder o quase acidente da diretoria da empresa.",
+        "Ele descreveu o incidente sem nomear ninguém e reforçou a vigilância para toda a equipe."
+      ]
+    ],
+    "mission": [
+      "Você é supervisor e precisa explicar a novos funcionários as regras de segurança do local e as consequências do descumprimento. Escreva de 4 a 6 frases firmes e respeitosas.",
+      "Use be required to, comply with, adhere to, e um conector formal (however, otherwise) para tratar das consequências.",
+      "Welcome to the site. Every employee is required to comply with the walking routes and to adhere to the safety briefing at all times. If someone commits an infraction by mistake, they receive a warning first. However, repeated non-compliance goes to the safety committee, because one careless moment can hurt a coworker. Please report every near miss, no matter how small.",
+      "A new employee says: \"What if following the route makes me slower than my coworkers?\"",
+      "Responda explicando que a segurança tem prioridade sobre a velocidade, sem diminuir o funcionário.",
+      "Safety comes before speed here, and nobody will be criticized for taking the marked route. If a route causes delays, tell me so we can improve it.",
+      "Com o professor, discuta: por que pequenos acidentes evitados merecem relatório? Como uma empresa evita a acomodação?"
+    ],
+    "turn": [
+      5,
+      "I usually park on the second level because it is closer.",
+      "Mateo perguntou se deveria mencionar o quase acidente na conversa de segurança. Falar do estacionamento não responde."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Bombordo é o lado esquerdo de quem olha para a frente",
+      "Bombordo é o lado direito de quem olha para a frente",
+      "O que a guia diz sobre o lado bombordo do navio?"
+    ],
+    "change": [
+      "8",
+      "screens",
+      "seats",
+      "O que a cabine de comando receberá no mês que vem"
+    ],
+    "grammar": [
+      "The ballast tanks are low in the hull, so the ship stays stable.",
+      "The ship stays stable because the ballast tanks are low in the hull.",
+      "The tanks are low in the hull, ___ the ship stays stable.",
+      "so",
+      "unless",
+      "So introduz a consequência: tanques baixos, portanto o navio fica estável. Unless significa a menos que e criaria uma condição que não faz sentido aqui.",
+      "The tail fin arrives on Thursday.",
+      "The tail fin arrives on Monday.",
+      "Escreva duas frases que localizem partes de um navio ou avião e expliquem a função de uma delas, usando so ou because.",
+      "The ballast is low in the hull, so the ship stays stable. The nose cone is smooth because it reduces drag.",
+      "Reescreva com because: The crew sleeps below deck, so safety comes first."
+    ],
+    "story": "Imani Oduya was in her third week as a quality inspector at a shipyard that also built small aircraft, and she still felt like a tourist. That Thursday, she climbed into the drydock beside a new ferry, its hull plating gleaming under floodlights. The port side looked perfect. The ballast tanks, low in the hull, were sealed, and the supervisor, Mr. Lindqvist, declared the compartment watertight.\n\nImani was not convinced. While checking a seam below deck, she noticed a faint line along one weld, thinner than a pencil mark. It might be nothing; paint often hides such marks. Yet one leak in the wrong place would threaten the entire vessel. Lindqvist, impatient, said the launch was scheduled for Monday, and delays cost the company a fortune.\n\nShe had a choice. She could stay quiet and trust the supervisor's thirty years of experience, or she could insist on a pressure test that would postpone the launch. \"Better a late ship than a sinking one,\" she said at last. Lindqvist frowned, but he did not forbid it.\n\nThe test revealed a hairline gap, small but real. Welders repaired it overnight. Later, in the hangar, where an airframe waited for its nose cone and tail fin, she felt oddly proud. Lindqvist had not thanked her, yet he had asked her to inspect the flight deck wiring too.",
+    "words": "drydock = doca seca · hull plating = chapeamento do casco · watertight = estanque · below deck = abaixo do convés",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma inspetora iniciante insiste em um teste de pressão e descobre uma falha real no casco.",
+        "Uma inspetora iniciante aprova o casco para não atrasar o lançamento do navio.",
+        "Imani pede o teste mesmo sob pressão, e o teste revela uma pequena abertura na solda."
+      ],
+      [
+        "Por que o supervisor estava impaciente?",
+        "Porque o lançamento estava marcado para segunda-feira e atrasos custam caro.",
+        "Porque a doca seca precisaria ser liberada para outro navio.",
+        "Lindqvist lembra que o lançamento era na segunda e que atrasos custariam uma fortuna."
+      ],
+      [
+        "O que o pedido final de Lindqvist sugere?",
+        "Que ele passou a respeitar o julgamento de Imani, apesar de não dizer obrigado.",
+        "Que ele quer tirar Imani do estaleiro para evitar novos atrasos.",
+        "Ele não agradeceu, mas pediu que ela inspecionasse também a fiação do hangar."
+      ]
+    ],
+    "mission": [
+      "Você é inspetor de um estaleiro e acredita que há uma falha no casco de um navio. Escreva de 4 a 6 frases ao supervisor, descrevendo onde está o problema e defendendo um teste antes do lançamento.",
+      "Use termos como port side, below deck, watertight e hull plating, e um conector formal (although, otherwise) para defender o atraso.",
+      "I noticed a faint line along a weld on the port side, below deck. It may be only paint, although I cannot be certain. If the compartment is not watertight, the ship could be in danger once it is launched. I recommend a pressure test before Monday, because otherwise we are gambling with the crew's safety. A short delay now is cheaper than a repair at sea.",
+      "The supervisor says: \"We have passed this design a dozen times. Why should we test it again?\"",
+      "Responda com respeito, reconhecendo a experiência dele, mas defendendo o teste com um fato específico.",
+      "I respect your experience, and the design is sound. But this seam is new, and I cannot confirm it is sealed without a test. Checking one weld is a small price.",
+      "Com o professor, debata: como um funcionário novo pode questionar um superior experiente sem parecer desrespeitoso?"
+    ],
+    "turn": [
+      3,
+      "I read that the city will close the bridge for repairs.",
+      "Perguntou-se se os motores pesados na parte de trás ficam a ré. Falar da ponte da cidade não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "A neve para esta noite",
+      "A neve começa amanhã",
+      "Que alívio a previsão do tempo oferece?"
+    ],
+    "change": [
+      "7",
+      "nine",
+      "twelve",
+      "Quantos caminhões chegaram"
+    ],
+    "grammar": [
+      "Then maybe they will come through at the eleventh hour after all.",
+      "Then maybe they will deliver at the last moment after all.",
+      "The shipment arrived ___ the skin of our teeth.",
+      "by",
+      "at",
+      "A expressão fixa é by the skin of one's teeth (por um triz). A preposição at não faz parte dessa expressão.",
+      "Done. The forecast also gives us a reprieve.",
+      "Done. The forecast also gives us a warning.",
+      "Escreva duas frases contando como uma entrega de última hora chegou, usando at the eleventh hour e touch and go.",
+      "It was touch and go all week. The trucks came through at the eleventh hour, and we could finally breathe easy.",
+      "Reescreva com by the skin of our teeth: The trucks arrived just in time."
+    ],
+    "story": "Penny Adeyemi sold hand-knitted wool hats online from a spare room in Minneapolis, and every November the holiday rush turned her quiet business into a sprint. This year, she had ordered four thousand hats from a workshop in Vermont, due on a Monday. By Thursday, nothing had arrived.\n\nThe haulage company called with bad news: a driver had fallen ill, and the replacement was stuck behind a snowstorm. It was touch and go. Penny's customers had already paid, and the deadline for guaranteed delivery was Friday. She tried a last-ditch option, a regional carrier that agreed to collect the stragglers from the workshop for double the price, though no one could promise when.\n\nShe weighed the cost. Paying double would wipe out her profit, but refunding four thousand orders would cost more, and it would hurt the brand she had built. So she paid, sent an apologetic message to the waiting customers, and hoped. Then a small reprieve came: the snow stopped overnight, and the roads reopened by dawn.\n\nThe trucks came through at the eleventh hour, and the last box reached the warehouse by the skin of her teeth, just before midnight on Friday. Penny sat on the floor among the cartons, laughing and exhausted. She could finally breathe easy, at least until the next season. Yet she had already decided to add a second carrier to her contract, because luck, she realized, is a poor business plan.",
+    "words": "holiday rush = correria das festas · touch and go = incerto · haulage = transporte rodoviário de carga · stragglers = retardatários",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma pequena empresária salva a temporada de festas com uma solução de última hora e aprende a reduzir riscos.",
+        "Uma pequena empresária cancela os pedidos dos clientes depois que a transportadora falha.",
+        "Penny paga mais caro por uma alternativa, consegue entregar e decide contratar uma segunda transportadora."
+      ],
+      [
+        "O que foi a opção de última hora?",
+        "Contratar uma transportadora regional para buscar os retardatários por preço dobrado.",
+        "Comprar chapéus de outro fornecedor que estava em Minneapolis.",
+        "O texto diz que uma transportadora regional buscaria os chapéus restantes pelo dobro do preço."
+      ],
+      [
+        "O que a frase final sugere sobre a decisão de Penny?",
+        "Ela percebe que depender da sorte é arriscado e quer um plano de reserva.",
+        "Ela acha que o problema foi causado apenas pela neve e não se repetirá.",
+        "Ela diz que sorte é um mau plano de negócios e decide acrescentar uma segunda transportadora."
+      ]
+    ],
+    "mission": [
+      "Você vende produtos online e uma entrega essencial está atrasada antes de uma data importante. Escreva de 4 a 6 frases para um cliente, explicando o risco, a solução de última hora e o que mudará no futuro.",
+      "Use touch and go, last-ditch, come through ou at the eleventh hour, e um conector formal (although, nevertheless).",
+      "I want to be honest with you: it has been touch and go this week. The haulage company lost a driver, so we hired a regional carrier as a last-ditch option. Although it costs us double, I would rather protect your order. If everything comes through at the eleventh hour, you will still receive it before Saturday. Next season, I will add a second carrier, so this never happens again.",
+      "The customer says: \"What if it does not arrive by Saturday? It is a gift.\"",
+      "Responda oferecendo uma alternativa honesta (reembolso, cartão-presente) sem prometer o impossível.",
+      "If it does not arrive by Saturday, I will refund you in full and send a digital gift card today, so you have something to give on the day.",
+      "Com o professor, debata: vale a pena pagar caro por uma solução de última hora para cumprir uma promessa? Em que condições?"
+    ],
+    "turn": [
+      2,
+      "I think the store needs a new cash register by winter.",
+      "A pergunta era se havia alguma opção de última hora. Falar do caixa novo da loja não responde a isso."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "4",
+      "O estado quer um plano para desativar duas unidades até 2032",
+      "O estado quer um plano para desativar três unidades até 2032",
+      "O que o estado exige, segundo essa fala?"
+    ],
+    "change": [
+      "8",
+      "six",
+      "three",
+      "A frequência do relatório público de progresso"
+    ],
+    "grammar": [
+      "wind and solar are intermittent, so we need baseload power",
+      "Wind and solar come and go, which is why we need steady power.",
+      "Wind and solar are intermittent, ___ we need baseload power.",
+      "so",
+      "then",
+      "So liga a causa à conclusão: a fonte é intermitente, portanto é preciso energia de base. Then não funciona como conector entre duas orações separadas apenas por vírgula.",
+      "Wind and solar are intermittent, so we need backup.",
+      "Wind and solar are intermittent, so we need storage.",
+      "Escreva duas frases: uma afirmação sobre uma fonte de energia e uma conclusão com so, como no diálogo.",
+      "Solar panels stop producing at night, so we need another source after dark. Batteries help, but they are still expensive.",
+      "Reescreva com so: Wind is unreliable. We need a backup plan."
+    ],
+    "story": "Rosalind Park had spent eleven years on the Harlan County board without losing a night of sleep over a vote. Then the state ordered the utility to decommission the nuclear plant, and every phone call to her office suddenly concerned it. The plant supplied nearly half of the county's electricity, and it employed nine hundred people.\n\nHer neighbors were sharply divided. Some insisted that the county should phase out the plant at once and subsidize rooftop solar for every household. Others, including her brother-in-law, who worked nights in the control room, argued that wind and solar were intermittent and that no battery could replace baseload power. In their view, storage was a stopgap at best. Rosalind admired the passion on both sides, but she noticed that nobody could explain what would happen on a windless January evening when the power grid was already straining.\n\nSo she did something unfashionable and asked an engineer to walk her through the numbers. Three hours later she understood that the real question was not whether to change the energy mix, but how quickly the county could do it without leaving anyone in the dark. Closing the plant in two years would almost certainly mean burning more gas, which defeated the purpose.\n\nAt the hearing, she proposed a slower path: keep the lights on with the existing units while the county built storage, and retire one reactor only after its replacement passed a public test. Neither camp was thrilled. Her brother-in-law called it too cautious, and the activists called it timid. Still, the vote carried, and Rosalind drove home convinced that an unpopular compromise beats a popular blackout.",
+    "words": "decommission = desativar (uma usina) · stopgap = solução provisória · power grid = rede elétrica · keep the lights on = manter o fornecimento",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma conselheira escolhe uma transição gradual para não deixar o condado sem energia.",
+        "Uma conselheira decide fechar a usina imediatamente para agradar aos ambientalistas.",
+        "Rosalind propõe manter as unidades enquanto o condado constrói armazenamento e só fecha um reator depois de um teste público."
+      ],
+      [
+        "Por que o cunhado dela discordava de trocar a usina por energia solar e eólica?",
+        "Ele achava que essas fontes eram intermitentes e que as baterias não substituiriam a energia de base.",
+        "Ele achava que a energia solar era cara demais para as famílias do condado.",
+        "O texto diz que ele considerava eólica e solar intermitentes e as baterias, no máximo, uma solução provisória."
+      ],
+      [
+        "O que se pode inferir sobre o resultado da votação?",
+        "Foi um meio-termo que desagradou aos dois lados, mas ainda assim foi aprovado.",
+        "Foi uma vitória completa para os ativistas, que comemoraram a decisão.",
+        "Os dois grupos criticaram a proposta, chamada de cautelosa demais e tímida, mas a votação passou."
+      ]
+    ],
+    "mission": [
+      "Sua cidade decide se fecha uma velha usina a carvão no próximo ano. Escreva de 4 a 6 frases ponderando os dois lados (custo, empregos, fornecimento) e defenda um cronograma realista.",
+      "Reconheça o que a outra posição tem de razoável, use so para tirar conclusões e termine com um prazo concreto, como fez Rosalind.",
+      "Closing the coal plant next year is tempting, but the town would lose two hundred jobs overnight. Wind and solar are intermittent, so we need a reliable backup while we build storage. I would phase out the plant over six years and subsidize training for the workers. That way, we keep the lights on and protect both the budget and the climate.",
+      "A council member objects: “Six years is too slow. The pollution is hurting children right now.”",
+      "Responda com um ajuste concreto ao cronograma, sem abandonar seu ponto principal.",
+      "That's a serious point. We could shut down the oldest unit this year and keep the other one running only during peak demand.",
+      "Com o professor, debata qual deve ser a prioridade de uma cidade na transição energética e pratique argumentar com so."
+    ],
+    "turn": [
+      2,
+      "I think the meeting room needs a bigger screen.",
+      "Ele reclama que a usina custa mais a cada ano e que os consumidores estão insatisfeitos. A resposta seguinte propõe subsidiar melhorias de eficiência; falar da tela da sala não responde à preocupação com custos."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Cerca de mil e duzentos dólares por acre",
+      "Cerca de dois mil dólares por acre",
+      "Quanto custa a irrigação por gotejamento no campo norte?"
+    ],
+    "change": [
+      "8",
+      "forty",
+      "sixty",
+      "Quantos acres recebem gotejamento primeiro"
+    ],
+    "grammar": [
+      "it could help us conserve nearly a third of our water",
+      "It might let us save almost a third of our water.",
+      "Drip irrigation could help us ___ nearly a third of our water.",
+      "conserve",
+      "conserving",
+      "Depois de could help us, vem o verbo na forma base: could help us conserve. A forma com -ing não se encaixa nessa construção.",
+      "Drip irrigation could help us conserve water.",
+      "Drip irrigation could help us conserve money.",
+      "Escreva duas frases: uma possibilidade com could help us e o custo ou obstáculo que a acompanha.",
+      "A new well could help us survive the dry season. It would cost more than we can afford this year.",
+      "Reescreva com could help us: Better seed might save us a lot of water."
+    ],
+    "story": "For three generations, the Ferreira family had grown peaches on the east side of the Central Valley, and Lucia Ferreira had never imagined doing anything else. But the summer after her father died, the creek began to dry up in June, and by August her oldest well had started to run dry. The trees looked tired, and the fruit came in small and bitter.\n\nHer sister Ana, who lived in the city, made the case plainly over the phone. The land was becoming more arid every year, and selling to a developer would at least give them something to show for it. Lucia hated the idea, but she could not deny the arithmetic. Each acre she tried to irrigate cost her more than it earned.\n\nThen a county extension agent visited and suggested a different approach. He proposed ripping out half of the peach trees and planting drought-resistant pistachios, with drip irrigation to conserve water. The bill would be steep, and for three years the new trees would produce nothing. In that time, the family would have to go without the income from that field.\n\nLucia spent a week walking the rows and thinking about it. Eventually, she called Ana and asked for one more year before anyone signed anything. She took a loan, installed the drip lines on twenty acres, and kept the best peach trees near the house. It was not a heroic decision, only a stubborn one. Two summers later, the pistachios were thriving on a third of the water, and Ana came to visit without mentioning the developer once.",
+    "words": "arid = árido · drought-resistant = resistente à seca · drip irrigation = irrigação por gotejamento · run dry = ficar sem água",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma produtora adapta a fazenda à seca em vez de vendê-la.",
+        "Uma produtora decide vender a terra porque a seca é inevitável.",
+        "Lucia planta pistache resistente à seca, instala gotejamento e mantém os melhores pessegueiros, recusando a venda."
+      ],
+      [
+        "Por que Ana defendia a venda da terra?",
+        "Porque a terra ficava mais árida e cada acre irrigado custava mais do que rendia.",
+        "Porque ela queria usar o dinheiro para abrir um negócio na cidade.",
+        "O texto diz que a terra secava e que cada acre irrigado custava mais do que produzia."
+      ],
+      [
+        "O que se pode inferir sobre a decisão de Lucia?",
+        "Ela assumiu um risco financeiro em troca de manter a terra da família.",
+        "Ela tinha certeza de que os pistaches dariam lucro logo no primeiro ano.",
+        "Ela tomou um empréstimo e aceitou três anos sem renda naquele campo; o texto chama a decisão de teimosa, não de garantida."
+      ]
+    ],
+    "mission": [
+      "Uma associação de produtores precisa decidir se gasta as economias em irrigação por gotejamento ou espera por um projeto do condado. Escreva de 4 a 6 frases ponderando prazos, custos e riscos e recomende uma ação.",
+      "Compare o custo imediato com o risco de esperar e use could help us para apresentar cada possibilidade antes de recomendar.",
+      "Drip irrigation is expensive, but it could help us conserve nearly a third of our water. The county's plan may be cheaper, yet our wells could run dry long before it is ready. I recommend that we pool our savings and install drip lines on the worst fields first. If the county project arrives later, we can still expand.",
+      "A grower says: “I can't afford my share. What happens to people like me?”",
+      "Responda com uma alternativa concreta, como parcelamento ou apoio mútuo, sem ignorar a preocupação.",
+      "That's fair. We could split the cost over five years, and the members who install first could share their equipment.",
+      "Com o professor, discuta como uma comunidade deve dividir custos de adaptação à seca e pratique usar could help us."
+    ],
+    "turn": [
+      4,
+      "I need to renew my truck registration next week.",
+      "Ele menciona sementes resistentes à seca e compara o sorgo ao milho. A resposta seguinte admite que os compradores querem milho; falar do registro do caminhão foge totalmente do assunto."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "9",
+      "Ele mantém vinte acres de terra selvagem",
+      "Ele mantém cinquenta acres de terra selvagem",
+      "Quantos acres Dale deixa selvagens?"
+    ],
+    "change": [
+      "3",
+      "thirty",
+      "twenty",
+      "Por quantos anos só se plantou milho"
+    ],
+    "grammar": [
+      "Our agronomist tracked soil health every season with test pits",
+      "An agronomist checked the soil every season using test pits.",
+      "Our agronomist ___ soil health every season.",
+      "tracked",
+      "tracking",
+      "Para falar de uma ação passada e concluída, use o passado simples: tracked. A forma -ing sozinha não pode ser o verbo principal da frase.",
+      "Our agronomist tracked soil health every season.",
+      "Our agronomist tracked soil health every spring.",
+      "Escreva duas frases no passado: o que a fazenda mudou e qual foi o resultado.",
+      "We planted a cover crop after every harvest. Within five years, the soil held more water.",
+      "Reescreva no passado: We test the soil every season."
+    ],
+    "story": "When Priya Raman inherited a hundred and sixty acres of Nebraska farmland from an uncle she barely knew, her first instinct was to hire someone to farm it and move on. Her second instinct, after walking the fields, was to ask why the wheat looked so thin. The soil felt like flour, pale and dry, and the creek at the edge of the property ran cloudy after every rain.\n\nHer neighbor Walt, who farmed the next section, gave her the same advice he gave everyone. Plant corn on every arable acre, sell it at harvest, and don't overthink it. That was the monoculture her uncle had practiced for decades, and Walt saw nothing wrong with it. But an agronomist she hired for a single afternoon told her that the fields were showing classic signs of depleted soil, and that some of the fertilizer runoff was ending up in the creek.\n\nPriya faced an uncomfortable choice. Following Walt's plan would bring in money right away. The agronomist's plan, a careful crop rotation with a winter cover crop, meant spending thousands on seed and leaving a few fields almost unproductive for a year. She did the math three times and then sowed the first cover crop in October, half expecting to regret it.\n\nThe first spring was rough, and she lost money. Walt shook his head. By the third year, though, the soil held moisture, the creek ran clear, and her soybeans outperformed his corn in a dry summer. Walt said nothing about it at first. Then he asked her for the name of the agronomist.",
+    "words": "arable = cultivável · depleted soil = solo esgotado · cover crop = cultura de cobertura · sow = semear",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma herdeira aceita perder dinheiro no início para recuperar o solo e acaba tendo bons resultados.",
+        "Uma herdeira decide arrendar a terra porque o solo já não tem recuperação.",
+        "Priya adota a rotação de culturas, enfrenta prejuízo no primeiro ano e, no terceiro, colhe resultados melhores que os do vizinho."
+      ],
+      [
+        "O que o agrônomo identificou nos campos?",
+        "Sinais de solo esgotado e fertilizante escoando para o riacho.",
+        "Uma praga que atacava o trigo e exigia pesticidas mais fortes.",
+        "O texto diz que ele viu solo esgotado e escoamento de fertilizante chegando ao riacho."
+      ],
+      [
+        "O que a atitude final de Walt sugere?",
+        "Ele começou a reconsiderar o próprio método ao ver os resultados dela.",
+        "Ele continuou convencido de que o plantio só de milho era a melhor opção.",
+        "Walt pede o nome do agrônomo, o que mostra que os resultados de Priya o fizeram repensar sua posição."
+      ]
+    ],
+    "mission": [
+      "Um vizinho quer plantar a mesma cultura todos os anos porque dá lucro rápido. Escreva de 4 a 6 frases para convencê-lo a mudar, com pelo menos um argumento ligado ao solo e um ligado ao dinheiro.",
+      "Mostre uma consequência da monocultura para o solo e depois uma vantagem financeira de longo prazo da rotação.",
+      "I understand why you want corn every year, because it pays well in the short run. But monoculture wears out the soil, and depleted soil eventually costs you yield. A crop rotation with a cover crop would protect your land and cut the money you spend on fertilizer. It may cost a little the first year, but it pays off over time.",
+      "The neighbor replies: “I can't afford a weak harvest. What if the first year is a disaster?”",
+      "Responda propondo um teste pequeno e seguro, como mudar só alguns campos primeiro.",
+      "Then start small. Try the rotation on one field this year, and compare the results before you change anything else.",
+      "Com o professor, explique como funciona uma rotação de culturas e pratique o passado simples para contar uma experiência."
+    ],
+    "turn": [
+      2,
+      "My daughter just started learning to drive.",
+      "Ela pergunta se antes só se plantava milho e diz que isso parece monocultura. A resposta seguinte confirma e fala do solo esgotado; falar da filha aprendendo a dirigir não tem relação."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "5",
+      "Testarão o poço antes de a mineração começar e a cada trimestre depois",
+      "Testarão o poço antes de a mineração começar e todo mês depois",
+      "Com que frequência o poço será testado, segundo a resposta?"
+    ],
+    "change": [
+      "1",
+      "forty",
+      "sixty",
+      "Quantos caminhões passam por dia"
+    ],
+    "grammar": [
+      "so nothing can leach into the groundwater",
+      "That way, no contaminant can seep into the groundwater.",
+      "It will be capped, so nothing can ___ into the groundwater.",
+      "leach",
+      "leaching",
+      "Depois de can, usa-se o verbo na forma base: nothing can leach. Com leaching, a frase fica gramaticalmente incorreta.",
+      "It will be capped and tested monthly.",
+      "It will be capped and tested weekly.",
+      "Escreva duas frases: um risco ambiental com can ou could e uma medida para impedi-lo.",
+      "Chemicals could leach into the creek after heavy rain. A clay liner under the pile would prevent that.",
+      "Reescreva com so nothing can: We will cover the pile. No dust will reach the town."
+    ],
+    "story": "Wyatt Lindgren had ranched in the same Montana valley for forty years, and he had never expected a stranger in a clean jacket to offer him four million dollars for the right to dig under it. The company wanted to lease his north pasture for an open-pit copper mine. The ore lay three hundred feet below his cattle, and nothing in his family's history had ever been worth that much.\n\nHe wanted to say no immediately, but the town told a different story. The sawmill had closed, the school was losing students, and half of his neighbors were driving ninety minutes to work. At the diner, people gently reminded Wyatt that a mine meant jobs. Nobody mentioned the creek.\n\nThat night he read the entire environmental review, all six hundred pages of it. Most of it was dry, but one figure worried him. The company planned to stack the slag within a quarter mile of the water, and the report admitted that a contaminant could leach into the soil if the liner failed. Nothing in the document explained who would pay to restore the land if the company went bankrupt.\n\nWyatt did not refuse the offer, and he did not accept it. Instead, he wrote a list of conditions: independent water testing, a bond large enough to clean up any damage, and a smelter site far from the valley. Then he mailed copies to the county, the company, and the newspaper. The company grumbled for a month before agreeing to most of the list, and Wyatt signed, reluctantly. He still checked the creek every morning.",
+    "words": "ore = minério · slag = escória · contaminant = contaminante · restore the land = recuperar a terra",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um pecuarista aceita a proposta da mineradora, mas só depois de impor condições de proteção ambiental.",
+        "Um pecuarista recusa a oferta da mineradora e convence a cidade a fazer o mesmo.",
+        "Wyatt não recusa nem aceita de imediato: exige testes independentes, uma garantia financeira e uma fundição longe do vale."
+      ],
+      [
+        "Qual detalhe do relatório ambiental mais preocupou Wyatt?",
+        "A escória ficaria perto da água e um contaminante poderia se infiltrar se o revestimento falhasse.",
+        "O barulho dos caminhões, que passariam perto da casa dele ao longo do dia.",
+        "O texto cita a escória empilhada perto da água e o risco de infiltração de contaminantes caso o revestimento falhe."
+      ],
+      [
+        "O que a frase “Nobody mentioned the creek” sugere?",
+        "A pressão da cidade por empregos fazia as pessoas evitar falar do risco para a água.",
+        "O riacho já estava totalmente seco e ninguém se importava com ele.",
+        "O comentário mostra que os vizinhos focavam nos empregos e deixavam de lado o impacto ambiental."
+      ]
+    ],
+    "mission": [
+      "Uma empresa quer abrir uma mina perto do seu bairro. Escreva de 4 a 6 frases para a reunião pública: reconheça o benefício econômico, apresente uma preocupação ambiental e exija duas condições.",
+      "Comece reconhecendo o lado positivo, depois use can ou could para o risco e termine com condições concretas.",
+      "I understand that the mine could bring good jobs to our town. However, a contaminant could leach from the slag piles into our wells. Before we approve anything, I would ask for independent water testing every quarter. The company should also set aside money to restore the land when operations end.",
+      "A company representative says: “Those requirements would make the project too expensive.”",
+      "Responda defendendo uma das condições e oferecendo alguma flexibilidade em outra.",
+      "I can be flexible on the schedule, but not on the testing. Clean water is what the whole community depends on.",
+      "Com o professor, simule uma assembleia sobre um projeto local e pratique concordar em parte antes de discordar."
+    ],
+    "turn": [
+      0,
+      "I'm thinking of painting my kitchen green.",
+      "Ela pergunta quantos caminhões vão passar pela rua por dia. A resposta seguinte diz que serão cerca de quarenta; pintar a cozinha não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "Sessenta e cinco por cento apenas em julho",
+      "Sessenta e cinco por cento em julho e agosto",
+      "Qual foi a contraproposta sobre os sessenta e cinco por cento?"
+    ],
+    "change": [
+      "9",
+      "Friday",
+      "Monday",
+      "Quando o rascunho fica pronto"
+    ],
+    "grammar": [
+      "Let's write it as a binding agreement",
+      "Let's put it in a binding agreement.",
+      "Let's write it ___ a binding agreement.",
+      "as",
+      "to",
+      "Write it as significa registrar algo na forma de um documento: write it as a binding agreement. Com to, a construção fica incorreta.",
+      "Let's write it as a binding agreement.",
+      "Let's write it as a simple agreement.",
+      "Escreva duas frases: uma proposta com Let's e uma condição para que o acordo funcione.",
+      "Let's split the cost evenly between both towns. Each side should review the numbers before anyone signs.",
+      "Reescreva com Let's: I suggest that we divide the water by season."
+    ],
+    "story": "Margaret Oyelaran had managed the Calder Valley water district for nineteen years, and she knew that every dispute over a river ended the same way. Someone hired lawyers, someone else hired better lawyers, and eventually a judge decided who owned the water. She had watched two neighboring districts spend nine years and four million dollars on litigation, only to receive a ruling that satisfied neither side.\n\nNow her own board wanted to sue the growing city of Ridgemont, which had begun pumping from the headwaters in quantities that Margaret's farmers found alarming. The board chairman, a retired rancher with strong views, insisted that the district's senior rights made the case a sure thing. Margaret was not so certain. Courts could adjudicate unpredictably, and a single bad ruling might hand the city far more than it deserved.\n\nInstead of filing anything, she called the Ridgemont manager, a soft-spoken engineer named Dev Banerjee, and asked to meet somewhere neutral. They sat in a library conference room for two full days with a map between them. Dev conceded that the city had ignored the older claims. Margaret conceded that the farmers had wasted water for years with flood irrigation that even her own staff disliked.\n\nBy the second evening, they had drafted a plan to apportion the river by season, with farmers receiving priority in summer and the city receiving it in spring. The board chairman grumbled that she had surrendered too much, but he voted for it anyway. Nobody won everything, and that was exactly why the agreement held.",
+    "words": "litigation = litígio · adjudicate = julgar, decidir judicialmente · apportion = repartir · headwaters = nascentes",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma gestora evita um processo judicial e negocia um acordo sobre o uso do rio.",
+        "Uma gestora vence um processo contra a cidade e garante a água para os agricultores.",
+        "Margaret decide não processar Ridgemont e, em vez disso, negocia com o gerente da cidade um plano de divisão por estação."
+      ],
+      [
+        "Por que Margaret hesitava em processar a cidade?",
+        "Porque um tribunal poderia decidir de modo imprevisível e dar à cidade mais do que ela merecia.",
+        "Porque a prefeitura da cidade havia prometido pagar as custas do processo.",
+        "O texto diz que tribunais podem julgar de modo imprevisível e que uma decisão ruim poderia favorecer demais a cidade."
+      ],
+      [
+        "O que se pode inferir da frase final, “Nobody won everything”?",
+        "O acordo funcionou porque os dois lados fizeram concessões.",
+        "O acordo falhou porque ninguém ficou satisfeito com ele.",
+        "A frase explica que o acordo se manteve justamente porque nenhum dos lados obteve tudo o que queria."
+      ]
+    ],
+    "mission": [
+      "Dois clubes disputam o uso da única quadra do bairro. Escreva de 4 a 6 frases propondo uma divisão por horário ou temporada, reconhecendo uma concessão de cada lado e sugerindo um acordo escrito.",
+      "Use Let's para propor a divisão, diga o que cada lado cede e mencione o acordo por escrito.",
+      "Let's avoid a fight and divide the court by season. The soccer club could use it in the fall, and the volleyball club could have it in the spring. Each side gives up some hours, but both keep a fair share. Let's write it as a binding agreement and review it every year.",
+      "The soccer coach says: “We have more players. Why should we get the same time?”",
+      "Responda ajustando a proposta com um critério justo, sem abandonar o acordo.",
+      "That's a fair point. We could give your club one extra evening a week, as long as both teams share the cost of upkeep.",
+      "Com o professor, simule uma negociação sobre um recurso compartilhado e pratique fazer concessões antes de propor o acordo."
+    ],
+    "turn": [
+      3,
+      "The bus schedule changes again next month.",
+      "Ele concorda que, se um juiz decidir, nenhum dos dois controla o resultado. A resposta seguinte pergunta como repartir o rio; falar do horário do ônibus não avança a negociação."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "3",
+      "Muitos descartam a máquina inteira por causa de uma peça de dez dólares",
+      "Muitos descartam a máquina inteira por causa de uma peça de cem dólares",
+      "Por que tantos clientes jogam fora o aparelho, segundo a fala?"
+    ],
+    "change": [
+      "0",
+      "plastic",
+      "metal",
+      "O material da engrenagem que quebrou"
+    ],
+    "grammar": [
+      "People just want something durable that they can fix",
+      "People simply want a durable product they can repair.",
+      "People want something durable ___ they can fix.",
+      "that",
+      "what",
+      "Depois de something durable, a oração que descreve o objeto começa com that: something durable that they can fix. What não funciona nessa posição.",
+      "Many customers discard the whole machine over a small part.",
+      "Many customers discard the whole machine over a broken part.",
+      "Escreva duas frases: o que os consumidores querem de um produto, usando that, e por que isso importa.",
+      "Customers want a phone that lasts five years. Repairing it is cheaper than buying a new one.",
+      "Reescreva com that: I want a blender. It will not break in a year."
+    ],
+    "story": "Noor Haddad's tablet was only three years old when the battery swelled and pushed the screen off its frame. The manufacturer's service center quoted her two hundred and ten dollars for a replacement, which was nearly the price of a new one. The clerk suggested, without embarrassment, that she simply buy the latest model.\n\nNoor was furious, and not only because of the money. The battery had been glued in place so firmly that no ordinary person could swap it out. The whole design seemed to say that the device was meant to die young. She had read about planned obsolescence in an economics class, but she had never felt it so personally.\n\nA friend told her about the repair club on campus, run by a retired technician named Mr. Bell, who loved to tinker with anything that plugged in. In forty minutes, he showed her how to loosen the adhesive, and for eighteen dollars she had a new battery. Afterward, she stayed for hours, watching volunteers salvage parts from broken radios and toasters. Every Saturday, people arrived carrying things they had been ready to discard.\n\nIt bothered her that a throwaway culture treated this as normal, so she wrote an opinion piece for the student paper arguing for the right to repair. To her surprise, the manufacturer replied within a week. They would not promise anything, a spokesperson said, but the company was reviewing the product lifecycle of the tablet and considering a take-back program. Noor kept the letter in her drawer, next to the old battery.",
+    "words": "planned obsolescence = obsolescência programada · salvage = aproveitar peças · throwaway culture = cultura do descartável · take-back = programa de recolhimento",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma estudante aprende a consertar seu tablet e passa a defender o direito de reparar.",
+        "Uma estudante troca de tablet e esquece o problema depois da compra.",
+        "Noor conserta o aparelho, frequenta o clube de reparos e escreve um artigo de opinião em defesa do direito de reparar."
+      ],
+      [
+        "Por que o conserto oficial não fazia sentido para ela?",
+        "Porque custava quase o mesmo que um aparelho novo.",
+        "Porque o centro de serviço levaria meses para entregar a peça.",
+        "O texto diz que a troca de bateria custava duzentos e dez dólares, quase o preço de um novo."
+      ],
+      [
+        "O que a resposta da fabricante sugere?",
+        "A empresa sentiu a pressão, mas ainda não se comprometeu com mudanças concretas.",
+        "A empresa garantiu que passaria a vender baterias removíveis.",
+        "A porta-voz disse que não prometia nada, apenas que a empresa estava revendo o ciclo de vida do produto."
+      ]
+    ],
+    "mission": [
+      "Uma loja de eletrônicos quer saber por que os clientes deixam de consertar os aparelhos. Escreva de 4 a 6 frases dando sua opinião, criticando uma prática e sugerindo uma mudança concreta.",
+      "Critique algo específico (preço, cola, peças), use that para descrever o produto ideal e proponha uma solução prática.",
+      "Many customers discard their devices because repairs cost almost as much as a new one. Manufacturers should design products that last and sell spare parts at fair prices. People want something durable that they can fix without special tools. A small take-back program would also help keep old devices out of the trash.",
+      "The store manager says: “Cheaper repairs would cut into our sales of new products.”",
+      "Responda mostrando uma vantagem de longo prazo para a loja, como fidelidade dos clientes.",
+      "That may be true at first, but customers trust stores that help them repair things. That loyalty could bring you more sales in the long run.",
+      "Com o professor, discuta se vale mais consertar ou comprar novo e pratique usar that para descrever produtos."
+    ],
+    "turn": [
+      4,
+      "Our office is moving to the third floor next week.",
+      "Ele pede que a empresa apoie o direito de reparar, publicando diagramas e vendendo peças. A resposta seguinte diz que isso é possível; falar da mudança de andar não é uma resposta ao pedido."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "7",
+      "O sub-bosque volta em poucos anos e o dossel vem depois",
+      "O dossel volta primeiro e o sub-bosque vem depois",
+      "Como a floresta desbastada se recupera, segundo a resposta?"
+    ],
+    "change": [
+      "3",
+      "carbon",
+      "water",
+      "O que as árvores antigas armazenam"
+    ],
+    "grammar": [
+      "Thinning lowers wildfire risk",
+      "Thinning helps reduce the risk of wildfire.",
+      "Thinning ___ wildfire risk, and it lets light reach the understory.",
+      "lowers",
+      "lower",
+      "Thinning é o sujeito (singular), então o verbo leva -s: Thinning lowers. Lower seria usado com sujeito plural, como Thinnings ou Trees.",
+      "Thinning lowers wildfire risk, and it lets light in.",
+      "Thinning lowers wildfire risk, and it lets air in.",
+      "Escreva duas frases: uma prática de manejo florestal e o benefício dela, com um verbo no presente.",
+      "Selective logging protects the oldest trees. It also keeps the soil on the slope from washing away.",
+      "Reescreva com o sujeito Thinning: Removing small trees reduces wildfire risk."
+    ],
+    "story": "After the fire last September, Eli Brandt walked through what remained of his family's timberland and counted the survivors. Out of six hundred acres, about two hundred were black. The rest had been spared mostly by luck, because the fire had jumped across a gravel road on the eastern side. The old-growth firs near the creek stood untouched, though their bark was scorched.\n\nThe mill in town made him an offer within a week. The owner wanted to buy the entire property and clear-cut what was left, explaining that the fire had already ruined the land's value as a forest. Eli, who was thirty-four and deep in debt, felt the pull of the money. Yet his grandmother had planted some of those trees, and he could not shake the image of bare slopes sliding into the creek after the first winter rains.\n\nA forester named Tamara Singh offered a different view. She explained that the dense, crowded stands had fueled the fire, and that careful thinning would reduce the wildfire risk while letting light reach the understory. She recommended selective logging on the burned sections, with the healthy old-growth left alone. The lumber would be sustainably harvested and would earn a premium, though less than a clear-cut.\n\nEli thought about it for two weeks, then turned the mill down. Tamara's plan cost him several years of smaller paychecks. Yet within three springs, the understory had begun to regenerate, and deer returned to the slope. When the mill owner drove past, he slowed down, looked, and did not stop.",
+    "words": "thinning = desbaste · understory = sub-bosque · wildfire risk = risco de incêndio florestal · sustainably harvested = colhido de forma sustentável",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um proprietário recusa um corte raso e opta por um manejo seletivo para recuperar a floresta.",
+        "Um proprietário vende a floresta porque o incêndio destruiu todo o seu valor.",
+        "Eli recusa a oferta do moinho e adota o desbaste e a extração seletiva recomendados por Tamara."
+      ],
+      [
+        "O que Tamara explicou sobre o incêndio?",
+        "Que os trechos muito adensados alimentaram o fogo e que o desbaste reduz esse risco.",
+        "Que o fogo começou por causa da extração seletiva feita no ano anterior.",
+        "O texto diz que os trechos adensados alimentaram o incêndio e que o desbaste reduziria o risco."
+      ],
+      [
+        "O que se pode inferir da cena final com o dono do moinho?",
+        "Os resultados positivos tornaram a escolha de Eli mais difícil de contestar.",
+        "O dono do moinho decidiu fazer uma nova oferta mais alta a Eli.",
+        "O dono do moinho passou devagar, olhou e seguiu adiante, o que sugere que a recuperação da floresta falou por si mesma."
+      ]
+    ],
+    "mission": [
+      "O conselho de uma cidade decide como cuidar da floresta municipal depois de uma temporada de incêndios. Escreva de 4 a 6 frases recomendando um método de manejo, explicando o benefício e respondendo a uma crítica.",
+      "Compare dois métodos (corte raso e extração seletiva, por exemplo), escolha um e use um verbo no presente com um sujeito no singular.",
+      "I recommend selective logging rather than a clear-cut. A clear-cut exposes the soil, while selective logging protects the old-growth trees and the streams. Thinning also lowers wildfire risk, which matters after this summer. It costs more per acre, but the forest will regenerate much faster.",
+      "A council member says: “We need revenue now. Why should taxpayers pay for a slower method?”",
+      "Responda com um benefício financeiro de longo prazo ou uma forma de reduzir o custo inicial.",
+      "A healthy forest will produce timber for decades, and sustainably harvested wood earns a higher price. We could also apply for state funds to cover the thinning.",
+      "Com o professor, explique as diferenças entre dois métodos de manejo e pratique concordar em parte antes de contra-argumentar."
+    ],
+    "turn": [
+      6,
+      "I always order the soup when I come here.",
+      "Ele pergunta em quanto tempo as áreas desbastadas vão se regenerar. A resposta seguinte diz que será em poucos anos; falar da sopa do restaurante não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "O desvio de aterro subiu de vinte para trinta e quatro por cento",
+      "O desvio de aterro subiu de vinte para quarenta e três por cento",
+      "Quanto subiu o desvio de aterro nos primeiros seis meses?"
+    ],
+    "change": [
+      "4",
+      "pizza",
+      "cereal",
+      "Que caixas estavam engorduradas"
+    ],
+    "grammar": [
+      "the contamination rate hit eighteen percent",
+      "The contamination rate reached eighteen percent.",
+      "The contamination rate ___ eighteen percent last month.",
+      "hit",
+      "hits",
+      "Com last month, o verbo fica no passado: hit (o passado de hit é igual ao presente). A forma hits indicaria presente e não combina com a expressão de tempo.",
+      "The contamination rate hit eighteen percent in June.",
+      "The contamination rate hit eighteen percent in July.",
+      "Escreva duas frases sobre o resultado de um programa: um número que mudou e o que isso significa.",
+      "Landfill diversion rose from twenty to thirty-four percent. That means the program is working, but it needs improvement.",
+      "Reescreva no passado: The contamination rate reaches eighteen percent."
+    ],
+    "story": "Bernard Koch had hauled trash in Millville for thirty years, and when the city launched its single-stream pilot program, he agreed to handle the recycling route himself. The pitch was appealing: one bin for everything, curbside pickup every other week, and a chance for the town to divert more waste from the landfill. His drivers were less impressed. After a month, they began calling the route the mystery box.\n\nWhat they found inside the bins was alarming. Greasy food containers, plastic bags, and the occasional car battery had turned much of the material into junk. The plant that sorted the recycling had measured a contamination rate of nineteen percent, and it had begun charging Bernard a penalty for every dirty load. His margins, already thin, were disappearing.\n\nHe could see two easy options. He could refuse to collect any bin with visible trash and risk angering customers, or he could quietly raise his fees and pass the extra cost along to the city. Neither felt right. The first would punish the residents who did it properly, and the second would hide the problem rather than solve it.\n\nHe chose a third path, which was slower and more irritating. For six weeks, his drivers attached small notes to the worst bins explaining what had gone wrong, and Bernard gave a talk at the library about what could and could not be recycled. Some neighbors rolled their eyes. Still, the rate dropped to eleven percent by spring. The plant sent him a letter of thanks, and the penalty disappeared.",
+    "words": "single-stream = coleta seletiva em fluxo único · contamination rate = taxa de contaminação · curbside pickup = coleta na calçada · landfill = aterro sanitário",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um coletor enfrenta o problema da contaminação com educação dos moradores em vez de punição ou aumento de taxa.",
+        "Um coletor abandona o programa-piloto porque a cidade se recusa a ouvi-lo.",
+        "Bernard escolhe uma terceira via: bilhetes nos recipientes e uma palestra, e a taxa de contaminação cai."
+      ],
+      [
+        "O que os motoristas encontravam nos recipientes?",
+        "Recipientes de comida engordurados, sacolas plásticas e até uma bateria de carro.",
+        "Apenas papel limpo e latas que precisavam ser separadas por cor.",
+        "O texto cita embalagens engorduradas, sacolas plásticas e baterias de carro ocasionalmente."
+      ],
+      [
+        "Por que Bernard rejeitou a opção de aumentar as taxas?",
+        "Porque isso esconderia o problema em vez de resolvê-lo.",
+        "Porque o contrato com a cidade proibia qualquer reajuste.",
+        "O texto diz que aumentar as taxas ocultaria o problema sem resolvê-lo."
+      ]
+    ],
+    "mission": [
+      "Seu prédio tem um programa de reciclagem novo que está dando errado. Escreva de 4 a 6 frases para o síndico: apresente um número, explique a causa provável e proponha uma solução.",
+      "Comece com um resultado concreto, use o passado simples para o que aconteceu e sugira uma mudança prática, como etiquetas ou aviso.",
+      "Since we launched the program, the contamination rate hit twenty percent, which is much higher than we expected. Many residents are throwing greasy boxes and plastic bags into the recycling bin. I think the main problem is that nobody knows what goes where. Clearer labels and a short meeting with residents could bring the rate down quickly.",
+      "The building manager says: “We don't have a budget for new labels.”",
+      "Responda com uma alternativa barata ou gratuita que resolva parte do problema.",
+      "We could print simple signs in the office and ask volunteers to put them up. It would cost almost nothing, and it might fix most of the mistakes.",
+      "Com o professor, analise os números de um programa fictício e pratique o passado simples para relatar resultados."
+    ],
+    "turn": [
+      7,
+      "I think the parking lot needs to be repainted.",
+      "Ele propõe rótulos mais claros para a coleta e a resposta seguinte pergunta se o designer pode montar um protótipo. Falar da pintura do estacionamento não responde a esse pedido."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "1",
+      "Antes o barco enchia o porão em três dias; agora leva dez",
+      "Antes o barco enchia o porão em dois dias; agora leva dez",
+      "O que o capitão diz sobre o tempo para encher o porão?"
+    ],
+    "change": [
+      "0",
+      "sixty",
+      "forty",
+      "Quanto a população de bacalhau caiu"
+    ],
+    "grammar": [
+      "A strict catch limit would cost my crew their livelihood",
+      "A tough limit on fishing could ruin my crew's income.",
+      "A strict catch limit ___ cost my crew their livelihood.",
+      "would",
+      "would be",
+      "Would cost expressa uma consequência hipotética: would + verbo na forma base. Would be cost não é uma construção possível.",
+      "A strict catch limit would cost my crew their livelihood.",
+      "A strict catch limit would cost my family their livelihood.",
+      "Escreva duas frases: uma consequência hipotética com would e uma alternativa que reduza o problema.",
+      "A full ban would hurt every boat in the harbor. A smaller limit might protect the fish without ending our season.",
+      "Reescreva com would: A limit might cost us our jobs."
+    ],
+    "story": "Captain Wes Halloran had fished for haddock off the coast of Maine since he was fifteen, and he remembered when the nets came up so full that the deck was slippery for hours. Lately, the catches were smaller and the fish were younger. Scientists said the stock was depleted, and the regional council was weighing a strict catch limit that would cut his season nearly in half.\n\nAt the town meeting, Wes did what most fishermen did and objected loudly. His livelihood was at stake, he argued, and so was the future of every family on the waterfront. A young biologist in the front row, Dr. Priya Desai, listened patiently. Then she reminded him that trawl nets, including his own, were throwing back huge quantities of bycatch that never appeared on any official record. Decades of such waste, she said, had made it easy to overfish without anyone noticing.\n\nWes drove home angry, partly because he suspected she was right. The next morning, his young deckhand Teo asked, quietly, what the boat would be worth if there were no fish left to catch. Wes had no answer. That afternoon he called Dr. Desai and offered to take her on a trip, so that she could count the bycatch herself.\n\nThe results unsettled him. In a single day, his boat had discarded nearly four hundred pounds of young fish. Wes did not become an activist overnight, but he did support a small marine reserve on the shoals, as long as the fishermen helped monitor it. Three years later, his hold filled in five days instead of ten.",
+    "words": "bycatch = captura acidental · trawl = rede de arrasto · depleted stock = estoque esgotado · overfish = pescar em excesso",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Um pescador muda de posição depois de ver com os próprios olhos o desperdício de sua pesca.",
+        "Um pescador vence o debate contra a bióloga e evita novas regras de pesca.",
+        "Wes convida a bióloga a bordo, vê a captura acidental e passa a apoiar uma reserva marinha pequena."
+      ],
+      [
+        "O que a bióloga destacou sobre as redes de arrasto?",
+        "Que elas descartavam muita captura acidental que nunca aparecia nos registros oficiais.",
+        "Que elas eram proibidas por lei em toda a costa do Maine.",
+        "O texto diz que as redes de arrasto jogavam de volta grandes quantidades de peixes que não entravam nos registros."
+      ],
+      [
+        "O que a pergunta de Teo sugere?",
+        "Que a sobrevivência do negócio dependia da sobrevivência dos peixes.",
+        "Que o jovem queria deixar o barco e trabalhar em terra.",
+        "A pergunta faz Wes perceber que o barco perderia o valor se não houvesse mais peixes para capturar."
+      ]
+    ],
+    "mission": [
+      "Uma comunidade costeira debate se cria uma reserva marinha que reduz a pesca por alguns anos. Escreva de 4 a 6 frases reconhecendo o custo para os pescadores, defendendo uma proposta e oferecendo uma compensação.",
+      "Use would para descrever o custo, depois proponha um teste menor ou uma ajuda financeira que torne a reserva aceitável.",
+      "I understand that a marine reserve would cost some fishermen part of their income. However, the stock is depleted, and a smaller catch today is better than no fish at all in ten years. I suggest a two-year trial in a small area near the shoals. The fishermen could help monitor it, and the county could offer temporary support to the affected crews.",
+      "A fisherman says: “Temporary support won't pay my mortgage. What else can you offer?”",
+      "Responda com uma ideia concreta, como treinamento, trabalho de monitoramento pago ou um cronograma mais curto.",
+      "We could hire local crews to help monitor the reserve, so that they earn some income while the fish recover.",
+      "Com o professor, debata o equilíbrio entre meio ambiente e sustento e pratique would para hipóteses."
+    ],
+    "turn": [
+      7,
+      "My brother is thinking about moving to Florida.",
+      "Ele pergunta se podem tentar uma reserva menor primeiro. A resposta seguinte propõe um teste de dois anos; falar do irmão mudando de estado não responde à pergunta."
+    ],
+    "examples": {}
+  },
+  {
+    "listen": [
+      "2",
+      "Uma usina solar de cinquenta megawatts no ano que vem",
+      "Uma usina solar de quinze megawatts no ano que vem",
+      "O que a empresa elétrica vai acrescentar no ano que vem?"
+    ],
+    "change": [
+      "4",
+      "2030",
+      "2035",
+      "Prazo para os prédios públicos serem neutros em carbono"
+    ],
+    "grammar": [
+      "a long-term outlook shows more jobs in installation and repair",
+      "Looking ahead, there will be more installation and repair jobs.",
+      "A long-term outlook shows more jobs ___ installation and repair.",
+      "in",
+      "on",
+      "Jobs in + área de trabalho: more jobs in installation and repair. A preposição on não é usada nesse sentido.",
+      "A long-term outlook shows more jobs in repair.",
+      "A long-term outlook shows more jobs in installation.",
+      "Escreva duas frases: uma projeção de longo prazo sobre a transição verde e um cuidado que ela exige.",
+      "A long-term outlook shows lower energy bills for most families. However, we must help workers from the old plant find new jobs.",
+      "Reescreva com a perspectiva de longo prazo: Over the next decade, more repair jobs will appear."
+    ],
+    "story": "The night before the closing session of the regional sustainability summit, Ellen Whitaker rewrote her speech for the fourth time. As county manager, she had been asked to summarize what three days of panels had accomplished, and her first draft sounded like a brochure. It celebrated the fifty-megawatt solar farm, the county's net-zero target, and the goal of making public buildings carbon neutral, all in the confident tone of a woman who had never seen a factory close.\n\nShe knew better. Her father had spent thirty years at the coal plant, and she remembered the silence at the dinner table the week it announced layoffs. Sitting in her hotel room, she realized that every speaker at the conference had described the green transition as an obvious good, yet almost nobody had mentioned the people whose paychecks depended on the old system.\n\nSo she rewrote it. The new version still praised the progress, but it asked a harder question: what does stewardship mean if it protects water and soil while forgetting the workers? Resource scarcity, she wrote, was not only about finite supplies of land and fish. It was also about a shortage of fair opportunities, which the county could help fix by tying every new project to job training.\n\nThe next morning, she half expected a cold reception. Instead, the room went quiet, and then a man in the back row, a retired plant operator, began to clap. By the end of the week, three companies had asked to talk about apprenticeships. Ellen kept the first draft in her bag, as a reminder of how easy it is to forget.",
+    "words": "stewardship = gestão responsável · finite = finito · net-zero = emissão líquida zero · green transition = transição verde",
+    "questions": [
+      [
+        "Qual é a ideia principal da leitura?",
+        "Uma gestora reescreve o discurso para incluir os trabalhadores na transição verde.",
+        "Uma gestora cancela o discurso porque não concorda com as metas do condado.",
+        "Ellen mantém os elogios ao progresso, mas acrescenta a preocupação com os trabalhadores e a ideia de ligar cada projeto a treinamento."
+      ],
+      [
+        "Por que a experiência da família dela influenciou o discurso?",
+        "Porque o pai trabalhou na usina a carvão e ela viu o impacto das demissões.",
+        "Porque ela mesma trabalhou numa usina solar antes de virar gestora.",
+        "O texto diz que o pai passou trinta anos na usina a carvão e que ela se lembra do silêncio na mesa quando as demissões foram anunciadas."
+      ],
+      [
+        "O que se pode inferir sobre a reação da plateia?",
+        "Ela respondeu bem à mensagem, e isso gerou interesse concreto de empresas.",
+        "Ela reagiu com hostilidade, porque o discurso criticava a transição verde.",
+        "Um operador aposentado aplaudiu e, ao fim da semana, três empresas pediram para conversar sobre aprendizado profissional."
+      ]
+    ],
+    "mission": [
+      "Revisão do bloco: você vai resumir, em 4 a 6 frases, uma conferência sobre energia e recursos naturais. Aponte uma meta, uma dificuldade e uma condição para o sucesso, ligando pelo menos dois temas (energia, água, solo, pesca, resíduos).",
+      "Escolha dois temas das aulas anteriores, use uma projeção de longo prazo com in ou over e inclua um cuidado com as pessoas afetadas.",
+      "Our county aims to be net-zero by 2040, and the new solar farm is an important first step. However, resource scarcity is growing, because water, soil, and fish are finite. A long-term outlook shows more jobs in installation and repair, but workers from the old plant will need training. Real stewardship has to protect both the environment and the people who depend on it.",
+      "A critic says: “These targets sound nice, but who will actually pay for them?”",
+      "Responda com uma fonte de financiamento ou um argumento de custo-benefício.",
+      "It's a fair question. Tax credits could incentivize private investment, and lower energy bills would repay much of the cost over time.",
+      "Com o professor, faça um balanço oral do bloco e pratique resumir, ponderar e persuadir com o vocabulário de energia e recursos."
+    ],
+    "turn": [
+      6,
+      "I left my umbrella in the conference room.",
+      "Ele pergunta se a transição verde vai custar empregos na usina antiga. A resposta seguinte admite que alguns, mas aponta mais empregos no longo prazo; falar do guarda-chuva esquecido não responde à pergunta."
+    ],
+    "examples": {}
   }
 ].forEach(function (x, i) { a[s + i] = x; }); })();

@@ -1,0 +1,362 @@
+[
+{
+ "n": 311,
+ "listen": {"index": 1, "fact": "A equipe só termina de montar os trilhos às cinco e quarenta", "distractor": "A equipe só termina de montar os trilhos às seis e quarenta", "question": "Quando os trilhos do plano de acompanhamento ficam prontos?"},
+ "change": {"source": 1, "old": "forty", "new": "thirty", "topic": "O horário em que a equipe termina os trilhos"},
+ "grammar": {
+  "quote": "we'll need a reshoot tomorrow morning",
+  "variant": "We'll have to reshoot the scene tomorrow morning.",
+  "gap": "If the light drops, we'll ___ a reshoot tomorrow.",
+  "right": "need",
+  "wrong": "needed",
+  "rule": "Depois de will (we'll), o verbo fica na forma base: we'll need. O passado needed não combina com uma previsão sobre o futuro.",
+  "before": "If the light drops, we'll need a reshoot.",
+  "after": "If the light fades, we'll need a reshoot.",
+  "task": "Escreva duas frases: um problema de filmagem com If e a consequência com we'll need.",
+  "sample": "If the actress wears a different scarf, we'll need a reshoot. Otherwise, the continuity error will show in the final cut.",
+  "change": "Reescreva com because of: We need a reshoot. The scarf was on the wrong shoulder."
+ },
+ "story": "Dalia Reyes had promised the producers one thing: the last scene of her short film would be shot on the old pier, at sunset, and nowhere else. The location scout had found the place in March, and the whole crew had driven three hours to reach it. Now, with the wide shot finished and the tracking shot half done, the sun was sliding toward the water.\n\nHer editor, Tomasz, pulled her aside. He had been reviewing footage on a laptop and had spotted a continuity error that made his stomach drop. In the wide shot, the actress held a paper cup of coffee; in the close-up they had just filmed, the cup was gone. \"If we cut between them, the audience will notice,\" he whispered.\n\nDalia weighed her options. They could lose the light in twenty minutes and come back tomorrow for a reshoot, which the budget could hardly bear. Or she could fix the cup right now, rush the last close-up, and accept a slightly imperfect take. Neither choice was ideal, and the whole crew was watching her.\n\nShe handed the actress a fresh cup, reset the camera, and called for action. The final take was rough around the edges, yet the golden hour glow hid most of it. When it ended, Dalia took a deep breath and said, \"That's a wrap.\" Tomasz later admitted that nobody would ever see the seam, though he would never stop looking for it.",
+ "words": "continuity = continuidade · reshoot = refilmagem · wide shot = plano aberto · golden hour = hora dourada",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma diretora precisa escolher entre uma refilmagem cara e uma correção rápida e imperfeita de um erro de continuidade.", "wrong": "Uma diretora decide cancelar o filme porque o pôr do sol chegou cedo demais.", "why": "O texto mostra o dilema: perder a luz e refilmar no dia seguinte, ou consertar o copo na hora e aceitar uma tomada imperfeita."},
+  {"q": "Que erro o editor Tomasz encontrou?", "right": "O copo de café aparecia no plano aberto e sumia no close-up.", "wrong": "O cachecol da atriz mudava de ombro entre duas tomadas.", "why": "O erro descrito é o copo de café: presente no plano aberto e ausente no close-up filmado em seguida."},
+  {"q": "O que a última frase sugere sobre Tomasz?", "right": "Ele é perfeccionista: sabe que o defeito quase não aparece, mas continuará procurando por ele.", "wrong": "Ele está convencido de que o público vai perceber o defeito e rejeitar o filme.", "why": "Ele admite que ninguém verá a emenda, mas diz que nunca deixará de procurá-la, o que revela perfeccionismo, não medo da plateia."}
+ ],
+ "mission": {
+  "mission": "Você é a diretora e precisa convencer o produtor a aceitar uma solução para um erro de continuidade. Escreva de 4 a 6 frases comparando refilmar no dia seguinte e corrigir na hora.",
+  "hint": "Explique o problema, compare o custo de uma refilmagem com o risco de uma tomada imperfeita e feche com a sua recomendação.",
+  "model": "We have a continuity error: the cup is missing in the close-up. A reshoot would cost a full day, and we would lose the light again. If we fix it now, the take may be a little rough, but the golden hour will hide most of it. I recommend that we finish tonight, because the audience is unlikely to notice. If someone does, we can still patch it in the edit.",
+  "surprise": "The producer says: \"If the audience notices the cup, we'll look careless. Is a reshoot really off the table?\"",
+  "adapt": "Reconheça o risco e proponha um plano B que limite o prejuízo.",
+  "reply": "That's a fair concern. Let's film one extra close-up with the cup tonight, and if the editor still sees a problem, we'll schedule a short reshoot.",
+  "live": "Com o professor, descreva uma cena de filme que você já viu e aponte um erro de continuidade real ou imaginado."
+ },
+ "turn": {"index": 6, "offTopic": "I think the pier needs a fresh coat of paint.", "why": "A fala anterior pede atenção à continuidade, e a resposta seguinte admite a boa observação e fala de refilmagem. Comentar sobre a pintura do píer não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 312,
+ "listen": {"index": 4, "fact": "A Keiko está atrasada por causa do ônibus", "distractor": "A Keiko está atrasada porque está doente", "question": "Por que a Keiko ainda não chegou?"},
+ "change": {"source": 8, "old": "two", "new": "six", "topic": "A distância em que o coro será movido"},
+ "grammar": {
+  "quote": "who will call the cues tonight",
+  "variant": "Who is going to call the cues tonight?",
+  "gap": "I don't know ___ will call the cues tonight.",
+  "right": "who",
+  "wrong": "whom",
+  "rule": "Aqui a pessoa é o sujeito de will call, então usamos who. Whom serve para o objeto e não funciona nesta frase.",
+  "before": "Who will call the cues tonight?",
+  "after": "Who will check the cues tonight?",
+  "task": "Escreva duas frases: uma pergunta com Who will... sobre uma tarefa do ensaio e uma resposta dizendo quem fará isso.",
+  "sample": "Who will call the cues tonight? Keiko will, as soon as she arrives from the bus station.",
+  "change": "Reescreva com Who will: I want to know the name of the person who is going to close the curtain."
+ },
+ "story": "Odalys Ferreira had been stage manager for eleven productions, but she had never faced a pillar like this one. The community hall's load-in had gone smoothly until the final cue-to-cue, when she sat in the back row and realized that a concrete column blocked the sightline to stage left. Half of the chorus, thespians of every age, would vanish from view for the entire second act.\n\nThe director, Mr. Abara, wanted to move the seating. The owner of the hall refused. Odalys, who would call the cues from a tiny booth, suggested a third option: shift the chorus downstage and rewrite their entrances. It would mean new blocking two days before opening, and several actors would grumble.\n\nThe loudest complaint came from Wen, a retiree with a bit part and two lines. She had memorized her position over six weeks, and now it was changing. \"I'm too old to learn new steps,\" she said, folding her arms. Odalys did not argue. She simply walked Wen to the new mark, stood in the darkness beside her, and pointed out that from there the whole audience would see her face.\n\nWen stayed quiet for a moment, then nodded. On opening night the ghost light glowed in the wings before the show, and Odalys, heart pounding, whispered the first cue. When the lights rose, every thespian was visible. Wen's two lines drew the biggest laugh of the night, and afterward Mr. Abara pinned the new cast list to the wall with her name in capital letters.",
+ "words": "sightline = linha de visão · downstage = na frente do palco · bit part = papel pequeno · ghost light = luz de serviço do palco",
+ "questions": [
+  {"q": "Qual é o problema central da história?", "right": "Um pilar do salão bloqueia a visão de parte do coro, e a produção precisa mudar as posições dos atores.", "wrong": "O dono do salão quer cancelar o espetáculo porque o elenco está atrasado.", "why": "O texto diz que a coluna de concreto bloqueava a linha de visão e que Odalys propôs mover o coro para a frente do palco."},
+  {"q": "Por que Wen reclamou da mudança?", "right": "Ela tinha memorizado sua posição por seis semanas e achava que era tarde demais para aprender passos novos.", "wrong": "Ela não queria ficar na frente do palco porque tinha medo do público.", "why": "Wen diz que está velha demais para aprender passos novos depois de seis semanas com a posição antiga."},
+  {"q": "Por que o final sugere que Odalys agiu bem ao ficar ao lado de Wen no escuro?", "right": "Mostrar a nova marca e o rosto visível para o público convenceu Wen melhor do que uma discussão.", "wrong": "Odalys obrigou Wen a aceitar a mudança sem ouvir nenhuma objeção.", "why": "Odalys não discutiu: levou Wen até a marca e mostrou como a plateia a veria. Isso a convenceu e ela teve o maior riso da noite."}
+ ],
+ "mission": {
+  "mission": "Você é a assistente de direção e precisa convencer um ator descontente a aceitar uma nova posição em cena. Escreva de 4 a 6 frases explicando o problema e os benefícios da mudança.",
+  "hint": "Reconheça o esforço do ator, explique o problema da linha de visão e mostre o que ele ganha com a nova marca.",
+  "model": "I know you worked hard on your old position, and I respect that. The problem is that the pillar blocks the sightline from stage left. If you move downstage, the whole audience will see your face. It will only take two rehearsals to make the change feel natural. I will call the cues myself so that you are never surprised.",
+  "surprise": "The actor says: \"Fine, but what if I trip in the dark on the new mark?\"",
+  "adapt": "Dê uma solução prática para a segurança do ator no escuro.",
+  "reply": "Good question. We'll put glow tape on the new mark, and I'll walk you through it before the doors open tonight.",
+  "live": "Com o professor, descreva os papéis de um ensaio técnico e diga quem faz o quê nos bastidores."
+ },
+ "turn": {"index": 2, "offTopic": "The piano needs to be tuned before Friday.", "why": "A fala anterior explica onde o ator cruza o palco, e a resposta seguinte pergunta quem comandará as deixas. Falar do piano não responde à instrução."},
+ "examples": {}
+},
+{
+ "n": 313,
+ "listen": {"index": 2, "fact": "A voz desafina quando a melodia salta uma oitava", "distractor": "A voz desafina quando o ritmo acelera", "question": "Quando a voz da cantora desafina?"},
+ "change": {"source": 9, "old": "six", "new": "seven", "topic": "O horário do próximo ensaio"},
+ "grammar": {
+  "quote": "I'd rather learn it here than at the concert",
+  "variant": "I prefer to learn it here instead of at the concert.",
+  "gap": "I'd rather ___ it here than at the concert.",
+  "right": "learn",
+  "wrong": "to learn",
+  "rule": "Depois de would rather (I'd rather), usamos o verbo na forma base, sem to: I'd rather learn. A forma to learn é a construção de prefer, não de would rather.",
+  "before": "I'd rather learn it here than at the concert.",
+  "after": "I'd rather practice it here than at the concert.",
+  "task": "Escreva duas frases com I'd rather: uma preferência sobre onde ensaiar e o motivo.",
+  "sample": "I'd rather practice at home than in front of everyone. I still go off-key on the high notes.",
+  "change": "Reescreva com I'd rather: I prefer to sing by ear."
+ },
+ "story": "Bernard Achterberg had sung in the shower for sixty-eight years, so joining the neighborhood choir seemed like a natural next step. It was not. The first night, he could not decipher the key signature on his folder, and he spent the rehearsal copying whatever the man beside him sang. Mrs. Lin, the conductor, noticed at once. \"You're singing by ear,\" she said kindly, \"which is a gift, but a risky one.\"\n\nThe risk became obvious the following week, when she announced an a cappella piece for the spring concert. With no piano to lean on, every singer would have to stay in tune alone. Bernard went off-key at the big octave leap, twice, and a soprano winced. He drove home convinced that he should quit before he embarrassed himself in public.\n\nInstead of quitting, he called Mrs. Lin that evening. She did not offer reassurance; she offered homework. He was to practice breath support every morning, sing the melody in unison with a recording, and add a little vibrato only after the pitch was steady. Staccato passages, she warned, would be the hardest, because short notes give a wobbly voice nowhere to hide.\n\nSix weeks later, at the concert, Bernard stood in the second row with his heart hammering. The first chord rang out, clean and balanced, and his octave leap landed exactly where it belonged. Nobody in the audience knew how close he had come to walking away, but Mrs. Lin did, and she allowed herself a small, satisfied smile.",
+ "words": "by ear = de ouvido · a cappella = sem acompanhamento · off-key = desafinado · breath support = apoio respiratório",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um cantor iniciante quase desiste do coro, mas segue um plano de prática e supera a dificuldade de cantar afinado.", "wrong": "Um cantor experiente descobre que o coro não precisa de regente para funcionar bem.", "why": "Bernard é iniciante, pensa em desistir e melhora seguindo o plano de exercícios da regente."},
+  {"q": "Por que a peça a capela preocupou Bernard?", "right": "Sem o piano como apoio, ele teria de se manter afinado sozinho.", "wrong": "A peça tinha uma armadura de clave impossível de decifrar.", "why": "O texto diz que, sem piano, cada cantor teria de se manter afinado sozinho, e foi aí que Bernard desafinou no salto de oitava."},
+  {"q": "O que revela o fato de a regente oferecer tarefas em vez de consolo?", "right": "Ela acredita que ele pode melhorar e prefere dar um caminho concreto a apenas tranquilizá-lo.", "wrong": "Ela quer que Bernard desista do coro sem dizer isso diretamente.", "why": "Ao propor exercícios específicos, a regente mostra confiança na capacidade de Bernard; o sorriso final confirma que ela acompanhou o progresso."}
+ ],
+ "mission": {
+  "mission": "Você é a regente de um coro e precisa convencer um cantor desanimado a não desistir. Escreva de 4 a 6 frases reconhecendo a dificuldade e propondo um plano de prática.",
+  "hint": "Valorize algo que ele faz bem, nomeie o problema técnico e proponha exercícios com prazo.",
+  "model": "You have a real gift for singing by ear, and the choir needs that. The problem is that you go off-key when the melody jumps an octave. If you practice breath support every morning, the leap will feel much easier. Let's sing the line in unison for two weeks before you try it alone. I would rather see you struggle now than quit before the concert.",
+  "surprise": "The singer says: \"But I'm already the weakest voice here. Won't I hold everyone back?\"",
+  "adapt": "Responda com honestidade e mostre como o grupo pode apoiá-lo.",
+  "reply": "Every choir has a weakest voice at some point, and it's rarely permanent. I'll seat you next to Sofia so you can stay in tune with her during the hard passages.",
+  "live": "Com o professor, explique em poucas frases a diferença entre cantar de ouvido e ler partitura."
+ },
+ "turn": {"index": 4, "offTopic": "My brother plays the drums in a rock band.", "why": "O aluno comentou que sente o vibrato menos trêmulo, e a resposta seguinte elogia a melhora e pede uma nova tarefa. Falar do irmão baterista não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 314,
+ "listen": {"index": 3, "fact": "A faixa de destaque é empolgante e gruda na cabeça", "distractor": "A faixa de destaque é lenta e difícil de lembrar", "question": "Como Priya descreve a faixa de destaque?"},
+ "change": {"source": 0, "old": "five", "new": "six", "topic": "O horário em que a página fecha"},
+ "grammar": {
+  "quote": "the record is cohesive but safe",
+  "variant": "The record hangs together well, but it plays it safe.",
+  "gap": "The record is cohesive, ___ a few songs may wear thin.",
+  "right": "though",
+  "wrong": "so",
+  "rule": "Though introduz uma ressalva: o disco é coeso, embora algumas faixas possam cansar. Com so, a frase passaria a dizer que a coesão é a causa do cansaço, o que não faz sentido.",
+  "before": "The record is cohesive but safe.",
+  "after": "The record is cohesive but bold.",
+  "task": "Escreva duas frases de resenha: um elogio e uma ressalva sobre um disco, usando though.",
+  "sample": "The album is cohesive, though a few songs may wear thin. The standout track is a real earworm.",
+  "change": "Reescreva com though: The lyrics are strong, but the production is too loud."
+ },
+ "story": "Tobias Lindqvist had written four hundred album reviews, but none had ever kept him awake. The problem this time was personal: the debut record from the band Paper Harbor was made by his old college roommate, Jules. Tobias's editor had assigned the piece before anyone noticed the connection, and now the deadline was Friday.\n\nHe listened to the album eleven times. The sonic palette was cohesive, warm and spacious, and the lyrical writing was sharper than anything Jules had attempted in college. The standout track, an anthemic chorus about leaving home, was a genuine earworm. Yet two songs sounded overproduced, buried under synthesizers, and Tobias suspected they would wear thin by the fifth listen. Worse, he could already hear other critics worrying about a sophomore slump.\n\nHe considered handing the assignment to a colleague. He considered gushing, which would have been easy and dishonest. Finally he called Jules and confessed the conflict. \"Write what you hear,\" Jules said. \"If you go easy on me, I'll never believe a word you say again.\"\n\nSo Tobias wrote a generous but candid review: three and a half stars, praise for the standout track, and a gentle warning about the synthesizers. He hedged only once, suggesting that even the weaker songs might grow on you with time. He disclosed the friendship in the first paragraph. The piece ran on Sunday, and Jules sent a one-line text: \"The weak songs are growing on me, annoyingly, but you were right.\"",
+ "words": "cohesive = coeso · standout track = faixa de destaque · overproduced = superproduzido · wear thin = perder a graça",
+ "questions": [
+  {"q": "Qual é o dilema de Tobias?", "right": "Ele precisa resenhar o disco de um amigo sem deixar a amizade comprometer a honestidade da crítica.", "wrong": "Ele precisa escolher entre dois discos de bandas diferentes para resenhar.", "why": "O texto deixa claro que o disco é do antigo colega de quarto e que Tobias precisa ser honesto apesar do vínculo."},
+  {"q": "Que defeito Tobias aponta no disco?", "right": "Duas músicas soam superproduzidas por causa dos sintetizadores e podem cansar com o tempo.", "wrong": "As letras são fracas em comparação com as que Jules escrevia na faculdade.", "why": "Ele elogia as letras e critica apenas duas faixas superproduzidas, que podem perder a graça depois de várias audições."},
+  {"q": "O que a reação final de Jules revela?", "right": "Ele aceitou a crítica e reconheceu que o amigo tinha razão, com um toque de humor.", "wrong": "Ele ficou ofendido e decidiu não falar mais com Tobias.", "why": "A mensagem diz que as músicas fracas estão crescendo nele, 'annoyingly', mas que o amigo estava certo: aceitação com humor."}
+ ],
+ "mission": {
+  "mission": "Escreva o parágrafo final de uma resenha equilibrada sobre um álbum que você conhece. Use de 4 a 6 frases para elogiar, criticar e dar um veredito.",
+  "hint": "Use though para uma ressalva, mencione uma faixa de destaque e feche com uma nota ou recomendação.",
+  "model": "Overall, the album is cohesive, though a few songs may wear thin after repeated listens. The standout track is an anthemic earworm that I could not stop humming. The lyrical writing is stronger than the band's earlier work. The production is a little overproduced in places, but most listeners will forgive that. I would give it four stars and recommend it to anyone who loves big choruses.",
+  "surprise": "The band's manager writes: \"Four stars is fine, but could you cut the sentence about the production?\"",
+  "adapt": "Responda com firmeza e educação, explicando por que a crítica deve ficar.",
+  "reply": "I understand, but a review needs to be honest to be credible. I softened the wording, and the praise for the songwriting is still the main point.",
+  "live": "Com o professor, compare dois álbuns que você conhece e diga qual tem mais faixas que crescem com o tempo."
+ },
+ "turn": {"index": 0, "offTopic": "I'll buy tickets for the concert on Saturday.", "why": "A pergunta é sobre o andamento da resenha e o prazo de fechamento da página. Falar de ingressos não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 315,
+ "listen": {"index": 1, "fact": "Hoje ela só vai marcar os passos porque o joelho está duro", "distractor": "Hoje ela vai faltar ao ensaio porque o joelho está duro", "question": "O que a bailarina vai fazer no ensaio de hoje?"},
+ "change": {"source": 0, "old": "ten", "new": "twenty", "topic": "Quanto tempo falta para a passada completa"},
+ "grammar": {
+  "quote": "finish the pirouette on the beat, not after it",
+  "variant": "End the pirouette exactly with the music, not late.",
+  "gap": "Finish the turn ___ the beat, not after it.",
+  "right": "on",
+  "wrong": "at",
+  "rule": "A expressão fixa é on the beat, que significa no tempo da música. At the beat não é a forma natural em inglês americano.",
+  "before": "Finish the pirouette on the beat.",
+  "after": "Finish the pirouette on the count.",
+  "task": "Escreva duas frases de direção de ensaio: uma instrução com on the beat e a razão dela.",
+  "sample": "Land the jump on the beat. If you are late, the whole line falls out of sync.",
+  "change": "Reescreva com on the beat: You are landing too late, after the music."
+ },
+ "story": "Three days before the spring gala, Lucía Morrow, the company's principal dancer, twisted her ankle during a routine landing. The rehearsal director, Gideon Park, stared at the empty spot in the center of the stage and did the math. The understudy, nineteen-year-old Yara, had clean footwork and a lithe, springy style, but she had never danced the finale en pointe in front of an audience.\n\nGideon could have cut the pirouette sequence and saved everyone stress. Instead, he chose the harder path. He asked the company to limber up early the next morning and to run the finale twenty times. Yara had to learn the new spacing, and the other dancers had to stay in sync with a partner they barely knew.\n\nBy the tenth run, the problem was clear. Yara's pirouette finished a half beat late every time, and the whole line drifted out of time. She was not on the beat; she was waiting for the others. \"Stop watching their feet,\" Gideon said. He made the pianist count in slowly, then asked her to listen only to the bass line and trust her muscle memory.\n\nAfter two more hours, something clicked. The turn landed on the beat, and the line moved like one body. Lucía watched from a chair, her ankle wrapped in ice, and for once said nothing critical. On gala night Yara did not steal anyone's spotlight; she simply made the finale look inevitable, which, Gideon thought, is the highest compliment a dancer can earn.",
+ "words": "limber up = aquecer o corpo · en pointe = na ponta dos pés · on the beat = no tempo da música · muscle memory = memória muscular",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um diretor de ensaio escolhe treinar intensamente uma substituta inexperiente em vez de cortar a parte mais difícil do final.", "wrong": "Uma bailarina experiente decide abandonar a companhia depois de uma lesão no tornozelo.", "why": "Gideon poderia cortar a sequência de piruetas, mas escolheu o caminho mais difícil e treinou Yara com a companhia."},
+  {"q": "Qual era o problema técnico de Yara?", "right": "Ela terminava a pirueta meio tempo atrasada porque observava os pés dos outros bailarinos.", "wrong": "Ela não conseguia ficar na ponta dos pés por causa do medo do público.", "why": "O texto diz que a pirueta terminava meio tempo depois do ideal, e Gideon pede que ela pare de olhar os pés dos colegas."},
+  {"q": "O que a frase final sugere sobre a apresentação de Yara?", "right": "A apresentação foi tão natural e bem integrada ao grupo que não chamou atenção para si mesma.", "wrong": "Yara foi aplaudida de pé e recebeu o papel da bailarina principal para sempre.", "why": "Ela não roubou o holofote: tornou o final 'inevitável', isto é, natural e integrado. Para Gideon, esse é o maior elogio."}
+ ],
+ "mission": {
+  "mission": "Você dirige o ensaio de uma companhia de dança e uma bailarina está sempre atrasada no final. Escreva de 4 a 6 frases com orientações para ela, explicando o que mudar e por quê.",
+  "hint": "Diga onde está o atraso, sugira uma forma de escutar a música e explique o benefício para o grupo.",
+  "model": "You are finishing the turn half a beat late, and it pulls the whole line out of sync. Listen to the bass line instead of watching the others' feet. Let the pianist count in slowly, and trust your muscle memory. If you stay on the beat, the finale will look effortless. We will repeat it until it feels automatic.",
+  "surprise": "The dancer says: \"I'm afraid my ankle can't take another twenty runs today.\"",
+  "adapt": "Ajuste o plano para proteger a bailarina sem abrir mão do objetivo.",
+  "reply": "That's wise. Let's mark the steps for the next few runs and save the full jump for the last one, so that your ankle gets a rest.",
+  "live": "Com o professor, descreva um aquecimento (limber up) que você faria antes de um ensaio ou de um esporte."
+ },
+ "turn": {"index": 2, "offTopic": "The bus leaves from the parking lot at noon.", "why": "A professora pede que Chen dê a contagem, e a resposta seguinte aceita e pergunta se vão repetir até virar memória muscular. O horário do ônibus não responde ao pedido."},
+ "examples": {}
+},
+{
+ "n": 316,
+ "listen": {"index": 5, "fact": "Trinta e cinco milímetros é um bom começo para fotografar pessoas", "distractor": "Duzentos milímetros é um bom começo para fotografar pessoas", "question": "Que distância focal o professor sugere?"},
+ "change": {"source": 3, "old": "walkers", "new": "cyclists", "topic": "Quem o professor diz que fica congelado na foto"},
+ "grammar": {
+  "quote": "My picture came out underexposed",
+  "variant": "My photo turned out too dark.",
+  "gap": "The face is too dark, so the photo is ___.",
+  "right": "underexposed",
+  "wrong": "overexposed",
+  "rule": "Underexposed descreve uma foto escura, com pouca luz captada. Overexposed é o contrário: imagem clara demais, com excesso de luz.",
+  "before": "My picture came out underexposed.",
+  "after": "My picture came out overexposed.",
+  "task": "Escreva duas frases sobre uma foto: um defeito de exposição e o ajuste que você faria.",
+  "sample": "My picture came out overexposed, and the sky is almost white. Next time I will raise the shutter speed.",
+  "change": "Reescreva com came out: The photo was too dark, and the face is hard to see."
+ },
+ "story": "Nikhil had spent four Saturdays wandering the old market with a borrowed camera, hoping to win the city's street photography contest. His best picture showed an elderly baker framed in a doorway, the morning sun blazing behind him. It was the kind of backlit moment that made him grin, and he was sure it would win.\n\nHis mentor, Amara, was less impressed. \"You've got a lovely silhouette,\" she said, \"but the face is underexposed. We can hardly see his eyes.\" Nikhil explained that he had slowed the shutter speed to capture the steam rising from the bread. She shrugged. The steam was beautiful, she agreed; the exposure was not.\n\nThen she asked a dangerous question: would he retouch the photo? Nikhil admitted he could lighten the face in a few minutes. He had also considered a wider depth of field so that the shop sign would stay sharp. The contest rules, however, allowed only minor adjustments, and Amara reminded him that brightening a face in a silhouette was not minor; it was a different picture.\n\nHe spent the next Saturday back at the market, using a thirty-five millimeter focal length and waiting patiently for the baker to step into the light. The new photograph was less dramatic and much more honest. It placed third. Nikhil never stopped wondering about the first version, but he slept well, knowing the ribbon was earned and the face was finally visible.",
+ "words": "underexposed = subexposta · backlit = com contraluz · retouch = retocar · depth of field = profundidade de campo",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um fotógrafo escolhe refazer a foto em vez de retocá-la além do que as regras permitem.", "wrong": "Um fotógrafo desiste do concurso porque a mentora critica todas as suas fotos.", "why": "Nikhil poderia clarear o rosto no computador, mas a mentora lembrou as regras, e ele voltou ao mercado para fazer uma foto nova."},
+  {"q": "Qual era o problema da foto original?", "right": "O rosto do padeiro estava escuro demais por causa do contraluz.", "wrong": "O fundo estava desfocado e a placa da loja não aparecia.", "why": "A foto tinha contraluz forte, e o rosto ficou subexposto: mal se viam os olhos do padeiro."},
+  {"q": "Por que o final diz que Nikhil 'dormiu bem' mesmo com o terceiro lugar?", "right": "Ele sentiu que o resultado foi conquistado com honestidade, mesmo sem o prêmio maior.", "wrong": "Ele achou que o júri tinha cometido um erro e que a primeira foto venceria.", "why": "O texto diz que a fita foi merecida e o rosto, enfim, visível. A satisfação vem de ter agido com integridade."}
+ ],
+ "mission": {
+  "mission": "Você é mentor de um fotógrafo que quer retocar demais uma foto para um concurso. Escreva de 4 a 6 frases dizendo o que está errado na foto e propondo uma alternativa honesta.",
+  "hint": "Descreva o problema de exposição, cite a regra do concurso e sugira refazer a foto com um ajuste técnico.",
+  "model": "Your photo is beautiful, but the face is underexposed, so we cannot see his eyes. If you retouch it heavily, it breaks the contest rules. I suggest going back at the same hour and changing the exposure for the face. A shorter shutter speed and a wider aperture will also help. The result will be more honest, and the judges will notice.",
+  "surprise": "The photographer says: \"But the judges won't know I retouched it. Why should I care?\"",
+  "adapt": "Apele para um argumento de integridade ou de reputação, sem dar sermão.",
+  "reply": "Maybe they won't, but you will. And if someone asks for the original file, your reputation is on the line.",
+  "live": "Com o professor, descreva uma foto que você gosta e diga por que a exposição ou o enquadramento funcionam."
+ },
+ "turn": {"index": 0, "offTopic": "I bought new shoes for the hike yesterday.", "why": "O aluno reclama que a foto saiu subexposta, e a resposta seguinte explica o erro de medição da luz. Falar dos sapatos não responde ao problema."},
+ "examples": {}
+},
+{
+ "n": 317,
+ "listen": {"index": 1, "fact": "Chegaram trezentos originais, e a maioria sem carta de apresentação", "distractor": "Chegaram trezentos originais, e a maioria de agentes literários", "question": "O que Hamid diz sobre os originais do mês?"},
+ "change": {"source": 9, "old": "August", "new": "September", "topic": "O prazo para a gráfica receber os arquivos"},
+ "grammar": {
+  "quote": "the pages will be typeset as soon as we settle the trim size",
+  "variant": "We'll typeset the pages right after we decide the trim size.",
+  "gap": "The pages will be typeset as soon as we ___ the trim size.",
+  "right": "settle",
+  "wrong": "will settle",
+  "rule": "Depois de as soon as, falando do futuro, usamos o presente simples: as soon as we settle. Will não aparece nessa oração de tempo.",
+  "before": "The pages will be typeset as soon as we settle the trim size.",
+  "after": "The pages will be typeset as soon as we choose the trim size.",
+  "task": "Escreva duas frases sobre um plano de publicação: uma etapa futura com as soon as e a condição que precisa acontecer antes.",
+  "sample": "We'll set the pub date as soon as the printer confirms the schedule. Olu will send the cover design after that.",
+  "change": "Reescreva com as soon as: The printer will get the files after the author approves the proofs."
+ },
+ "story": "Every Friday afternoon, Marguerite Osei, the newest assistant at a small publishing house, was handed a cardboard box from the slush pile. Her editor, Harold, had a blunt rule: anything that arrived without a query letter or a literary agent went straight into the recycling bin. Marguerite disliked the rule, but she was too junior to argue.\n\nOne Friday she found a manuscript with a crooked, handwritten note instead of a proper query letter. The author, a retired ferry captain named Dov, had written a memoir of the river, and the first page made her stop breathing. She read until nine that night. The book was not commercial in the usual sense; it belonged on the midlist, the quiet shelf where good books wait for patient readers.\n\nShe carried it to Harold the next morning, prepared for a lecture. He gave her one. Then, to her surprise, he read the first chapter standing at her desk. By lunch he had called Dov himself and made an offer. He asked a famous novelist for the foreword, and Dov's daughter agreed to write a short afterword.\n\nSix months later, the book was typeset in a small trim size that fit comfortably in a coat pocket, and the cover design showed a gray ferry in the mist. The pub date landed in the same week as a famous author's new release, which frightened everyone but Marguerite. Harold kept his rule, but he added a footnote to it: \"except when Marguerite says otherwise.\"",
+ "words": "slush pile = pilha de originais não solicitados · query letter = carta de apresentação · midlist = títulos de venda média · trim size = formato do livro",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma assistente rescata um bom original que seria descartado pelas regras da editora e o convence a publicá-lo.", "wrong": "Uma assistente é demitida por desobedecer à regra de Harold sobre os originais.", "why": "Marguerite encontra um bom livro na pilha, leva-o ao editor e Harold o publica, ainda que quebre a própria regra."},
+  {"q": "Por que o manuscrito de Dov normalmente seria descartado?", "right": "Ele chegou sem carta de apresentação adequada e sem agente literário.", "wrong": "Ele era longo demais para o formato de livro da editora.", "why": "A regra de Harold era descartar originais sem query letter ou agente. Dov mandou apenas um bilhete escrito à mão."},
+  {"q": "O que a 'nota de rodapé' final da regra de Harold sugere?", "right": "Ele continua firme com a regra, mas reconhece o bom julgamento de Marguerite.", "wrong": "Ele cancelou a regra porque a editora recebeu muitas reclamações.", "why": "Harold mantém a regra, mas acrescenta uma exceção ligada a Marguerite: reconhecimento do faro dela, com humor."}
+ ],
+ "mission": {
+  "mission": "Você é assistente editorial e quer convencer seu editor a ler um original fora das regras. Escreva de 4 a 6 frases explicando o que torna o livro especial e quais etapas vêm a seguir.",
+  "hint": "Diga por que o livro merece uma exceção, proponha o que será feito primeiro (prefácio, formato, diagramação) e sugira uma data de publicação.",
+  "model": "I know the manuscript arrived without a query letter or a literary agent. Still, the first chapter is the strongest thing I have read this year. It fits our midlist, and a well-known author could write the foreword. We can choose the trim size and the cover design as soon as you approve. If the printer gets the files by August, the pub date can stay in October.",
+  "surprise": "The editor says: \"We can't make an exception for every charming memoir. Give me one reason this one matters more.\"",
+  "adapt": "Apresente um único argumento forte, concreto e baseado no texto.",
+  "reply": "The author writes about a river the whole city knows, so local readers will feel that the book is theirs. That gives us a built-in audience that a typical slush pile submission never has.",
+  "live": "Com o professor, descreva o que você esperaria encontrar em um prefácio e em um posfácio."
+ },
+ "turn": {"index": 2, "offTopic": "I'd like to order a sandwich for lunch.", "why": "A fala anterior define a regra de responder só a originais com agente, e a seguinte passa ao caso do prefácio. Pedir um sanduíche não tem relação com o assunto."},
+ "examples": {}
+},
+{
+ "n": 318,
+ "listen": {"index": 5, "fact": "Usando algodão e indo devagar, eles evitam o desgaste da tinta", "distractor": "Usando esponja e indo rápido, eles evitam o desgaste da tinta", "question": "Como a equipe evita a abrasão na limpeza?"},
+ "change": {"source": 1, "old": "lower", "new": "upper", "topic": "O canto onde a tinta está descascando"},
+ "grammar": {
+  "quote": "everything we add must be reversible",
+  "variant": "Anything we add has to be removable later.",
+  "gap": "Everything we add must ___ reversible.",
+  "right": "be",
+  "wrong": "being",
+  "rule": "Depois de um verbo modal como must, usamos o verbo na forma base: must be. A forma being não é usada depois de modal.",
+  "before": "Everything we add must be reversible.",
+  "after": "Everything we add must be visible.",
+  "task": "Escreva duas frases sobre uma regra de restauro: uma obrigação com must e o motivo dela.",
+  "sample": "Every repair must be reversible. Future conservators should be able to undo our work without harming the original.",
+  "change": "Reescreva com must: It is necessary for every repair to be documented."
+ },
+ "story": "When Mr. Calloway brought his grandmother's portrait to the studio, he wanted one thing: to make it look new. The painting, a dark portrait of a woman in a gilded frame, had hung above a fireplace for a century. Ilse Brandt, the conservator who took the case, understood his feelings at once, because she felt the same tenderness for every old canvas.\n\nShe began, as always, with a condition report. Under the lamp, the problems were plain. Paint was flaking near the lower corner, and a film of surface dirt had turned the sky murky and discolored. Older repairs had left small patches of abrasion, where someone long ago had scrubbed too hard. Mr. Calloway pointed at the patches and said, \"Just paint over them. Make it bright again.\"\n\nIlse declined gently. Her profession followed the rule of minimal intervention, and every treatment had to be reversible, so that future conservators could undo it without harm. Repainting the sky would erase the artist's own work. She proposed something slower: clean a small test spot with cotton and a mild solution, secure the flaking paint, and fill the gaps with a soft tint that could be removed later.\n\nMr. Calloway was disappointed, then curious. When the test spot was finished, a clear blue emerged from beneath the brown haze, and he gasped. The portrait would never look new, Ilse told him, but it would look like itself. He agreed to the plan, and the frame, she added, could be treated in situ at his house next spring.",
+ "words": "conservator = restaurador de obras · flaking = descascando · minimal intervention = intervenção mínima · reversible = reversível",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma restauradora convence o dono de um quadro a preferir uma limpeza cuidadosa e reversível a repintar a obra.", "wrong": "Uma restauradora recusa o trabalho porque o quadro está danificado demais.", "why": "Ilse não recusa o caso: propõe um tratamento lento e reversível em vez da repintura que o cliente pedia."},
+  {"q": "O que o teste de limpeza revelou?", "right": "Um azul nítido debaixo da camada marrom de sujeira e verniz.", "wrong": "Uma assinatura escondida do artista no canto inferior.", "why": "O texto diz que, depois do teste, um azul claro surgiu por baixo da névoa marrom, provando que o céu original estava preservado."},
+  {"q": "O que a frase 'it would look like itself' sugere?", "right": "O objetivo do restauro é revelar o estado autêntico da obra, não fazê-la parecer nova.", "wrong": "O quadro ficará idêntico a uma reprodução moderna depois do tratamento.", "why": "Ilse explica que o quadro nunca parecerá novo, mas voltará a parecer ele mesmo: o restauro respeita o original."}
+ ],
+ "mission": {
+  "mission": "Você é restaurador e um cliente quer repintar uma obra antiga. Escreva de 4 a 6 frases explicando por que você prefere outro método e descrevendo o plano de trabalho.",
+  "hint": "Cite o estado da obra, explique a regra da intervenção mínima e descreva as etapas reversíveis.",
+  "model": "I understand that you want the painting to look new. However, the paint is flaking, and the sky is discolored by surface dirt, not ruined. Repainting it would erase the original work. Our rule is minimal intervention, and everything we add must be reversible. We will start with a small test spot and show you the result before we continue.",
+  "surprise": "The client says: \"A friend of mine got her painting repainted in a week. Why is your method so slow?\"",
+  "adapt": "Explique a diferença de método sem criticar o trabalho do outro profissional.",
+  "reply": "Every case is different, and I can't speak for the other studio. Our method is slower because we go one layer at a time, so that nothing is lost for good.",
+  "live": "Com o professor, descreva um objeto antigo da sua família e o que você faria para conservá-lo."
+ },
+ "turn": {"index": 0, "offTopic": "My train to the airport leaves at seven.", "why": "A pergunta é se o laudo de conservação deve ser concluído antes de qualquer intervenção, e a resposta seguinte confirma e detalha o que anotar. Falar do trem não tem relação com isso."},
+ "examples": {}
+},
+{
+ "n": 319,
+ "listen": {"index": 4, "fact": "O acordo durou um ano e não foi perpétuo", "distractor": "O acordo era perpétuo e exclusivo", "question": "Como era o acordo de licença do desenho?"},
+ "change": {"source": 2, "old": "magazine", "new": "newspaper", "topic": "Quem licenciou o desenho uma vez"},
+ "grammar": {
+  "quote": "A derivative work needs real creative changes",
+  "variant": "A derivative work has to involve real creative changes.",
+  "gap": "A derivative work ___ real creative changes.",
+  "right": "needs",
+  "wrong": "need",
+  "rule": "O sujeito A derivative work está no singular, então o verbo no presente leva -s: needs. A forma need seria para sujeito plural ou para I, you, we, they.",
+  "before": "A derivative work needs real creative changes.",
+  "after": "A derivative work needs real permission.",
+  "task": "Escreva duas frases sobre direitos autorais: uma afirmação com needs ou requires e o motivo.",
+  "sample": "A derivative work needs the permission of the original creator. Adding a caption is not enough to make it transformative.",
+  "change": "Reescreva com needs: Real creative changes are necessary for a derivative work."
+ },
+ "story": "Nadia Hassan had sold exactly one illustration in her life, and she was now regretting the contract. A record label had licensed her drawing of a fox for an album cover, and the agreement said they could use it in perpetuity. She had signed without reading the fine print, dazzled by the check. Now the label wanted to put the fox on T-shirts.\n\nShe consulted a lawyer, Mr. Brandão, who explained the structure in simple terms. Nadia was the licensor; the label was the licensee; and the contract did not clearly cover merchandise. The label would probably argue that a T-shirt was not a new use. Nadia could argue the opposite, but the outcome was uncertain, and a lawsuit would cost more than the fox was worth.\n\nMeanwhile, a stranger posted her drawing online with a new caption and claimed fair use because he had made it transformative. The lawyer laughed and sent a takedown notice in under an hour. \"Fair use is a defense,\" he said, \"not a permission slip.\"\n\nThe label's request, though, required a real decision. Nadia could refuse and risk a fight, or she could negotiate a fee and keep her moral rights, which guaranteed her name on every print. She chose to negotiate. The label kept the album cover, but the T-shirt license would expire after two years. The fox was not a work for hire, so Nadia kept the copyright. She also learned a lesson: the next time she licensed a drawing, she would read every line.",
+ "words": "licensor = quem concede a licença · licensee = quem recebe a licença · takedown = remoção de conteúdo · fair use = uso justo",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma ilustradora aprende a lidar com os limites de um contrato de licença e decide negociar em vez de brigar na justiça.", "wrong": "Uma ilustradora processa a gravadora e ganha todos os direitos sobre o desenho da raposa.", "why": "Nadia avalia o risco de um processo e escolhe negociar uma taxa e um prazo para as camisetas."},
+  {"q": "Por que o advogado diz que 'fair use is a defense, not a permission slip'?", "right": "Porque uso justo é um argumento que se apresenta depois, não uma autorização que o desconhecido já possa presumir.", "wrong": "Porque uso justo só vale para obras de arte vendidas a gravadoras.", "why": "O advogado mostra que alegar uso justo não dá direito automático de copiar; o desconhecido só o usaria como defesa, e mesmo assim de modo fraco."},
+  {"q": "O que a lição final de Nadia sugere?", "right": "Ela passará a ler com atenção cada cláusula antes de licenciar um trabalho.", "wrong": "Ela nunca mais licenciará um desenho para empresas.", "why": "O texto diz que, da próxima vez, ela leria cada linha: a lição é sobre atenção ao contrato, não sobre abandonar licenças."}
+ ],
+ "mission": {
+  "mission": "Você é ilustrador e quer renegociar o uso de uma obra sua por uma empresa. Escreva de 4 a 6 frases expondo o que o contrato permite e o que você propõe.",
+  "hint": "Identifique quem é licenciante e licenciado, aponte a cláusula duvidosa e proponha um prazo ou uma taxa.",
+  "model": "As the licensor, I agreed to the album cover, but the contract does not clearly cover T-shirts. A new use like that should have its own fee. I propose a two-year license for merchandise, with my name credited on every print. I would also like to keep my moral rights. If we agree, I am ready to sign this week.",
+  "surprise": "The company replies: \"Our contract says 'in perpetuity,' so we believe that covers merchandise too.\"",
+  "adapt": "Responda com firmeza, citando a ambiguidade do texto, sem ameaçar.",
+  "reply": "I understand your reading, but the contract mentions only the album cover. I'd prefer to clarify this together now rather than bring in a lawyer later.",
+  "live": "Com o professor, explique com suas palavras a diferença entre licensor e licensee usando um exemplo do dia a dia."
+ },
+ "turn": {"index": 0, "offTopic": "I think the website looks great on my phone.", "why": "A pergunta é se ela pode exigir a remoção do desenho, e a resposta seguinte confirma e pergunta sobre a licença. Comentar o site no celular não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 320,
+ "listen": {"index": 3, "fact": "No ano passado ela desafinou na nota alta", "distractor": "No ano passado ela esqueceu a letra da canção", "question": "O que aconteceu com a cantora no ano passado?"},
+ "change": {"source": 9, "old": "ten", "new": "nine", "topic": "A hora em que ela chega à festa do elenco"},
+ "grammar": {
+  "quote": "Even if you miss a cue, the crowd forgives you",
+  "variant": "The crowd forgives you even when you miss a cue.",
+  "gap": "Even ___ you miss a cue, the crowd forgives you.",
+  "right": "if",
+  "wrong": "that",
+  "rule": "Even if introduz uma hipótese: mesmo que você perca a deixa. Even that não forma uma oração condicional em inglês.",
+  "before": "Even if you miss a cue, the crowd forgives you.",
+  "after": "Even if you miss a cue, the crowd applauds you.",
+  "task": "Escreva duas frases animando um colega antes de se apresentar: uma com Even if e um conselho.",
+  "sample": "Even if your voice goes pitchy, the crowd will stay with you. Just keep smiling and finish the song.",
+  "change": "Reescreva com Even if: It is possible that you will forget a line, but the crowd will forgive you."
+ },
+ "story": "Every December, Mr. Okafor, the music teacher at Maple Bend Middle School, organized the talent show, and every December he promised himself it would be shorter. This year forty-one students signed up. With the doors opening in an hour, a shaken eighth grader named Beto found him backstage. Beto was supposed to close the show with a tear-jerker he had written about his late grandfather, but his voice kept going pitchy on the chorus.\n\nMr. Okafor had a choice. He could pull the song, which would save Beto from embarrassment and leave the finale to the drum line, a safe crowd-pleaser likely to bring the house down. Or he could let Beto go on, risk a rough performance, and trust the audience. The program notes already listed Beto under his stage name, Bee Loud, which he had chosen himself, and Mr. Okafor knew what that name meant to him.\n\nHe sat Beto on an equipment case and asked him to sing the chorus quietly, half voice. It was steadier. \"Sing it like you're telling one person,\" he said. \"Forget the room.\"\n\nBeto did, and the gym went silent. He did miss a cue in the second verse and simply waited, and the pause worked better than any note. By the last line, half the parents were crying. Somebody in the back was filming a bootleg on a phone, and Mr. Okafor, for once, did not ask them to stop. The drummers played well, but it was Beto who managed to steal the show. At the cast party afterward, everyone toasted the quiet boy with the borrowed guitar.",
+ "words": "tear-jerker = drama de fazer chorar · pitchy = desafinado em notas agudas · stage name = nome artístico · steal the show = roubar a cena",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um professor decide deixar um aluno nervoso se apresentar no final do show e a apresentação se torna o ponto alto da noite.", "wrong": "Um professor cancela a apresentação de um aluno porque sua voz estava desafinada.", "why": "Mr. Okafor poderia retirar a canção, mas apostou em Beto e ajudou-o a cantar mais baixo; o resultado foi o melhor momento do show."},
+  {"q": "O que ajudou Beto a se acalmar?", "right": "Cantar o refrão em voz baixa e imaginar que estava falando com uma só pessoa.", "wrong": "Trocar a música por uma mais alegre e fácil de cantar.", "why": "O professor pediu que ele cantasse o refrão quietamente e esquecesse a sala, tratando a música como uma conversa com uma pessoa."},
+  {"q": "Por que a pausa depois da deixa perdida 'worked better than any note'?", "right": "O silêncio reforçou a emoção da canção e mostrou que Beto estava no controle.", "wrong": "O público não percebeu o erro porque estava distraído com a gravação.", "why": "A pausa deu peso emocional à música e, em vez de parecer erro, virou parte da interpretação, tanto que metade dos pais chorou."}
+ ],
+ "mission": {
+  "mission": "Você é professor e precisa decidir se um aluno nervoso deve se apresentar no show de talentos. Escreva de 4 a 6 frases pesando os riscos e convencendo o aluno da sua decisão.",
+  "hint": "Reconheça o medo, compare o risco de cantar com o de desistir e dê uma dica prática para o momento do palco.",
+  "model": "I understand that you are nervous, and that is normal before a talent show. If you pull the song, you will be safe, but you may regret it later. Even if you miss a cue, the audience will forgive you. Sing the chorus quietly, and pretend that you are talking to one person. I believe you can steal the show, and I will be in the wings if you need me.",
+  "surprise": "The student says: \"What if somebody films a bootleg and posts my worst note online?\"",
+  "adapt": "Ofereça uma resposta realista que reconheça o risco e devolva confiança ao aluno.",
+  "reply": "That is a fair worry, and we can ask the audience not to film. Still, one shaky note will not define you, because people remember how a song made them feel.",
+  "live": "Com o professor, conte como você se sente ao se apresentar em público e o que ajuda você a lidar com o nervosismo."
+ },
+ "turn": {"index": 1, "offTopic": "The cafeteria is serving pizza on Friday.", "why": "A fala anterior comenta o erro no nome artístico, e a resposta seguinte pergunta sobre a música de abertura. Falar do cardápio da lanchonete não tem relação com o assunto."},
+ "examples": {}
+}
+]

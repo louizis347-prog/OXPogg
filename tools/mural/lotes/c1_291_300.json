@@ -1,0 +1,362 @@
+[
+{
+ "n": 291,
+ "listen": {"index": 4, "fact": "O estado quer um plano para desativar duas unidades até 2032", "distractor": "O estado quer um plano para desativar três unidades até 2032", "question": "O que o estado exige, segundo essa fala?"},
+ "change": {"source": 8, "old": "six", "new": "three", "topic": "A frequência do relatório público de progresso"},
+ "grammar": {
+  "quote": "wind and solar are intermittent, so we need baseload power",
+  "variant": "Wind and solar come and go, which is why we need steady power.",
+  "gap": "Wind and solar are intermittent, ___ we need baseload power.",
+  "right": "so",
+  "wrong": "then",
+  "rule": "So liga a causa à conclusão: a fonte é intermitente, portanto é preciso energia de base. Then não funciona como conector entre duas orações separadas apenas por vírgula.",
+  "before": "Wind and solar are intermittent, so we need backup.",
+  "after": "Wind and solar are intermittent, so we need storage.",
+  "task": "Escreva duas frases: uma afirmação sobre uma fonte de energia e uma conclusão com so, como no diálogo.",
+  "sample": "Solar panels stop producing at night, so we need another source after dark. Batteries help, but they are still expensive.",
+  "change": "Reescreva com so: Wind is unreliable. We need a backup plan."
+ },
+ "story": "Rosalind Park had spent eleven years on the Harlan County board without losing a night of sleep over a vote. Then the state ordered the utility to decommission the nuclear plant, and every phone call to her office suddenly concerned it. The plant supplied nearly half of the county's electricity, and it employed nine hundred people.\n\nHer neighbors were sharply divided. Some insisted that the county should phase out the plant at once and subsidize rooftop solar for every household. Others, including her brother-in-law, who worked nights in the control room, argued that wind and solar were intermittent and that no battery could replace baseload power. In their view, storage was a stopgap at best. Rosalind admired the passion on both sides, but she noticed that nobody could explain what would happen on a windless January evening when the power grid was already straining.\n\nSo she did something unfashionable and asked an engineer to walk her through the numbers. Three hours later she understood that the real question was not whether to change the energy mix, but how quickly the county could do it without leaving anyone in the dark. Closing the plant in two years would almost certainly mean burning more gas, which defeated the purpose.\n\nAt the hearing, she proposed a slower path: keep the lights on with the existing units while the county built storage, and retire one reactor only after its replacement passed a public test. Neither camp was thrilled. Her brother-in-law called it too cautious, and the activists called it timid. Still, the vote carried, and Rosalind drove home convinced that an unpopular compromise beats a popular blackout.",
+ "words": "decommission = desativar (uma usina) · stopgap = solução provisória · power grid = rede elétrica · keep the lights on = manter o fornecimento",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma conselheira escolhe uma transição gradual para não deixar o condado sem energia.", "wrong": "Uma conselheira decide fechar a usina imediatamente para agradar aos ambientalistas.", "why": "Rosalind propõe manter as unidades enquanto o condado constrói armazenamento e só fecha um reator depois de um teste público."},
+  {"q": "Por que o cunhado dela discordava de trocar a usina por energia solar e eólica?", "right": "Ele achava que essas fontes eram intermitentes e que as baterias não substituiriam a energia de base.", "wrong": "Ele achava que a energia solar era cara demais para as famílias do condado.", "why": "O texto diz que ele considerava eólica e solar intermitentes e as baterias, no máximo, uma solução provisória."},
+  {"q": "O que se pode inferir sobre o resultado da votação?", "right": "Foi um meio-termo que desagradou aos dois lados, mas ainda assim foi aprovado.", "wrong": "Foi uma vitória completa para os ativistas, que comemoraram a decisão.", "why": "Os dois grupos criticaram a proposta, chamada de cautelosa demais e tímida, mas a votação passou."}
+ ],
+ "mission": {
+  "mission": "Sua cidade decide se fecha uma velha usina a carvão no próximo ano. Escreva de 4 a 6 frases ponderando os dois lados (custo, empregos, fornecimento) e defenda um cronograma realista.",
+  "hint": "Reconheça o que a outra posição tem de razoável, use so para tirar conclusões e termine com um prazo concreto, como fez Rosalind.",
+  "model": "Closing the coal plant next year is tempting, but the town would lose two hundred jobs overnight. Wind and solar are intermittent, so we need a reliable backup while we build storage. I would phase out the plant over six years and subsidize training for the workers. That way, we keep the lights on and protect both the budget and the climate.",
+  "surprise": "A council member objects: “Six years is too slow. The pollution is hurting children right now.”",
+  "adapt": "Responda com um ajuste concreto ao cronograma, sem abandonar seu ponto principal.",
+  "reply": "That's a serious point. We could shut down the oldest unit this year and keep the other one running only during peak demand.",
+  "live": "Com o professor, debata qual deve ser a prioridade de uma cidade na transição energética e pratique argumentar com so."
+ },
+ "turn": {"index": 2, "offTopic": "I think the meeting room needs a bigger screen.", "why": "Ele reclama que a usina custa mais a cada ano e que os consumidores estão insatisfeitos. A resposta seguinte propõe subsidiar melhorias de eficiência; falar da tela da sala não responde à preocupação com custos."},
+ "examples": {}
+},
+{
+ "n": 292,
+ "listen": {"index": 2, "fact": "Cerca de mil e duzentos dólares por acre", "distractor": "Cerca de dois mil dólares por acre", "question": "Quanto custa a irrigação por gotejamento no campo norte?"},
+ "change": {"source": 8, "old": "forty", "new": "sixty", "topic": "Quantos acres recebem gotejamento primeiro"},
+ "grammar": {
+  "quote": "it could help us conserve nearly a third of our water",
+  "variant": "It might let us save almost a third of our water.",
+  "gap": "Drip irrigation could help us ___ nearly a third of our water.",
+  "right": "conserve",
+  "wrong": "conserving",
+  "rule": "Depois de could help us, vem o verbo na forma base: could help us conserve. A forma com -ing não se encaixa nessa construção.",
+  "before": "Drip irrigation could help us conserve water.",
+  "after": "Drip irrigation could help us conserve money.",
+  "task": "Escreva duas frases: uma possibilidade com could help us e o custo ou obstáculo que a acompanha.",
+  "sample": "A new well could help us survive the dry season. It would cost more than we can afford this year.",
+  "change": "Reescreva com could help us: Better seed might save us a lot of water."
+ },
+ "story": "For three generations, the Ferreira family had grown peaches on the east side of the Central Valley, and Lucia Ferreira had never imagined doing anything else. But the summer after her father died, the creek began to dry up in June, and by August her oldest well had started to run dry. The trees looked tired, and the fruit came in small and bitter.\n\nHer sister Ana, who lived in the city, made the case plainly over the phone. The land was becoming more arid every year, and selling to a developer would at least give them something to show for it. Lucia hated the idea, but she could not deny the arithmetic. Each acre she tried to irrigate cost her more than it earned.\n\nThen a county extension agent visited and suggested a different approach. He proposed ripping out half of the peach trees and planting drought-resistant pistachios, with drip irrigation to conserve water. The bill would be steep, and for three years the new trees would produce nothing. In that time, the family would have to go without the income from that field.\n\nLucia spent a week walking the rows and thinking about it. Eventually, she called Ana and asked for one more year before anyone signed anything. She took a loan, installed the drip lines on twenty acres, and kept the best peach trees near the house. It was not a heroic decision, only a stubborn one. Two summers later, the pistachios were thriving on a third of the water, and Ana came to visit without mentioning the developer once.",
+ "words": "arid = árido · drought-resistant = resistente à seca · drip irrigation = irrigação por gotejamento · run dry = ficar sem água",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma produtora adapta a fazenda à seca em vez de vendê-la.", "wrong": "Uma produtora decide vender a terra porque a seca é inevitável.", "why": "Lucia planta pistache resistente à seca, instala gotejamento e mantém os melhores pessegueiros, recusando a venda."},
+  {"q": "Por que Ana defendia a venda da terra?", "right": "Porque a terra ficava mais árida e cada acre irrigado custava mais do que rendia.", "wrong": "Porque ela queria usar o dinheiro para abrir um negócio na cidade.", "why": "O texto diz que a terra secava e que cada acre irrigado custava mais do que produzia."},
+  {"q": "O que se pode inferir sobre a decisão de Lucia?", "right": "Ela assumiu um risco financeiro em troca de manter a terra da família.", "wrong": "Ela tinha certeza de que os pistaches dariam lucro logo no primeiro ano.", "why": "Ela tomou um empréstimo e aceitou três anos sem renda naquele campo; o texto chama a decisão de teimosa, não de garantida."}
+ ],
+ "mission": {
+  "mission": "Uma associação de produtores precisa decidir se gasta as economias em irrigação por gotejamento ou espera por um projeto do condado. Escreva de 4 a 6 frases ponderando prazos, custos e riscos e recomende uma ação.",
+  "hint": "Compare o custo imediato com o risco de esperar e use could help us para apresentar cada possibilidade antes de recomendar.",
+  "model": "Drip irrigation is expensive, but it could help us conserve nearly a third of our water. The county's plan may be cheaper, yet our wells could run dry long before it is ready. I recommend that we pool our savings and install drip lines on the worst fields first. If the county project arrives later, we can still expand.",
+  "surprise": "A grower says: “I can't afford my share. What happens to people like me?”",
+  "adapt": "Responda com uma alternativa concreta, como parcelamento ou apoio mútuo, sem ignorar a preocupação.",
+  "reply": "That's fair. We could split the cost over five years, and the members who install first could share their equipment.",
+  "live": "Com o professor, discuta como uma comunidade deve dividir custos de adaptação à seca e pratique usar could help us."
+ },
+ "turn": {"index": 4, "offTopic": "I need to renew my truck registration next week.", "why": "Ele menciona sementes resistentes à seca e compara o sorgo ao milho. A resposta seguinte admite que os compradores querem milho; falar do registro do caminhão foge totalmente do assunto."},
+ "examples": {}
+},
+{
+ "n": 293,
+ "listen": {"index": 9, "fact": "Ele mantém vinte acres de terra selvagem", "distractor": "Ele mantém cinquenta acres de terra selvagem", "question": "Quantos acres Dale deixa selvagens?"},
+ "change": {"source": 3, "old": "thirty", "new": "twenty", "topic": "Por quantos anos só se plantou milho"},
+ "grammar": {
+  "quote": "Our agronomist tracked soil health every season with test pits",
+  "variant": "An agronomist checked the soil every season using test pits.",
+  "gap": "Our agronomist ___ soil health every season.",
+  "right": "tracked",
+  "wrong": "tracking",
+  "rule": "Para falar de uma ação passada e concluída, use o passado simples: tracked. A forma -ing sozinha não pode ser o verbo principal da frase.",
+  "before": "Our agronomist tracked soil health every season.",
+  "after": "Our agronomist tracked soil health every spring.",
+  "task": "Escreva duas frases no passado: o que a fazenda mudou e qual foi o resultado.",
+  "sample": "We planted a cover crop after every harvest. Within five years, the soil held more water.",
+  "change": "Reescreva no passado: We test the soil every season."
+ },
+ "story": "When Priya Raman inherited a hundred and sixty acres of Nebraska farmland from an uncle she barely knew, her first instinct was to hire someone to farm it and move on. Her second instinct, after walking the fields, was to ask why the wheat looked so thin. The soil felt like flour, pale and dry, and the creek at the edge of the property ran cloudy after every rain.\n\nHer neighbor Walt, who farmed the next section, gave her the same advice he gave everyone. Plant corn on every arable acre, sell it at harvest, and don't overthink it. That was the monoculture her uncle had practiced for decades, and Walt saw nothing wrong with it. But an agronomist she hired for a single afternoon told her that the fields were showing classic signs of depleted soil, and that some of the fertilizer runoff was ending up in the creek.\n\nPriya faced an uncomfortable choice. Following Walt's plan would bring in money right away. The agronomist's plan, a careful crop rotation with a winter cover crop, meant spending thousands on seed and leaving a few fields almost unproductive for a year. She did the math three times and then sowed the first cover crop in October, half expecting to regret it.\n\nThe first spring was rough, and she lost money. Walt shook his head. By the third year, though, the soil held moisture, the creek ran clear, and her soybeans outperformed his corn in a dry summer. Walt said nothing about it at first. Then he asked her for the name of the agronomist.",
+ "words": "arable = cultivável · depleted soil = solo esgotado · cover crop = cultura de cobertura · sow = semear",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma herdeira aceita perder dinheiro no início para recuperar o solo e acaba tendo bons resultados.", "wrong": "Uma herdeira decide arrendar a terra porque o solo já não tem recuperação.", "why": "Priya adota a rotação de culturas, enfrenta prejuízo no primeiro ano e, no terceiro, colhe resultados melhores que os do vizinho."},
+  {"q": "O que o agrônomo identificou nos campos?", "right": "Sinais de solo esgotado e fertilizante escoando para o riacho.", "wrong": "Uma praga que atacava o trigo e exigia pesticidas mais fortes.", "why": "O texto diz que ele viu solo esgotado e escoamento de fertilizante chegando ao riacho."},
+  {"q": "O que a atitude final de Walt sugere?", "right": "Ele começou a reconsiderar o próprio método ao ver os resultados dela.", "wrong": "Ele continuou convencido de que o plantio só de milho era a melhor opção.", "why": "Walt pede o nome do agrônomo, o que mostra que os resultados de Priya o fizeram repensar sua posição."}
+ ],
+ "mission": {
+  "mission": "Um vizinho quer plantar a mesma cultura todos os anos porque dá lucro rápido. Escreva de 4 a 6 frases para convencê-lo a mudar, com pelo menos um argumento ligado ao solo e um ligado ao dinheiro.",
+  "hint": "Mostre uma consequência da monocultura para o solo e depois uma vantagem financeira de longo prazo da rotação.",
+  "model": "I understand why you want corn every year, because it pays well in the short run. But monoculture wears out the soil, and depleted soil eventually costs you yield. A crop rotation with a cover crop would protect your land and cut the money you spend on fertilizer. It may cost a little the first year, but it pays off over time.",
+  "surprise": "The neighbor replies: “I can't afford a weak harvest. What if the first year is a disaster?”",
+  "adapt": "Responda propondo um teste pequeno e seguro, como mudar só alguns campos primeiro.",
+  "reply": "Then start small. Try the rotation on one field this year, and compare the results before you change anything else.",
+  "live": "Com o professor, explique como funciona uma rotação de culturas e pratique o passado simples para contar uma experiência."
+ },
+ "turn": {"index": 2, "offTopic": "My daughter just started learning to drive.", "why": "Ela pergunta se antes só se plantava milho e diz que isso parece monocultura. A resposta seguinte confirma e fala do solo esgotado; falar da filha aprendendo a dirigir não tem relação."},
+ "examples": {}
+},
+{
+ "n": 294,
+ "listen": {"index": 5, "fact": "Testarão o poço antes de a mineração começar e a cada trimestre depois", "distractor": "Testarão o poço antes de a mineração começar e todo mês depois", "question": "Com que frequência o poço será testado, segundo a resposta?"},
+ "change": {"source": 1, "old": "forty", "new": "sixty", "topic": "Quantos caminhões passam por dia"},
+ "grammar": {
+  "quote": "so nothing can leach into the groundwater",
+  "variant": "That way, no contaminant can seep into the groundwater.",
+  "gap": "It will be capped, so nothing can ___ into the groundwater.",
+  "right": "leach",
+  "wrong": "leaching",
+  "rule": "Depois de can, usa-se o verbo na forma base: nothing can leach. Com leaching, a frase fica gramaticalmente incorreta.",
+  "before": "It will be capped and tested monthly.",
+  "after": "It will be capped and tested weekly.",
+  "task": "Escreva duas frases: um risco ambiental com can ou could e uma medida para impedi-lo.",
+  "sample": "Chemicals could leach into the creek after heavy rain. A clay liner under the pile would prevent that.",
+  "change": "Reescreva com so nothing can: We will cover the pile. No dust will reach the town."
+ },
+ "story": "Wyatt Lindgren had ranched in the same Montana valley for forty years, and he had never expected a stranger in a clean jacket to offer him four million dollars for the right to dig under it. The company wanted to lease his north pasture for an open-pit copper mine. The ore lay three hundred feet below his cattle, and nothing in his family's history had ever been worth that much.\n\nHe wanted to say no immediately, but the town told a different story. The sawmill had closed, the school was losing students, and half of his neighbors were driving ninety minutes to work. At the diner, people gently reminded Wyatt that a mine meant jobs. Nobody mentioned the creek.\n\nThat night he read the entire environmental review, all six hundred pages of it. Most of it was dry, but one figure worried him. The company planned to stack the slag within a quarter mile of the water, and the report admitted that a contaminant could leach into the soil if the liner failed. Nothing in the document explained who would pay to restore the land if the company went bankrupt.\n\nWyatt did not refuse the offer, and he did not accept it. Instead, he wrote a list of conditions: independent water testing, a bond large enough to clean up any damage, and a smelter site far from the valley. Then he mailed copies to the county, the company, and the newspaper. The company grumbled for a month before agreeing to most of the list, and Wyatt signed, reluctantly. He still checked the creek every morning.",
+ "words": "ore = minério · slag = escória · contaminant = contaminante · restore the land = recuperar a terra",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um pecuarista aceita a proposta da mineradora, mas só depois de impor condições de proteção ambiental.", "wrong": "Um pecuarista recusa a oferta da mineradora e convence a cidade a fazer o mesmo.", "why": "Wyatt não recusa nem aceita de imediato: exige testes independentes, uma garantia financeira e uma fundição longe do vale."},
+  {"q": "Qual detalhe do relatório ambiental mais preocupou Wyatt?", "right": "A escória ficaria perto da água e um contaminante poderia se infiltrar se o revestimento falhasse.", "wrong": "O barulho dos caminhões, que passariam perto da casa dele ao longo do dia.", "why": "O texto cita a escória empilhada perto da água e o risco de infiltração de contaminantes caso o revestimento falhe."},
+  {"q": "O que a frase “Nobody mentioned the creek” sugere?", "right": "A pressão da cidade por empregos fazia as pessoas evitar falar do risco para a água.", "wrong": "O riacho já estava totalmente seco e ninguém se importava com ele.", "why": "O comentário mostra que os vizinhos focavam nos empregos e deixavam de lado o impacto ambiental."}
+ ],
+ "mission": {
+  "mission": "Uma empresa quer abrir uma mina perto do seu bairro. Escreva de 4 a 6 frases para a reunião pública: reconheça o benefício econômico, apresente uma preocupação ambiental e exija duas condições.",
+  "hint": "Comece reconhecendo o lado positivo, depois use can ou could para o risco e termine com condições concretas.",
+  "model": "I understand that the mine could bring good jobs to our town. However, a contaminant could leach from the slag piles into our wells. Before we approve anything, I would ask for independent water testing every quarter. The company should also set aside money to restore the land when operations end.",
+  "surprise": "A company representative says: “Those requirements would make the project too expensive.”",
+  "adapt": "Responda defendendo uma das condições e oferecendo alguma flexibilidade em outra.",
+  "reply": "I can be flexible on the schedule, but not on the testing. Clean water is what the whole community depends on.",
+  "live": "Com o professor, simule uma assembleia sobre um projeto local e pratique concordar em parte antes de discordar."
+ },
+ "turn": {"index": 0, "offTopic": "I'm thinking of painting my kitchen green.", "why": "Ela pergunta quantos caminhões vão passar pela rua por dia. A resposta seguinte diz que serão cerca de quarenta; pintar a cozinha não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 295,
+ "listen": {"index": 7, "fact": "Sessenta e cinco por cento apenas em julho", "distractor": "Sessenta e cinco por cento em julho e agosto", "question": "Qual foi a contraproposta sobre os sessenta e cinco por cento?"},
+ "change": {"source": 9, "old": "Friday", "new": "Monday", "topic": "Quando o rascunho fica pronto"},
+ "grammar": {
+  "quote": "Let's write it as a binding agreement",
+  "variant": "Let's put it in a binding agreement.",
+  "gap": "Let's write it ___ a binding agreement.",
+  "right": "as",
+  "wrong": "to",
+  "rule": "Write it as significa registrar algo na forma de um documento: write it as a binding agreement. Com to, a construção fica incorreta.",
+  "before": "Let's write it as a binding agreement.",
+  "after": "Let's write it as a simple agreement.",
+  "task": "Escreva duas frases: uma proposta com Let's e uma condição para que o acordo funcione.",
+  "sample": "Let's split the cost evenly between both towns. Each side should review the numbers before anyone signs.",
+  "change": "Reescreva com Let's: I suggest that we divide the water by season."
+ },
+ "story": "Margaret Oyelaran had managed the Calder Valley water district for nineteen years, and she knew that every dispute over a river ended the same way. Someone hired lawyers, someone else hired better lawyers, and eventually a judge decided who owned the water. She had watched two neighboring districts spend nine years and four million dollars on litigation, only to receive a ruling that satisfied neither side.\n\nNow her own board wanted to sue the growing city of Ridgemont, which had begun pumping from the headwaters in quantities that Margaret's farmers found alarming. The board chairman, a retired rancher with strong views, insisted that the district's senior rights made the case a sure thing. Margaret was not so certain. Courts could adjudicate unpredictably, and a single bad ruling might hand the city far more than it deserved.\n\nInstead of filing anything, she called the Ridgemont manager, a soft-spoken engineer named Dev Banerjee, and asked to meet somewhere neutral. They sat in a library conference room for two full days with a map between them. Dev conceded that the city had ignored the older claims. Margaret conceded that the farmers had wasted water for years with flood irrigation that even her own staff disliked.\n\nBy the second evening, they had drafted a plan to apportion the river by season, with farmers receiving priority in summer and the city receiving it in spring. The board chairman grumbled that she had surrendered too much, but he voted for it anyway. Nobody won everything, and that was exactly why the agreement held.",
+ "words": "litigation = litígio · adjudicate = julgar, decidir judicialmente · apportion = repartir · headwaters = nascentes",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma gestora evita um processo judicial e negocia um acordo sobre o uso do rio.", "wrong": "Uma gestora vence um processo contra a cidade e garante a água para os agricultores.", "why": "Margaret decide não processar Ridgemont e, em vez disso, negocia com o gerente da cidade um plano de divisão por estação."},
+  {"q": "Por que Margaret hesitava em processar a cidade?", "right": "Porque um tribunal poderia decidir de modo imprevisível e dar à cidade mais do que ela merecia.", "wrong": "Porque a prefeitura da cidade havia prometido pagar as custas do processo.", "why": "O texto diz que tribunais podem julgar de modo imprevisível e que uma decisão ruim poderia favorecer demais a cidade."},
+  {"q": "O que se pode inferir da frase final, “Nobody won everything”?", "right": "O acordo funcionou porque os dois lados fizeram concessões.", "wrong": "O acordo falhou porque ninguém ficou satisfeito com ele.", "why": "A frase explica que o acordo se manteve justamente porque nenhum dos lados obteve tudo o que queria."}
+ ],
+ "mission": {
+  "mission": "Dois clubes disputam o uso da única quadra do bairro. Escreva de 4 a 6 frases propondo uma divisão por horário ou temporada, reconhecendo uma concessão de cada lado e sugerindo um acordo escrito.",
+  "hint": "Use Let's para propor a divisão, diga o que cada lado cede e mencione o acordo por escrito.",
+  "model": "Let's avoid a fight and divide the court by season. The soccer club could use it in the fall, and the volleyball club could have it in the spring. Each side gives up some hours, but both keep a fair share. Let's write it as a binding agreement and review it every year.",
+  "surprise": "The soccer coach says: “We have more players. Why should we get the same time?”",
+  "adapt": "Responda ajustando a proposta com um critério justo, sem abandonar o acordo.",
+  "reply": "That's a fair point. We could give your club one extra evening a week, as long as both teams share the cost of upkeep.",
+  "live": "Com o professor, simule uma negociação sobre um recurso compartilhado e pratique fazer concessões antes de propor o acordo."
+ },
+ "turn": {"index": 3, "offTopic": "The bus schedule changes again next month.", "why": "Ele concorda que, se um juiz decidir, nenhum dos dois controla o resultado. A resposta seguinte pergunta como repartir o rio; falar do horário do ônibus não avança a negociação."},
+ "examples": {}
+},
+{
+ "n": 296,
+ "listen": {"index": 3, "fact": "Muitos descartam a máquina inteira por causa de uma peça de dez dólares", "distractor": "Muitos descartam a máquina inteira por causa de uma peça de cem dólares", "question": "Por que tantos clientes jogam fora o aparelho, segundo a fala?"},
+ "change": {"source": 0, "old": "plastic", "new": "metal", "topic": "O material da engrenagem que quebrou"},
+ "grammar": {
+  "quote": "People just want something durable that they can fix",
+  "variant": "People simply want a durable product they can repair.",
+  "gap": "People want something durable ___ they can fix.",
+  "right": "that",
+  "wrong": "what",
+  "rule": "Depois de something durable, a oração que descreve o objeto começa com that: something durable that they can fix. What não funciona nessa posição.",
+  "before": "Many customers discard the whole machine over a small part.",
+  "after": "Many customers discard the whole machine over a broken part.",
+  "task": "Escreva duas frases: o que os consumidores querem de um produto, usando that, e por que isso importa.",
+  "sample": "Customers want a phone that lasts five years. Repairing it is cheaper than buying a new one.",
+  "change": "Reescreva com that: I want a blender. It will not break in a year."
+ },
+ "story": "Noor Haddad's tablet was only three years old when the battery swelled and pushed the screen off its frame. The manufacturer's service center quoted her two hundred and ten dollars for a replacement, which was nearly the price of a new one. The clerk suggested, without embarrassment, that she simply buy the latest model.\n\nNoor was furious, and not only because of the money. The battery had been glued in place so firmly that no ordinary person could swap it out. The whole design seemed to say that the device was meant to die young. She had read about planned obsolescence in an economics class, but she had never felt it so personally.\n\nA friend told her about the repair club on campus, run by a retired technician named Mr. Bell, who loved to tinker with anything that plugged in. In forty minutes, he showed her how to loosen the adhesive, and for eighteen dollars she had a new battery. Afterward, she stayed for hours, watching volunteers salvage parts from broken radios and toasters. Every Saturday, people arrived carrying things they had been ready to discard.\n\nIt bothered her that a throwaway culture treated this as normal, so she wrote an opinion piece for the student paper arguing for the right to repair. To her surprise, the manufacturer replied within a week. They would not promise anything, a spokesperson said, but the company was reviewing the product lifecycle of the tablet and considering a take-back program. Noor kept the letter in her drawer, next to the old battery.",
+ "words": "planned obsolescence = obsolescência programada · salvage = aproveitar peças · throwaway culture = cultura do descartável · take-back = programa de recolhimento",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma estudante aprende a consertar seu tablet e passa a defender o direito de reparar.", "wrong": "Uma estudante troca de tablet e esquece o problema depois da compra.", "why": "Noor conserta o aparelho, frequenta o clube de reparos e escreve um artigo de opinião em defesa do direito de reparar."},
+  {"q": "Por que o conserto oficial não fazia sentido para ela?", "right": "Porque custava quase o mesmo que um aparelho novo.", "wrong": "Porque o centro de serviço levaria meses para entregar a peça.", "why": "O texto diz que a troca de bateria custava duzentos e dez dólares, quase o preço de um novo."},
+  {"q": "O que a resposta da fabricante sugere?", "right": "A empresa sentiu a pressão, mas ainda não se comprometeu com mudanças concretas.", "wrong": "A empresa garantiu que passaria a vender baterias removíveis.", "why": "A porta-voz disse que não prometia nada, apenas que a empresa estava revendo o ciclo de vida do produto."}
+ ],
+ "mission": {
+  "mission": "Uma loja de eletrônicos quer saber por que os clientes deixam de consertar os aparelhos. Escreva de 4 a 6 frases dando sua opinião, criticando uma prática e sugerindo uma mudança concreta.",
+  "hint": "Critique algo específico (preço, cola, peças), use that para descrever o produto ideal e proponha uma solução prática.",
+  "model": "Many customers discard their devices because repairs cost almost as much as a new one. Manufacturers should design products that last and sell spare parts at fair prices. People want something durable that they can fix without special tools. A small take-back program would also help keep old devices out of the trash.",
+  "surprise": "The store manager says: “Cheaper repairs would cut into our sales of new products.”",
+  "adapt": "Responda mostrando uma vantagem de longo prazo para a loja, como fidelidade dos clientes.",
+  "reply": "That may be true at first, but customers trust stores that help them repair things. That loyalty could bring you more sales in the long run.",
+  "live": "Com o professor, discuta se vale mais consertar ou comprar novo e pratique usar that para descrever produtos."
+ },
+ "turn": {"index": 4, "offTopic": "Our office is moving to the third floor next week.", "why": "Ele pede que a empresa apoie o direito de reparar, publicando diagramas e vendendo peças. A resposta seguinte diz que isso é possível; falar da mudança de andar não é uma resposta ao pedido."},
+ "examples": {}
+},
+{
+ "n": 297,
+ "listen": {"index": 7, "fact": "O sub-bosque volta em poucos anos e o dossel vem depois", "distractor": "O dossel volta primeiro e o sub-bosque vem depois", "question": "Como a floresta desbastada se recupera, segundo a resposta?"},
+ "change": {"source": 3, "old": "carbon", "new": "water", "topic": "O que as árvores antigas armazenam"},
+ "grammar": {
+  "quote": "Thinning lowers wildfire risk",
+  "variant": "Thinning helps reduce the risk of wildfire.",
+  "gap": "Thinning ___ wildfire risk, and it lets light reach the understory.",
+  "right": "lowers",
+  "wrong": "lower",
+  "rule": "Thinning é o sujeito (singular), então o verbo leva -s: Thinning lowers. Lower seria usado com sujeito plural, como Thinnings ou Trees.",
+  "before": "Thinning lowers wildfire risk, and it lets light in.",
+  "after": "Thinning lowers wildfire risk, and it lets air in.",
+  "task": "Escreva duas frases: uma prática de manejo florestal e o benefício dela, com um verbo no presente.",
+  "sample": "Selective logging protects the oldest trees. It also keeps the soil on the slope from washing away.",
+  "change": "Reescreva com o sujeito Thinning: Removing small trees reduces wildfire risk."
+ },
+ "story": "After the fire last September, Eli Brandt walked through what remained of his family's timberland and counted the survivors. Out of six hundred acres, about two hundred were black. The rest had been spared mostly by luck, because the fire had jumped across a gravel road on the eastern side. The old-growth firs near the creek stood untouched, though their bark was scorched.\n\nThe mill in town made him an offer within a week. The owner wanted to buy the entire property and clear-cut what was left, explaining that the fire had already ruined the land's value as a forest. Eli, who was thirty-four and deep in debt, felt the pull of the money. Yet his grandmother had planted some of those trees, and he could not shake the image of bare slopes sliding into the creek after the first winter rains.\n\nA forester named Tamara Singh offered a different view. She explained that the dense, crowded stands had fueled the fire, and that careful thinning would reduce the wildfire risk while letting light reach the understory. She recommended selective logging on the burned sections, with the healthy old-growth left alone. The lumber would be sustainably harvested and would earn a premium, though less than a clear-cut.\n\nEli thought about it for two weeks, then turned the mill down. Tamara's plan cost him several years of smaller paychecks. Yet within three springs, the understory had begun to regenerate, and deer returned to the slope. When the mill owner drove past, he slowed down, looked, and did not stop.",
+ "words": "thinning = desbaste · understory = sub-bosque · wildfire risk = risco de incêndio florestal · sustainably harvested = colhido de forma sustentável",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um proprietário recusa um corte raso e opta por um manejo seletivo para recuperar a floresta.", "wrong": "Um proprietário vende a floresta porque o incêndio destruiu todo o seu valor.", "why": "Eli recusa a oferta do moinho e adota o desbaste e a extração seletiva recomendados por Tamara."},
+  {"q": "O que Tamara explicou sobre o incêndio?", "right": "Que os trechos muito adensados alimentaram o fogo e que o desbaste reduz esse risco.", "wrong": "Que o fogo começou por causa da extração seletiva feita no ano anterior.", "why": "O texto diz que os trechos adensados alimentaram o incêndio e que o desbaste reduziria o risco."},
+  {"q": "O que se pode inferir da cena final com o dono do moinho?", "right": "Os resultados positivos tornaram a escolha de Eli mais difícil de contestar.", "wrong": "O dono do moinho decidiu fazer uma nova oferta mais alta a Eli.", "why": "O dono do moinho passou devagar, olhou e seguiu adiante, o que sugere que a recuperação da floresta falou por si mesma."}
+ ],
+ "mission": {
+  "mission": "O conselho de uma cidade decide como cuidar da floresta municipal depois de uma temporada de incêndios. Escreva de 4 a 6 frases recomendando um método de manejo, explicando o benefício e respondendo a uma crítica.",
+  "hint": "Compare dois métodos (corte raso e extração seletiva, por exemplo), escolha um e use um verbo no presente com um sujeito no singular.",
+  "model": "I recommend selective logging rather than a clear-cut. A clear-cut exposes the soil, while selective logging protects the old-growth trees and the streams. Thinning also lowers wildfire risk, which matters after this summer. It costs more per acre, but the forest will regenerate much faster.",
+  "surprise": "A council member says: “We need revenue now. Why should taxpayers pay for a slower method?”",
+  "adapt": "Responda com um benefício financeiro de longo prazo ou uma forma de reduzir o custo inicial.",
+  "reply": "A healthy forest will produce timber for decades, and sustainably harvested wood earns a higher price. We could also apply for state funds to cover the thinning.",
+  "live": "Com o professor, explique as diferenças entre dois métodos de manejo e pratique concordar em parte antes de contra-argumentar."
+ },
+ "turn": {"index": 6, "offTopic": "I always order the soup when I come here.", "why": "Ele pergunta em quanto tempo as áreas desbastadas vão se regenerar. A resposta seguinte diz que será em poucos anos; falar da sopa do restaurante não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 298,
+ "listen": {"index": 2, "fact": "O desvio de aterro subiu de vinte para trinta e quatro por cento", "distractor": "O desvio de aterro subiu de vinte para quarenta e três por cento", "question": "Quanto subiu o desvio de aterro nos primeiros seis meses?"},
+ "change": {"source": 4, "old": "pizza", "new": "cereal", "topic": "Que caixas estavam engorduradas"},
+ "grammar": {
+  "quote": "the contamination rate hit eighteen percent",
+  "variant": "The contamination rate reached eighteen percent.",
+  "gap": "The contamination rate ___ eighteen percent last month.",
+  "right": "hit",
+  "wrong": "hits",
+  "rule": "Com last month, o verbo fica no passado: hit (o passado de hit é igual ao presente). A forma hits indicaria presente e não combina com a expressão de tempo.",
+  "before": "The contamination rate hit eighteen percent in June.",
+  "after": "The contamination rate hit eighteen percent in July.",
+  "task": "Escreva duas frases sobre o resultado de um programa: um número que mudou e o que isso significa.",
+  "sample": "Landfill diversion rose from twenty to thirty-four percent. That means the program is working, but it needs improvement.",
+  "change": "Reescreva no passado: The contamination rate reaches eighteen percent."
+ },
+ "story": "Bernard Koch had hauled trash in Millville for thirty years, and when the city launched its single-stream pilot program, he agreed to handle the recycling route himself. The pitch was appealing: one bin for everything, curbside pickup every other week, and a chance for the town to divert more waste from the landfill. His drivers were less impressed. After a month, they began calling the route the mystery box.\n\nWhat they found inside the bins was alarming. Greasy food containers, plastic bags, and the occasional car battery had turned much of the material into junk. The plant that sorted the recycling had measured a contamination rate of nineteen percent, and it had begun charging Bernard a penalty for every dirty load. His margins, already thin, were disappearing.\n\nHe could see two easy options. He could refuse to collect any bin with visible trash and risk angering customers, or he could quietly raise his fees and pass the extra cost along to the city. Neither felt right. The first would punish the residents who did it properly, and the second would hide the problem rather than solve it.\n\nHe chose a third path, which was slower and more irritating. For six weeks, his drivers attached small notes to the worst bins explaining what had gone wrong, and Bernard gave a talk at the library about what could and could not be recycled. Some neighbors rolled their eyes. Still, the rate dropped to eleven percent by spring. The plant sent him a letter of thanks, and the penalty disappeared.",
+ "words": "single-stream = coleta seletiva em fluxo único · contamination rate = taxa de contaminação · curbside pickup = coleta na calçada · landfill = aterro sanitário",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um coletor enfrenta o problema da contaminação com educação dos moradores em vez de punição ou aumento de taxa.", "wrong": "Um coletor abandona o programa-piloto porque a cidade se recusa a ouvi-lo.", "why": "Bernard escolhe uma terceira via: bilhetes nos recipientes e uma palestra, e a taxa de contaminação cai."},
+  {"q": "O que os motoristas encontravam nos recipientes?", "right": "Recipientes de comida engordurados, sacolas plásticas e até uma bateria de carro.", "wrong": "Apenas papel limpo e latas que precisavam ser separadas por cor.", "why": "O texto cita embalagens engorduradas, sacolas plásticas e baterias de carro ocasionalmente."},
+  {"q": "Por que Bernard rejeitou a opção de aumentar as taxas?", "right": "Porque isso esconderia o problema em vez de resolvê-lo.", "wrong": "Porque o contrato com a cidade proibia qualquer reajuste.", "why": "O texto diz que aumentar as taxas ocultaria o problema sem resolvê-lo."}
+ ],
+ "mission": {
+  "mission": "Seu prédio tem um programa de reciclagem novo que está dando errado. Escreva de 4 a 6 frases para o síndico: apresente um número, explique a causa provável e proponha uma solução.",
+  "hint": "Comece com um resultado concreto, use o passado simples para o que aconteceu e sugira uma mudança prática, como etiquetas ou aviso.",
+  "model": "Since we launched the program, the contamination rate hit twenty percent, which is much higher than we expected. Many residents are throwing greasy boxes and plastic bags into the recycling bin. I think the main problem is that nobody knows what goes where. Clearer labels and a short meeting with residents could bring the rate down quickly.",
+  "surprise": "The building manager says: “We don't have a budget for new labels.”",
+  "adapt": "Responda com uma alternativa barata ou gratuita que resolva parte do problema.",
+  "reply": "We could print simple signs in the office and ask volunteers to put them up. It would cost almost nothing, and it might fix most of the mistakes.",
+  "live": "Com o professor, analise os números de um programa fictício e pratique o passado simples para relatar resultados."
+ },
+ "turn": {"index": 7, "offTopic": "I think the parking lot needs to be repainted.", "why": "Ele propõe rótulos mais claros para a coleta e a resposta seguinte pergunta se o designer pode montar um protótipo. Falar da pintura do estacionamento não responde a esse pedido."},
+ "examples": {}
+},
+{
+ "n": 299,
+ "listen": {"index": 1, "fact": "Antes o barco enchia o porão em três dias; agora leva dez", "distractor": "Antes o barco enchia o porão em dois dias; agora leva dez", "question": "O que o capitão diz sobre o tempo para encher o porão?"},
+ "change": {"source": 0, "old": "sixty", "new": "forty", "topic": "Quanto a população de bacalhau caiu"},
+ "grammar": {
+  "quote": "A strict catch limit would cost my crew their livelihood",
+  "variant": "A tough limit on fishing could ruin my crew's income.",
+  "gap": "A strict catch limit ___ cost my crew their livelihood.",
+  "right": "would",
+  "wrong": "would be",
+  "rule": "Would cost expressa uma consequência hipotética: would + verbo na forma base. Would be cost não é uma construção possível.",
+  "before": "A strict catch limit would cost my crew their livelihood.",
+  "after": "A strict catch limit would cost my family their livelihood.",
+  "task": "Escreva duas frases: uma consequência hipotética com would e uma alternativa que reduza o problema.",
+  "sample": "A full ban would hurt every boat in the harbor. A smaller limit might protect the fish without ending our season.",
+  "change": "Reescreva com would: A limit might cost us our jobs."
+ },
+ "story": "Captain Wes Halloran had fished for haddock off the coast of Maine since he was fifteen, and he remembered when the nets came up so full that the deck was slippery for hours. Lately, the catches were smaller and the fish were younger. Scientists said the stock was depleted, and the regional council was weighing a strict catch limit that would cut his season nearly in half.\n\nAt the town meeting, Wes did what most fishermen did and objected loudly. His livelihood was at stake, he argued, and so was the future of every family on the waterfront. A young biologist in the front row, Dr. Priya Desai, listened patiently. Then she reminded him that trawl nets, including his own, were throwing back huge quantities of bycatch that never appeared on any official record. Decades of such waste, she said, had made it easy to overfish without anyone noticing.\n\nWes drove home angry, partly because he suspected she was right. The next morning, his young deckhand Teo asked, quietly, what the boat would be worth if there were no fish left to catch. Wes had no answer. That afternoon he called Dr. Desai and offered to take her on a trip, so that she could count the bycatch herself.\n\nThe results unsettled him. In a single day, his boat had discarded nearly four hundred pounds of young fish. Wes did not become an activist overnight, but he did support a small marine reserve on the shoals, as long as the fishermen helped monitor it. Three years later, his hold filled in five days instead of ten.",
+ "words": "bycatch = captura acidental · trawl = rede de arrasto · depleted stock = estoque esgotado · overfish = pescar em excesso",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um pescador muda de posição depois de ver com os próprios olhos o desperdício de sua pesca.", "wrong": "Um pescador vence o debate contra a bióloga e evita novas regras de pesca.", "why": "Wes convida a bióloga a bordo, vê a captura acidental e passa a apoiar uma reserva marinha pequena."},
+  {"q": "O que a bióloga destacou sobre as redes de arrasto?", "right": "Que elas descartavam muita captura acidental que nunca aparecia nos registros oficiais.", "wrong": "Que elas eram proibidas por lei em toda a costa do Maine.", "why": "O texto diz que as redes de arrasto jogavam de volta grandes quantidades de peixes que não entravam nos registros."},
+  {"q": "O que a pergunta de Teo sugere?", "right": "Que a sobrevivência do negócio dependia da sobrevivência dos peixes.", "wrong": "Que o jovem queria deixar o barco e trabalhar em terra.", "why": "A pergunta faz Wes perceber que o barco perderia o valor se não houvesse mais peixes para capturar."}
+ ],
+ "mission": {
+  "mission": "Uma comunidade costeira debate se cria uma reserva marinha que reduz a pesca por alguns anos. Escreva de 4 a 6 frases reconhecendo o custo para os pescadores, defendendo uma proposta e oferecendo uma compensação.",
+  "hint": "Use would para descrever o custo, depois proponha um teste menor ou uma ajuda financeira que torne a reserva aceitável.",
+  "model": "I understand that a marine reserve would cost some fishermen part of their income. However, the stock is depleted, and a smaller catch today is better than no fish at all in ten years. I suggest a two-year trial in a small area near the shoals. The fishermen could help monitor it, and the county could offer temporary support to the affected crews.",
+  "surprise": "A fisherman says: “Temporary support won't pay my mortgage. What else can you offer?”",
+  "adapt": "Responda com uma ideia concreta, como treinamento, trabalho de monitoramento pago ou um cronograma mais curto.",
+  "reply": "We could hire local crews to help monitor the reserve, so that they earn some income while the fish recover.",
+  "live": "Com o professor, debata o equilíbrio entre meio ambiente e sustento e pratique would para hipóteses."
+ },
+ "turn": {"index": 7, "offTopic": "My brother is thinking about moving to Florida.", "why": "Ele pergunta se podem tentar uma reserva menor primeiro. A resposta seguinte propõe um teste de dois anos; falar do irmão mudando de estado não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 300,
+ "listen": {"index": 2, "fact": "Uma usina solar de cinquenta megawatts no ano que vem", "distractor": "Uma usina solar de quinze megawatts no ano que vem", "question": "O que a empresa elétrica vai acrescentar no ano que vem?"},
+ "change": {"source": 4, "old": "2030", "new": "2035", "topic": "Prazo para os prédios públicos serem neutros em carbono"},
+ "grammar": {
+  "quote": "a long-term outlook shows more jobs in installation and repair",
+  "variant": "Looking ahead, there will be more installation and repair jobs.",
+  "gap": "A long-term outlook shows more jobs ___ installation and repair.",
+  "right": "in",
+  "wrong": "on",
+  "rule": "Jobs in + área de trabalho: more jobs in installation and repair. A preposição on não é usada nesse sentido.",
+  "before": "A long-term outlook shows more jobs in repair.",
+  "after": "A long-term outlook shows more jobs in installation.",
+  "task": "Escreva duas frases: uma projeção de longo prazo sobre a transição verde e um cuidado que ela exige.",
+  "sample": "A long-term outlook shows lower energy bills for most families. However, we must help workers from the old plant find new jobs.",
+  "change": "Reescreva com a perspectiva de longo prazo: Over the next decade, more repair jobs will appear."
+ },
+ "story": "The night before the closing session of the regional sustainability summit, Ellen Whitaker rewrote her speech for the fourth time. As county manager, she had been asked to summarize what three days of panels had accomplished, and her first draft sounded like a brochure. It celebrated the fifty-megawatt solar farm, the county's net-zero target, and the goal of making public buildings carbon neutral, all in the confident tone of a woman who had never seen a factory close.\n\nShe knew better. Her father had spent thirty years at the coal plant, and she remembered the silence at the dinner table the week it announced layoffs. Sitting in her hotel room, she realized that every speaker at the conference had described the green transition as an obvious good, yet almost nobody had mentioned the people whose paychecks depended on the old system.\n\nSo she rewrote it. The new version still praised the progress, but it asked a harder question: what does stewardship mean if it protects water and soil while forgetting the workers? Resource scarcity, she wrote, was not only about finite supplies of land and fish. It was also about a shortage of fair opportunities, which the county could help fix by tying every new project to job training.\n\nThe next morning, she half expected a cold reception. Instead, the room went quiet, and then a man in the back row, a retired plant operator, began to clap. By the end of the week, three companies had asked to talk about apprenticeships. Ellen kept the first draft in her bag, as a reminder of how easy it is to forget.",
+ "words": "stewardship = gestão responsável · finite = finito · net-zero = emissão líquida zero · green transition = transição verde",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma gestora reescreve o discurso para incluir os trabalhadores na transição verde.", "wrong": "Uma gestora cancela o discurso porque não concorda com as metas do condado.", "why": "Ellen mantém os elogios ao progresso, mas acrescenta a preocupação com os trabalhadores e a ideia de ligar cada projeto a treinamento."},
+  {"q": "Por que a experiência da família dela influenciou o discurso?", "right": "Porque o pai trabalhou na usina a carvão e ela viu o impacto das demissões.", "wrong": "Porque ela mesma trabalhou numa usina solar antes de virar gestora.", "why": "O texto diz que o pai passou trinta anos na usina a carvão e que ela se lembra do silêncio na mesa quando as demissões foram anunciadas."},
+  {"q": "O que se pode inferir sobre a reação da plateia?", "right": "Ela respondeu bem à mensagem, e isso gerou interesse concreto de empresas.", "wrong": "Ela reagiu com hostilidade, porque o discurso criticava a transição verde.", "why": "Um operador aposentado aplaudiu e, ao fim da semana, três empresas pediram para conversar sobre aprendizado profissional."}
+ ],
+ "mission": {
+  "mission": "Revisão do bloco: você vai resumir, em 4 a 6 frases, uma conferência sobre energia e recursos naturais. Aponte uma meta, uma dificuldade e uma condição para o sucesso, ligando pelo menos dois temas (energia, água, solo, pesca, resíduos).",
+  "hint": "Escolha dois temas das aulas anteriores, use uma projeção de longo prazo com in ou over e inclua um cuidado com as pessoas afetadas.",
+  "model": "Our county aims to be net-zero by 2040, and the new solar farm is an important first step. However, resource scarcity is growing, because water, soil, and fish are finite. A long-term outlook shows more jobs in installation and repair, but workers from the old plant will need training. Real stewardship has to protect both the environment and the people who depend on it.",
+  "surprise": "A critic says: “These targets sound nice, but who will actually pay for them?”",
+  "adapt": "Responda com uma fonte de financiamento ou um argumento de custo-benefício.",
+  "reply": "It's a fair question. Tax credits could incentivize private investment, and lower energy bills would repay much of the cost over time.",
+  "live": "Com o professor, faça um balanço oral do bloco e pratique resumir, ponderar e persuadir com o vocabulário de energia e recursos."
+ },
+ "turn": {"index": 6, "offTopic": "I left my umbrella in the conference room.", "why": "Ele pergunta se a transição verde vai custar empregos na usina antiga. A resposta seguinte admite que alguns, mas aponta mais empregos no longo prazo; falar do guarda-chuva esquecido não responde à pergunta."},
+ "examples": {}
+}
+]
