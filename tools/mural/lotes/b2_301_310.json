@@ -1,0 +1,362 @@
+[
+ {
+  "n": 301,
+  "listen": {"index": 1, "fact": "Um aumento de tarifa tiraria milhares de passageiros de baixa renda dos ônibus", "distractor": "Um aumento de tarifa traria milhares de novos passageiros para os ônibus", "question": "O que a Dra. Lima diz que aconteceria com um aumento de tarifa?"},
+  "change": {"source": 4, "old": "downtown", "new": "suburban", "topic": "Que motoristas pagariam a taxa de congestionamento"},
+  "grammar": {
+   "quote": "Granted, but that doesn't mean we should charge the people who have the least",
+   "variant": "I admit that, but it doesn't follow that we should charge the poorest people.",
+   "gap": "Granted, costs are rising, ___ that doesn't mean riders should pay more.",
+   "right": "but",
+   "wrong": "because",
+   "rule": "Granted, X, but Y concede o ponto do adversário e depois o contesta. But marca a objeção; because daria uma razão, o que inverteria a lógica da frase.",
+   "before": "Granted, but that doesn't follow.",
+   "after": "Granted, but that doesn't help.",
+   "task": "Escreva uma frase que conceda um ponto ao adversário com Granted e depois apresente sua objeção com but.",
+   "sample": "Granted, buses are expensive to run, but that doesn't mean we should punish the riders who depend on them.",
+   "change": "Reescreva usando which brings me to: Now I will give my conclusion."
+  },
+  "story": "Elena Torres had ridden the same bus to her job at a Cleveland hospital for eleven years, so when the transit agency proposed a fare hike, she decided to speak at the public hearing. She had never spoken in public before, and she stayed up late rewriting her notes.\n\nAt the hearing, an agency analyst argued that farebox recovery had fallen so low that higher prices were unavoidable. Granted, the numbers were worrying, Elena thought, but that did not mean her neighbors should pay for the agency's mistakes. A second speaker suggested that a ride share partnership and a tax break for employers who buy every worker a transit pass would be cheaper than raising fares.\n\nWhen her turn came, Elena put down her notes. She said that if the agency raised prices first, the buses would lose the very riders it needed. Fix the service, she argued, and then talk about money. The analyst frowned, but several board members nodded.\n\nNevertheless, the vote was postponed, not canceled. Elena left the room tired and only partly satisfied. Had the board been persuaded, or merely polite? She decided to attend the next meeting too, with two more neighbors, because a single voice rarely changes a decision that has already been half made.",
+  "words": "hearing = audiência pública · frown = franzir a testa · postponed = adiada",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma usuária de ônibus defende, numa audiência, que o serviço seja melhorado antes de qualquer aumento de tarifa.", "wrong": "Uma analista convence a diretoria a aprovar o aumento de tarifa imediatamente.", "why": "Elena discursa contra o aumento e diz que primeiro é preciso consertar o serviço; a analista apenas apresenta os números."},
+   {"q": "Que alternativa mais barata outro orador sugeriu?", "right": "Uma parceria de carona compartilhada e um benefício fiscal para empresas que pagam o passe de transporte.", "wrong": "Uma taxa de congestionamento para os motoristas do centro.", "why": "O segundo orador falou em ride share e em tax break para empregadores; a taxa de congestionamento não aparece no texto."},
+   {"q": "Por que Elena vai ao próximo encontro, mesmo sem ter certeza do resultado?", "right": "Porque a votação só foi adiada e ela acha que uma única voz raramente muda uma decisão já meio tomada.", "wrong": "Porque a diretoria cancelou o aumento e ela quer comemorar com os vizinhos.", "why": "O texto diz que a votação foi postponed, not canceled, e que Elena duvida se a diretoria foi convencida ou apenas educada."}
+  ],
+  "mission": {
+   "mission": "Você está num debate de rádio sobre aumentar ou não a tarifa do ônibus da sua cidade. Em 4 ou 5 frases, apresente uma premissa, responda a uma objeção com Granted, but… e termine com uma conclusão.",
+   "hint": "Organize assim: posição, ponto concedido ao adversário (Granted), objeção (but that doesn't follow) e conclusão (which brings me to).",
+   "model": "A fare hike would hurt the riders who have the least. Granted, farebox recovery is low, but that doesn't mean the poorest people should fill the gap. A congestion charge for drivers could raise money instead. Which brings me to my conclusion: improve the service first, and only then talk about prices.",
+   "surprise": "The host says: \"Your opponent argues that the city has no money to fix the network first. How do you answer?\"",
+   "adapt": "Responda ao apresentador aceitando o limite de orçamento, mas propondo uma fonte de recursos ou uma etapa menor.",
+   "reply": "Granted, money is tight, but the city could start with the three busiest lines and pay for it with a congestion charge.",
+   "live": "Com o professor, debata uma decisão pública real (tarifa, ciclovia, horário de escola) com premissa, objeção e conclusão."
+  },
+  "turn": {"index": 2, "offTopic": "I take the bus to the airport when I travel in the summer.", "why": "Ele questiona a recuperação de receita tarifária e quer uma resposta sobre o argumento. Falar de viagens ao aeroporto não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 302,
+  "listen": {"index": 3, "fact": "Terminaram os desenhos em um ano", "distractor": "Terminaram os desenhos em seis meses", "question": "Quanto tempo a firma levou para terminar os desenhos?"},
+  "change": {"source": 1, "old": "Chicago", "new": "Boston", "topic": "A cidade de onde vem a firma vencedora"},
+  "grammar": {
+   "quote": "It also helps the vaulted ceiling carry the weight of the roof",
+   "variant": "It helps the vaulted ceiling hold up the roof too.",
+   "gap": "The firm will ___ next spring, as soon as the city approves the permit.",
+   "right": "break ground",
+   "wrong": "breaking ground",
+   "rule": "Depois de will, o verbo fica na forma base: will break ground. Breaking ground, sem auxiliar, não forma um verbo conjugado.",
+   "before": "The crew will break ground in April.",
+   "after": "The crew will break ground in May.",
+   "task": "Escreva uma frase sobre um projeto usando draw up plans e outra usando retrofit a building.",
+   "sample": "The firm drew up plans in a year, and now it will retrofit a building that has been empty for decades.",
+   "change": "Reescreva na voz passiva: The firm drew up the plans."
+  },
+  "story": "When the city of Pittsburgh announced a competition for a new riverside library, Nadia Rahimi faced a hard choice. Her small firm could draw up plans for a glass tower on an empty lot, which the judges would probably love. Or it could retrofit a building, an abandoned 1920s mill whose brick walls were still standing, even though nobody had used it for thirty years.\n\nThe mill was riskier. Engineers warned her that the floors were weak and that a new curtain wall would cost more than the client expected. Nevertheless, Nadia kept thinking about the tall windows, and she imagined a footbridge that would span a river and connect the mill to the neighborhood. If she built a tower, she would be rewarded; if she saved the mill, she might be remembered.\n\nShe chose the mill. Her team added a vaulted ceiling above the reading room and kept the old bricks visible. Critics said the design was too sentimental, and the budget nearly collapsed twice. As a result, the council delayed its decision for a month.\n\nIn the end, the jury picked her proposal, and the crew was able to break ground in April. Nadia later admitted that she had not been brave so much as stubborn, and that, in her work, those two qualities are sometimes hard to tell apart.",
+  "words": "mill = antiga fábrica · footbridge = passarela · stubborn = teimosa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma arquiteta escolhe reformar um moinho antigo em vez de projetar uma torre de vidro, apesar dos riscos.", "wrong": "Uma arquiteta desiste da competição porque o orçamento era pequeno demais.", "why": "Nadia escolhe o moinho, enfrenta críticas e problemas de orçamento, e a proposta acaba vencendo; ela não desiste."},
+   {"q": "Qual foi um dos riscos que os engenheiros apontaram?", "right": "Os pisos eram fracos e uma nova fachada cortina custaria mais do que o cliente esperava.", "wrong": "A prefeitura não permitiria construir perto do rio.", "why": "O texto diz que os engenheiros alertaram sobre os pisos fracos e o custo da nova curtain wall; a questão do rio é só parte da imaginação de Nadia."},
+   {"q": "O que a frase final sugere sobre Nadia?", "right": "Que coragem e teimosia se confundem às vezes no trabalho dela.", "wrong": "Que ela se arrependeu de ter ganhado a competição.", "why": "Ela diz que não foi tão corajosa quanto teimosa e que as duas qualidades são difíceis de distinguir; não há arrependimento no texto."}
+  ],
+  "mission": {
+   "mission": "Você é jurado de um prêmio de arquitetura e precisa defender, em 4 ou 5 frases, por que um projeto venceu. Compare-o com outra opção e use pelo menos três colocações da aula.",
+   "hint": "Compare duas opções (construir do zero ou reformar), cite o que o projeto faz bem e termine com uma razão para a escolha.",
+   "model": "The firm could have drawn up plans for a new tower, but it chose to retrofit a building instead. The result is more original, because the vaulted ceiling and the old bricks tell the story of the neighborhood. It also cost less than a tower would have. That is why the jury voted for it, and why the crew can break ground this spring.",
+   "surprise": "Another juror says: \"The budget has already gone over by twenty percent. Isn't this project too risky?\"",
+   "adapt": "Responda ao jurado reconhecendo o risco do orçamento e propondo uma condição para manter a escolha.",
+   "reply": "It is a risk, but we can approve it on one condition: the firm must submit new costs before the crew starts to break ground.",
+   "live": "Com o professor, descreva um prédio real da sua cidade usando break ground, draw up plans, retrofit a building ou span a river."
+  },
+  "turn": {"index": 4, "offTopic": "I prefer to sit on the balcony in the evening when it is cool.", "why": "Ele quer saber como a varanda se sustenta sem colunas. Dizer onde prefere sentar não explica a estrutura."},
+  "examples": {"break ground": ["The crew will break ground next spring.", "A equipe vai iniciar as obras na próxima primavera."]}
+ },
+ {
+  "n": 303,
+  "listen": {"index": 1, "fact": "A Sara podia garantir o título se vencesse aquela luta", "distractor": "A Sara já tinha garantido o título antes daquela luta", "question": "O que aconteceria se a Sara vencesse aquela luta?"},
+  "change": {"source": 7, "old": "quick", "new": "slow", "topic": "Como foi a estocada que decidiu a luta final"},
+  "grammar": {
+   "quote": "she bounced back from a loss and took the lead early",
+   "variant": "She recovered after losing and went ahead early.",
+   "gap": "After losing the semifinal, she ___ back and won the next match.",
+   "right": "bounced",
+   "wrong": "bounce",
+   "rule": "A ação aconteceu no passado, e o verbo que vem depois de she precisa concordar com ele: she bounced back. A forma bounce não tem o -ed do passado.",
+   "before": "She took the lead early.",
+   "after": "She took the lead late.",
+   "task": "Conte em uma frase como um atleta se recuperou de uma derrota, usando bounce back from a loss.",
+   "sample": "After a painful defeat in the semifinal, the young swimmer bounced back from a loss and won gold the next day.",
+   "change": "Reescreva usando could: It was possible for Sara to clinch the title."
+  },
+  "story": "Mia Okafor was on a hot streak. She had won eleven bouts in a row at the national junior championship in Denver, and one more win would clinch the title. Then, during warm-ups before the final bout, she felt a sharp pain in her leg. She had pulled a hamstring.\n\nThe team doctor told her to stop. If she kept fencing, the injury could get much worse, and she might miss the whole next season. Her coach, however, said the decision was hers alone. Mia looked at the scoreboard, at her rival Jade, and at her mother in the stands.\n\nShe decided to fence. Because she could not lunge as far as usual, she changed her game completely. Instead of attacking, she relied on parry and riposte, waiting for Jade to make a mistake. It worked at first, and Mia took a two-point lead. Then Jade scored three times in a row, and the crowd fell silent.\n\nWith ten seconds left, the score was tied. Mia did not lunge; she stepped back, parried, and answered with a quick touch. In spite of the pain, she could score a point at the perfect moment. The referee raised his arm, and the hall exploded.\n\nAfterward, Mia said the win mattered less than the fact that she had chosen it herself. Still, she admitted that she would rest for a month.",
+  "words": "warm-up = aquecimento · referee = árbitro · stands = arquibancada",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma esgrimista machucada decide competir na final e muda sua estratégia para vencer.", "wrong": "Uma esgrimista desiste da final por conselho do médico e do técnico.", "why": "O médico mandou parar, mas Mia decidiu lutar; o técnico disse que a decisão era só dela."},
+   {"q": "Como Mia adaptou seu jogo por causa da lesão?", "right": "Deixou de atacar e passou a aparar e contra-atacar, esperando um erro da rival.", "wrong": "Passou a atacar mais rápido com estocadas longas.", "why": "O texto diz que ela não podia dar a estocada tão longa e por isso usou parry and riposte em vez de atacar."},
+   {"q": "O que se pode inferir sobre o valor da vitória para Mia?", "right": "Que ela valoriza mais o fato de ter escolhido lutar do que o resultado em si.", "wrong": "Que ela só queria provar ao médico que estava certa.", "why": "Mia diz que a vitória importou menos do que ter feito a escolha por conta própria; o médico não é o foco."}
+  ],
+  "mission": {
+   "mission": "Você é comentarista esportivo e precisa narrar, em 4 ou 5 frases, uma final em que uma atleta se recupera de uma derrota e garante o título. Use pelo menos três colocações esportivas.",
+   "hint": "Comece pela derrota, depois mostre a recuperação, o momento decisivo e o resultado final.",
+   "model": "Sara lost the semifinal, and many fans thought she would pull a muscle or lose her confidence. Instead, she bounced back from a loss and took the lead early in the final bout. Her rival fought hard, but Sara used parry and riposte every time. With one quick lunge in the last minute, she clinched the title.",
+   "surprise": "The interviewer asks: \"Some people say the referee made a mistake in the last minute. Do you agree?\"",
+   "adapt": "Responda com cuidado, reconhecendo a dúvida, mas defendendo o resultado.",
+   "reply": "It's possible, but the point was clear on the video, and Sara had already earned her lead with three good touches.",
+   "live": "Com o professor, narre uma partida real que você viu usando clinch the title, take the lead ou bounce back from a loss."
+  },
+  "turn": {"index": 6, "offTopic": "I usually eat a big breakfast before I go to the gym.", "why": "Ele perguntou se ela ainda precisou marcar um ponto no último minuto. Falar do café da manhã não confirma nem nega isso."},
+  "examples": {}
+ },
+ {
+  "n": 304,
+  "listen": {"index": 1, "fact": "Acrescentar um pouco de farinha, com delicadeza", "distractor": "Não acrescentar mais farinha nenhuma", "question": "O que o chef recomenda para a massa grudenta?"},
+  "change": {"source": 7, "old": "Wine", "new": "Stock", "topic": "Com que líquido a panela deve ser deglaçada"},
+  "grammar": {
+   "quote": "Fold in the flour gently, or it will get tough",
+   "variant": "If you don't fold in the flour gently, it will get tough.",
+   "gap": "Fold in the flour gently, ___ it will get tough.",
+   "right": "or",
+   "wrong": "and",
+   "rule": "Depois de uma ordem, or it will + consequência avisa o que acontece se a ordem não for seguida. And somaria as ações e mudaria o sentido: a massa ficaria dura como resultado da instrução.",
+   "before": "Fold in the flour gently.",
+   "after": "Fold in the sugar gently.",
+   "task": "Dê uma instrução de receita e use or it will para avisar da consequência de não segui-la.",
+   "sample": "Let it rest for an hour, or it will shrink when you roll it out.",
+   "change": "Reescreva usando or: If you don't fold in the flour gently, it will get tough."
+  },
+  "story": "Hugo had told his girlfriend's parents that he would cook dinner, and now, three hours before they arrived, he regretted it. He had decided on fresh pasta, a mushroom sauce, and a lemon dessert, which was far too much for one person in a small apartment kitchen.\n\nAt first, he followed his grandmother's recipe carefully. He had to knead until elastic, and his arms hurt after ten minutes. Then he had to let it rest under a towel, so he used the time to start the dessert. He learned that he should whisk until stiff peaks formed and then fold in gently, or the cream would collapse. Unfortunately, he was so busy watching the clock that he forgot the dough on the baking sheet, and it dried out.\n\nShould he start over, or buy pasta at the store? If he had started earlier, he would not be in this situation. In the end he remade the dough, skipped the dessert, and bought ice cream instead. The sauce was simple: he would deglaze the pan with a little wine, add a pinch of salt, and season to taste.\n\nThe parents arrived, and the dinner was a success. Nobody noticed what was missing, and Hugo's girlfriend later said that the honest version of the story was even better.",
+  "words": "regret = arrepender-se · dry out = ressecar · skip = pular, deixar de fazer",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um cozinheiro inexperiente se atrapalha com um jantar ambicioso e precisa simplificar o cardápio.", "wrong": "Um cozinheiro profissional ensina os sogros a fazer massa fresca.", "why": "Hugo não é profissional: ele exagera no cardápio, erra com a massa e acaba cortando a sobremesa."},
+   {"q": "O que deu errado com a massa?", "right": "Ele a esqueceu na assadeira e ela ressecou.", "wrong": "Ele a deixou descansar por tempo demais sob o pano.", "why": "O texto diz que Hugo esqueceu a massa na assadeira enquanto olhava o relógio, e ela dried out."},
+   {"q": "Por que ninguém percebeu o que faltava no jantar?", "right": "Porque o molho e a massa saíram bem, e o sorvete substituiu a sobremesa sem ninguém estranhar.", "wrong": "Porque Hugo escondeu dos convidados que a sobremesa tinha sido comprada.", "why": "Os convidados gostaram do jantar; o texto não diz que Hugo escondeu nada, e sim que ninguém notou o que faltava."}
+  ],
+  "mission": {
+   "mission": "Um amigo nunca fez molho de macarrão e pediu sua ajuda. Explique a receita em 4 ou 5 frases, em etapas, com pelo menos três colocações de cozinha.",
+   "hint": "Use a ordem da receita (primeiro, depois, por fim) e avise das consequências com or it will.",
+   "model": "First, knead until elastic, and then let it rest for an hour, or it will be hard to roll out. Meanwhile, deglaze the pan with a little wine for the sauce. Add a pinch of salt and season to taste at the end. Finally, put the pasta on a baking sheet and serve it right away.",
+   "surprise": "Your friend says: \"I don't have any wine at home. Can I still deglaze the pan?\"",
+   "adapt": "Responda sugerindo um substituto e explicando como fazer a etapa sem o vinho.",
+   "reply": "Yes, you can use a little stock instead. Just pour it in slowly and scrape the bottom of the pan.",
+   "live": "Com o professor, explique a receita de um prato que você faz bem, usando knead, proof the dough, fold in gently ou season to taste."
+  },
+  "turn": {"index": 0, "offTopic": "I think I will order a sandwich at the café across the street.", "why": "A aluna perguntou se deveria acrescentar mais farinha à massa grudenta. Falar de um sanduíche não responde à dúvida."},
+  "examples": {"fold in gently": ["You should fold in gently, or the batter will get heavy.", "Você deve incorporar delicadamente, senão a massa fica pesada."]}
+ },
+ {
+  "n": 305,
+  "listen": {"index": 5, "fact": "O lance inicial é de cinquenta dólares", "distractor": "O lance inicial é de quinhentos dólares", "question": "Qual é o lance inicial da figura no pedestal?"},
+  "change": {"source": 7, "old": "paper", "new": "magazine", "topic": "Onde trabalha o crítico de arte"},
+  "grammar": {
+   "quote": "She wants to commission a piece every year",
+   "variant": "She plans to order a new work from an artist each year.",
+   "gap": "The gallery wants to ___ an exhibition about how cities change.",
+   "right": "stage",
+   "wrong": "stay",
+   "rule": "A colocação correta é stage an exhibition, que significa montar ou organizar uma exposição. Stay é um verbo de permanência e não combina com exhibition.",
+   "before": "She wants to commission a piece every year.",
+   "after": "She wants to commission a piece every month.",
+   "task": "Escreva uma frase sobre uma exposição usando stage an exhibition e outra usando draw acclaim.",
+   "sample": "The museum will stage an exhibition of old photographs, and it should draw acclaim from critics.",
+   "change": "Reescreva usando plans to: She wants to commission a piece every year."
+  },
+  "story": "Renata Alves owned a small gallery in Philadelphia, and she had a problem. Six months earlier she had decided to commission a piece from a young sculptor, Theo Park, for an exhibition about the city's changing neighborhoods. Now, two weeks before the opening, she finally saw the work: a site-specific installation made of mixed media, with old doors, recorded voices, and a huge photograph of a building that had been torn down the year before.\n\nThe piece was powerful, but it was also political. In his artist statement, Theo blamed a local developer for forcing families to leave, and that developer happened to be the gallery's biggest donor. The donor's assistant called and politely suggested that the wall text be softened. Otherwise, she said, the funding might not continue.\n\nRenata could have changed the words and kept the money. Nevertheless, she felt that removing the statement would make her a coward and would betray the artist. She decided to stage an exhibition exactly as Theo had designed it.\n\nOn opening night, the room was crowded. An art critic from the local paper spent an hour walking around the pedestal at the center, taking notes. The next week her review appeared, saying the show deserved to draw acclaim. Attendance doubled, and although the donor withdrew his support, two new sponsors appeared. Renata learned that sometimes integrity is also good business.",
+  "words": "donor = doador, patrocinador · soften = suavizar · coward = covarde",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma dona de galeria decide manter uma obra polêmica mesmo correndo o risco de perder um patrocinador.", "wrong": "Uma dona de galeria cancela uma exposição porque o artista atrasou a obra.", "why": "A exposição acontece exatamente como o artista a projetou; o conflito é com o doador, não com um atraso."},
+   {"q": "O que o assistente do doador pediu?", "right": "Que o texto de parede fosse suavizado.", "wrong": "Que a instalação fosse trocada por outra obra.", "why": "O assistente sugeriu educadamente que o wall text fosse softened; ninguém pediu para trocar a obra."},
+   {"q": "Por que a frase final diz que integridade também é bom negócio?", "right": "Porque o público dobrou e novos patrocinadores apareceram depois de a galeria manter a obra.", "wrong": "Porque o doador voltou a apoiar a galeria com mais dinheiro.", "why": "O doador retirou o apoio, mas a crítica positiva trouxe mais público e dois novos patrocinadores."}
+  ],
+  "mission": {
+   "mission": "Você é curador de uma galeria e um patrocinador quer mudar o texto de uma obra. Em 4 ou 5 frases, compare as duas opções (ceder ou manter) e explique sua decisão, usando pelo menos três colocações do mundo da arte.",
+   "hint": "Compare o que se ganha e o que se perde em cada opção antes de anunciar a decisão final.",
+   "model": "We could soften the wall text and keep the money, but that would betray the artist. Granted, the sponsor is important, but the work has to speak for itself. I decided to stage an exhibition exactly as designed. If it is well received, it could draw critical acclaim and attract new sponsors.",
+   "surprise": "The sponsor says: \"If you don't change the text, I will withdraw my support next year.\"",
+   "adapt": "Responda ao patrocinador com firmeza e educação, propondo uma alternativa que preserve a obra.",
+   "reply": "I understand your concern, but I can't change the artist's words. I could add a second panel with your company's view next to the wall text.",
+   "live": "Com o professor, descreva uma exposição ou obra que você viu usando commission a piece, stage an exhibition ou draw acclaim."
+  },
+  "turn": {"index": 6, "offTopic": "I went to the museum last weekend with my cousins.", "why": "Ele perguntou se precisa de um cartão de lance ou se pode levantar a mão. Contar sobre o passeio ao museu não responde."},
+  "examples": {}
+ },
+ {
+  "n": 306,
+  "listen": {"index": 1, "fact": "Ela tem seis votos e precisa de mais um", "distractor": "Ela tem sete votos e já ganhou a votação", "question": "Quantos votos a vereadora Reyes tem até agora?"},
+  "change": {"source": 5, "old": "Three", "new": "Five", "topic": "Quantos vereadores votaram com a oposição da última vez"},
+  "grammar": {
+   "quote": "she had to whip a vote in her own party last night",
+   "variant": "She needed to secure the votes of her own party last night.",
+   "gap": "Three members ___ the aisle last time, over the congestion charge.",
+   "right": "crossed",
+   "wrong": "crossing",
+   "rule": "Last time indica passado, então o verbo precisa estar no passado simples: crossed the aisle. Crossing, sozinho, não forma um verbo conjugado.",
+   "before": "Three members crossed the aisle last time.",
+   "after": "Three members crossed the aisle last week.",
+   "task": "Escreva uma frase contando que alguém teve de convencer colegas a votar, usando whip a vote ou sway voters.",
+   "sample": "The mayor had to whip a vote before the meeting, or she would have lost the ballot measure.",
+   "change": "Reescreva com had to: She whipped a vote in her own party."
+  },
+  "story": "Councilwoman Grace Whitaker had spent two years trying to pass a ballot measure that would fund a new recycling plant in her small Ohio town. With one week before the vote, she counted her supporters again and found that she was one vote short. The only person who had not decided was Frank Dolan, a swing voter who owned a hardware store and disliked new taxes.\n\nHer party leader told her to whip a vote among the members and not waste time on Frank. Grace disagreed. She believed that real change sometimes requires people to cross the aisle, so she visited Frank at his store and listened for an hour. He said he would support the plan if an amendment limited the tax to five years.\n\nThat created a new problem. Her own allies worried that a shorter tax would not cover the costs. If she accepted the amendment, she might lose two of them; if she refused, she would lose Frank. She could try to sway voters on both sides, but time was running out.\n\nAt the roll call, Grace stood up and explained the compromise in three honest sentences. Frank voted yes, and the measure passed by a single vote. Two allies were unhappy, but they stayed. Later, she said she would never run a campaign again without talking to her opponents first, because a compromise that annoys everyone equally is often the best one.",
+  "words": "hardware store = loja de ferragens · ally = aliado · compromise = acordo, meio-termo",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma vereadora negocia com um eleitor indeciso e aceita uma emenda para aprovar sua proposta.", "wrong": "Uma vereadora desiste de sua proposta porque seu partido não a apoia.", "why": "Grace conversa com Frank, aceita a emenda e consegue aprovar a medida por um voto."},
+   {"q": "Qual condição Frank colocou para apoiar o plano?", "right": "Que uma emenda limitasse o imposto a cinco anos.", "wrong": "Que a loja dele fosse isenta de qualquer imposto.", "why": "O texto diz que ele apoiaria o plano se uma emenda limitasse o imposto a cinco anos."},
+   {"q": "Por que a aliança de Grace ficou dividida com a emenda?", "right": "Porque os aliados temiam que um imposto mais curto não cobrisse os custos do projeto.", "wrong": "Porque o líder do partido já tinha prometido votar contra qualquer emenda.", "why": "Os aliados se preocuparam com o custo; o texto não menciona que o líder tivesse prometido votar contra."}
+  ],
+  "mission": {
+   "mission": "Você precisa convencer um vereador indeciso a votar na sua proposta. Em 4 ou 5 frases, apresente seus argumentos, ofereça uma concessão e use pelo menos três colocações de política.",
+   "hint": "Reconheça a preocupação dele, proponha uma concessão concreta e mostre o que ambos ganham com ela.",
+   "model": "I know you are a swing voter, so I want to hear your concerns. Granted, the tax is a burden, but an amendment could limit it to five years. If you cross the aisle on this one, the town will get a recycling plant without a permanent tax. I think that is a compromise we can both defend.",
+   "surprise": "The councilman answers: \"My voters hate taxes. How can I explain this vote to them?\"",
+   "adapt": "Responda oferecendo ao vereador uma forma de explicar o voto aos eleitores dele.",
+   "reply": "You can tell them the tax ends in five years and that the plant will lower their waste bills, which is something they can check themselves.",
+   "live": "Com o professor, simule uma sessão em que cada um tenta sway voters numa decisão real da sua comunidade."
+  },
+  "turn": {"index": 4, "offTopic": "I forgot my umbrella at the train station this morning.", "why": "Ele pergunta se alguém vai votar com a oposição na chamada nominal. Falar do guarda-chuva não tem nenhuma relação."},
+  "examples": {}
+ },
+ {
+  "n": 307,
+  "listen": {"index": 3, "fact": "Juros altos podem reduzir a demanda e amortecer o impacto", "distractor": "Juros altos vão aumentar a demanda e acelerar os salários", "question": "O que a Dra. Silva diz sobre juros mais altos?"},
+  "change": {"source": 5, "old": "housing", "new": "stocks", "topic": "Em que setor poderia surgir uma bolha"},
+  "grammar": {
+   "quote": "it could also fuel a bubble in housing",
+   "variant": "It might also create a bubble in the housing market.",
+   "gap": "Higher rates can ease demand and ___ the blow of rising prices.",
+   "right": "cushion",
+   "wrong": "cushions",
+   "rule": "Depois de can, todos os verbos ficam na forma base: can ease demand and cushion the blow. A forma cushions, com -s, só apareceria em uma frase no presente com sujeito singular.",
+   "before": "Higher rates can ease demand.",
+   "after": "Higher rates can reduce demand.",
+   "task": "Escreva uma frase explicando um efeito de uma medida econômica, usando cushion the blow, ease demand ou fuel a bubble.",
+   "sample": "A fiscal stimulus could cushion the blow for families, but it might also fuel a bubble in housing.",
+   "change": "Reescreva usando might: A fiscal stimulus fuels a bubble."
+  },
+  "story": "Inés Moreau had been at the regional bank for only four months when her boss asked her to write a one-page memo for the board. The country was in a cost-of-living crisis, and the board had to decide whether to raise interest rates again.\n\nInés read the data for three nights. Inflation was high, but she suspected that the main cause was a supply shock, since oil and shipping costs had jumped, not a sudden increase in spending. If the bank tried to tighten monetary policy too aggressively, it would ease demand, but it would not bring ships back to port. Worse, a credit crunch could close small businesses that had nothing to do with the problem. On the other hand, a big fiscal stimulus might fuel a bubble in housing, and ordinary families would pay later.\n\nShe wrote that the bank should raise rates only slightly and that the government should cushion the blow for low-income households with targeted payments. Wage growth, she pointed out, had not kept up with prices for two years.\n\nHer boss called the memo too cautious. Nevertheless, the board adopted most of it, and six months later inflation started to fall without a recession. Inés was proud, but she kept a note on her desk: the data had supported her view, yet another month of surprises could have proved her wrong.",
+  "words": "memo = memorando · board = diretoria · targeted = direcionado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma economista recém-contratada recomenda uma resposta cautelosa à inflação, e a diretoria adota grande parte da proposta.", "wrong": "Uma economista convence o banco a cortar os juros imediatamente para estimular o crédito.", "why": "Inés recomenda aumentar os juros só um pouco e amparar os mais pobres; não propõe cortar juros."},
+   {"q": "Qual Inés considerava a principal causa da inflação?", "right": "Um choque de oferta, com aumento dos custos de petróleo e de frete.", "wrong": "Um aumento repentino nos gastos das famílias.", "why": "O texto diz que ela suspeitava de um supply shock e não de um aumento súbito nos gastos."},
+   {"q": "O que a nota sobre a mesa de Inés sugere?", "right": "Que ela reconhece que os dados a favoreceram, mas que os resultados poderiam ter sido diferentes.", "wrong": "Que ela se arrepende de ter escrito um memorando tão cauteloso.", "why": "A nota diz que os dados apoiaram sua visão, mas que outro mês de surpresas poderia tê-la desmentido; não há arrependimento."}
+  ],
+  "mission": {
+   "mission": "Você é conselheiro econômico e precisa explicar a um ministro o que fazer diante da alta de preços. Em 4 ou 5 frases, compare duas medidas, cite o efeito de cada uma e recomende uma.",
+   "hint": "Compare aumentar os juros e um estímulo fiscal, cite um risco de cada um e termine com sua recomendação.",
+   "model": "The bank could tighten monetary policy, which would ease demand, but it might cause a credit crunch for small businesses. A fiscal stimulus would cushion the blow for families, but it could also fuel a bubble in housing. I recommend raising rates only slightly and giving targeted help to low-income households. That way, wage growth has time to catch up.",
+   "surprise": "The minister says: \"The election is in three months. Voters will not accept any higher rates.\"",
+   "adapt": "Responda ao ministro reconhecendo a restrição política e ajustando sua recomendação.",
+   "reply": "I understand the pressure, so we could delay the rate increase by a month and announce the targeted payments first.",
+   "live": "Com o professor, debata uma medida econômica real e seus efeitos, usando ease demand, fuel a bubble e cushion the blow."
+  },
+  "turn": {"index": 6, "offTopic": "I bought a new phone last week, and the battery is great.", "why": "Ele pergunta se o problema real seria um choque de oferta. Falar do celular novo não discute a causa da inflação."},
+  "examples": {}
+ },
+ {
+  "n": 308,
+  "listen": {"index": 1, "fact": "O irmão quer vender a casa da família", "distractor": "O irmão quer morar na casa da família", "question": "O que o irmão quer fazer com a casa?"},
+  "change": {"source": 6, "old": "court", "new": "judge", "topic": "Quem só deveria decidir se eles falharem"},
+  "grammar": {
+   "quote": "It sounds as though you both want to honor your parents",
+   "variant": "You both seem to want to honor your parents.",
+   "gap": "What I'm ___ is that you both want fairness.",
+   "right": "hearing",
+   "wrong": "hear",
+   "rule": "What I'm hearing is… usa o presente contínuo para reformular o que foi dito. Hear, sem o -ing, não combina com I'm.",
+   "before": "It sounds as though you both want fairness.",
+   "after": "It sounds as though you both want peace.",
+   "task": "Como mediador, reformule em uma frase o que duas pessoas em conflito disseram, começando com What I'm hearing is.",
+   "sample": "What I'm hearing is that you both want to keep the business, but you disagree about who should run it.",
+   "change": "Reescreva com It sounds as though: You both seem tired of fighting."
+  },
+  "story": "Dana Cho had worked as a volunteer mediator for five years, but the Morales case was the hardest one she had ever seen. After their mother's death, two siblings could not agree on how to split the estate. The last will left the family home to the younger one, Paul, yet his older sister Carla believed that the will was unfair and had gone to probate court.\n\nBefore the second session, Paul called Dana privately. He asked her to tell Carla that a contested will could take years and cost more than the house was worth. Dana understood his point, but a mediator is not supposed to take sides. She answered that she would gladly explain the risks to both of them, at the same time.\n\nDuring the meeting, Dana used a simple technique. Instead of arguing, she repeated what she had heard: each of them wanted a fair share, and each of them wanted to protect their mother's memory. The real bone of contention, it turned out, was not the money but a garden their mother had planted. Carla wanted to take a cutting from the roses, and Paul had refused because he thought she wanted to sell the land.\n\nOnce that misunderstanding was cleared up, the siblings did not reach an impasse. They agreed to sell nothing for a year and to share the garden. Dana wrote in her notes that the answer had been there all along; nobody had been listening long enough to find it.",
+  "words": "mediator = mediadora · cutting = muda (de planta) · misunderstanding = mal-entendido",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma mediadora ajuda dois irmãos a resolver uma disputa de herança ouvindo o que cada um realmente queria.", "wrong": "Uma mediadora decide a disputa a favor do irmão que a procurou em particular.", "why": "Dana recusa tomar partido e resolve o conflito repetindo e esclarecendo o que cada um queria."},
+   {"q": "Qual era o verdadeiro pomo da discórdia?", "right": "Um jardim que a mãe plantou e uma muda das rosas.", "wrong": "O valor em dinheiro da casa da família.", "why": "O texto diz que o problema não era o dinheiro, e sim o jardim e a muda das rosas que Paul havia recusado."},
+   {"q": "Por que Dana recusou o pedido privado de Paul?", "right": "Porque um mediador não deve tomar partido, então ela ofereceu explicar os riscos aos dois ao mesmo tempo.", "wrong": "Porque Paul não tinha direito à casa segundo o testamento.", "why": "Pelo testamento a casa era de Paul; o motivo da recusa é a neutralidade que a mediadora precisa manter."}
+  ],
+  "mission": {
+   "mission": "Dois amigos brigaram sobre como dividir os custos de uma viagem. Você é o mediador: em 4 ou 5 frases, reformule a posição de cada um, ache um ponto em comum e proponha um acordo.",
+   "hint": "Use What I'm hearing is…, It sounds as though… e Can we agree that…? nessa ordem, e termine com uma proposta concreta.",
+   "model": "What I'm hearing is that Ana wants to split the costs equally, while Leo thinks he should pay less because he used fewer services. It sounds as though you both want a fair share. Can we agree that the hotel is split in half and the rest is paid by each person? That way nobody has to reach an impasse.",
+   "surprise": "Leo says: \"But Ana chose the most expensive restaurants. Why should I pay for her choices?\"",
+   "adapt": "Responda ao Leo reformulando a queixa dele e propondo um ajuste no acordo.",
+   "reply": "It sounds as though the restaurants are your bone of contention. Can we agree that each person pays for their own meals?",
+   "live": "Com o professor, faça uma mediação de um conflito fictício (vizinhos, colegas de quarto) usando as três fórmulas de reformulação."
+  },
+  "turn": {"index": 6, "offTopic": "I think I'll repaint the kitchen next month.", "why": "Ele propõe que o tribunal só decida se eles falharem e pergunta se podem concordar. Falar de pintar a cozinha não responde."},
+  "examples": {}
+ },
+ {
+  "n": 309,
+  "listen": {"index": 3, "fact": "O final não funciona e o sax é prejudicado pela mixagem", "distractor": "O final funciona muito bem e o sax brilha na mixagem", "question": "O que a pessoa critica no final do álbum?"},
+  "change": {"source": 0, "old": "loved", "new": "hated", "topic": "O que a crítica achou do álbum"},
+  "grammar": {
+   "quote": "The ballads hit the right note",
+   "variant": "The ballads get the tone just right.",
+   "gap": "The ballads ___ the right note, but the finale falls flat.",
+   "right": "hit",
+   "wrong": "hits",
+   "rule": "Ballads é plural, então o verbo fica na forma base: the ballads hit. Hits, com -s, só combinaria com um sujeito singular, como the opening track hits.",
+   "before": "The finale falls flat.",
+   "after": "The ending falls flat.",
+   "task": "Escreva uma avaliação equilibrada de um álbum ou filme, com um elogio (hits the right note) e uma crítica (falls flat).",
+   "sample": "The opening track hits the right note, but the second half falls flat because the songs sound too similar.",
+   "change": "Reescreva usando is let down by: The mix spoils the saxophone."
+  },
+  "story": "Jonah Weiss had written music reviews for a Chicago magazine for twelve years, and he had never felt as uncomfortable as he did on Tuesday. His editor had assigned him the new sophomore album by The Lantern Quartet, a jazz group led by his old college roommate, Marcus.\n\nJonah listened to it four times. The opening track was a tour de force, with a long saxophone solo that made him put down his coffee. The tracklist was smart, and the ballads were lovely. However, the second half was a different story. The live recording in the middle sounded thin, and the final song fell flat, as if the band had simply run out of ideas.\n\nHe could write a warm review and protect a friendship, or he could tell the truth. His editor said that readers trust critics precisely because they do not do favors. Yet Jonah knew that Marcus had told everyone this might be the group's swan song, because the label was losing money.\n\nIn the end, Jonah wrote a balanced review. He praised what deserved praise and explained, carefully, why the ending disappointed him. Marcus did not call for a week. Then he sent a short message: \"You were right about the last song. We are recording it again.\" Jonah reread it twice and felt something like relief.",
+  "words": "assign = designar · run out of ideas = ficar sem ideias · relief = alívio",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um crítico precisa escolher entre proteger uma amizade e escrever uma resenha honesta sobre o álbum de um amigo.", "wrong": "Um crítico recusa a resenha porque não gosta de jazz.", "why": "Jonah avalia o álbum do amigo Marcus e opta por uma resenha equilibrada; o texto não diz que ele não gosta de jazz."},
+   {"q": "O que Jonah criticou na segunda metade do álbum?", "right": "A gravação ao vivo soava fraca e a última música não funcionava.", "wrong": "O solo de saxofone era longo demais e a capa era feia.", "why": "O texto elogia o solo de saxofone e não menciona a capa; a crítica recai sobre a live recording e a faixa final."},
+   {"q": "O que a mensagem final de Marcus sugere?", "right": "Que ele aceitou a crítica e decidiu regravar a música final.", "wrong": "Que ele ficou zangado e rompeu a amizade com Jonah.", "why": "Marcus diz que Jonah estava certo sobre a última faixa e que eles vão gravá-la de novo, o que mostra aceitação."}
+  ],
+  "mission": {
+   "mission": "Você escreve resenhas para um site e precisa avaliar um álbum (ou filme, livro) de que gostou em parte. Em 4 ou 5 frases, escreva uma avaliação equilibrada com pelo menos três expressões da aula.",
+   "hint": "Comece com um elogio, passe ao problema com However ou Nevertheless e feche com uma recomendação honesta.",
+   "model": "The opening track is a tour de force, and the ballads hit the right note. However, the album is let down by a thin live recording in the middle, and the finale falls flat. It is not a perfect sophomore album, but it shows real talent. I would still recommend it to anyone who loves jazz.",
+   "surprise": "The band's manager emails you: \"Could you remove the criticism of the last track? Sales matter a lot to us.\"",
+   "adapt": "Responda ao empresário mantendo a sua opinião, mas de forma educada e construtiva.",
+   "reply": "I'm sorry, but my review has to be honest. I can add more praise for the first half, though, because it truly deserves it.",
+   "live": "Com o professor, resuma uma resenha real que você leu e diga se concorda com o crítico, usando falls flat ou hits the right note."
+  },
+  "turn": {"index": 2, "offTopic": "I need to buy tickets for my sister's graduation next month.", "why": "Ele diz que a lista de faixas é inteligente e que as baladas acertam o tom. Falar de ingressos não comenta o álbum."},
+  "examples": {}
+ },
+ {
+  "n": 310,
+  "listen": {"index": 7, "fact": "Eles passam para a rodada bônus", "distractor": "Eles passam para a pergunta de desempate", "question": "Segundo o gabarito, o que a equipe faz em seguida?"},
+  "change": {"source": 6, "old": "raises", "new": "cuts", "topic": "O que um banco central faz com os juros"},
+  "grammar": {
+   "quote": "Granted, mixed media can travel, but a site-specific installation can't",
+   "variant": "I admit mixed media can travel, yet a site-specific installation cannot.",
+   "gap": "Granted, a party can whip a vote, ___ she can still cross the aisle.",
+   "right": "but",
+   "wrong": "so",
+   "rule": "Granted, X, but Y concede X e depois o contradiz com Y. So indicaria consequência, e a ideia aqui é de contraste, não de resultado.",
+   "before": "Granted, mixed media can travel.",
+   "after": "Granted, mixed media can move.",
+   "task": "Responda a uma pergunta de quiz conhecida com Granted, concedendo parte da ideia oposta e terminando com but.",
+   "sample": "Granted, a fiscal stimulus can help families, but it can also fuel a bubble in housing.",
+   "change": "Reescreva usando Granted: Mixed media can travel, but an installation can't."
+  },
+  "story": "Every Thursday, Rosa and her friends played in a pub quiz near the old docks. Their team name, The Quiet Geniuses, was a joke, because they were never quiet and rarely geniuses. Still, that night they had won the first round and the bonus round, and only one team was tied with them.\n\nDuring the break, Rosa noticed that her teammate Victor kept looking at his phone under the table. He had found a cheat sheet with answers to typical trivia questions. He whispered that nobody would ever know, and that the prize, a free dinner for six, was worth the risk.\n\nRosa was torn. She wanted to win, and she felt angry that the other team seemed to have an advantage. Nevertheless, she remembered that her grandfather used to say a victory you cannot tell anyone about is not a victory. She asked Victor to put the phone away. He grumbled, but he did.\n\nThe host then announced a tiebreaker question: in which year did the first Olympic Games of the modern era take place? Rosa hesitated, but Victor, who actually knew history, was quick to buzz in and say 1896. It was correct. The answer key confirmed it, and the room cheered.\n\nAfterward Victor admitted that he had been ashamed of the cheat sheet all evening. They ate their free dinner, and nobody mentioned the phone again.",
+  "words": "grumble = resmungar · torn = dividida · ashamed = envergonhado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma jogadora convence o colega a não trapacear num quiz, e a equipe vence honestamente.", "wrong": "Uma jogadora denuncia o colega ao apresentador por usar o celular.", "why": "Rosa apenas pede a Victor que guarde o celular; ninguém é denunciado ao apresentador."},
+   {"q": "Como a equipe resolveu o desempate?", "right": "Victor apertou a campainha primeiro e respondeu 1896 corretamente.", "wrong": "Rosa consultou o gabarito que Victor havia baixado no celular.", "why": "Victor sabia história e respondeu sozinho; o celular e a cheat sheet ficaram guardados."},
+   {"q": "Por que Victor admitiu a vergonha no final?", "right": "Porque percebeu que a cola teria tirado o valor da vitória, como dizia o avô de Rosa.", "wrong": "Porque a equipe perdeu o prêmio por causa da cola.", "why": "A equipe ganhou o jantar; a vergonha vem de ter cogitado trapacear, ideia que reflete a frase do avô."}
+  ],
+  "mission": {
+   "mission": "Você apresenta um quiz de bar e precisa anunciar o empate entre duas equipes e propor o desempate. Em 4 ou 5 frases, explique as regras, responda a uma contestação com Granted, but… e proponha a pergunta final.",
+   "hint": "Resuma o placar, explique por que o desempate é necessário e responda à queixa concedendo um ponto antes de recusá-lo.",
+   "model": "After the bonus round, both teams have the same score, so we need a tiebreaker question. Whoever wants to answer has to buzz in first. Granted, the last question was difficult, but that doesn't mean we can change the rules now. Here is the question: which city hosted the first modern Olympic Games?",
+   "surprise": "A player says: \"Our team name was not read correctly in the first round. We want those points back.\"",
+   "adapt": "Responda ao jogador de forma educada, reconhecendo o problema, mas sem mudar o resultado.",
+   "reply": "Granted, the name was mispronounced, but the answer key shows your team did not get that question right, so the score stays.",
+   "live": "Com o professor, faça um mini-quiz sobre os temas das aulas 301 a 309 e justifique cada resposta com Granted, but…."
+  },
+  "turn": {"index": 1, "offTopic": "Our team name is the funniest one in the whole bar.", "why": "A pergunta era sobre o que uma instalação feita para o local pode fazer. Comentar o nome da equipe não responde à pergunta do quiz."},
+  "examples": {}
+ }
+]

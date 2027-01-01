@@ -1,0 +1,362 @@
+[
+ {
+  "n": 281,
+  "listen": {"index": 3, "fact": "O cliente pretende entregar no prazo, mas só vai perceber o erro na tradução reversa", "distractor": "O cliente já percebeu o erro e vai atrasar a entrega", "question": "O que a fala diz sobre o cliente?"},
+  "change": {"source": 0, "old": "yesterday", "new": "Friday", "topic": "Quando o gerente participou da reunião"},
+  "grammar": {
+   "quote": "In English, you attend a meeting and assist a person.",
+   "variant": "In English, you go to a meeting and help a person.",
+   "gap": "Carla plans to ___ the conference in Denver next week.",
+   "right": "attend",
+   "wrong": "assist",
+   "rule": "Em inglês, attend significa comparecer a um evento; assist significa ajudar alguém. Por isso, attend the conference é a forma correta e assist the conference é um falso cognato de assistir.",
+   "before": "She will attend the meeting.",
+   "after": "She will assist the meeting.",
+   "task": "Escreva uma frase em inglês sobre alguém que pretende fazer algo (intend) e só percebe o erro depois (realize).",
+   "sample": "He intends to finish early, but he will only realize the problem when the client calls.",
+   "change": "Reescreva a frase com o verbo correto: The manager assisted the meeting yesterday."
+  },
+  "story": "Marisol Vega had been a certified translator in Houston for eight years, and she was proud of her clean record. One Tuesday, a law firm sent her a contract for a sworn translation into Spanish. The deadline was tight, and the source text was full of the kind of phrases that make translators nervous.\n\nAs she worked, she noticed that the client's own English draft contained several false cognates. One sentence said the company would \"assist the annual meeting,\" and another said the director \"pretended to sign\" the agreement. Both came from Portuguese and Spanish, not from English. Marisol knew that a word-for-word version of those lines would be embarrassing, and she suspected the error could even change the meaning of the contract.\n\nShe faced a dilemma. If she corrected the draft without permission, she would be changing the client's text. If she translated it exactly as written, the target language version would repeat the mistakes. In the end, she wrote a short note and attached a back-translation so that the lawyers could compare both versions.\n\nAs a result, the firm thanked her and fixed the original. Had she stayed silent, the mistake would have reached a judge. Since then, Marisol has kept a list of faux amis for every new client.",
+  "words": "sworn translation = tradução juramentada · false cognate = falso cognato · back-translation = tradução reversa · target language = idioma de destino",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma tradutora encontra falsos cognatos no texto do cliente e resolve o problema com uma nota e uma tradução reversa.", "wrong": "Uma tradutora perde o prazo porque o contrato era longo demais.", "why": "O texto mostra o dilema de Marisol e a solução: um aviso ao cliente e a back-translation para comparação."},
+   {"q": "Qual dos exemplos aparece no rascunho do cliente?", "right": "A frase dizia que a empresa iria assist the annual meeting.", "wrong": "A frase dizia que a empresa iria cancel the annual meeting.", "why": "O texto cita assist the annual meeting como um dos falsos cognatos do rascunho."},
+   {"q": "O que se pode concluir sobre a decisão de Marisol?", "right": "Ela preferiu avisar o cliente em vez de mudar o texto sozinha.", "wrong": "Ela ignorou os erros para cumprir o prazo.", "why": "Ela escreveu uma nota e anexou a tradução reversa, deixando o cliente decidir."}
+  ],
+  "mission": {
+   "mission": "Um colega escreveu \"I will assist the seminar on Monday\" para dizer que vai comparecer. Explique o erro em 4 ou 5 frases e proponha uma correção com attend.",
+   "hint": "Diga qual palavra está errada, o que ela significa de verdade em inglês e qual verbo deve entrar no lugar.",
+   "model": "The word assist is a false cognate. In English, it means to help someone, not to be present at an event. You should write attend instead. The correct sentence is: I will attend the seminar on Monday. Otherwise, the reader may think you plan to help the speaker.",
+   "surprise": "Your colleague says: \"But my dictionary lists assist for both meanings. Why should I change it?\"",
+   "adapt": "Responda ao colega mostrando que ele pode estar confundindo o português, e dê um exemplo correto com assist.",
+   "reply": "Some dictionaries list old meanings, but attend is what native speakers use here. Use assist only with people, for example: I will assist the speaker.",
+   "live": "Com o professor, liste três falsos amigos que você já usou errado e corrija cada um em uma frase."
+  },
+  "turn": {"index": 2, "offTopic": "I'm going to the bank to open a new account this afternoon.", "why": "Ele perguntou se a outra pessoa notou a palavra pretend na cláusula do prazo. Falar do banco não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 282,
+  "listen": {"index": 4, "fact": "Actual significa real, não atual, então ele vai corrigir essa linha", "distractor": "Actual significa atual, igual a current, então a linha está certa", "question": "O que a pessoa entendeu sobre a palavra actual?"},
+  "change": {"source": 0, "old": "forty-two", "new": "thirty-five", "topic": "O limite de caracteres por linha"},
+  "grammar": {
+   "quote": "actual means real, not current",
+   "variant": "Actual means real or true, and it does not mean current.",
+   "gap": "The museum published a ___ guide covering every room and every painting.",
+   "right": "comprehensive",
+   "wrong": "comprehension",
+   "rule": "Comprehensive significa completo, abrangente. A palavra comprehension é um substantivo (compreensão) e não pode modificar guide. Não confunda com compreensivo, que em inglês seria understanding.",
+   "before": "She has a sympathetic ear.",
+   "after": "She has a sympathetic car.",
+   "task": "Escreva uma frase em inglês usando actual com o sentido de real (não atual).",
+   "sample": "The actual cost of the project was twice what the company expected.",
+   "change": "Reescreva a frase trocando o falso amigo: He is a very sympathetic man, always smiling at everyone."
+  },
+  "story": "Kenji Morita had subtitled forty episodes of a crime series, but episode forty-one gave him trouble from the first scene. The main character, a retired thief, described his old partner as \"sympathetic,\" and the English draft from the translator used the same word. Kenji frowned. In the original, the man was simply charming, not someone who feels sorry for others.\n\nHe changed the word to \"friendly,\" but another problem appeared. The new line had sixty characters, and the streaming service had set a strict character limit of forty-two per line. Moreover, the actor spoke very fast, so the reading speed was too high for the average viewer. Kenji tried cutting a few words, yet the joke disappeared.\n\nAfter an hour of frustration, he decided to use a line break and split the sentence into two short lines. He also checked every timecode to make sure the text matched the lip-sync. It was tedious, but the result looked natural.\n\nThe next morning, his editor wrote back: \"This is the most readable episode so far.\" Kenji smiled. A subtitle, he realized, is like a comprehensive guide in miniature: it must be complete, but it must also fit on the screen. Nevertheless, he made a note to ask the translator about the word \"actual\" too, which appeared three times in the same script.",
+  "words": "character limit = limite de caracteres · reading speed = velocidade de leitura · line break = quebra de linha · timecode = marcação de tempo",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um legendador ajusta linhas longas e falsos amigos para que a legenda fique natural e legível.", "wrong": "Um legendador desiste da série porque os atores falam rápido demais.", "why": "Kenji corrige palavras, respeita o limite de caracteres e divide linhas, e o editor elogia o resultado."},
+   {"q": "Por que a linha com friendly deu problema?", "right": "Ela passou do limite de quarenta e dois caracteres.", "wrong": "Ela mudava o nome do personagem principal.", "why": "O texto diz que a nova linha tinha sessenta caracteres e o limite era de quarenta e dois."},
+   {"q": "O que a comparação com um guia abrangente sugere?", "right": "Que uma legenda precisa ser completa, mas também caber na tela.", "wrong": "Que uma legenda deve ser tão longa quanto um guia.", "why": "Kenji conclui que a legenda é completa como um guia, mas limitada pelo espaço da tela."}
+  ],
+  "mission": {
+   "mission": "Uma amiga traduziu \"Ele é muito simpático\" como \"He is very sympathetic\". Explique o problema e sugira uma alternativa em 4 ou 5 frases.",
+   "hint": "Diga o que sympathetic significa em inglês e ofereça duas palavras melhores para simpático.",
+   "model": "Sympathetic does not mean “nice” in English. It describes someone who understands and shares other people's feelings. For a person who is pleasant, you can say friendly or nice. The correct sentence is: He is very friendly. You can still use sympathetic for someone who listens to your problems.",
+   "surprise": "Your friend says: \"But I saw a movie review that called the hero sympathetic and funny.\"",
+   "adapt": "Explique que, em resenhas, sympathetic pode significar um personagem com quem o público se identifica, e mostre quando isso é correto.",
+   "reply": "That is possible. A sympathetic character is one the audience feels for, so it is not the same as friendly. In daily conversation, friendly is safer.",
+   "live": "Com o professor, escolha quatro adjetivos falsos amigos (actual, comprehensive, notorious, sympathetic) e crie uma frase para cada."
+  },
+  "turn": {"index": 2, "offTopic": "I'm thinking of buying a new laptop for my birthday.", "why": "Ele apontou que a palavra sympathetic não soa bem para simpático. Falar de um notebook novo não responde ao problema da legenda."},
+  "examples": {}
+ },
+ {
+  "n": 283,
+  "listen": {"index": 5, "fact": "O guia de estilo exige a vírgula serial nas listas", "distractor": "O guia de estilo proíbe a vírgula serial nas listas", "question": "O que o guia de estilo pede sobre as listas?"},
+  "change": {"source": 3, "old": "semicolon", "new": "dash", "topic": "O sinal de pontuação que o autor adora"},
+  "grammar": {
+   "quote": "our style sheet requires it: apples, oranges, and pears.",
+   "variant": "Our style sheet requires the serial comma in every list.",
+   "gap": "The two ideas are closely related, so she joined them with a ___ instead of a period.",
+   "right": "semicolon",
+   "wrong": "hyphen",
+   "rule": "O ponto e vírgula (semicolon) liga duas orações independentes e relacionadas. O hífen (hyphen) une palavras compostas e não substitui o ponto final entre orações.",
+   "before": "We bought apples, oranges, and pears.",
+   "after": "We bought apples, oranges, and peaches.",
+   "task": "Escreva uma lista de três itens em inglês usando a vírgula serial.",
+   "sample": "Please bring your passport, your ticket, and your insurance card.",
+   "change": "Una as duas orações com ponto e vírgula: The report is long. I will read it tonight."
+  },
+  "story": "Priya Nair loved her job as a copyeditor, although it was never quiet. On Thursday, a thick manuscript landed on her desk with a note from the publisher: the author, a famous historian, wanted to keep every one of his long sentences. Priya opened the galley proof and sighed. Almost every paragraph contained a semicolon, and several sentences ran on for a hundred words.\n\nShe faced a choice. She could follow the style sheet strictly and cut the sentences into smaller pieces, or she could respect the writer's voice. Using her red pen, she began with the easy changes: a missing serial comma, a misplaced colon, and one run-on sentence that confused even her. Then she reached a passage that was long but beautiful. If she divided it, the rhythm would disappear.\n\nInstead of deciding alone, Priya wrote an editorial query in the margin: \"Please confirm that you want this sentence unchanged.\" The historian replied within an hour. He agreed to shorten two sentences, and he insisted on keeping the rest.\n\nIn the end, the book was cleaner and still sounded like him. Priya realized that good editing is not about forcing rules. Nevertheless, she kept the style sheet open on her screen, because without it the whole manuscript would have looked different from page to page.",
+  "words": "copyedit = revisar o texto · galley proof = prova de página · red pen = caneta vermelha · run-on sentence = frase emendada · serial comma = vírgula serial",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma revisora equilibra as regras do guia de estilo com a voz do autor.", "wrong": "Uma revisora reescreve todo o livro para que fique igual ao guia de estilo.", "why": "Priya corrige o essencial, mas consulta o autor e preserva frases que fazem parte do estilo dele."},
+   {"q": "O que Priya escreveu na margem da frase longa?", "right": "Um pedido para o autor confirmar que queria a frase sem alterações.", "wrong": "Um aviso de que a frase seria cortada ao meio.", "why": "O texto diz que ela escreveu uma editorial query pedindo a confirmação do autor."},
+   {"q": "Por que Priya manteve o guia de estilo aberto no final?", "right": "Porque sem ele o livro ficaria inconsistente de página em página.", "wrong": "Porque o autor exigiu que cada regra fosse aplicada.", "why": "A última frase explica que, sem o guia, o manuscrito ficaria diferente de uma página para outra."}
+  ],
+  "mission": {
+   "mission": "Você é revisor e recebeu o texto \"The trip was long; tiring and expensive.\" Explique em 4 ou 5 frases como corrigir a pontuação e por quê.",
+   "hint": "O ponto e vírgula liga orações completas. Pense se o que vem depois dele é uma oração ou apenas uma lista de adjetivos.",
+   "model": "A semicolon joins two complete sentences, but tiring and expensive is not a sentence. You can use a comma instead: The trip was long, tiring, and expensive. Notice that I added a serial comma before and. This follows the style sheet and makes the list clearer.",
+   "surprise": "The author answers: \"I like the semicolon. Can't we keep it for the rhythm?\"",
+   "adapt": "Responda ao autor com educação, propondo uma alternativa que preserve o ritmo sem quebrar a regra.",
+   "reply": "I understand, but the rule is clear. We could write two sentences instead: The trip was long; it was also tiring and expensive.",
+   "live": "Com o professor, pontue um parágrafo curto usando ponto e vírgula, dois-pontos e a vírgula serial."
+  },
+  "turn": {"index": 3, "offTopic": "I'm planning to take a vacation in Colorado this fall.", "why": "Ele disse que o autor ama o ponto e vírgula. Falar de férias no outono não responde a essa observação."},
+  "examples": {}
+ },
+ {
+  "n": 284,
+  "listen": {"index": 3, "fact": "Trocar get por obtain sempre que couber no contexto", "distractor": "Trocar obtain por get em todo o e-mail", "question": "O que a pessoa sugere para deixar o texto mais formal?"},
+  "change": {"source": 7, "old": "dates", "new": "prices", "topic": "O que devem ser listado com clareza"},
+  "grammar": {
+   "quote": "replace 'get' with 'obtain' wherever it fits the context",
+   "variant": "Use obtain instead of get when the context is formal.",
+   "gap": "To sound formal, replace \"We'll get the files\" with \"We will ___ the files.\"",
+   "right": "obtain",
+   "wrong": "obtaining",
+   "rule": "Depois de will, usa-se o verbo na forma base: will obtain. A forma obtaining é um gerúndio e não forma o futuro com will.",
+   "before": "We will obtain the files on Monday.",
+   "after": "We will obtain the reports on Monday.",
+   "task": "Reescreva em registro formal: We'll get back to you soon.",
+   "sample": "We will respond to your inquiry within two business days.",
+   "change": "Reescreva sem contrações: We can't send the files today because we haven't finished."
+  },
+  "story": "Tomás Ibarra, a junior analyst in Chicago, wrote an e-mail to an important client at nine o'clock and sent it at nine-oh-two. By ten, his manager, Ms. Clarke, was standing beside his desk with the message printed on paper. \"It's friendly,\" she said, \"but it sounds like a text to a friend.\"\n\nTomás read it again. He had written, \"Hey, we'll get the numbers to you asap and we'll sort out the rest later.\" Ms. Clarke circled three expressions. \"A client expects a formal register,\" she explained. \"Use plain English, avoid slang, and remember the tone of voice is part of your company's image.\" She also pointed out that he had forgotten the boilerplate at the bottom, which the legal team required on every message.\n\nTomás rewrote the e-mail. He replaced get with obtain, removed the contractions, and added a bullet point for each deadline. Although it took twenty minutes, the new version was shorter and easier to read.\n\nA week later, the client wrote back. \"This is exactly what we needed,\" she said. Tomás felt proud, yet he knew that one lesson would stay with him: the same message can sound careless or professional depending only on the words you choose. He saved Ms. Clarke's corrections in a folder and opened it every time he wrote a difficult e-mail.",
+  "words": "formal register = registro formal · boilerplate = texto-padrão · bullet point = tópico · tone of voice = tom de voz · plain English = inglês claro",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um analista aprende a reescrever um e-mail informal em registro formal.", "wrong": "Um analista perde um cliente por escrever um e-mail muito longo.", "why": "A chefe corrige o tom do e-mail e Tomás o reescreve de forma mais profissional, com bom resultado."},
+   {"q": "Que mudança Tomás fez no e-mail?", "right": "Trocou get por obtain, tirou as contrações e usou tópicos para os prazos.", "wrong": "Adicionou mais gírias para parecer amigável.", "why": "O texto lista exatamente essas três mudanças na versão reescrita."},
+   {"q": "O que a última frase da leitura sugere?", "right": "Que o mesmo conteúdo pode parecer descuidado ou profissional dependendo das palavras.", "wrong": "Que o registro formal só importa para e-mails jurídicos.", "why": "Tomás conclui que a escolha das palavras define se a mensagem soa descuidada ou profissional."}
+  ],
+  "mission": {
+   "mission": "Reescreva, em 4 ou 5 frases formais, esta mensagem: \"Hey, we can't get the report done today, but we'll get back to you tomorrow.\"",
+   "hint": "Tire as contrações, troque get por verbos neutros e mantenha um tom educado e direto.",
+   "model": "Dear Mr. Lopez, we regret to inform you that the report will not be completed today. We will obtain the final figures tomorrow morning. We will respond with the complete document by noon. Thank you for your patience.",
+   "surprise": "Your manager says: \"Could you shorten it? The client only reads the first two lines.\"",
+   "adapt": "Encurte a mensagem para duas frases, mantendo o registro formal e a informação principal.",
+   "reply": "Dear Mr. Lopez, the report will not be ready today. We will send it by noon tomorrow.",
+   "live": "Com o professor, transforme uma mensagem de WhatsApp em um e-mail formal de cinco linhas."
+  },
+  "turn": {"index": 2, "offTopic": "I think the weather will be much warmer next weekend.", "why": "Ele perguntou se devia escrever \"We will respond\". Comentar o clima não responde à dúvida sobre o registro."},
+  "examples": {}
+ },
+ {
+  "n": 285,
+  "listen": {"index": 3, "fact": "Estouro de doze por cento, por causa do fechamento mais longo da estação", "distractor": "Estouro de vinte por cento, por causa do atraso nos materiais", "question": "O que a fala diz sobre o orçamento?"},
+  "change": {"source": 3, "old": "twelve", "new": "fifteen", "topic": "A porcentagem do estouro de orçamento"},
+  "grammar": {
+   "quote": "It is recommended that the work be phased",
+   "variant": "We recommend that the work be phased.",
+   "gap": "It is recommended that the station ___ closed at night.",
+   "right": "be",
+   "wrong": "is",
+   "rule": "Depois de recommend that ou It is recommended that, usa-se a forma base do verbo (subjuntivo), mesmo com sujeito na terceira pessoa: the station be closed.",
+   "before": "The report aims to inform the council.",
+   "after": "The report aims to inform the mayor.",
+   "task": "Escreva uma frase formal com It is recommended that sobre uma mudança que uma escola deveria fazer.",
+   "sample": "It is recommended that the school provide a quiet room for students.",
+   "change": "Reescreva com It is recommended that: We recommend phasing the work."
+  },
+  "story": "Omar Haddad, a consultant from Boston, had three days to write a report on a library renovation that was going badly. The project had started with a budget of two million dollars, but the bills had already passed two and a half million. The city council wanted answers, and Omar was the person who had to provide them.\n\nHe began with the terms of reference, which stated that the report should explain the causes, not assign blame. After reading the invoices, he found one key finding: the contractor had ignored the warnings about old pipes, and repairs had caused a long disruption. The doors closed for six weeks instead of two, which created a budget overrun that nobody had predicted.\n\nOmar wrote the executive summary last, because it had to fit on one page. Using formal language, he wrote: \"This report aims to explain the delays. Findings indicate that poor planning was the main cause. It is recommended that future work be phased.\" He also proposed two mitigation measures and attached an implementation roadmap with clear dates.\n\nAt the meeting, a council member asked whether the report was too critical. Omar answered calmly that its purpose was to prevent a second failure, not to embarrass anyone. In the end, the council approved his plan, and the library reopened in the spring.",
+  "words": "executive summary = resumo executivo · budget overrun = estouro de orçamento · mitigation measure = medida de mitigação · implementation roadmap = roteiro de implementação",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um consultor escreve um relatório claro sobre o estouro de orçamento de uma reforma e propõe um plano.", "wrong": "Um consultor abandona o projeto porque a prefeitura recusou o relatório.", "why": "Omar analisa as causas e o conselho acaba aprovando seu plano, o que mostra que o relatório teve êxito."},
+   {"q": "Qual foi a causa principal do problema?", "right": "O empreiteiro ignorou os avisos sobre os canos antigos, o que causou uma longa interrupção.", "wrong": "O conselho mudou o projeto no meio da obra.", "why": "O texto aponta que os avisos sobre canos velhos foram ignorados, e os reparos alongaram o fechamento."},
+   {"q": "Por que Omar respondeu que o relatório não era crítico demais?", "right": "Porque o objetivo era evitar um novo fracasso, não constranger ninguém.", "wrong": "Porque o relatório tinha só boas notícias.", "why": "Ele diz que o propósito do relatório era prevenir um segundo fracasso."}
+  ],
+  "mission": {
+   "mission": "Você vai escrever o resumo de um relatório sobre o aumento do lixo em uma escola. Em 4 ou 5 frases, use This report aims to, Findings indicate e It is recommended that.",
+   "hint": "Comece pelo objetivo do relatório, depois diga o principal achado e termine com a recomendação na forma de subjuntivo.",
+   "model": "This report aims to explain the rise in waste at Lincoln High School. Findings indicate that most trash comes from single-use lunch containers. It is recommended that the cafeteria use reusable trays. It is also recommended that each classroom have a recycling bin.",
+   "surprise": "The principal says: \"Reusable trays cost money. Can you suggest something cheaper?\"",
+   "adapt": "Responda com uma alternativa de baixo custo, mantendo o registro formal.",
+   "reply": "It is recommended that students bring their own containers on Fridays. This measure would cost nothing and could reduce waste quickly.",
+   "live": "Com o professor, escreva um resumo executivo de quatro linhas para um problema da sua cidade."
+  },
+  "turn": {"index": 2, "offTopic": "I usually have lunch at the restaurant across the street.", "why": "Ele perguntou o que os resultados indicam sobre o orçamento. Falar do almoço não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 286,
+  "listen": {"index": 5, "fact": "Ela recomenda que as escolas usem mais tarefas de escrita da vida real", "distractor": "Ela recomenda que as escolas reduzam o número de redações", "question": "O que a autora recomenda no último parágrafo?"},
+  "change": {"source": 1, "old": "forty", "new": "ten", "topic": "Quantas palavras passam do limite"},
+  "grammar": {
+   "quote": "In light of the above, I recommend that schools use more real-life writing tasks.",
+   "variant": "Given what I have said, I recommend that schools use more real-life writing tasks.",
+   "gap": "In light ___ the above, schools should offer more writing practice.",
+   "right": "of",
+   "wrong": "to",
+   "rule": "A expressão fixa é in light of, que significa à luz de. Com to a expressão fica incorreta em inglês.",
+   "before": "The evidence points to practice.",
+   "after": "The evidence points to sleep.",
+   "task": "Escreva uma frase final de um ensaio usando To conclude e uma recomendação.",
+   "sample": "To conclude, cities should plant more trees, because the evidence points to cooler streets and happier residents.",
+   "change": "Reescreva com In light of the above: Because of what I have shown, schools should teach writing more often."
+  },
+  "story": "Jamal Reed was the captain of his debate club, but writing a persuasive essay was harder than speaking. The school had entered a regional contest, and the topic was: \"Should teenagers have a voice in city decisions?\" His first draft was strong, with a clear main argument and three examples. However, it ended with a weak sentence: \"That is all I wanted to say.\"\n\nHis coach, Ms. Torres, read the closing paragraph twice. \"You worked so hard on the argument,\" she said, \"yet you let the judging panel walk away with nothing.\" She suggested that he begin the ending with To conclude, summarize the evidence, and finish with a call to action. Jamal hesitated, because the contest had a strict word count of five hundred words, and he was already forty over.\n\nHe decided to delete his counterargument paragraph from the middle and move the best idea into the conclusion. It was a risky choice. Nevertheless, it made the essay more focused, and the last lines became much stronger: \"In light of the above, cities should create a youth council. The evidence points to better decisions and more engaged citizens.\"\n\nA month later, the judges announced that Jamal had won second place. One judge wrote that the ending was \"memorable and practical.\" Jamal kept the note and began every new essay with the final paragraph first.",
+  "words": "persuasive essay = redação persuasiva · main argument = argumento principal · judging panel = banca de jurados · call to action = chamada para ação · word count = contagem de palavras",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um estudante melhora o final de sua redação com síntese, recomendação e chamada para ação.", "wrong": "Um estudante desiste do concurso porque a redação passou do limite de palavras.", "why": "Jamal reescreve o final seguindo as dicas da treinadora e fica em segundo lugar no concurso."},
+   {"q": "O que Jamal fez para resolver o problema do limite de palavras?", "right": "Tirou o parágrafo do contra-argumento e levou a melhor ideia para a conclusão.", "wrong": "Retirou todos os exemplos do texto.", "why": "O texto diz que ele apagou o parágrafo do contra-argumento e moveu a melhor ideia para a conclusão."},
+   {"q": "Por que a treinadora disse que ele deixava os jurados sem nada?", "right": "Porque a última frase era fraca e não deixava uma recomendação.", "wrong": "Porque a redação não tinha argumentos.", "why": "O argumento principal era forte; o problema era o final, que terminava com \"That is all I wanted to say\"."}
+  ],
+  "mission": {
+   "mission": "Escreva em 4 ou 5 frases o parágrafo final de uma redação que defende que as escolas ofereçam aulas de educação financeira. Use To conclude, In light of the above e The evidence points to.",
+   "hint": "Primeiro resuma a ideia, depois mostre a evidência e termine com uma chamada para ação.",
+   "model": "To conclude, financial education gives teenagers skills that last a lifetime. The evidence points to better saving habits and fewer debts among students who take such classes. In light of the above, every school should offer a short course on money management. The time to start is now.",
+   "surprise": "A judge asks: \"Who will pay for the teachers? That is the weak point in your essay.\"",
+   "adapt": "Responda à objeção com uma solução concreta e mantenha o tom persuasivo.",
+   "reply": "Local banks could send volunteers to teach the course for free. In that case, the only cost would be a classroom and a few hours per week.",
+   "live": "Com o professor, escolha um tema da atualidade e grave um fechamento de trinta segundos com chamada para ação."
+  },
+  "turn": {"index": 4, "offTopic": "My brother is learning to play the guitar this year.", "why": "Ele perguntou como termina o último parágrafo. Falar do irmão que toca violão não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 287,
+  "listen": {"index": 7, "fact": "Os moradores ganham tanto quanto os visitantes, se não mais", "distractor": "Só os visitantes ganham com o evento", "question": "O que a fala diz sobre os benefícios para os moradores?"},
+  "change": {"source": 7, "old": "summer", "new": "winter", "topic": "A época em que as lojas têm movimento"},
+  "grammar": {
+   "quote": "we can't even keep the river path clean, let alone run a regatta",
+   "variant": "We can't keep the river path clean, and we certainly can't run a regatta.",
+   "gap": "He can't even boil water, ___ cook a full dinner.",
+   "right": "let alone",
+   "wrong": "even if",
+   "rule": "Let alone liga uma ação negativa a outra ainda mais difícil: não consegue ferver água, quanto mais cozinhar um jantar. Even if introduz condição e não funciona aqui.",
+   "before": "The plan saves money, not to mention time.",
+   "after": "The plan saves money, not to mention effort.",
+   "task": "Escreva uma frase em inglês usando not to mention para acrescentar um argumento a favor de uma biblioteca pública.",
+   "sample": "A public library offers free books, not to mention quiet study spaces and community events.",
+   "change": "Reescreva com if not more: Cats are as popular as dogs, and maybe more popular."
+  },
+  "story": "Brenda Walsh owned a small café on the main street of Duluth, a port city that was bidding to host an international film festival. The mayor had asked local business owners to support the bid, but Brenda was unsure. She worried that the festival would bring crowds, noise, and parking problems.\n\nOne evening, she attended a public meeting. A young organizer explained that the festival would create foot traffic for shops and restaurants, coupled with a tourism boost for hotels. \"It's not just about one weekend,\" he said. \"A festival leaves a long-term legacy: new theaters, renovated streets, and civic pride that lasts for years.\" Someone in the audience objected, saying the city could not even afford to repair its sidewalks, let alone welcome thousands of guests.\n\nBrenda listened carefully. Then she raised her hand and shared an idea. She suggested that the sponsorship deal should include money for street repairs, not to mention free tickets for residents. The organizer said the committee would consider it.\n\nAs a result, Brenda decided to support the bid, with conditions. Three months later, Duluth won the right to be the host city. On opening night, her café was full, and she realized that her fear had been partly correct: the streets were crowded. Nevertheless, the benefits were clear, and the neighbors who had complained were smiling in her line.",
+  "words": "host city = cidade-sede · foot traffic = fluxo de pessoas · long-term legacy = legado de longo prazo · civic pride = orgulho cívico · sponsorship deal = contrato de patrocínio",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma dona de café avalia uma candidatura a sediar um festival e decide apoiá-la, com condições.", "wrong": "Uma dona de café fecha o negócio por causa da multidão do festival.", "why": "Brenda começa em dúvida, propõe condições no encontro público e acaba apoiando a candidatura."},
+   {"q": "O que Brenda sugeriu no encontro?", "right": "Que o contrato de patrocínio incluísse dinheiro para consertar as ruas e ingressos para os moradores.", "wrong": "Que o festival fosse realizado fora da cidade.", "why": "Ela pediu que o sponsorship deal cobrisse reparos nas ruas, além de ingressos gratuitos para residentes."},
+   {"q": "O que se pode concluir sobre o resultado do festival?", "right": "Os benefícios foram claros, apesar da multidão que ela temia.", "wrong": "Os problemas de trânsito foram inexistentes.", "why": "O texto diz que as ruas estavam cheias, mas os benefícios eram evidentes."}
+  ],
+  "mission": {
+   "mission": "Defenda em 4 ou 5 frases a ideia de sua cidade construir uma nova praça. Use not to mention, let alone e if not more.",
+   "hint": "Comece pelo benefício principal, acrescente outros com not to mention e mostre um argumento ainda mais forte com if not more.",
+   "model": "A new square would give residents a safe place to relax, not to mention a home for street markets. Today we do not have a single bench, let alone a playground. The square would help local shops as much as it helps families, if not more. In short, the project would be good for everyone.",
+   "surprise": "A neighbor replies: \"Where will the money come from? We can barely pay for street lights.\"",
+   "adapt": "Responda ao vizinho reconhecendo o limite de orçamento e oferecendo uma solução de financiamento.",
+   "reply": "That is a fair concern. A sponsorship deal with local businesses could cover the cost, not to mention volunteer work from residents.",
+   "live": "Com o professor, debata se sua cidade deveria sediar um grande evento e acumule pelo menos três argumentos."
+  },
+  "turn": {"index": 2, "offTopic": "I bought a new pair of running shoes last weekend.", "why": "Ele disse que a cidade nem consegue manter a trilha limpa. Falar de tênis de corrida não responde a essa preocupação."},
+  "examples": {}
+ },
+ {
+  "n": 288,
+  "listen": {"index": 5, "fact": "As faturas não pagas se acumularam e geraram credores furiosos", "distractor": "Os clientes pagaram adiantado e os credores ficaram satisfeitos", "question": "O que aconteceu depois do aperto de caixa?"},
+  "change": {"source": 1, "old": "doubled", "new": "tripled", "topic": "O que o dono fez com o aluguel"},
+  "grammar": {
+   "quote": "accordingly, he filed for insolvency in March",
+   "variant": "As a result, he filed for insolvency in March.",
+   "gap": "The rent doubled; ___, he had to close the second location.",
+   "right": "accordingly",
+   "wrong": "although",
+   "rule": "Accordingly indica consequência: o aluguel dobrou, por isso ele fechou uma unidade. Although indica contraste e não faz sentido depois do ponto e vírgula.",
+   "before": "Prices fell, thus sales increased.",
+   "after": "Prices fell, thus sales decreased.",
+   "task": "Escreva uma frase com giving rise to para ligar uma causa e uma consequência em um negócio.",
+   "sample": "Late payments piled up, giving rise to a serious cash crunch.",
+   "change": "Reescreva com with the result that: He cut prices, and he lost money on every sale."
+  },
+  "story": "Rafael Santos had run a food truck in Austin for five years, and everyone in the neighborhood knew his tacos. In the beginning, business was excellent. Then, a new truck parked on the same corner and started charging half the price. Rafael decided to fight back, and a price war began.\n\nHe lowered his prices, but his costs stayed the same. At the same time, a large catering client ignored three unpaid invoices, and Rafael could not pay his suppliers on time. This created a cash crunch, and soon the suppliers became angry creditors. When a rent hike forced him to move his truck to another lot, his customers did not follow him.\n\nEvery problem seemed to give rise to another, like a chain reaction. Rafael could have asked for a loan at the first sign of trouble, but he was too proud. By the time he walked into the bank, it was too late, and his application was refused. Accordingly, he had to sell the truck to pay his debts.\n\nToday he works as a cook in a restaurant, and he teaches a weekend class for new food-truck owners. His main lesson is simple: find the root cause early. \"If I had watched my cash every week,\" he says, \"I might still have my truck.\"",
+  "words": "price war = guerra de preços · cash crunch = aperto de caixa · creditor = credor · rent hike = aumento de aluguel · root cause = causa raiz",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um dono de food truck perde o negócio por uma sequência de problemas financeiros que ele não enfrentou cedo.", "wrong": "Um dono de food truck vende o negócio para abrir uma rede de restaurantes.", "why": "O texto mostra uma reação em cadeia de problemas que terminou com a venda do caminhão para pagar as dívidas."},
+   {"q": "O que provocou o aperto de caixa de Rafael?", "right": "Faturas não pagas de um cliente somadas à guerra de preços.", "wrong": "O fechamento do banco onde guardava o dinheiro.", "why": "O texto diz que o cliente ignorou três faturas e que ele baixou preços sem reduzir custos."},
+   {"q": "O que a fala final de Rafael sugere?", "right": "Que olhar o caixa toda semana poderia ter evitado a falência.", "wrong": "Que a concorrência foi a única culpada.", "why": "Ele diz que, se tivesse vigiado o caixa semanalmente, talvez ainda tivesse o caminhão."}
+  ],
+  "mission": {
+   "mission": "Um amigo quer abrir uma loja de roupas, mas tem pouco dinheiro. Explique em 4 ou 5 frases uma cadeia de causas e consequências que pode levar à falência, usando hence, accordingly e giving rise to.",
+   "hint": "Comece pela causa inicial e mostre como cada problema leva ao próximo.",
+   "model": "Renting a big store is risky because the rent is high. If sales are slow, you will not have enough cash, giving rise to unpaid bills. Hence, suppliers may refuse to deliver more clothes. Accordingly, you will have less to sell, and customers will go elsewhere. It is better to start small.",
+   "surprise": "Your friend says: \"But a big store attracts more customers. Isn't that worth the risk?\"",
+   "adapt": "Responda admitindo o ponto, mas proponha uma solução intermediária com condição.",
+   "reply": "It can attract more customers, but only if you have enough cash for the first year. Thus, I suggest renting a smaller store at first and moving later.",
+   "live": "Com o professor, analise a causa raiz de um negócio que fechou no seu bairro e conte a sequência de eventos."
+  },
+  "turn": {"index": 0, "offTopic": "I'm going to the gym after work to lift some weights.", "why": "Ele perguntou qual foi a causa real do fechamento da loja. Falar da academia não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 289,
+  "listen": {"index": 1, "fact": "O gerente disse que estava trabalhando até a meia-noite", "distractor": "O gerente disse que tinha saído do escritório às seis", "question": "O que o gerente disse no depoimento?"},
+  "change": {"source": 7, "old": "tomorrow", "new": "Friday", "topic": "Quando a testemunha vai depor"},
+  "grammar": {
+   "quote": "The manager said he had been working until midnight when the cash crunch began.",
+   "variant": "The manager said that he had worked until midnight when the cash crunch began.",
+   "gap": "He told the court that he ___ the papers before the meeting started.",
+   "right": "had signed",
+   "wrong": "has signed",
+   "rule": "Depois de told ou said no passado, o fato anterior a outro momento do passado usa o past perfect: had signed. A forma has signed pertence ao presente e quebra a sequência de tempos.",
+   "before": "She said she had been waiting for hours.",
+   "after": "She said she had been waiting for days.",
+   "task": "Relate em discurso indireto: \"I am working late,\" said the witness.",
+   "sample": "The witness said that he was working late.",
+   "change": "Reescreva como depoimento relatado: \"I will correct the document later,\" said the manager."
+  },
+  "story": "Elena Brooks had been a court reporter for fifteen years, and she could type faster than most people speak. Still, the inquiry into the factory fire was the hardest assignment of her career. Every day, in the crowded hearing room, witnesses took their oath and told their stories while she typed each word.\n\nOn Wednesday, a supervisor named Walter Price took the stand. Under oath, he said he had been working in the building since dawn and that he had never seen any safety inspector. During cross-examination, however, the lawyer held up a sworn affidavit in which Walter had stated that he would later show the inspection records. Walter's face turned pale. He claimed that he had misunderstood the question.\n\nElena faced a dilemma. Her job was to record exactly what people said, but the differences between the two statements made her uneasy. She could not ask questions, and she could not give opinions. Nevertheless, she made sure that the transcript was perfect, with every pause and every correction marked.\n\nThe next morning, the judge read her transcript aloud. The contradiction was clear, and the committee decided to call a second witness with a subpoena. Walter later faced a perjury investigation. Elena learned that her silence was a kind of power: by writing everything down accurately, she allowed the truth to appear on its own.",
+  "words": "court reporter = taquígrafa judicial · hearing room = sala de audiência · under oath = sob juramento · cross-examination = interrogatório · sworn affidavit = declaração juramentada · perjury = falso testemunho",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma taquígrafa registra com precisão um depoimento e, com isso, ajuda a revelar uma contradição.", "wrong": "Uma taquígrafa altera o depoimento para proteger uma testemunha.", "why": "Elena mantém a transcrição exata, e é ela que expõe a contradição que leva a uma investigação."},
+   {"q": "O que o advogado mostrou durante o interrogatório?", "right": "Uma declaração juramentada que contradizia o que Walter disse.", "wrong": "Uma fotografia do incêndio tirada por Walter.", "why": "O texto diz que o advogado exibiu uma sworn affidavit que não batia com o testemunho."},
+   {"q": "O que a reflexão final de Elena sugere?", "right": "Que registrar tudo com precisão permite que a verdade apareça sem ela opinar.", "wrong": "Que ela deveria fazer perguntas às testemunhas.", "why": "Ela conclui que escrever tudo com exatidão deixa a verdade surgir sozinha."}
+  ],
+  "mission": {
+   "mission": "Relate, em 4 ou 5 frases no passado, o depoimento de uma testemunha que disse: \"I was walking home when I heard a loud noise. I will call the police tomorrow.\" Mantenha a sequência de tempos.",
+   "hint": "Use said that, o passado contínuo ou o past perfect para o que já tinha acontecido, e would para o futuro relatado.",
+   "model": "The witness said that she had been walking home when she heard a loud noise. She explained that she did not see anyone nearby. She added that she would call the police the next day. The lawyer noted that she had not contacted them yet.",
+   "surprise": "The lawyer asks: \"Did she say exactly which street she was on?\"",
+   "adapt": "Responda ao advogado dizendo que a testemunha não deu esse detalhe e sugerindo que ela seja convocada de novo.",
+   "reply": "She did not mention the street. I suggest that she be called again, and that she say where she had been walking.",
+   "live": "Com o professor, relate em três minutos uma conversa longa, mantendo a sequência de tempos."
+  },
+  "turn": {"index": 2, "offTopic": "I enjoy cooking pasta on Sunday evenings with my family.", "why": "Ele perguntou se alguém contestou a declaração no interrogatório. Falar de cozinhar macarrão não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 290,
+  "listen": {"index": 4, "fact": "O código de conduta protege a pessoa de qualquer retaliação", "distractor": "O código de conduta exige que a pessoa assine a denúncia", "question": "O que o código de conduta garante, segundo a fala?"},
+  "change": {"source": 0, "old": "warehouse", "new": "factory", "topic": "O local sobre o qual a denúncia foi enviada"},
+  "grammar": {
+   "quote": "Yes, but he said nothing would change, hence my decision to use the tip line.",
+   "variant": "He said nothing would change, so I decided to use the tip line.",
+   "gap": "It is recommended that she ___ the paper trail to the committee.",
+   "right": "submit",
+   "wrong": "submits",
+   "rule": "Depois de It is recommended that, usa-se a forma base do verbo, mesmo com she: that she submit. A forma submits pertence ao presente simples comum.",
+   "before": "She kept a paper trail of every incident.",
+   "after": "She kept a paper trail of every meeting.",
+   "task": "Escreva uma frase formal com hence para explicar por que alguém usou um canal de denúncias.",
+   "sample": "The supervisor ignored her complaint; hence her decision to contact the tip line.",
+   "change": "Reescreva com let alone: Two colleagues were afraid to speak up, and they were even more afraid to testify."
+  },
+  "story": "Marcus Lee worked in the human resources department of a trucking company in Dallas. One morning, he opened the anonymous tip line inbox and found a long message. It described a supervisor who shouted at drivers and threatened to fire anyone who complained. The writer also attached a paper trail of dates, e-mails, and photos.\n\nMarcus knew the code of conduct by heart, and it was clear that the message described harassment. However, he also knew that the employee feared retaliation. If he contacted the supervisor too soon, the employee's identity might become obvious. If he waited, the problem could get worse. He decided to speak with the legal team first.\n\nTogether, they opened an investigation in line with the terms of reference. Every witness spoke under oath, and the employees who testified received written protection. At the end, the findings indicated that the accusations were true. The supervisor faced disciplinary action, and the company promised new training for managers.\n\nSome weeks later, the same employee asked for an exit interview, since he was moving to a new city. He told Marcus that he had acted in good faith and that he was grateful for the support. Marcus realized that a tip line is only as strong as the trust people place in it. He wrote a short report recommending that the company publish its policy every year, so that nobody would be afraid to report a problem again.",
+  "words": "tip line = linha de denúncias · paper trail = rastro documentado · retaliation = retaliação · disciplinary action = medida disciplinar · exit interview = entrevista de desligamento",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um funcionário de RH trata uma denúncia anônima com cuidado, protegendo quem a fez.", "wrong": "Um funcionário de RH ignora a denúncia por falta de provas.", "why": "Marcus consulta o jurídico, abre uma investigação e protege o denunciante, o que leva a uma medida disciplinar."},
+   {"q": "Por que Marcus não falou logo com o supervisor?", "right": "Porque o denunciante poderia ser identificado e sofrer retaliação.", "wrong": "Porque o supervisor estava de férias.", "why": "O texto diz que o contato precipitado poderia revelar a identidade do funcionário."},
+   {"q": "O que Marcus recomenda no final?", "right": "Que a empresa divulgue sua política todo ano para que ninguém tenha medo de denunciar.", "wrong": "Que a empresa feche a linha de denúncias.", "why": "Ele conclui que a confiança é essencial e recomenda divulgar a política anualmente."}
+  ],
+  "mission": {
+   "mission": "Você é o funcionário que enviou a denúncia anônima. Escreva em 4 ou 5 frases formais a uma comissão, explicando o que aconteceu e o que pede. Use hence, let alone e It is recommended that.",
+   "hint": "Comece dizendo o problema, explique por que escolheu o canal anônimo e termine com uma recomendação na forma do subjuntivo.",
+   "model": "I reported the problem to my supervisor, but he ignored me; hence my decision to use the tip line. Many colleagues are afraid to speak up, let alone testify. It is recommended that the company protect every witness from retaliation. I have kept a full paper trail and can provide it on request.",
+   "surprise": "The committee says: \"We need your name to continue. Can you give it to us today?\"",
+   "adapt": "Responda com cuidado, aceitando dar o nome somente com garantias de proteção.",
+   "reply": "I can give my name if the committee confirms in writing that I will be protected from retaliation. Otherwise, I would prefer to remain anonymous.",
+   "live": "Com o professor, simule uma reunião de ouvidoria e treine registro formal, coesão e os conectores da revisão."
+  },
+  "turn": {"index": 3, "offTopic": "I'm planning a trip to the beach with some friends next month.", "why": "Ele disse que o supervisor falou que nada mudaria. Falar de uma viagem à praia não responde a essa situação."},
+  "examples": {}
+ }
+]
