@@ -1,0 +1,365 @@
+[
+{
+ "n": 1,
+ "listen": {"index": 5, "fact": "Uma coluna fina e cinza, provavelmente uma fogueira", "distractor": "Uma coluna grossa e preta, sinal de incêndio grande", "question": "O que a vigia vê na serra?"},
+ "change": {"source": 0, "old": "east", "new": "west", "topic": "Em que serra aparece a fumaça"},
+ "grammar": {
+  "quote": "Don't just glance at it",
+  "variant": "Don't just take a quick look at it.",
+  "gap": "He sat on the dock for an hour, ___ at the sunset without saying a word.",
+  "right": "gazing",
+  "wrong": "glancing",
+  "rule": "Gaze indica um olhar longo e absorto; glance é uma olhada rápida e passageira. Uma hora olhando o pôr do sol pede gazing, nunca glancing.",
+  "before": "She glanced at the clock.",
+  "after": "She stared at the clock.",
+  "task": "Escreva duas frases sobre uma mesma pessoa: numa ela olha algo rapidamente e na outra olha fixamente, com verbos diferentes.",
+  "sample": "He glanced at the map, then stared at the road ahead for a full minute.",
+  "change": "Reescreva com um verbo mais intenso e demorado: She looked quickly at the clock."
+ },
+ "story": "Marguerite Dufresne had spent eleven summers in the watchtower above Cedar Basin, and she trusted her eyes more than any instrument. On the morning of the dry wind, she raised her spyglass and saw something faint above the northern ridge. It might have been a smudge of cloud. It might have been the first thread of smoke.\n\nShe did not glance and look away. She squinted against the glare, steadied the spyglass on the window frame, and tried to pinpoint the source. Below her, a group of tourists had climbed the stairs to admire the vista, and one of them kept gawking at her instead of the panorama, clearly hoping for a drama worth posting online.\n\nThe dilemma was real. If she radioed the base and it was only steam from a hot spring, the crews would drive two hours for nothing, and her supervisor, a stingy man with his budget, would remind her of it all season. If she waited and it was a fire, an entire valley could burn before anyone moved.\n\nShe watched for six more minutes. The thread thickened, leaned east, and turned brown at the base. That was enough. She pressed the button and gave the coordinates in a level voice.\n\nAn hour later, the crews reached a campsite where an abandoned fire had crept into dry grass. It was small, and they stopped it quickly. Her supervisor never thanked her, but the next week he approved a new spyglass, which, for him, was nearly poetry.",
+ "words": "watchtower = torre de observação · spyglass = luneta · squint = apertar os olhos · pinpoint = localizar com precisão",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma vigia precisa decidir se dá o alarme diante de um sinal incerto e age com cautela.", "wrong": "Uma vigia descobre que os turistas causaram um grande incêndio propositalmente.", "why": "O centro do texto é o dilema de Marguerite: arriscar um alarme falso ou esperar demais, e ela observa com cuidado antes de decidir."},
+  {"q": "Por que ela não deu o alarme imediatamente?", "right": "Porque o sinal podia ser só uma nuvem ou vapor, e um alarme falso teria um custo.", "wrong": "Porque a luneta estava quebrada e ela não enxergava nada.", "why": "O texto diz que podia ser uma mancha de nuvem ou vapor de uma fonte quente, e o supervisor cobraria o erro."},
+  {"q": "O que o final sugere sobre o supervisor?", "right": "Ele valorizou a atitude dela, mas de forma contida, aprovando uma luneta nova em vez de elogiá-la.", "wrong": "Ele a demitiu por ter chamado as equipes sem necessidade.", "why": "Ele nunca agradeceu, mas aprovou uma luneta nova, o que para ele quase equivalia a um elogio."}
+ ],
+ "mission": {
+  "mission": "Você trabalha numa torre de observação e vê algo estranho no horizonte. Escreva de 4 a 6 frases para o rádio, descrevendo como você observou (com verbos de olhar diferentes), o que viu e por que decidiu avisar a base.",
+  "hint": "Varie os verbos (glimpse, peer, squint, scrutinize, pinpoint) conforme a duração e a intensidade do olhar, e justifique a decisão com because ou since.",
+  "model": "At first I only caught a glimpse of something gray above the ridge. I peered through the spyglass and squinted against the sun until I could pinpoint the column. It was thin at the top and dark at the base, so I scrutinized it for five more minutes. Since the wind was rising, I decided to report it, because a false alarm costs less than a lost valley.",
+  "surprise": "The base replies: \"We have no other reports. Are you certain you are not mistaking steam for smoke?\"",
+  "adapt": "Responda com firmeza educada, admitindo a possibilidade de erro, mas mantendo o pedido de verificação.",
+  "reply": "I cannot be certain, but I have watched it for several minutes and it is growing. I would rather send a crew for nothing than wait for proof.",
+  "live": "Com o professor, debata: quando vale mais a pena arriscar um alarme falso do que esperar por certeza absoluta?"
+ },
+ "turn": {"index": 3, "offTopic": "I usually take the bus to the office on Mondays.", "why": "Ela disse que precisam medir a distância da fumaça antes de ligar para alguém. Falar do ônibus para o escritório não responde a isso."},
+ "examples": {
+  "ogle": ["The tourists ogled the rare sports car parked outside the hotel.", "Os turistas ficaram secando o carro esportivo raro estacionado em frente ao hotel."],
+  "leer": ["He leered at the waitress until the manager asked him to leave.", "Ele ficou olhando de forma lasciva para a garçonete até o gerente pedir que ele saísse."]
+ }
+},
+{
+ "n": 2,
+ "listen": {"index": 1, "fact": "Ele deixou uma gorjeta generosa", "distractor": "Ele não deixou nenhuma gorjeta", "question": "O que o Sr. Harlan fez na loja, apesar de contar cada moeda?"},
+ "change": {"source": 6, "old": "bridge", "new": "school", "topic": "O que a promessa de dez mil dólares vai consertar"},
+ "grammar": {
+  "quote": "I'd call him prudent, not extravagant",
+  "variant": "He is careful with money, not wasteful.",
+  "gap": "Everyone admired her ___ habits; she saved a little from every paycheck.",
+  "right": "thrifty",
+  "wrong": "miserly",
+  "rule": "Thrifty é elogio: economizar com sabedoria. Miserly é ofensa: avareza. Como todos a admiravam, a palavra certa é thrifty.",
+  "before": "She is frugal, not stingy.",
+  "after": "She is frugal, not lavish.",
+  "task": "Descreva a mesma pessoa econômica duas vezes: uma com palavras elogiosas e outra com palavras ofensivas.",
+  "sample": "My uncle is frugal and prudent, but his critics call him a skinflint.",
+  "change": "Reescreva com uma palavra ofensiva no lugar da elogiosa: He is a frugal man."
+ },
+ "story": "Priya Nair had been asked to write a profile of Walter Okonkwo for the neighborhood newsletter, and she had a problem with her first sentence. Half the street called him a tightwad. The other half called him a saint. The facts were simple: he wore the same gray coat for fifteen winters, haggled over the price of a single lemon, and lived in a house where the heat never went above sixty degrees.\n\nShe almost chose the word miserly. It was accurate, in a narrow way, and it would have made readers smile. But then she visited his kitchen and noticed a stack of envelopes. Each one held a receipt from the community college, and each receipt carried a student's name. For nine years, the man who scrimped on heating had been paying tuition for strangers.\n\nPriya hesitated. Printing the fact would embarrass him, since he had plainly wanted it kept quiet. Leaving it out would let the whole street go on believing he was penny-pinching. She weighed both, and then she asked him directly.\n\n\"Print nothing about the money,\" he said, \"but you may print that I am careful.\"\n\nShe kept her promise in letter and in spirit. Her headline read, \"A Prudent Neighbor,\" and she let one sentence do the work: Mr. Okonkwo spends little on himself because he has learned what matters. Some readers still muttered about the coat. Others began to wonder why nobody had ever asked about his envelopes.",
+ "words": "miserly = avarento · tightwad = mão-de-vaca · scrimp = economizar em excesso · prudent = prudente",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "A mesma atitude de economia pode ser vista como avareza ou como prudência, dependendo do que se sabe.", "wrong": "Uma jornalista descobre que um vizinho esconde dinheiro e decide denunciá-lo.", "why": "O texto mostra que o dinheiro economizado financiava estudantes e que a escolha da palavra muda a imagem dele."},
+  {"q": "O que Priya encontrou na cozinha do Sr. Okonkwo?", "right": "Envelopes com recibos de mensalidades pagas a alunos da faculdade comunitária.", "wrong": "Uma pilha de dinheiro guardada debaixo da mesa.", "why": "Cada envelope tinha um recibo da faculdade com o nome de um aluno, e ele pagava os estudos de desconhecidos."},
+  {"q": "Por que o título final foi A Prudent Neighbor?", "right": "Porque ela respeitou o pedido dele de sigilo e escolheu uma palavra que valoriza sem revelar tudo.", "wrong": "Porque o jornal proibiu o uso de palavras como miserly.", "why": "Ele pediu que nada fosse dito sobre o dinheiro, e prudent elogiava sem expor as doações."}
+ ],
+ "mission": {
+  "mission": "Você escreve um perfil sobre um vizinho que economiza muito. Escreva de 4 a 6 frases descrevendo o comportamento dele de duas maneiras, uma elogiosa e uma ofensiva, e explique qual você escolheria para o jornal e por quê.",
+  "hint": "Use pares como frugal e stingy ou prudent e penny-pinching, e justifique a escolha com because, since ou although.",
+  "model": "Some neighbors call Mr. Harlan stingy because he scrimps on heating and counts every coin. Others, including me, call him frugal, since he saves so he can give when it matters. Although the first word would be catchy, it would not be fair. I would choose prudent for the newsletter, because the word describes the habit without insulting the man.",
+  "surprise": "The editor says: \"Readers enjoy gossip. Wouldn't a sharper word sell more copies?\"",
+  "adapt": "Responda ao editor defendendo sua escolha com um argumento sobre justiça ou credibilidade.",
+  "reply": "It might sell more copies this week, but it would cost us our credibility. Readers trust a newsletter that judges people by what it knows, not by what it guesses.",
+  "live": "Com o professor, discuta: uma palavra pode ser elogio ou ofensa para o mesmo comportamento? Dê exemplos do seu dia a dia."
+ },
+ "turn": {"index": 5, "offTopic": "My train to the airport leaves at six tomorrow.", "why": "Ele acabou de dizer que não julgaria o vizinho antes de saber o motivo. Falar do trem para o aeroporto não tem relação."},
+ "examples": {}
+},
+{
+ "n": 3,
+ "listen": {"index": 4, "fact": "Uma tia prudente, que nunca fofoca, começou a difamá-lo", "distractor": "A tia defendeu o prefeito na reunião da cidade", "question": "O que a tia fez ontem à noite?"},
+ "change": {"source": 1, "old": "mayor", "new": "teacher", "topic": "Quem era o alvo do golpe"},
+ "grammar": {
+  "quote": "Millbrook is rife with rumor",
+  "variant": "Millbrook is full of rumors.",
+  "gap": "By Friday, the small town was rife ___ suspicion.",
+  "right": "with",
+  "wrong": "in",
+  "rule": "Rife combina com a preposição with e quase sempre atrai algo negativo: rife with rumor, rife with corruption. Rife in não soa natural.",
+  "before": "The town is rife with rumor.",
+  "after": "The town is rife with gossip.",
+  "task": "Escreva uma frase sobre um problema que se espalhou em um lugar usando rife with ou rampant.",
+  "sample": "After the flood, the neighborhood was rife with fear and rampant with false reports.",
+  "change": "Reescreva com rife with: The office is full of complaints."
+ },
+ "story": "Tomás Ibarra edited the only newspaper in Lakeview, and on Monday morning he found an email that made his stomach drop. Someone had perpetrated a hoax: a forged memo, supposedly from the school board, claiming that the beloved principal, Ms. Carvalho, had taken money from the lunch fund. By noon, it was rampant on every group chat in town.\n\nTomás knew the memo was false. The letterhead used an old logo, and the signature contained a misspelled name. Yet the rumor had already begun to fester. At the bakery, customers whispered. At the playground, parents who had never gossiped in their lives started to vilify a woman they had trusted for twenty years.\n\nHe faced a dilemma. If he published a correction, he would repeat the accusation to readers who had not yet heard it. If he stayed silent, slander would wreak havoc on a blameless career. His reporter argued for silence. His publisher argued for speed.\n\nTomás chose a third path. He called the school board, obtained the real memo, and ran a short article headlined, \"How a Fake Document Fooled a Town.\" He did not print the false claim. Instead, he traced who had forwarded it, and he explained how to spot a forged letterhead.\n\nThe rumors did not vanish overnight. But by Thursday, even the gossipy regulars at the bakery were saying, with some embarrassment, that they should have known better.",
+ "words": "perpetrate = cometer · rampant = descontrolado · fester = agravar-se · slander = calúnia",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um editor enfrenta um boato falso e escolhe uma forma de desmenti-lo sem repetir a acusação.", "wrong": "Um editor decide ignorar o boato porque acredita que ele desaparecerá sozinho.", "why": "O texto mostra Tomás pesando duas opções ruins e escolhendo uma terceira, um artigo sobre como o documento foi falsificado."},
+  {"q": "Como Tomás soube que o memorando era falso?", "right": "O logotipo era antigo e a assinatura tinha um nome escrito errado.", "wrong": "A diretora lhe confessou que havia usado o dinheiro.", "why": "O texto cita o timbre com logotipo antigo e uma assinatura com nome mal escrito como sinais da falsificação."},
+  {"q": "O que o comentário final sobre os clientes da padaria sugere?", "right": "Que o artigo funcionou aos poucos e até os mais fofoqueiros admitiram o erro.", "wrong": "Que a padaria fechou por causa do escândalo.", "why": "Mesmo os habituais fofoqueiros disseram, envergonhados, que deviam ter desconfiado, o que mostra uma mudança de opinião."}
+ ],
+ "mission": {
+  "mission": "Você é editor de um jornal local e um boato falso se espalhou sobre alguém respeitado. Escreva de 4 a 6 frases explicando o que fará para desmenti-lo e por que escolheu essa estratégia.",
+  "hint": "Use expressões como rife with, rampant, wreak havoc ou fester, e compare duas opções com instead of ou rather than.",
+  "model": "The town is rife with rumors about our principal, and the hoax is rampant online. If we say nothing, the slander will fester and wreak havoc on her career. Rather than repeat the false claim, I will publish the real document and explain how the forgery was made. That way, readers learn to question what they share.",
+  "surprise": "The publisher says: \"By the time you print this, everyone will have moved on. Why bother?\"",
+  "adapt": "Responda com um argumento prático ou moral para justificar o artigo mesmo com o atraso.",
+  "reply": "People may move on, but the damage will not. A clear correction protects her name and makes the next hoax harder to believe.",
+  "live": "Com o professor, debata: como as redes sociais mudaram a forma como os boatos se espalham, e o que cada pessoa pode fazer para detê-los?"
+ },
+ "turn": {"index": 2, "offTopic": "I think the concert starts at eight on Saturday.", "why": "Ela perguntou por que as pessoas continuam acreditando no boato. Falar do horário de um show não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 4,
+ "listen": {"index": 3, "fact": "Deception quer dizer trapaça, não decepção", "distractor": "Deception quer dizer decepção, como em português", "question": "O que a editora explica sobre a palavra deception?"},
+ "change": {"source": 7, "old": "tonight", "new": "Friday", "topic": "Quando a tradutora vai refazer o texto"},
+ "grammar": {
+  "quote": "an exquisite dress, not a strange one",
+  "variant": "a beautiful dress, not an odd one.",
+  "gap": "The magician's ___ fooled the entire audience.",
+  "right": "deception",
+  "wrong": "disappointment",
+  "rule": "Deception é engano, trapaça; decepção (frustração) em inglês é disappointment. Um truque que engana a plateia é uma deception.",
+  "before": "It was an exquisite dress.",
+  "after": "It was an exquisite gown.",
+  "task": "Escreva uma frase explicando a diferença entre um falso amigo em inglês e a palavra parecida em português.",
+  "sample": "Exquisite means refined and beautiful, not strange like the Portuguese word esquisito.",
+  "change": "Corrija o falso amigo: I felt deception when the show was canceled."
+ },
+ "story": "Beatriz Almeida had translated cookbooks and travel guides, but the novel on her desk was different. It was a quiet story from the coast of Bahia, and its author, an elderly woman, had chosen every word with care. The publisher wanted the English edition in three months.\n\nThe first draft came easily, and that worried her. When she sent it to her editor, Martin, he circled a sentence in red. Beatriz had written that the heroine wore \"a pretentious dress\" to the wedding. In Portuguese, the word had meant simply that she was elegant. In English, it suggested vanity. The error was small, yet it changed the heroine's character. Other traps waited in the pages: \"exquisite\" could not be confused with a strange object, and \"deception\" had nothing to do with disappointment.\n\nShe felt embarrassed. Martin was kind but clear. \"Your rendition is fluent,\" he said, \"but it is also a bit showy. The author's prose is unadorned. Let her speak.\"\n\nBeatriz spent the weekend stripping out her own flourishes. She read each chapter aloud, asking whether the sentence sounded like the old woman or like herself. When a doubt remained, she emailed the author. Three weeks later, the preface arrived, and it contained a line she did not expect: \"A translator does not fix my words. She carries them across without dropping any.\"\n\nBeatriz printed that sentence and taped it above her monitor.",
+ "words": "pretentious = pretensioso · rendition = versão, interpretação · showy = espalhafatoso · unadorned = sem enfeites",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma tradutora aprende que fidelidade ao estilo simples da autora importa mais que floreios próprios.", "wrong": "Uma tradutora desiste do livro porque as palavras são impossíveis de traduzir.", "why": "O editor pede uma versão sem enfeites e ela reescreve em função do estilo da autora, concluindo que traduzir é transportar as palavras."},
+  {"q": "Por que a palavra pretentious foi um problema no texto?", "right": "Em inglês ela sugere vaidade, o que mudava o caráter da heroína.", "wrong": "Em inglês ela é considerada uma palavra ofensiva e proibida.", "why": "O texto explica que, em inglês, a palavra sugere vaidade, alterando a personalidade da personagem."},
+  {"q": "O que a frase do prefácio revela sobre a autora?", "right": "Que ela espera fidelidade e discrição da tradutora, sem correções ou adições.", "wrong": "Que ela prefere que a tradutora reescreva a história por conta própria.", "why": "A autora diz que a tradutora não corrige suas palavras e apenas as leva adiante sem perder nenhuma."}
+ ],
+ "mission": {
+  "mission": "Você é tradutor e recebe uma correção de um editor sobre um falso amigo. Escreva de 4 a 6 frases explicando o erro, a palavra correta em inglês e como vai evitar armadilhas parecidas no resto do texto.",
+  "hint": "Use exquisite, deception ou prejudice, contraste com a palavra parecida do português e explique seu plano com I will ou I am going to.",
+  "model": "I see the problem: exquisite means refined and beautiful, not strange. I also confused deception with disappointment, although the first means trickery. To avoid similar traps, I will make a list of risky words and check each one in a dictionary. I will also ask a native speaker to read the second draft, because fresh eyes catch what mine miss.",
+  "surprise": "The editor says: \"The deadline is Friday. Can you still check every chapter?\"",
+  "adapt": "Responda negociando: proponha um plano realista para o prazo, com prioridades.",
+  "reply": "I can check the chapters with the most dialogue first, since that is where the traps hide. If I need more time for the rest, I will tell you by Thursday.",
+  "live": "Com o professor, liste falsos amigos entre português e inglês que já causaram um mal-entendido com você e explique cada um."
+ },
+ "turn": {"index": 6, "offTopic": "The parking lot behind the library is full today.", "why": "A editora acabou de dizer que, se ela fizer isso no capítulo todo, a versão ficará fiel. A resposta natural é combinar o prazo, não falar do estacionamento."},
+ "examples": {}
+},
+{
+ "n": 5,
+ "listen": {"index": 3, "fact": "Quando a coisa fica feia, os fortes entram em ação", "distractor": "Quem ri por último ri melhor", "question": "Qual frase moderna a colega cita como exemplo?"},
+ "change": {"source": 6, "old": "lighthouse", "new": "library", "topic": "O que o aluno constrói na frase que inventou"},
+ "grammar": {
+  "quote": "Parallelism makes the ear expect the second half",
+  "variant": "A repeated pattern makes listeners expect what comes next.",
+  "gap": "Ask not what your country can do for you; ask ___ can do for your country.",
+  "right": "what you",
+  "wrong": "what your",
+  "rule": "Na segunda metade do quiasmo, a ordem se inverte: o sujeito passa a ser you (what you can do), e não your. A simetria só funciona se a estrutura gramatical se mantém.",
+  "before": "Ask not what your country can do for you.",
+  "after": "Ask not what your town can do for you.",
+  "task": "Crie uma frase com estrutura invertida (antítese ou quiasmo) sobre escola, trabalho ou amizade.",
+  "sample": "We do not work to live; we live to work well.",
+  "change": "Inverta os termos para formar um quiasmo: We shape our buildings, and then our buildings shape us."
+ },
+ "story": "Julian Moreau had written speeches for three mayors, but he had never been asked to write the best line of an inaugural address. The new mayor, Dolores Quint, wanted a sentence that people would repeat at dinner. She did not want a slogan. She wanted an aphorism.\n\nJulian filled a legal pad with attempts. The first drafts were long, the second were clever, and none survived a read aloud. He remembered his old professor, who had taught that a great maxim usually turned on a reversal. Ask not what your country can do for you. Fair is foul and foul is fair. The ear expected the second half, and the reversal surprised it.\n\nAt midnight, he wrote: \"We did not come to this city to be served by it; we came to serve it.\" He read it again and frowned. The parallelism was tidy, but it sounded pretentious, as if the mayor were lecturing her own voters.\n\nThe next morning, he tried something smaller. \"A good city does not ask who you are before it asks what you need.\" He showed it to Dolores, and she read it twice, without smiling.\n\n\"Too soft,\" she said. \"But cut the second clause and keep the first.\"\n\nHe did. At the ceremony, forty seconds into the speech, she paused before the line, and the square went quiet. Julian watched from the back row and realized that the simplest sentence had needed no symmetry at all.",
+ "words": "inaugural = de posse, inaugural · aphorism = aforismo · maxim = máxima · parallelism = paralelismo",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um redator de discursos busca uma frase marcante e descobre que a versão mais simples foi a mais eficaz.", "wrong": "Um redator de discursos copia uma frase famosa para impressionar a prefeita.", "why": "Ele testa frases com inversões elaboradas, mas a prefeita escolhe uma versão mais curta, que funciona sem simetria."},
+  {"q": "Por que Julian considerou sua primeira frase da noite pretensiosa?", "right": "Porque o paralelismo arrumado soava como se a prefeita desse uma lição aos eleitores.", "wrong": "Porque ela era longa demais para ser lida em voz alta.", "why": "O texto diz que a frase era organizada, mas parecia uma lição dada pela prefeita aos próprios eleitores."},
+  {"q": "O que o final sugere sobre a frase de sucesso?", "right": "Que cortar a segunda parte deixou a ideia mais direta e mais forte do que um jogo simétrico.", "wrong": "Que a plateia não entendeu o discurso e ficou em silêncio por tédio.", "why": "Ao cortar a segunda oração, a frase ficou direta, e o silêncio na praça mostra atenção, não tédio."}
+ ],
+ "mission": {
+  "mission": "Você escreve o discurso de posse de um líder de um clube, de uma escola ou de uma cidade. Escreva de 4 a 6 frases: crie um aforismo com uma inversão (antítese ou quiasmo) e explique por que ele ficaria na memória do público.",
+  "hint": "Repita a estrutura e inverta os termos, como em We shape our tools; thereafter, they shape us, e explique o efeito com because ou so.",
+  "model": "Here is my line: \"We do not inherit this school; we borrow it from the students who come next.\" The reversal makes listeners pause, because they expect the opposite. The parallel structure helps them remember it, since the ear likes balance. I would deliver it slowly, after a short silence, so the applause can wait.",
+  "surprise": "The principal says: \"It sounds clever, but will students understand it at first hearing?\"",
+  "adapt": "Responda admitindo o risco e propondo um ajuste (uma versão mais curta ou um exemplo concreto).",
+  "reply": "You are right that cleverness can confuse. I would add a short example right after the line, so everyone hears what it means in practice.",
+  "live": "Com o professor, analise uma máxima ou slogan que você conhece e identifique se usa antítese, paralelismo ou quiasmo."
+ },
+ "turn": {"index": 4, "offTopic": "I'm planning to repaint the kitchen this weekend.", "why": "Ele disse que achava esse tipo de máxima pretensioso. A resposta natural explica por que ela pega; falar de pintar a cozinha foge do assunto."},
+ "examples": {}
+},
+{
+ "n": 6,
+ "listen": {"index": 4, "fact": "O piano na pensão", "distractor": "O espelho na estação de trem", "question": "Qual detalhe do livro ele considera incongruente?"},
+ "change": {"source": 1, "old": "room", "new": "house", "topic": "Onde o silêncio ensurdecedor aparece"},
+ "grammar": {
+  "quote": "A deafening silence fills every room",
+  "variant": "An extremely heavy silence fills every room.",
+  "gap": "When the verdict was read, a ___ silence fell over the courtroom.",
+  "right": "deafening",
+  "wrong": "deafened",
+  "rule": "Em um oxímoro, o adjetivo descreve o efeito do silêncio: deafening (ensurdecedor). Deafened descreve quem ficou surdo, não o silêncio.",
+  "before": "A deafening silence filled the room.",
+  "after": "A deafening silence filled the hall.",
+  "task": "Crie um oxímoro que una duas palavras opostas para descrever um sentimento ou uma cena.",
+  "sample": "There was a bitter sweetness in the way she waved goodbye.",
+  "change": "Reescreva usando cruel kindness em uma frase sobre dar uma má notícia."
+ },
+ "story": "Halima Osei was thirty-four when the government revoked her passport and banished her from the country where she had been born. She arrived in a northern city with one suitcase, a notebook, and a legal status that a clerk described, without looking up, as stateless.\n\nFor months, she wrote nothing. The apartment was small and desolate, and the silence in it was so complete that she began to hear her own pulse. It was a deafening silence, and she felt the oddest kind of homesickness: not for the city itself, but for the noise of it, the arguments, the radios, the vendors shouting.\n\nA neighbor, an old man named Viktor, offered her tea one evening. He had left his own country forty years before and spoke about exile with such calm that she was almost offended. \"At first you mourn,\" he said. \"Later you notice that the mourning has become a language.\"\n\nHalima resisted the idea. Turning loss into literature felt like a betrayal. Yet one night, restless, she opened her notebook and wrote a single line: \"I am free, and I am forsaken.\" She stared at it. The two halves did not agree, and for that very reason, it was true.\n\nThat sentence grew into a novel. Critics later praised its pathos and its yearning, and some called a few details incongruous. Halima only smiled. Exile, she liked to say, is a place that makes sense only when it contradicts itself.",
+ "words": "exile = exílio · stateless = apátrida · banished = banido · forsaken = abandonado",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma mulher exilada transforma a dor e as contradições do exílio em escrita.", "wrong": "Uma mulher exilada consegue recuperar o passaporte e voltar ao seu país.", "why": "O texto mostra Halima saindo do silêncio para escrever um romance a partir da própria contradição."},
+  {"q": "Que tipo de saudade Halima sentiu no apartamento?", "right": "Saudade do barulho da cidade, das discussões, dos rádios e dos vendedores.", "wrong": "Saudade da família, que ela não via havia quarenta anos.", "why": "O texto diz que ela sentia falta do barulho da cidade, não só do lugar em si; os quarenta anos são de Viktor."},
+  {"q": "Por que a frase I am free, and I am forsaken era verdadeira?", "right": "Porque duas ideias opostas descreviam juntas a situação dela, como num oxímoro.", "wrong": "Porque o governo a declarou oficialmente livre e abandonada.", "why": "As duas metades se contradiziam e, justamente por isso, descreviam a experiência dela com precisão."}
+ ],
+ "mission": {
+  "mission": "Você escreve uma resenha curta de um livro ou filme sobre exílio ou solidão. Escreva de 4 a 6 frases usando pelo menos dois oxímoros ou paradoxos e explique por que eles expressam melhor o que uma palavra só não diz.",
+  "hint": "Junte opostos, como deafening silence, cruel kindness, open secret ou living dead, e explique o efeito com because ou which.",
+  "model": "The novel is built on a deafening silence that follows the hero into every room. His cruel kindness toward his own family, which protects them by keeping him away, is the paradox at its heart. Each contradiction says what one word cannot, because exile is never only sad or only free. I finished the book feeling both lonely and comforted.",
+  "surprise": "A friend says: \"Isn't it just clever wording? A silence cannot really be loud.\"",
+  "adapt": "Responda defendendo o oxímoro como recurso que comunica emoção, com um exemplo seu.",
+  "reply": "It is wording, yes, but it captures something literal language misses. When a room goes quiet after bad news, the quiet really does feel loud.",
+  "live": "Com o professor, invente três oxímoros novos e explique a situação em que cada um seria a melhor descrição."
+ },
+ "turn": {"index": 2, "offTopic": "My sister just moved to a new apartment downtown.", "why": "Ele perguntou se um silêncio ensurdecedor não seria uma contradição. Falar da mudança da irmã não responde à dúvida."},
+ "examples": {}
+},
+{
+ "n": 7,
+ "listen": {"index": 0, "fact": "O capitão escreveu que a geleira não era nada má", "distractor": "O capitão escreveu que a geleira era impossível de atravessar", "question": "O que o capitão escreveu no cartão sobre a geleira?"},
+ "change": {"source": 5, "old": "storm", "new": "wind", "topic": "O que rasgou a barraca do capitão"},
+ "grammar": {
+  "quote": "Crossing it was no small feat",
+  "variant": "Crossing it was a very impressive achievement.",
+  "gap": "Finishing the marathon in the rain was ___.",
+  "right": "no small feat",
+  "wrong": "not small feat",
+  "rule": "A litotes usa a negação para expressar o oposto com discrição: no small feat significa uma grande façanha. Com no, o substantivo precisa do artigo implícito: no small feat, e não not small feat.",
+  "before": "It was no small feat.",
+  "after": "It was no easy feat.",
+  "task": "Reescreva uma boa notícia usando litotes (not bad, not unlike, no small feat) em vez de um elogio direto.",
+  "sample": "The results were not bad at all, considering how little time we had.",
+  "change": "Reescreva com hipérbole: I have told you many times to close the door."
+ },
+ "story": "Olga Petrenko had guided mountaineers across the Karakoram for thirty years, and in that time she had learned to distrust the people who described every climb as either a disaster or a stroll. The honest ones, she found, said less.\n\nThat is why she liked Captain Edwin Hale, a retired naval officer who joined her expedition at sixty-eight. He was gruff, laconic, and nearly impossible to read. When the group reached the glacier, most of the younger climbers were visibly anxious. Hale studied the ice for a moment and said only, \"Not half bad.\"\n\nThe crossing lasted nine hours. Halfway, a crevasse opened beneath a loaded sled, and the young photographer beside him cried out. Hale did not flinch. He planted his pole, steadied the rope, and said quietly, \"A bit awkward.\" Olga noted the phrase in her logbook. Nobody in her long career had described near death as awkward.\n\nThat night, in a torn tent, the photographer could not stop talking about the fall. He had told the story four times, each one louder and more dramatic. Hale, wrapped in a blanket, listened and then said, \"It was no small feat, getting everyone across. I was not unmoved.\"\n\nOlga smiled at the logbook. She understood that the captain's restraint was not coldness; it was fortitude dressed in modest clothing. Years later, she still measured people by how much they left unsaid.",
+ "words": "laconic = lacônico · gruff = ríspido · fortitude = fortaleza moral · mountaineer = alpinista",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "A contenção do capitão, que diminui o perigo ao falar, revela uma coragem silenciosa.", "wrong": "O capitão exagera sempre os perigos para impressionar os colegas de expedição.", "why": "O texto contrasta o exagero do fotógrafo com a fala discreta do capitão, que esconde coragem verdadeira."},
+  {"q": "O que Hale disse quando a fenda se abriu?", "right": "Que a situação era um pouco constrangedora (A bit awkward).", "wrong": "Que a expedição deveria voltar imediatamente.", "why": "Ele chamou o quase acidente de a bit awkward, o que Olga anotou como um exemplo de litotes."},
+  {"q": "O que Olga entendeu sobre o jeito de Hale no final?", "right": "Que a contenção dele era uma forma de fortaleza, não de frieza.", "wrong": "Que ele estava indiferente aos colegas e ao perigo.", "why": "O texto diz que a reserva dele não era frieza, e sim fortitude em roupas modestas; ele disse I was not unmoved."}
+ ],
+ "mission": {
+  "mission": "Você escreve um cartão curto para um amigo que fez algo difícil e corajoso. Escreva de 4 a 6 frases, misturando litotes (como not bad ou no small feat) e uma hipérbole, e explique o efeito de cada uma.",
+  "hint": "Use no small feat, not unlike, not half bad ou I was not unmoved, e contraste com exageros como a thousand times.",
+  "model": "Finishing that race was no small feat, and your time was not half bad. I was not unmoved when you crossed the line, though I will admit I cried a thousand times more than I planned. The understatement says I respect you, while the exaggeration says I am proud. Together, I hope they sound like me.",
+  "surprise": "Your friend writes back: \"Not half bad? I trained for a year! Was that really all you could say?\"",
+  "adapt": "Responda com humor e mude o registro: explique que a litotes era uma forma discreta de elogio, e então elogie diretamente.",
+  "reply": "That was my way of saying it was excellent, in a very British sort of way. In plain words: I am incredibly proud of you, and you deserved every second of that year.",
+  "live": "Com o professor, compare hipérbole e litotes em situações do dia a dia e diga em que contextos cada uma soa melhor."
+ },
+ "turn": {"index": 3, "offTopic": "The museum closes early on Tuesdays, I believe.", "why": "Ele comparou o capitão ao irmão, que diz ter sofrido mil vezes. A resposta natural comenta o exagero; falar do horário do museu foge do tema."},
+ "examples": {}
+},
+{
+ "n": 8,
+ "listen": {"index": 4, "fact": "Um emissário da legação", "distractor": "O próprio monarca em pessoa", "question": "Quem ele pensa que negociou o pacto?"},
+ "change": {"source": 0, "old": "morning", "new": "evening", "topic": "Quando Washington rejeitou a proposta"},
+ "grammar": {
+  "quote": "Washington rejected the proposal",
+  "variant": "The American government rejected the proposal.",
+  "gap": "The monarch is only a ___; the ministers hold the real power.",
+  "right": "figurehead",
+  "wrong": "accord",
+  "rule": "Figurehead é quem tem o cargo e o prestígio, mas pouco poder real. Accord é um acordo entre partes e não descreve uma pessoa.",
+  "before": "Washington rejected the proposal.",
+  "after": "Moscow rejected the proposal.",
+  "task": "Escreva uma manchete usando um lugar ou símbolo no lugar de uma instituição ou governo (metonímia).",
+  "sample": "Wall Street reacted nervously after the central bank raised interest rates.",
+  "change": "Reescreva com metonímia: The American government rejected the offer."
+ },
+ "story": "Camila Duarte was twenty-six, and it was her first summit as a diplomatic reporter. The hotel ballroom in Geneva smelled of coffee and wet umbrellas, and every seat in the press section was taken.\n\nHer editor had warned her the night before: \"Do not quote Washington or Brussels as if they were people. Find the person behind the name.\" Camila took the advice seriously, but it proved harder than expected. The delegation from the island kingdom refused to speak to anyone. Its monarch was a figurehead who rarely left his palace, and the real decisions came from a small legation that met behind closed doors.\n\nAfter three days of parley, a young emissary stepped into the corridor to breathe. Camila recognized him from the photos, and she had a choice. She could follow the rules and wait for the official statement, which would be written by a mouthpiece and polished until it said nothing. Or she could approach him now, risking the door closing on her forever.\n\nShe approached. \"Is the pact in danger?\" she asked. He paused, then gave a wry smile. \"The Crown has made its position clear. Whether the Crown is pleased is another matter.\"\n\nIt was not a quotation she could use word for word, but it was a signal. That evening, her article reported that the accord was holding, though the island's leaders were unhappy. The next morning, the official statement confirmed both points in softer language.\n\nCamila read it twice, pleased to learn that sometimes a single sentence can outrun a press release.",
+ "words": "figurehead = figura decorativa · emissary = emissário · parley = negociação · accord = acordo",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma jovem repórter arrisca uma abordagem direta para obter informação antes do comunicado oficial.", "wrong": "Uma jovem repórter é expulsa da cúpula por fazer perguntas indevidas.", "why": "O texto mostra Camila escolhendo falar com o emissário em vez de esperar a declaração oficial, e isso rende uma pista útil."},
+  {"q": "O que o editor pediu a Camila antes da cúpula?", "right": "Que não citasse Washington ou Bruxelas como se fossem pessoas e procurasse quem estava por trás dos nomes.", "wrong": "Que evitasse entrevistas com delegações estrangeiras.", "why": "O editor alertou para o uso de nomes de cidades como metonímia e pediu que ela identificasse as pessoas reais."},
+  {"q": "O que a frase do emissário sobre a Crown sugere?", "right": "Que a posição oficial estava clara, mas os líderes da ilha não estavam contentes com o acordo.", "wrong": "Que a monarca pessoalmente havia assinado o pacto sem objeções.", "why": "Ele separa a posição oficial do estado de espírito do governo, e o artigo dela reporta o acordo mantido com descontentamento."}
+ ],
+ "mission": {
+  "mission": "Você é repórter num evento diplomático e precisa escrever um parágrafo para o jornal. Escreva de 4 a 6 frases usando metonímia (como Washington, Brussels, the Crown) e explique ao leitor quem realmente tomou a decisão.",
+  "hint": "Use nomes de lugares ou instituições no lugar de pessoas e esclareça a referência com that is, meaning ou in other words.",
+  "model": "Brussels said maybe, Washington said no, and the Crown stayed silent. In other words, the European officials want more time, the American administration refuses the terms, and the palace has not decided. The monarch is only a figurehead, so the real decision belongs to the ministers. Nevertheless, the accord is holding, for now.",
+  "surprise": "Your editor says: \"Readers may not understand that Brussels means officials. Should we avoid these expressions?\"",
+  "adapt": "Responda ponderando: explique quando a metonímia ajuda o leitor e quando convém esclarecer.",
+  "reply": "I would keep them in headlines, where brevity matters, but explain them in the first paragraph. That way the style stays sharp and nobody gets lost.",
+  "live": "Com o professor, liste metonímias em manchetes brasileiras e americanas e diga o que cada uma representa."
+ },
+ "turn": {"index": 0, "offTopic": "I need to pick up my dry cleaning before five.", "why": "Ela perguntou se ele tinha visto a notícia da rejeição da proposta. Falar da lavanderia não tem relação com isso."},
+ "examples": {}
+},
+{
+ "n": 9,
+ "listen": {"index": 4, "fact": "A profecia se cumpre porque ele tentou evitá-la", "distractor": "Ele ignora a profecia e vive feliz para sempre", "question": "Como ela descreve a ironia situacional da peça?"},
+ "change": {"source": 0, "old": "hero", "new": "king", "topic": "Quem se gaba na peça"},
+ "grammar": {
+  "quote": "The audience knows what he doesn't",
+  "variant": "The viewers are aware of something he is not.",
+  "gap": "Little ___ he know that the oracle was right.",
+  "right": "did",
+  "wrong": "he did",
+  "rule": "Depois de Little no começo da frase, o auxiliar vem antes do sujeito (inversão): Little did he know. Little he did know soa errado.",
+  "before": "Little does he know the truth.",
+  "after": "Little did he know the truth.",
+  "task": "Escreva uma frase de ironia dramática em que o leitor sabe algo que o personagem ignora, usando Little did he know.",
+  "sample": "Little did the king know that the stranger at his table was the heir he had banished.",
+  "change": "Reescreva com Little did: He didn't know that the bridge was already broken."
+ },
+ "story": "On the last night of the festival, Ilias Kostas, a twenty-year-old usher, found himself assigned to the front row of the ancient amphitheater. He had seen the play three times during rehearsals, and he still could not watch it without a knot in his throat.\n\nThe story was old: a king, warned by an oracle that his own nemesis would be born in his house, tried everything to avoid the prophecy. He banished a child, closed his gates, and ignored every sign. The audience knew what was coming. Only the king was oblivious, and with each confident line he spoke, the tension grew.\n\nFor Ilias, the evening took an unexpected turn when an elderly woman beside him began to laugh at the wrong moment. Other guests turned to look. Ilias had a decision to make. He could ask her to be quiet, as his manager had instructed, or he could let it pass. He remembered that the director had called the play \"a tragedy that borders on farce.\" Perhaps laughter was not wrong.\n\nHe leaned down and whispered, \"Are you all right?\" She nodded. \"It is the irony,\" she said. \"He thinks he has escaped, and he is walking straight to it.\"\n\nHe let her laugh. When the final scene arrived, and the king discovered the truth, a great silence filled the stone seats. The catharsis that followed was so strong that Ilias forgot to collect tickets. Afterward, the manager scolded him, but the old woman pressed a coin into his hand and said, \"Well done, young man. You understood.\"",
+ "words": "oracle = oráculo · doomed = condenado · oblivious = alheio · catharsis = catarse",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um atendente decide tolerar uma reação inesperada da plateia e percebe como a ironia dramática funciona.", "wrong": "Um atendente é demitido por interromper uma peça para pedir silêncio.", "why": "O texto mostra o dilema de Ilias entre obedecer ao gerente e deixar a espectadora rir, e a relação disso com a ironia da peça."},
+  {"q": "Por que o rei da peça é chamado de oblivious?", "right": "Porque ele ignora os sinais e não percebe que a profecia está se cumprindo, ao contrário do público.", "wrong": "Porque ele esqueceu o que o oráculo disse antes do início da peça.", "why": "O público sabe o que vai acontecer, e só o rei fica alheio a isso, apesar de tentar evitar a profecia."},
+  {"q": "O que a reação final da senhora sugere?", "right": "Que ela reconheceu em Ilias alguém que entendeu o sentido da peça e a atitude correta diante dela.", "wrong": "Que ela ficou ofendida com o atendente e quis suborná-lo.", "why": "Ela elogia o jovem e diz que ele entendeu, o que mostra reconhecimento, não ofensa."}
+ ],
+ "mission": {
+  "mission": "Você assistiu a uma peça ou filme cheio de ironia e quer contar a um amigo. Escreva de 4 a 6 frases que distinguam dois tipos de ironia (dramática, verbal ou situacional) com um exemplo de cada.",
+  "hint": "Use Little did he know, the irony is that e how fitting that, e explique o que o público sabe e o personagem ignora.",
+  "model": "The film is full of dramatic irony: little did the detective know that the suspect was sitting in his own office. There is verbal irony too, when the suspect says, \"What a pleasure to help.\" But the situational irony is the best part, because the detective's search for the truth is what hides it. The audience laughs nervously, since we know more than he does.",
+  "surprise": "Your friend says: \"I think that is just bad luck. Why call it irony?\"",
+  "adapt": "Responda explicando a diferença entre acaso e ironia, com um exemplo curto.",
+  "reply": "Bad luck is random, but irony has a pattern: the outcome is the opposite of what the character expected, and often because of his own actions.",
+  "live": "Com o professor, escolha uma cena de filme ou série e identifique o tipo de ironia, explicando o que a plateia sabe."
+ },
+ "turn": {"index": 2, "offTopic": "I bought a new pair of running shoes yesterday.", "why": "Ele perguntou se a fala do herói sobre não temer nada é ironia verbal. Falar de tênis de corrida não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 10,
+ "listen": {"index": 0, "fact": "O vencedor escreveu sob pseudônimo", "distractor": "O vencedor era uma poetisa famosa", "question": "O que surpreende Noah sobre o vencedor do prêmio?"},
+ "change": {"source": 6, "old": "crowd", "new": "audience", "topic": "Quem estava extasiado na declamação"},
+ "grammar": {
+  "quote": "The first quatrain is not unlike a fable",
+  "variant": "The first quatrain is rather similar to a fable.",
+  "gap": "The ending was not ___ a fable.",
+  "right": "unlike",
+  "wrong": "unlikely",
+  "rule": "Not unlike é litotes: significa bastante parecido com. Unlikely quer dizer improvável e não combina com a comparação a a fable.",
+  "before": "The story is not unlike a fable.",
+  "after": "The story is not unlike a parable.",
+  "task": "Escreva uma frase de crítica literária usando litotes (not unlike, not unmoved) para elogiar um texto de maneira discreta.",
+  "sample": "The last stanza is not unlike a prayer, and I was not unmoved.",
+  "change": "Reescreva com litotes: The poem is quite similar to a lullaby."
+ },
+ "story": "The Harlow Prize for poetry was announced every November in a small theater, and for twenty years the result had been so predictable that the jury met mainly to eat cake. This year, the envelope contained a name nobody recognized: Mara Velin. The committee chair, Ellen Forsyth, had been unable to find her. The manuscript had arrived by mail, with no return address, and the poet had written under a pseudonym.\n\nLiterary columnists went into a frenzy. Some guessed it was the acclaimed poetess who had won three times already. Others declared the whole thing a publicity stunt. Ellen refused to confirm or deny anything. She had read the manuscript five times, and she knew only that the lyricism of its first quatrain had stopped her in her tracks.\n\nThen she faced a dilemma. The rules required the winner to appear and give a recitation. If nobody came, the prize could be withdrawn. The board wanted to pick a runner-up as a precaution, yet Ellen argued that it would betray the poems.\n\nOn the night of the ceremony, the theater was full. Ellen stepped to the podium and said, \"Our winner may not be here, but her words are.\" She read the first poem herself. When she finished, there was a long pause, then rapturous applause.\n\nA week later, a letter arrived from a retired schoolteacher in a small coastal town. She thanked the jury and added, \"I did not think anyone would read them.\" Ellen framed the letter next to the plaudits of that remarkable night.",
+ "words": "pseudonym = pseudônimo · acclaimed = aclamado · quatrain = quadra · rapturous = extasiado",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma presidente de júri defende um poema de autoria anônima e leva o prêmio a uma vencedora inesperada.", "wrong": "Uma presidente de júri cancela o prêmio porque a vencedora não compareceu.", "why": "Ellen convence o conselho a não escolher uma segunda colocada e lê o poema, que recebe aplausos entusiasmados."},
+  {"q": "Por que o júri ficou sem saber quem era a vencedora?", "right": "Porque o manuscrito chegou pelo correio, sem remetente, sob um pseudônimo.", "wrong": "Porque a vencedora desapareceu durante a cerimônia.", "why": "O texto diz que o manuscrito veio sem endereço de retorno e assinado com pseudônimo."},
+  {"q": "O que a carta final revela sobre a vencedora?", "right": "Que ela era uma professora aposentada que nunca esperou ter leitores.", "wrong": "Que ela era a poetisa aclamada que já vencera o prêmio três vezes.", "why": "A carta vem de uma professora aposentada que diz não ter imaginado que alguém leria os poemas."}
+ ],
+ "mission": {
+  "mission": "Você faz parte de um júri literário e precisa justificar sua escolha de um vencedor desconhecido. Escreva de 4 a 6 frases de apoio, usando litotes, um exemplo de ironia e pelo menos um termo de revisão de nuances.",
+  "hint": "Use not unlike, I was not unmoved ou no small feat, e contraste com um elogio mais direto como rapturous ou deafening.",
+  "model": "This manuscript is not unlike a fable, and its lyricism is no small feat for a new voice. I was not unmoved by the second quatrain, which is quietly ironic. Some colleagues find it unadorned, but I would call it prudent rather than plain. The plaudits will come, I believe, if we give it the prize.",
+  "surprise": "A fellow juror says: \"We know nothing about this poet. Isn't it risky to give her the prize?\"",
+  "adapt": "Responda ao colega mudando para um registro mais formal e com um argumento sobre o valor do texto.",
+  "reply": "It is a risk, certainly, but prizes exist to reward the work, not the résumé. The text is the only evidence we need.",
+  "live": "Com o professor, revise as nuances desta unidade: escolha quatro palavras ou figuras (litotes, ironia, conotação, metonímia) e use cada uma numa frase própria."
+ },
+ "turn": {"index": 3, "offTopic": "I think I left my umbrella on the train.", "why": "Ele perguntou se o poema é bom de verdade ou se os elogios são exagero. Falar do guarda-chuva esquecido não responde."},
+ "examples": {}
+}
+]

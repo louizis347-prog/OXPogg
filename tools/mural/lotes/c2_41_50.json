@@ -1,0 +1,362 @@
+[
+{
+ "n": 41,
+ "listen": {"index": 5, "fact": "Mara tem uma palestra nesse dia", "distractor": "Mara tem uma consulta médica nesse dia", "question": "Por que Ben não conta com a Mara no almoço de sexta?"},
+ "change": {"source": 7, "old": "bistro", "new": "diner", "topic": "O tipo de lugar que Ben manda reservar"},
+ "grammar": {
+  "quote": "She has a lecture that day, so I wouldn't count on her showing up.",
+  "variant": "She can't come, because she has a lecture.",
+  "gap": "I asked whether the whole team agreed, and he answered, \"Some of them did,\" which suggests that ___ of them did.",
+  "right": "not all",
+  "wrong": "all",
+  "rule": "Quando alguém diz Some of them, a implicatura é que nem todos: se fossem todos, o falante teria dito All of them. O que não foi dito também comunica.",
+  "before": "Some of them agreed.",
+  "after": "Most of them agreed.",
+  "task": "Escreva uma resposta que diga uma coisa e sugira outra (implicatura): por exemplo, recusar um convite sem dizer 'não'.",
+  "sample": "I'd love to come, but I have a report due on Friday morning.",
+  "change": "Reescreva deixando a recusa implícita: I can't come to the lunch."
+ },
+ "story": "Carolina Reyes had been invited to dinner at her future in-laws' house, and within ten minutes she sensed that the real conversation was happening beneath the one at the table. Her fiance's mother, Helen, praised the lasagna, then remarked that the last guest had \"barely touched it.\" Nobody laughed. A tacit rule seemed to govern the room: certain subjects would go unsaid, and everyone except Carolina had memorized the list.\n\nShe tried to decode the undertone. When she asked whether Daniel's brother would join them, his father replied, \"He has a deadline,\" and reached for the salt. Was that an excuse, or a verdict? Carolina came from a famously outspoken family, and she found this secretive courtesy baffling. Back home, people said exactly what they meant, usually twice and at volume.\n\nHer first instinct was to ask directly: \"Is there a problem between you and your son?\" Yet she hesitated. A blunt question might feel like an accusation, and it would certainly end the evening. Instead she chose a gentler route. \"I hope he can come next time,\" she said. \"I'd love to meet him properly.\"\n\nHelen paused, then smiled for the first time all night. \"So would we,\" she said quietly. The implicit message, Carolina realized, was that the family was hurting and wanted patience, not questions. By dessert, Helen was showing her old photographs, and several things that would never be said aloud had, in their own way, been answered.\n\nDriving home, Carolina told her fiance that she had finally learned the dialect. He laughed. \"It took my mother forty years to teach me,\" he admitted.",
+ "words": "tacit = tácito · undertone = subtom · secretive = reservado · outspoken = franco, direto",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Carolina aprende a perceber o que a família deixa implícito e escolhe não confrontá-la com perguntas diretas.", "wrong": "Carolina discute abertamente com a família e sai do jantar antes da sobremesa.", "why": "Ela resiste ao instinto de perguntar às claras e usa uma frase gentil, que leva Helen a se abrir."},
+  {"q": "Como o pai respondeu quando Carolina perguntou sobre o irmão do noivo?", "right": "Disse que ele tinha um prazo de trabalho e pegou o sal.", "wrong": "Disse que ele estava viajando e voltaria na sexta.", "why": "A resposta foi \"He has a deadline\", uma frase curta que sugere mais do que diz."},
+  {"q": "Por que Helen sorriu pela primeira vez na noite?", "right": "Porque Carolina mostrou que respeitava o silêncio da família e oferecia paciência.", "wrong": "Porque Carolina aceitou a desculpa do prazo sem pensar mais no assunto.", "why": "A frase \"I hope he can come next time\" reconhece a dor sem forçar explicações; Helen entende isso."}
+ ],
+ "mission": {
+  "mission": "Uma colega respondeu \"Some of them were happy\" quando você perguntou sobre a reunião com os clientes. Escreva de 4 a 6 frases: diga o que você infere, faça uma pergunta educada que confirme sem acusar e explique por que evitou uma pergunta direta.",
+  "hint": "Use a implicatura a seu favor: \"I gather that...\", \"I wonder whether...\". Evite acusar e deixe espaço para ela explicar.",
+  "model": "I gather that not everyone was happy, and I'd rather understand than guess. I wonder whether there was a point that worried the clients most. Please don't feel you have to go into detail if it's awkward. I only ask because I'd like to prepare for the next call. Whatever you can share would help.",
+  "surprise": "Your colleague says: \"I only said some. Are you putting words in my mouth?\"",
+  "adapt": "Responda com cordialidade, recuando da inferência e reformulando o pedido como uma pergunta aberta.",
+  "reply": "Not at all, and I apologize if it sounded that way. I only meant that I'd like to hear your impression of how it went, in your own words.",
+  "live": "Com o professor, discutam: em que situações vale mais deixar algo implícito do que dizer tudo às claras?"
+ },
+ "turn": {"index": 4, "offTopic": "I think the train to Boston leaves at noon on Fridays.", "why": "Ele perguntou se Mara vem ou não. Falar do horário de um trem não responde a essa pergunta."},
+ "examples": {}
+},
+{
+ "n": 42,
+ "listen": {"index": 1, "fact": "O aquecimento liga às nove", "distractor": "O aquecimento liga às dez", "question": "A que horas Noah acha que o aquecimento começa a funcionar?"},
+ "change": {"source": 7, "old": "noon", "new": "three", "topic": "Até que horas a manutenção promete mandar alguém"},
+ "grammar": {
+  "quote": "I don't suppose you could ask facilities to look at it?",
+  "variant": "Could you ask facilities to look at it?",
+  "gap": "I don't suppose you ___ ask facilities to look at it?",
+  "right": "could",
+  "wrong": "are",
+  "rule": "I don't suppose you could... é um pedido indireto e muito educado: o falante finge não esperar um sim. Com could, a estrutura é natural; com are, a frase fica incompleta e sem sentido.",
+  "before": "I don't suppose you could help me?",
+  "after": "I don't suppose you could call me?",
+  "task": "Escreva um pedido indireto para um colega de escritório, sem usar o imperativo, usando I don't suppose you could... ou uma dica em forma de observação.",
+  "sample": "I don't suppose you could send me the file before lunch?",
+  "change": "Reescreva como pedido indireto: Close the window."
+ },
+ "story": "Marcus Bell had been an assistant at a design studio for three weeks when he noticed that his boss, Ms. Farrow, almost never gave a direct order. Instead she would drop a hint. \"It's a pity nobody has updated the client folder,\" she would say, looking out the window. Marcus, who had grown up in a house where requests were shouted across the hallway, found this oblique style maddening.\n\nOn Thursday she stopped at his desk and said, \"I don't suppose you're free this afternoon?\" He cheerfully answered that he was. That was the wrong move, because the real question was a veiled errand: she needed someone to collect a sample from the print shop across town. By the time Marcus understood, a colleague who knew how to take the hint had already left with her coat on.\n\nMarcus was embarrassed, but he was also determined. That evening he wrote down each cryptic remark and what it might mean. \"It's getting late\" meant \"please finish now.\" \"Has anyone seen the invoice?\" meant \"find the invoice.\" The list felt a little sneaky, he admitted, like a cheat sheet for a test nobody had announced.\n\nThe next morning, Ms. Farrow mentioned that the conference room felt stuffy. Marcus stood up at once. \"I'll open the windows, and I can pick up the samples on my way back from lunch,\" he said. She raised an eyebrow, then smiled.\n\n\"You learn quickly,\" she said. Yet when he proudly explained his list, she shook her head. \"Don't rely on it. Someday I'll say exactly what I mean, and you'll miss that too.\" Marcus laughed, although he suspected she was only half joking.",
+ "words": "oblique = indireto, enviesado · veiled = velado · cryptic = enigmático · errand = tarefa, recado",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Marcus aprende a decifrar os pedidos indiretos da chefe, que raramente dá ordens claras.", "wrong": "Marcus convence a chefe a dar ordens diretas a partir de agora.", "why": "O texto mostra o erro dele, a lista que cria e o acerto no dia seguinte. A chefe não muda o estilo."},
+  {"q": "O que a chefe realmente queria ao perguntar se ele estava livre na tarde de quinta?", "right": "Alguém para buscar uma amostra na gráfica do outro lado da cidade.", "wrong": "Uma pessoa para atualizar a pasta de clientes antes do jantar.", "why": "A pergunta era um recado velado: a tarefa era pegar a amostra na gráfica."},
+  {"q": "Por que a chefe balançou a cabeça ao saber da lista de Marcus?", "right": "Porque não quer que ele dependa de um manual, já que ela nem sempre usará dicas.", "wrong": "Porque acha que a lista revela que ele não entende nenhuma das dicas.", "why": "Ela diz que algum dia falará sem rodeios, e ele perderá isso também: a lista não substitui atenção."}
+ ],
+ "mission": {
+  "mission": "Você divide uma sala fria e barulhenta com um colega e não quer parecer mandão. Escreva de 4 a 6 frases: um pedido indireto sobre a temperatura, outro sobre o barulho e uma resposta a uma dica que ele lhe dá.",
+  "hint": "Use I don't suppose you could... ou observações como It's a bit loud in here. Em seguida, responda à dica fazendo o que ela sugere.",
+  "model": "It's a bit chilly in here, isn't it? I don't suppose you could turn the heating up a little? Also, would you mind keeping your voice down during calls? I'm trying to finish a report. And thanks for mentioning the blanket; I'll bring one tomorrow.",
+  "surprise": "Your coworker says: \"You keep dropping hints. Why not just ask me directly?\"",
+  "adapt": "Responda com honestidade, explicando por que prefere pedir indiretamente e oferecendo, a partir de agora, ser mais direto.",
+  "reply": "Fair point. I didn't want to sound bossy, but I'll be more direct from now on. Could you please keep your voice down on calls?",
+  "live": "Com o professor, debata: pedir indiretamente é mais educado ou apenas menos claro? Dê exemplos do trabalho."
+ },
+ "turn": {"index": 2, "offTopic": "I think the quarterly budget is due on Thursday afternoon.", "why": "Noah acabou de aceitar ligar para a manutenção e fechar a janela. Falar do orçamento trimestral não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 43,
+ "listen": {"index": 4, "fact": "Porque assume a culpa e não se esconde atrás da voz passiva", "distractor": "Porque usa palavras mais técnicas e uma linguagem jurídica", "question": "O que torna \"I was wrong, and I am sorry\" um pedido de desculpas de verdade?"},
+ "change": {"source": 7, "old": "morning", "new": "evening", "topic": "Quando a resposta será enviada"},
+ "grammar": {
+  "quote": "It takes ownership and doesn't hide behind the passive voice.",
+  "variant": "The writer owns the mistake and names who made it.",
+  "gap": "\"Mistakes ___ made\" hides who is responsible, because the passive voice leaves out the person.",
+  "right": "were",
+  "wrong": "was",
+  "rule": "Mistakes é plural, por isso a voz passiva usa were. A construção sem agente apaga o responsável; I made a mistake, ao contrário, o assume.",
+  "before": "I was wrong, and I am sorry.",
+  "after": "I was late, and I am sorry.",
+  "task": "Escreva uma não desculpa corporativa e, em seguida, uma desculpa assumida sobre o mesmo atraso de um voo.",
+  "sample": "Delays occurred, and any inconvenience is regretted. We made a scheduling error, and we are sorry.",
+  "change": "Reescreva sem a voz passiva, assumindo a culpa: Mistakes were made."
+ },
+ "story": "When Flight 218 was canceled for the third time in a week, Daniela Moreno, a passenger stranded in Denver with two children, received an email from the airline. It said: \"Mistakes were made, and we regret any inconvenience caused.\" Daniela read it twice. It was perfunctory at best and an insult at worst, because it showed no contrition and named no one.\n\nShe posted the message online with a single comment: \"Who made the mistakes?\" Within a day, thousands of people had shared it. The airline's communications chief, Victor Hale, called an emergency meeting. The lawyers urged caution. If the company admitted it was culpable, they argued, refunds would cost millions. Another executive suggested they pass the buck to the weather service, which had, after all, predicted storms.\n\nVictor hesitated. He knew the storms explained one cancellation, not three. The others came from a staffing shortage that managers had ignored for months. To blame the sky would be hypocrisy, given that the company's slogan promised \"honest service.\" And yet a real apology carried risk, and he knew that some of the people in the room would never forgive him for it.\n\nIn the end he wrote it himself. \"We owe an apology to every passenger on Flight 218. The shortage was our fault, and I am sorry.\" He added refunds and a hotel voucher. Some executives winced at the word \"fault.\"\n\nDaniela replied the next morning. She was not thrilled, she wrote, but for the first time she could feel remorse in the wording. \"Indifference made me angry,\" she said. \"This made me listen.\" Her post was shared again, this time with a different comment: \"That's how it's done.\"",
+ "words": "perfunctory = superficial, por obrigação · contrition = arrependimento · culpable = culpado · pass the buck = empurrar a responsabilidade",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um executivo troca uma não desculpa corporativa por um pedido de desculpas que assume a culpa.", "wrong": "Uma passageira processa a companhia aérea e obtém uma indenização milionária.", "why": "O foco está na decisão de Victor de escrever uma desculpa clara, e não em um processo judicial."},
+  {"q": "Por que Victor não aceitou culpar o clima?", "right": "Porque as tempestades explicavam só um cancelamento, e os outros vieram da falta de pessoal.", "wrong": "Porque o serviço de meteorologia negou ter previsto as tempestades.", "why": "Ele reconhece que o clima explicava um cancelamento, não os três, e que culpá-lo seria hipocrisia."},
+  {"q": "O que a reação final de Daniela sugere?", "right": "Que ela ainda não está encantada, mas sente arrependimento real no texto e passa a ouvir.", "wrong": "Que ela aceitou todos os reembolsos e esqueceu o problema da falta de pessoal.", "why": "Ela diz que não está encantada, mas que a indiferença a irritava e agora sente remorso sincero."}
+ ],
+ "mission": {
+  "mission": "Sua empresa atrasou uma entrega importante por erro interno. Escreva de 4 a 6 frases de desculpas a um cliente: assuma a responsabilidade, nomeie o erro, diga o que será feito e evite frases corporativas vazias.",
+  "hint": "Use I/we + verbo ativo (we missed, I am sorry), descreva a correção e evite Mistakes were made e any inconvenience caused.",
+  "model": "We missed the delivery date because we underestimated the workload, and I am sorry. The delay cost you a weekend of work, and we owe you an explanation. The order will arrive on Thursday, and we will cover the shipping. From now on, I will confirm every deadline with you in writing.",
+  "surprise": "Your lawyer says: \"If you write 'it was our fault,' the client could sue us. Use softer language.\"",
+  "adapt": "Mantenha a responsabilidade, mas ajuste o registro: seja claro sem admitir culpa além do necessário.",
+  "reply": "I understand the concern. I'll keep it factual: we missed the date, we are sorry, and here is how we will put it right.",
+  "live": "Com o professor, debata: quando um pedido de desculpas corporativo é sincero e quando é apenas uma tática de imagem?"
+ },
+ "turn": {"index": 5, "offTopic": "I believe the new terminal opens in the spring of next year.", "why": "Tom ofereceu ajudar a escrever a resposta. Falar da inauguração do terminal não responde à oferta."},
+ "examples": {}
+},
+{
+ "n": 44,
+ "listen": {"index": 2, "fact": "Vão comer cereal e assistir ao jornal", "distractor": "Vão comer macarrão e assistir a um filme", "question": "O que ela diz que farão no jantar?"},
+ "change": {"source": 4, "old": "week", "new": "month", "topic": "Há quanto tempo ele está ríspido"},
+ "grammar": {
+  "quote": "You've been so curt all week that I hardly recognize you anymore.",
+  "variant": "You've been so curt lately that I barely recognize you.",
+  "gap": "She has been so quiet all week ___ I hardly recognize her.",
+  "right": "that",
+  "wrong": "than",
+  "rule": "A estrutura so + adjetivo + that expressa consequência: tão calada que mal a reconheço. Than serve para comparar, não para indicar resultado.",
+  "before": "You've been so curt all week.",
+  "after": "You've been so tired all week.",
+  "task": "Escreva uma frase com so... that descrevendo o efeito de uma resposta seca, como Fine, sobre quem a ouve.",
+  "sample": "She said \"Fine\" so coldly that I knew it was not fine at all.",
+  "change": "Junte com so... that: He was very curt. I hardly recognized him."
+ },
+ "story": "Omar Haddad had learned to fear a single word: fine. His sixteen-year-old daughter, Leila, used it the way other people use a fire alarm. When he asked how school went, she said, \"Fine,\" in a clipped tone, then climbed the stairs and managed not to slam the door, which in her family counted as restraint.\n\nTonight he had a dilemma. Leila had been sullen all week, and her mother was away on business. Omar could respect her privacy, as his own father had, or he could push. He remembered his father's method: a brusque \"Tell me what's wrong,\" followed by silence. It had never worked. It had only taught him to stifle everything.\n\nSo he knocked softly and said, \"I won't ask about school. I made tea.\" After a long pause, the door opened. Leila looked at the cup and gave a small scoff. \"You think tea fixes things?\" \"No,\" he said. \"But it's warm, and I'm not going anywhere.\"\n\nShe started to frown, then sat on the edge of the bed. \"Mr. Park gave the lead role to someone else,\" she said, suddenly quiet. \"I said 'whatever' to everyone, and I didn't mean it.\" Omar nodded, careful not to rush in with advice. \"'Whatever' has sounded pretty loud lately,\" he said, smiling. Leila laughed in spite of herself.\n\nLater he realized that the word had never meant one thing. It had meant tired, hurt, proud, and please-stay, depending on the day. The trick was to listen not to the word but to how she said it.",
+ "words": "clipped = entrecortado · sullen = emburrado · scoff = zombar, bufar · stifle = sufocar, reprimir",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um pai aprende que uma resposta curta como \"fine\" esconde sentimentos diferentes e que o tom importa mais que a palavra.", "wrong": "Um pai descobre que a filha adolescente só diz a verdade quando está irritada.", "why": "Na última parte, Omar conclui que a palavra significava coisas diferentes conforme o dia e o tom."},
+  {"q": "O que Omar ofereceu para abrir a conversa com Leila?", "right": "Uma xícara de chá e a promessa de não perguntar sobre a escola.", "wrong": "Um passeio de carro e a promessa de pedir desculpas à professora.", "why": "Ele diz \"I won't ask about school. I made tea.\" e fica por perto sem pressionar."},
+  {"q": "Por que Omar não respondeu com conselhos quando Leila contou sobre o papel principal?", "right": "Porque percebeu que ela precisava ser ouvida antes de receber qualquer orientação.", "wrong": "Porque achava que a escola da filha já tinha resolvido o problema.", "why": "O texto diz que ele teve cuidado de não correr com conselhos, e o humor leve ajuda Leila a relaxar."}
+ ],
+ "mission": {
+  "mission": "Um amigo responde \"Fine.\" ao seu convite para o jantar, num tom seco. Escreva de 4 a 6 frases: diga o que você percebe no tom, responda de modo que abra a conversa sem pressionar e proponha uma alternativa.",
+  "hint": "Descreva o que ouviu (You sound...), ofereça espaço (no pressure) e sugira outro plano. Evite acusar.",
+  "model": "You said \"fine,\" but you sounded a little tired. There's no pressure at all, and I'm happy to reschedule. If you'd rather stay in, I can bring dinner over instead. Or we can just talk for ten minutes on the phone. Whatever works for you.",
+  "surprise": "Your friend says: \"I said I'm fine. Can we drop it?\"",
+  "adapt": "Respeite o pedido, mas deixe a porta aberta para conversar mais tarde, com um tom leve.",
+  "reply": "Of course, consider it dropped. I'm here if you change your mind, and dinner is on me next time.",
+  "live": "Com o professor, escolham uma resposta curta (Sure, Whatever, If you say so) e mostrem como três tons mudam seu significado."
+ },
+ "turn": {"index": 3, "offTopic": "I think the restaurant moved to a bigger place on Main Street.", "why": "Ele pergunta se ela está mesmo de acordo. Falar da mudança do restaurante não responde ao que ele perguntou."},
+ "examples": {}
+},
+{
+ "n": 45,
+ "listen": {"index": 3, "fact": "Ninguém vai esquecer o jantar", "distractor": "Todo mundo vai querer repetir o jantar", "question": "O que ele diz para tentar ver o lado positivo do desastre?"},
+ "change": {"source": 0, "old": "turkey", "new": "cake", "topic": "O prato que saiu queimado"},
+ "grammar": {
+  "quote": "I've had better, I must admit.",
+  "variant": "That was awful, I have to say.",
+  "gap": "A: How was the dinner? B: Well, I've ___ better.",
+  "right": "had",
+  "wrong": "been",
+  "rule": "I've had better é um understatement clássico: diz pouco para sugerir que a experiência foi ruim. A estrutura exige had (já tive coisa melhor), e não been.",
+  "before": "It could be worse.",
+  "after": "It could be better.",
+  "task": "Escreva duas frases com humor seco sobre um dia ruim, usando understatement, como I've had better ou It could be worse.",
+  "sample": "Well, the meeting went about as well as expected. I've had better Mondays.",
+  "change": "Reescreva como understatement: That was a complete disaster."
+ },
+ "story": "James Whitaker, an American engineer posted to a small English village for a year, could not decide whether his neighbors were being modest or merely strange. On the day of the annual summer fair, it rained so hard that the main tent collapsed onto the cake stall. Mrs. Pemberton, the organizer, surveyed the wreckage and said, in a droll voice, \"Well, that's not ideal.\"\n\nJames waited for tears. None came. The villagers rescued the cakes, wrung out the bunting, and someone even hung a whimsical sign on the fallen tent: \"Closed for improvements.\" A jovial crowd gathered under the church porch, and the mirth grew louder with every puddle. James, who had been taught that disasters deserved serious faces, felt oddly left out.\n\nThen a dilemma arrived. The fair's proceeds were meant to repair the church roof, and the lost afternoon meant a loss of nearly a thousand dollars. Mrs. Pemberton turned to him. \"You're an engineer. Could you make light of our situation and fix the roof anyway?\" He hesitated. Should he offer solemn sympathy, or match their humor? A stiff upper lip seemed to be the local custom, yet he worried that too much cheer might look careless.\n\nHe chose a middle way. \"I'm afraid I've never repaired a roof while it was raining on me,\" he said. \"But I'll draw up a plan, free of charge, and I promise it will be a trifle less damp than this afternoon.\"\n\nMrs. Pemberton laughed for the first time all day. Humility, James realized, was not about lowering one's voice; it was about making room for others to laugh. Three weeks later the roof was repaired, and nobody mentioned the rain again.",
+ "words": "droll = engraçado de forma seca · whimsical = caprichoso, divertido · mirth = alegria, riso · trifle = ninharia, ou um pouco",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um engenheiro americano aprende que a modéstia e o humor seco ajudam uma comunidade a enfrentar um desastre.", "wrong": "Um engenheiro americano convence os moradores a levar os desastres mais a sério.", "why": "James começa sentindo-se deslocado e termina entendendo que o humor abre espaço para todos rirem."},
+  {"q": "O que dizia a placa pendurada na tenda caída?", "right": "\"Closed for improvements.\"", "wrong": "\"Open despite the rain.\"", "why": "O texto transcreve a placa, um exemplo de understatement bem-humorado."},
+  {"q": "Por que James hesitou antes de responder à sra. Pemberton?", "right": "Porque temia que excesso de alegria parecesse descuido, mas que solenidade destoasse do tom local.", "wrong": "Porque não sabia consertar telhados e queria recusar o pedido.", "why": "A dúvida é de tom: simpatia solene ou humor. Ele escolhe um meio-termo leve."}
+ ],
+ "mission": {
+  "mission": "Você apresentou um relatório cheio de erros a um grupo de colegas. Escreva de 4 a 6 frases com humor seco e autodepreciação: reconheça o problema com understatement, diga o que vai corrigir e mantenha o tom sóbrio.",
+  "hint": "Use understatement (not my finest hour, it could be worse, I've had better) e um verbo de ação para o plano de correção.",
+  "model": "Well, that went about as well as expected. Not my finest hour, I must admit. I've had better presentations, though never a shorter one. I'll correct the figures tonight and send the new version before lunch. If anyone finds another error, I'd prefer they tell me gently.",
+  "surprise": "Your manager says: \"Was that supposed to be funny? The client lost money because of those numbers.\"",
+  "adapt": "Mude o registro: peça desculpas com seriedade, sem humor, e explique a correção.",
+  "reply": "You're right, and I apologize. This is serious. I'll recheck every figure today and call the client myself to explain.",
+  "live": "Com o professor, discutam: quando fazer graça de si mesmo transmite humildade e quando parece descaso?"
+ },
+ "turn": {"index": 5, "offTopic": "I think the train to Brighton was delayed by about twenty minutes.", "why": "Ela comentou a calma dele depois de seis horas cozinhando. Falar do atraso do trem não tem relação com isso."},
+ "examples": {}
+},
+{
+ "n": 46,
+ "listen": {"index": 5, "fact": "Um verbo serve a dois objetos", "distractor": "Dois verbos servem a um objeto", "question": "Por que a zeugma funciona, segundo Tom?"},
+ "change": {"source": 3, "old": "keys", "new": "wallet", "topic": "O objeto perdido na frase da zeugma"},
+ "grammar": {
+  "quote": "she lost her keys and her temper at once.",
+  "variant": "She lost her keys, and she also lost her patience.",
+  "gap": "In \"she lost her keys and her temper,\" one verb, ___, serves two objects.",
+  "right": "lost",
+  "wrong": "temper",
+  "rule": "Na zeugma, um único verbo (lost) se liga a dois complementos de sentidos diferentes: um literal (keys) e um figurado (temper). Temper é um dos objetos, não o verbo.",
+  "before": "She lost her keys and her temper.",
+  "after": "She lost her keys and her patience.",
+  "task": "Escreva uma frase com zeugma, usando um único verbo com um objeto literal e outro figurado.",
+  "sample": "He broke the vase and her heart in the same afternoon.",
+  "change": "Transforme numa zeugma: She lost her keys. She lost her patience."
+ },
+ "story": "Gabriel Ortiz wrote headlines for a regional newspaper, and he considered a good pun a small act of justice. His editor, Ms. Whitfield, disagreed. \"We report the news,\" she liked to say. \"We don't crack a joke over someone's tragedy.\" Still, Gabriel could never resist a play on words.\n\nOn Tuesday a bakery burned down, and nobody was hurt. Gabriel's first headline read: \"Local Bakery Rises From the Ashes.\" It was clever, but the double entendre about rising dough might suggest the fire was funny. He tried another: \"Fire Toasts Local Bakery.\" Worse. He was trying to juggle taste, accuracy, and wit in forty characters, and the ambiguity kept slipping out of his hands.\n\nAt five o'clock the baker herself, Mrs. Santos, phoned the newsroom. Far from being offended, she sounded hysterical with laughter. \"My customers are already joking about it,\" she said. \"Please, make us smile. We need it.\" Gabriel was stunned. He had expected anger, not a request for humor.\n\nMs. Whitfield hesitated, then allowed one pun, provided it was gentle. Gabriel wrote it slowly. He even considered a limerick for the sidebar but decided that a tongue-twister about \"burnt buns\" would be pushing his luck.\n\nThe final headline was \"Santos Bakery Will Rise Again.\" Readers loved it, and Mrs. Santos framed the front page. Ms. Whitfield only said, \"No more puns this week,\" but Gabriel noticed that she was smiling as she said it. Good humor, he concluded, depends less on the joke than on who is allowed to laugh.",
+ "words": "play on words = trocadilho · double entendre = duplo sentido · juggle = equilibrar vários elementos · hysterical = histérico, muito engraçado",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um redator aprende que o humor de uma manchete depende de quem tem permissão para rir da situação.", "wrong": "Um redator é demitido por insistir em trocadilhos sobre uma tragédia.", "why": "A conclusão do texto é que o humor depende menos da piada do que de quem pode rir."},
+  {"q": "Qual foi a manchete final publicada?", "right": "\"Santos Bakery Will Rise Again.\"", "wrong": "\"Local Bakery Rises From the Ashes.\"", "why": "A primeira opção foi considerada arriscada; a final, mais suave, é a publicada."},
+  {"q": "O que a atitude da sra. Santos sugere?", "right": "Que ela, a pessoa afetada, queria humor e deu à editora a permissão que faltava.", "wrong": "Que ela ficou ofendida, mas aceitou a piada para agradar o jornal.", "why": "Ela ri ao telefone e pede que façam o público sorrir, o que muda a decisão da editora."}
+ ],
+ "mission": {
+  "mission": "Você escreve o slogan de uma loja de chaves que quer um trocadilho. Escreva de 4 a 6 frases: proponha um slogan, explique o mecanismo do jogo de palavras e discuta se ele é adequado a um público mais formal.",
+  "hint": "Nomeie o mecanismo (double meaning, zeugma, spoonerism) e pese o humor contra o risco de parecer pouco sério.",
+  "model": "My suggestion is \"We'll never lock you out of a good deal.\" The pun works because lock out has a literal meaning for keys and a figurative one for prices. It is light and harmless, so it suits a family shop. For a law firm, I would avoid it, since the ambiguity could look careless. Even so, I think it would make customers smile.",
+  "surprise": "The editor says: \"Clever, but a client might read it as mocking. Defend it in two sentences.\"",
+  "adapt": "Defenda a escolha em duas frases, reconhecendo o risco e propondo uma versão mais neutra, se necessário.",
+  "reply": "The pun is mild, and it makes the shop memorable. If it worries you, I can offer a plain version: \"Fast, reliable locksmiths.\"",
+  "live": "Com o professor, inventem um trocadilho sobre o seu trabalho e expliquem por que ele funciona."
+ },
+ "turn": {"index": 4, "offTopic": "I think the bar will stay open until two o'clock on Saturday.", "why": "Ele pergunta por que a zeugma funciona. Falar do horário do bar não responde a essa pergunta."},
+ "examples": {}
+},
+{
+ "n": 47,
+ "listen": {"index": 6, "fact": "Ele fala com o diretor na segunda-feira", "distractor": "Ele fala com o diretor na sexta-feira", "question": "Quando o professor falará com o diretor?"},
+ "change": {"source": 7, "old": "March", "new": "June", "topic": "Quando voltarão a conversar"},
+ "grammar": {
+  "quote": "I'll bear it in mind",
+  "variant": "I'll keep it in mind.",
+  "gap": "I'll bear it ___ mind, but I can't promise anything yet.",
+  "right": "in",
+  "wrong": "on",
+  "rule": "Bear in mind é uma expressão fixa: manter algo em mente. Com a preposição on, a frase perde o sentido. Dita com polidez, costuma significar que a resposta provável é não.",
+  "before": "I'll bear it in mind.",
+  "after": "I'll keep it in mind.",
+  "task": "Escreva uma resposta britânica educada que, na prática, recuse uma sugestão, e depois uma que a aceite claramente.",
+  "sample": "That's an interesting idea; I'll bear it in mind. Actually, that's a good idea, and I'd like to try it on Monday.",
+  "change": "Reescreva sem suavização: With all due respect, that is an interesting idea."
+ },
+ "story": "Nora Kim had flown from Chicago to London to lead a marketing team, and she prided herself on candor. In her first meeting she presented a bold campaign. Her new director, Mr. Aldridge, listened carefully and said, \"That's a very brave idea. With respect, I'll bear it in mind.\" Nora beamed. She thought she had won.\n\nHer assistant, Priya, looked uncomfortable. \"Nora,\" she said after the meeting, \"he was being circumspect. 'Very brave' means he thinks it's mad. 'I'll bear it in mind' means no.\" Nora was stunned. In Chicago, a no was a no, and a yes came with a deadline.\n\nShe faced a dilemma. She could keep her direct style and risk friction, or she could imitate British understatement and risk sounding fake. Worse, Aldridge's feedback had been so equivocal that she could not tell whether the idea was dead or merely delayed. She had already had a downright bewildering week: he had described her last report as \"quite good,\" which, she now suspected, was a way to damn with faint praise.\n\nFinally she asked for a private word. \"I'd like to be diplomatic,\" she said, \"but I'm also new. Is the campaign questionable, or only the budget?\" Aldridge blinked, then almost smiled. \"The budget,\" he said. \"Everything else is rather promising.\"\n\nNora learned that plain questions, politely phrased, could travel across any border. It was unthinkable, she decided, to abandon her directness entirely, but she could wrap it in a little courtesy. Next time someone called her idea brave, she would ask, gently, brave in which sense?",
+ "words": "circumspect = cauteloso · equivocal = ambíguo · downright = completamente · damn with faint praise = elogiar de modo a desmerecer",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma americana aprende a decifrar a polidez indireta britânica sem abrir mão de perguntar com clareza.", "wrong": "Uma americana conclui que a cultura britânica é hipócrita e abandona o emprego em Londres.", "why": "Nora aprende o código e encontra um meio-termo: perguntas claras formuladas com cortesia."},
+  {"q": "Qual era, na verdade, o problema da campanha segundo Aldridge?", "right": "O orçamento; o restante da proposta lhe parecia promissor.", "wrong": "O prazo; o restante da proposta lhe parecia inviável.", "why": "Ele responde: \"The budget. Everything else is rather promising.\""},
+  {"q": "Por que Nora ficou tão surpresa com a explicação de Priya?", "right": "Porque em Chicago um não é dito claramente e ela tinha interpretado o comentário como elogio.", "wrong": "Porque Priya sempre discordava de qualquer opinião dela em público.", "why": "Nora achou que tinha vencido; Priya mostra que \"very brave\" e \"I'll bear it in mind\" significam recusa."}
+ ],
+ "mission": {
+  "mission": "Você precisa dar três feedbacks duros a um colega britânico, sem ser rude. Escreva de 4 a 6 frases usando frases-código educadas e diga, entre parênteses, o que cada uma realmente significa.",
+  "hint": "Use With all due respect, That's quite brave, I'll bear it in mind e explique o sentido verdadeiro de cada uma.",
+  "model": "With all due respect, I think the deadline is unrealistic (I disagree). That's a very brave plan (I think it's risky). I'll bear it in mind (probably not). Still, I appreciate the effort, and I'd be glad to look at a revised version on Monday.",
+  "surprise": "A British colleague asks: \"When I say 'quite good,' what do you actually hear?\"",
+  "adapt": "Responda com honestidade e bom humor, explicando como um americano tenderia a interpretar a expressão.",
+  "reply": "Honestly, I hear \"good.\" But I've learned that it might mean \"not quite good enough.\" Would you mind just telling me what to improve?",
+  "live": "Com o professor, façam uma lista de frases-código do seu idioma e compare o sentido literal e o real."
+ },
+ "turn": {"index": 5, "offTopic": "I believe the school cafeteria changes its menu every other week.", "why": "Ela acusa o outro de estar dizendo não de modo diplomático. Falar do cardápio da cantina não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 48,
+ "listen": {"index": 5, "fact": "Dez por cento agora e cinco no ano seguinte", "distractor": "Cinco por cento agora e dez no ano seguinte", "question": "Qual é a contraproposta do locatário?"},
+ "change": {"source": 7, "old": "Friday", "new": "Tuesday", "topic": "O dia em que ele deve voltar com a assinatura"},
+ "grammar": {
+  "quote": "I wonder whether we might discuss the rent review calmly.",
+  "variant": "Can we discuss the rent review calmly?",
+  "gap": "I wonder ___ we might meet halfway on the price.",
+  "right": "whether",
+  "wrong": "that",
+  "rule": "I wonder whether we might... suaviza uma proposta: a pergunta indireta com whether e o modal might deixam o outro livre para recusar sem perder a face. Com that a frase não funciona.",
+  "before": "Would it help if I phased the increase?",
+  "after": "Would it help if I split the increase?",
+  "task": "Escreva uma proposta que deixe uma saída honrosa para a outra parte, usando I wonder whether we might... ou Would it help if...",
+  "sample": "I wonder whether we might postpone the deadline by a week. Would it help if I sent a draft tomorrow?",
+  "change": "Suavize o pedido: Give me a discount."
+ },
+ "story": "Elena Park represented thirty artists who rented studios in an old textile mill, and on Monday the new owner, Mr. Grant, announced a rent review. The figures were drastic: forty percent more, effective in sixty days. Several artists wanted to call a strike. Others wanted to leave quietly. Elena wanted a seat at the table.\n\nShe knew that a public protest would make Mr. Grant defensive. A cornered man seldom listens. Yet silence would look like consent. So she wrote a short note: \"I wonder whether we might discuss the review in person. I believe there is a way out that works for both sides.\" No accusations, no deadlines.\n\nThe meeting began stiffly. Grant called the tenants' demands arbitrary, and Elena, although irritated, swallowed her reply. \"Perhaps we could explore what the increase is meant to cover,\" she said. It turned out that he had inherited a mortgage and a broken boiler. Once he felt understood, his tone softened, and the give-and-take began.\n\nShe offered a counter-proposal: a rent freeze for one year, in exchange for the tenants' help with small repairs and a promise to host open-studio days that would raise the building's profile. Grant frowned, then suggested a compromise. \"Fifteen percent, phased over two years?\" \"Would it help,\" she asked, \"if we agreed to meet in the middle, at twelve, with a review after eighteen months?\" He agreed.\n\nAs she left, Elena told him the offer was firm but that she would leave the door open if the boiler got worse. He laughed. \"Miss Park, with negotiators like you, I may have to leave the door open permanently.\"\n\nElena walked home relieved. She had not won everything, but nobody had lost face, and in a negotiation that is sometimes the greater victory.",
+ "words": "arbitrary = arbitrário · drastic = drástico · give-and-take = concessões mútuas · counter-proposal = contraproposta",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Elena negocia com o proprietário de um modo que preserva a imagem dele e chega a um acordo que atende a ambos os lados.", "wrong": "Elena organiza uma greve dos inquilinos e obriga o proprietário a cancelar o reajuste.", "why": "Ela evita o confronto público e usa propostas corteses; o resultado é um acordo intermediário."},
+  {"q": "O que explicava a pressa do proprietário em aumentar os aluguéis?", "right": "Ele tinha herdado uma hipoteca e uma caldeira quebrada.", "wrong": "Ele pretendia vender o prédio para uma rede de hotéis.", "why": "Quando Elena perguntou o que o aumento cobria, ele mencionou a hipoteca e a caldeira."},
+  {"q": "Por que Elena não respondeu ao ouvir que as exigências eram arbitrárias?", "right": "Porque percebeu que uma resposta irritada o deixaria na defensiva e encerraria a conversa.", "wrong": "Porque concordava que as exigências dos inquilinos eram arbitrárias.", "why": "O texto diz que ela engoliu a resposta e fez uma pergunta que o levou a explicar seus custos."}
+ ],
+ "mission": {
+  "mission": "Você é fornecedor e precisa pedir mais uma semana de prazo a um cliente importante, sem culpá-lo nem parecer fraco. Escreva de 4 a 6 frases: proponha o novo prazo, ofereça algo em troca e deixe uma saída para ambos.",
+  "hint": "Use I wonder whether we might..., Would it help if... e ofereça uma concessão concreta, como uma entrega parcial.",
+  "model": "I wonder whether we might move the delivery to next Friday. Would it help if I sent the first half on the original date? I'd also be glad to give you a five percent discount for the inconvenience. I understand your schedule is tight, so I'd like us to find something that works for both sides.",
+  "surprise": "The client says: \"Frankly, I can't accept any delay. My own deadline is fixed.\"",
+  "adapt": "Reformule a proposta sem encurralar o cliente: reconheça a restrição, mude a concessão e mantenha a porta aberta.",
+  "reply": "I completely understand. Perhaps we could deliver the essential pieces on time and finish the rest the following week. Would that help?",
+  "live": "Com o professor, simulem uma negociação de aluguel ou prazo, alternando propostas que deixem uma saída honrosa."
+ },
+ "turn": {"index": 2, "offTopic": "I think the elevator in this building is broken again this week.", "why": "Ele propõe um congelamento do aluguel por seis meses, e ela responde à proposta. Falar do elevador não tem ligação com isso."},
+ "examples": {}
+},
+{
+ "n": 49,
+ "listen": {"index": 1, "fact": "A dor começa no peito e às vezes chega ao braço esquerdo", "distractor": "A dor começa nas costas e às vezes chega à perna direita", "question": "Onde a paciente sente a dor, segundo a intérprete?"},
+ "change": {"source": 4, "old": "blood", "new": "urine", "topic": "O tipo de amostra que será coletada"},
+ "grammar": {
+  "quote": "She says that it starts in her chest and sometimes reaches her left arm.",
+  "variant": "She says it starts in her chest.",
+  "gap": "Patient: \"I have had the pain for a week.\" Interpreter: \"She says she ___ the pain for a week.\"",
+  "right": "has had",
+  "wrong": "have had",
+  "rule": "Ao repassar a fala de outra pessoa, a pessoa muda (I vira she) e o verbo concorda com o novo sujeito: she has had. Como o verbo de relato (says) está no presente, não há recuo de tempo.",
+  "before": "She's asking whether the tests will hurt.",
+  "after": "She's asking whether the tests will help.",
+  "task": "Repasse ao médico, em inglês, o que a paciente disse em primeira pessoa: \"I am afraid of needles and I can't sleep.\"",
+  "sample": "She says she is afraid of needles and that she can't sleep.",
+  "change": "Transforme em discurso indireto: \"I'm afraid of needles,\" she says."
+ },
+ "story": "Mateus Almeida had trained for two years in consecutive interpreting, but nobody had prepared him for the day his colleague fell ill and he had to work the booth in simultaneous mode at a medical conference. He slid on the headset, took a breath, and heard a Finnish cardiologist begin a speech with a joke.\n\nThe joke depended on a pun, and Mateus knew it would not survive the trip into Portuguese. He faced a dilemma in a fraction of a second. He could translate literally, which would distort the humor, or he could invent a new joke and risk putting words into the speaker's mouth. An intermediary, his professor had taught him, is a window, not a painter. But a window that fogs the view is not much use.\n\nHe chose a third path. Quietly he said, \"The speaker has made a pun that doesn't work in our language; he is thanking the hosts warmly.\" The audience smiled politely, and the talk moved on.\n\nThat afternoon the cardiologist found him in the hallway. He had watched the audience react. \"You were honest about the joke,\" he said. \"I'm impressed.\" Mateus felt relieved, though he doubted he had done it right. The doctor's remarks about a new drug had been dense, and it was not easy to comprehend every term, let alone get across its risks in real time. \"To put it mildly,\" Mateus said, \"I was terrified.\"\n\nThe doctor laughed. \"Go-between is the hardest job in the building,\" he said. \"Next time, warn me before the jokes.\"\n\nMateus smiled. Perhaps the first duty of an interpreter was not to hide his difficulties, but to make sure the listener reached the speaker's meaning, even if the route was bumpy.",
+ "words": "consecutive = consecutivo · simultaneous = simultâneo · distort = distorcer · intermediary = intermediário",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um intérprete improvisado enfrenta o dilema entre fidelidade literal e transmissão do sentido e opta por ser honesto sobre o que não se traduz.", "wrong": "Um intérprete improvisado inventa uma nova piada e recebe elogios do público pela criatividade.", "why": "Ele não inventa a piada; avisa que o jogo de palavras não funciona e agradece em nome do palestrante."},
+  {"q": "Por que Mateus não traduziu a piada literalmente?", "right": "Porque dependia de um trocadilho que não sobreviveria em português e distorceria o humor.", "wrong": "Porque o palestrante pediu que ele omitisse qualquer piada durante a fala.", "why": "O texto diz que a piada dependia de um jogo de palavras e que a tradução literal distorceria o humor."},
+  {"q": "O que a conversa final com o cardiologista sugere?", "right": "Que o palestrante valoriza a honestidade do intérprete e reconhece a dificuldade do trabalho.", "wrong": "Que o palestrante ficou ofendido, mas decidiu não reclamar aos organizadores.", "why": "Ele diz que está impressionado e que o intérprete faz o trabalho mais difícil do prédio."}
+ ],
+ "mission": {
+  "mission": "Você é intermediário improvisado entre uma médica e um paciente que só fala outra língua. Escreva de 4 a 6 frases em inglês repassando três falas (duas do paciente, uma da médica), trocando pessoa e tempo sem perder o tom.",
+  "hint": "Use She says that..., He is asking whether... e Could you ask her to... Ajuste pronomes e tempos verbais.",
+  "model": "He says he has had a cough for two weeks, and that it gets worse at night. He is asking whether it could be serious. Doctor, he wants to know if he can keep working. The doctor says she would like to run a quick test first, and she asks him to come back on Friday.",
+  "surprise": "The patient's son asks: \"Did you leave something out? My father looked upset when you finished.\"",
+  "adapt": "Responda com transparência: admita o que resumiu e ofereça repassar os detalhes que faltaram.",
+  "reply": "I did summarize one part, and I apologize. The doctor also said that the test is routine and not painful. Shall I repeat the full explanation?",
+  "live": "Com o professor, façam uma interpretação consecutiva curta e discutam o que se perde ao repassar uma fala."
+ },
+ "turn": {"index": 2, "offTopic": "I think the waiting room needs more chairs by the window.", "why": "O médico disse que vai fazer alguns exames e que quer ter cuidado. Falar das cadeiras não responde a isso."},
+ "examples": {}
+},
+{
+ "n": 50,
+ "listen": {"index": 3, "fact": "O humor do capítulo quatro se perde na tradução", "distractor": "O final do capítulo um se perde na tradução", "question": "Que problema Ben aponta na nova versão do livro?"},
+ "change": {"source": 6, "old": "tomorrow", "new": "Monday", "topic": "Quando discutirão o capítulo quatro"},
+ "grammar": {
+  "quote": "please don't hide behind a diplomatic phrase.",
+  "variant": "I want complete honesty, not polite vagueness.",
+  "gap": "Please don't hide ___ a diplomatic phrase.",
+  "right": "behind",
+  "wrong": "under",
+  "rule": "Hide behind é a colocação natural para esconder-se atrás de uma frase, um pretexto ou um cargo. Hide under se refere a um lugar físico e soa estranho aqui.",
+  "before": "That is an interesting question.",
+  "after": "That is a difficult question.",
+  "task": "Escreva duas frases de uma crítica candorosa a uma tradução: uma com o código diplomático e outra, ao lado, com a leitura sincera entre parênteses.",
+  "sample": "With respect, the second chapter is interesting (I found it slow). I wonder whether the ending might be clearer (it is confusing).",
+  "change": "Reescreva sem rodeios: With respect, that is an interesting translation."
+ },
+ "story": "At the annual gala for literary translators, Inês Carvalho sat in a borrowed dress, waiting to hear whether her rendering of a difficult Portuguese novel had won the prize. The shortlist was strong. She had spent three years on the book, and the author, an outspoken woman of eighty, had warned her: \"Don't polish me. Be true to the original.\"\n\nAcross the table sat a celebrated critic, Mr. Whitmore, who had called her version \"an accomplishment, in its way.\" Inês, who had learned to interpret such phrases, knew this was a way to damn with faint praise. He added, with respect, that he wondered whether any translation could do justice to the author's rhythms. Inês stayed diplomatic. \"I wonder whether we might agree,\" she said, \"that fidelity is not the same as imitation.\"\n\nThen came the dilemma. When the winner was announced and it was her, she had ninety seconds to speak. The publisher wanted a graceful thank-you. But she felt she owed the room something more honest: the truth that the hardest chapter, the fourth, had lost its humor, and that she had chosen a new joke in the same spirit, though not in the same words.\n\nShe took the stage and said it plainly. There was a hush, then warm applause. Mr. Whitmore, unexpectedly, raised his glass. \"Now that,\" he said later, \"is an apology that names its culprit.\"\n\nLater, an admirer asked what made a good language pair. Inês smiled. \"Two people who disagree politely,\" she said, \"and a bridge that admits it is a bridge.\"",
+ "words": "rendering = versão, tradução · fidelity = fidelidade · true to the original = fiel ao original · do justice to = fazer jus a",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma tradutora premiada escolhe admitir publicamente uma perda na tradução em vez de dar um agradecimento convencional.", "wrong": "Uma tradutora premiada rebate o crítico e o acusa de não entender a obra original.", "why": "Ela fala com franqueza sobre o capítulo quatro; o crítico reage com respeito e não é atacado."},
+  {"q": "O que o crítico Whitmore disse a respeito da tradução?", "right": "Que era uma realização, à sua maneira, e que talvez nenhuma versão fizesse jus ao ritmo da autora.", "wrong": "Que era a melhor versão já feita e que merecia todos os prêmios da noite.", "why": "Os comentários dele eram um elogio morno, que Inês reconhece como damn with faint praise."},
+  {"q": "Por que Inês respondeu a Whitmore falando de fidelidade e imitação?", "right": "Porque quis rebater com diplomacia a ideia de que só existe tradução fiel quando ela imita a forma do original.", "wrong": "Porque queria mudar de assunto para evitar falar da escolha da nova piada.", "why": "Ela usa uma frase educada para sugerir que ser fiel ao original não significa copiar palavra por palavra."}
+ ],
+ "mission": {
+  "mission": "Uma colega pediu sua opinião sobre uma tradução que ela fez, e o primeiro capítulo é ótimo, mas o final é fraco. Escreva de 4 a 6 frases: elogie com precisão, aponte o problema com diplomacia e proponha uma saída que preserve a relação.",
+  "hint": "Combine I wonder whether we might..., With respect... e um elogio específico. Evite frases vagas como It's interesting.",
+  "model": "The first chapter is excellent, and the humor comes through beautifully. With respect, I wonder whether the ending might be tighter, because the last page loses some of the rhythm. Would it help if we went through it together on Monday? I would be glad to suggest a few options. It is a fine piece of work overall.",
+  "surprise": "The translator says: \"So you hated it, didn't you? Be honest.\"",
+  "adapt": "Responda com candura e carinho: desfaça o mal-entendido e reafirme o que funciona, sem esconder a crítica.",
+  "reply": "Not at all. I think most of it is excellent, and I'm being honest about the ending only because I want the whole book to be as strong as the first chapter.",
+  "live": "Com o professor, façam uma rodada de revisão: um trecho de texto, uma crítica diplomática, uma versão direta e uma desculpa assumida."
+ },
+ "turn": {"index": 1, "offTopic": "I think the valet parking is free for the whole evening.", "why": "Ela pede que ele diga a opinião dele sem rodeios. Falar do estacionamento do evento não tem ligação com isso."},
+ "examples": {}
+}
+]
