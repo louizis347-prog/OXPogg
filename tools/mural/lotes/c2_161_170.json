@@ -1,0 +1,362 @@
+[
+ {
+  "n": 161,
+  "listen": {"index": 1, "fact": "Ela disse que os números refutam a ideia de que o plano ajuda quem viaja todo dia", "distractor": "Ela disse que os números provam que o plano ajuda quem viaja todo dia", "question": "O que Lia disse em réplica ao adversário?"},
+  "change": {"source": 1, "old": "commuters", "new": "students", "topic": "A quem o adversário diz que o plano ajuda"},
+  "grammar": {
+   "quote": "My opponent claims the plan helps commuters",
+   "variant": "My opponent says the plan helps commuters",
+   "gap": "My opponent claims the tax will create jobs; ___ rejoinder, I would say the data show otherwise.",
+   "right": "in",
+   "wrong": "on",
+   "rule": "A expressão fixa é in rejoinder (em réplica). Primeiro você retoma a tese do adversário (My opponent claims X) e só então rebate (in rejoinder, Y).",
+   "before": "My opponent claims the plan is cheap.",
+   "after": "My opponent doubts the plan is cheap.",
+   "task": "Escreva duas frases de debate: na primeira, retome a tese do adversário sobre o transporte público; na segunda, rebata com in rejoinder.",
+   "sample": "My opponent claims the new bus line will pay for itself. In rejoinder, the city's own audit says it will lose money every year.",
+   "change": "Reescreva de forma mais formal, retomando a tese antes de rebater: He says it is cheap, but the numbers say no."
+  },
+  "story": "Coach Hector Brandt had trained debaters for twenty years, and he could tell within seconds when a student was about to make a mistake. Tonight, the mistake was sitting in Inês Carvalho’s eyes.\n\nHer opponent, Dylan Cho, had just delivered a sharp rebuttal of her budget plan, and the audience poll on the screen put him ahead by six points. Inês had one minute left for her closing statement. In her folder was a note: Dylan’s campaign had been funded by his uncle’s firm, which stood to profit from the very policy he defended. She could hit back at him with a loaded question about it, and the room would gasp.\n\nHector watched from the second row, arms folded. It was, he thought, a tempting trap. It would also be a hit below the belt, because nothing in the note touched the facts of the case. Winning that way would feel wonderful for a moment and hollow by morning.\n\nInês stood, glanced at the note, and turned the page. “My opponent claims my plan is too costly,” she said. “In rejoinder, he has counted the price but ignored the savings, and that is a fair rebuttal only if we stop reading halfway.” The laughter that followed was warm rather than cruel.\n\nThe final poll showed a tie. Hector said nothing in the van on the way home, which, for him, was a standing ovation.",
+  "words": "loaded question = pergunta capciosa · hit below the belt = golpe baixo · fair rebuttal = réplica justa · closing statement = declaração final",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma debatedora decide vencer pelos argumentos em vez de usar um ataque pessoal.", "wrong": "Uma debatedora perde a rodada porque o treinador a proíbe de falar.", "why": "O centro do texto é a escolha de Inês: ela tem uma nota que permitiria um golpe baixo, mas prefere rebater o plano de Dylan com fatos."},
+   {"q": "Por que o treinador achou a pergunta capciosa uma armadilha?", "right": "Porque ela daria uma satisfação passageira, mas não tinha relação com os fatos do caso.", "wrong": "Porque o financiamento de Dylan era falso e Inês seria processada.", "why": "Hector pensa que a vitória assim seria vazia, já que a nota sobre o tio de Dylan não tocava os fatos em discussão."},
+   {"q": "O que o silêncio de Hector na van sugere?", "right": "Que ele aprovou a decisão de Inês, embora não costume elogiar em voz alta.", "wrong": "Que ele ficou decepcionado com o empate na enquete.", "why": "O narrador chama o silêncio de ovação de pé, ou seja, um elogio à moda dele, mesmo sem palavras."}
+  ],
+  "mission": {
+   "mission": "Você é a debatedora e o adversário acabou de afirmar que um novo imposto vai criar empregos. Escreva de 4 a 6 frases: retome a tese dele, rebata com fatos, recuse um ataque pessoal e feche com uma declaração final.",
+   "hint": "Comece com My opponent claims..., use in rejoinder para rebater e mostre por que você não vai recorrer a um golpe baixo.",
+   "model": "My opponent claims the new tax will create jobs. In rejoinder, the city's own study shows that small shops will cut hours, not hire. I could ask him who benefits from the tax, but that would be a hit below the belt, and I would rather dispute his numbers than his motives. So let the audience judge the evidence. In closing, a plan that costs more than it returns is not a plan; it is a hope.",
+   "surprise": "The moderator says: \"Your opponent calls your refusal to attack him a sign of weakness. How do you respond?\"",
+   "adapt": "Responda com calma, transformando a acusação em argumento a seu favor, sem ironia agressiva.",
+   "reply": "On the contrary, it takes more discipline to stay on the facts. If my argument were weak, I would need the distraction.",
+   "live": "Com o professor, debata: até onde uma pergunta capciosa é uma tática legítima e onde ela vira golpe baixo?"
+  },
+  "turn": {"index": 2, "offTopic": "The train to the airport leaves at seven every morning.", "why": "Ele pergunta se a pergunta capciosa foi um golpe baixo; falar do trem para o aeroporto não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 162,
+  "listen": {"index": 3, "fact": "Ele diz que ela dirige para o trabalho, então não pode criticar quem usa carro", "distractor": "Ele diz que ela nunca dirige, então não entende de carros", "question": "Qual argumento Tom usa contra ela?"},
+  "change": {"source": 5, "old": "downtown", "new": "suburban", "topic": "Onde os empregos seriam perdidos segundo o falso dilema"},
+  "grammar": {
+   "quote": "That's a false dilemma",
+   "variant": "That is a false dilemma.",
+   "gap": "You say that if we raise taxes, the whole town will collapse. That is a slippery ___.",
+   "right": "slope",
+   "wrong": "hill",
+   "rule": "A falácia se chama slippery slope (ladeira escorregadia): supor, sem provas, que um passo leva a uma sequência de desastres. A expressão é fixa e não aceita hill.",
+   "before": "That's an appeal to authority.",
+   "after": "That's an appeal to emotion.",
+   "task": "Escreva duas frases: numa, nomeie uma falácia que você ouviu; na outra, explique por que o argumento não se sustenta.",
+   "sample": "That's a hasty generalization. Two rude waiters do not prove that the whole restaurant is terrible.",
+   "change": "Reescreva nomeando a falácia: You only talk about his fame, not about his reasons."
+  },
+  "story": "Dolores Quintana had chaired the neighborhood association for nine years, and she knew that the worst meetings were the ones that began politely. Tonight’s topic was a bike lane on Alder Street, and Gus Whitaker, a retired contractor, had come armed with a folder and a grudge.\n\n“If we approve one bike lane,” Gus began, “next comes a ban on parking, and then a ban on cars, and by spring we’ll all be pedaling to the pharmacy.” A few neighbors nodded. Dolores wrote slippery slope in the margin of her agenda.\n\nShe did not want to humiliate him, and she also did not want the room to mistake confidence for evidence. When he cited a single crash from 2019 as proof that bike lanes are deadly, she called it a hasty generalization, as gently as she could. She named his flawed reasoning without raising her voice. When he kept moving the goalposts, demanding a traffic study and then, after the study arrived, a second one, she simply thanked him for the reminder that the first study existed.\n\nGus grew red, then quiet. Finally he muttered, “So I’m just supposed to accept whatever the experts say?”\n\n“No,” Dolores said. “You’re supposed to be convinced by reasons, and so am I. Show me a flaw in the numbers and I will happily change my vote.” He could not, and the vote passed eleven to four. Afterward, Gus shook her hand and asked who was bringing the coffee next month.",
+  "words": "slippery slope = ladeira escorregadia · hasty generalization = generalização apressada · moving the goalposts = mudar as regras do jogo · flawed reasoning = raciocínio falho",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma presidente de associação responde a argumentos falhos com calma e exige razões.", "wrong": "Uma presidente de associação expulsa um morador que critica a ciclovia.", "why": "Dolores identifica as falácias de Gus uma a uma, mas de modo gentil, e pede que a decisão se baseie em razões."},
+   {"q": "Por que Dolores agradeceu a Gus pelo lembrete do primeiro estudo?", "right": "Porque ele mudava o que exigia como prova cada vez que o pedido era atendido.", "wrong": "Porque o primeiro estudo tinha sido escrito por ele mesmo.", "why": "Gus pediu um estudo, depois um segundo; ao lembrar que o primeiro existia, ela mostra que ele estava mudando as regras."},
+   {"q": "O que o final sugere sobre a relação entre os dois?", "right": "Que o respeito do debate preservou a convivência, apesar da derrota dele.", "wrong": "Que Gus ficou furioso e deixou a associação.", "why": "Ele aperta a mão dela e pergunta quem trará o café, sinal de que não guardou rancor."}
+  ],
+  "mission": {
+   "mission": "Um vizinho diz que, se a escola adotar um dia sem lição de casa, os alunos vão parar de estudar. Escreva de 4 a 6 frases para responder: nomeie a falácia, explique por que o raciocínio é falho e proponha um critério justo para decidir.",
+   "hint": "Use expressões como That's a slippery slope e flawed reasoning, e peça uma evidência concreta em vez de uma previsão catastrófica.",
+   "model": "That's a slippery slope. One homework-free day does not mean students will stop studying, just as one day off does not end the school year. Your reasoning is flawed because you jump from a small change to a disaster without a single step in between. If you show me data from other schools where grades fell, I will reconsider. Otherwise, let us run a trial for one semester and judge the results together.",
+   "surprise": "The neighbor answers: \"So you admit you have no proof either. Why should I trust your trial?\"",
+   "adapt": "Reconheça o ponto válido, mas mostre que um teste é justamente uma forma de produzir prova.",
+   "reply": "Fair point, I have no proof yet. That is exactly why a trial helps: it gives us evidence we can both check.",
+   "live": "Com o professor, escolha uma falácia do dia a dia (propaganda, política ou redes sociais) e desmonte-a em voz alta."
+  },
+  "turn": {"index": 3, "offTopic": "I usually take the bus to the office on Mondays.", "why": "Tom diz que ela dirige para o trabalho e não pode criticar o carro; falar do ônibus segunda-feira não responde a esse ataque."},
+  "examples": {}
+ },
+ {
+  "n": 163,
+  "listen": {"index": 1, "fact": "Ele diz que o fim não justifica os meios e que não usará uma pessoa como ferramenta", "distractor": "Ele diz que o fim justifica os meios quando há cinco vidas em jogo", "question": "Qual é a posição de Ben?"},
+  "change": {"source": 0, "old": "five", "new": "ten", "topic": "Quantas pessoas morrem no dilema"},
+  "grammar": {
+   "quote": "The end does not justify the means",
+   "variant": "A good result does not excuse a bad method.",
+   "gap": "She argued that the end does not ___ the means, even when the result is good.",
+   "right": "justify",
+   "wrong": "explain",
+   "rule": "A máxima é the end does (not) justify the means. Com o verbo justify ela afirma que o bom resultado não legitima o método; explain muda o sentido e quebra a expressão.",
+   "before": "I won't use one person as a tool.",
+   "after": "I won't treat one person as a tool.",
+   "task": "Escreva duas frases sobre um dilema: uma defendendo o bem maior e outra lembrando o custo moral de quem toma a decisão.",
+   "sample": "Saving five lives is the greater good. Still, whoever pulls the lever should not pretend that the choice is painless.",
+   "change": "Reescreva expressando dever: I feel that I must refuse to use anyone as a tool."
+  },
+  "story": "Raymond Teague had worked as a hospital pharmacist for twenty-two years, but nothing in his training had prepared him for the night the shipment failed. The hospital had twelve doses of a scarce drug and fourteen patients who needed it. By midnight, the decision had landed on his desk.\n\nThe administrator, Dr. Ferris, wanted a simple rule: give the doses to the patients with the best odds of survival. It was, in her words, the lesser evil. Raymond understood the logic and even admired its clarity. Yet he had scruples about reducing two human beings to a line on a spreadsheet, and he could not shake the feeling that his moral compass was spinning.\n\nHe spent an hour reading every chart. He found that one patient, a retired teacher, had a condition that made the drug risky, and another had already improved on a different treatment. That cut the list to twelve without anyone being left behind on paper alone.\n\nThe outcome was fortunate, and Raymond knew it. Had the numbers not worked out, he would have faced a true quandary: a greater good on one side, a duty not to play judge on the other. He did not claim to know which side would have won.\n\nThe next morning, Dr. Ferris thanked him and asked how he had decided. “I didn’t,” he said. “I just refused to decide too quickly.”",
+  "words": "lesser evil = mal menor · scruples = escrúpulos · moral compass = bússola moral · quandary = impasse moral · greater good = bem maior",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um farmacêutico enfrenta um dilema ético e tenta evitar uma escolha precipitada.", "wrong": "Um farmacêutico descobre que a administradora desviou remédios do hospital.", "why": "O texto gira em torno de como Raymond lida com doze doses para catorze pacientes, sem aceitar de imediato a regra fria da administradora."},
+   {"q": "Como o problema foi resolvido?", "right": "A análise dos prontuários mostrou que dois pacientes não precisavam da dose ou corriam risco com ela.", "wrong": "O hospital recebeu um novo carregamento antes do amanhecer.", "why": "Raymond achou uma professora aposentada para quem o remédio era arriscado e outro paciente que já melhorava, reduzindo a lista a doze."},
+   {"q": "O que a última fala de Raymond sugere?", "right": "Que ele valoriza o tempo de reflexão mais do que uma regra pronta.", "wrong": "Que ele acredita que decisões éticas devem ser tomadas por sorteio.", "why": "Ele diz que não decidiu, só se recusou a decidir rápido demais: a virtude dele foi a cautela, não uma fórmula."}
+  ],
+  "mission": {
+   "mission": "Você faz parte de um comitê que precisa escolher entre dividir um orçamento pequeno entre muitos projetos ou dar tudo a um só. Escreva de 4 a 6 frases defendendo uma posição ética, reconhecendo o custo moral.",
+   "hint": "Use expressões como the greater good, the lesser evil, scruples e o fim não justifica os meios, e admita o que se perde com sua escolha.",
+   "model": "I would fund the three smaller projects, because spreading the budget helps more families. It is the lesser evil, though not a painless one: the largest project will be delayed, and I feel complicit in that. Still, the end does not justify the means if we hide the cost from the people affected. So I would explain the decision openly and commit to a review in six months.",
+   "surprise": "A committee member replies: \"You admit it is painful. Doesn't that prove your scruples are just weakness?\"",
+   "adapt": "Responda defendendo que hesitar diante de um custo moral é sinal de responsabilidade, não de fraqueza.",
+   "reply": "On the contrary, feeling the cost is what keeps the decision honest. A person with no scruples will never notice who gets hurt.",
+   "live": "Com o professor, discuta o dilema do bonde: a quem cabe decidir, e o que muda quando você precisa empurrar alguém em vez de puxar uma alavanca?"
+  },
+  "turn": {"index": 0, "offTopic": "I think the new cafeteria opens on the third floor next week.", "why": "Mia pergunta se Ben ficaria parado enquanto cinco pessoas morrem; falar da cafeteria não responde a esse dilema."},
+  "examples": {}
+ },
+ {
+  "n": 164,
+  "listen": {"index": 1, "fact": "Conversas francas significam um desacordo forte, e construtivas só quer dizer que ninguém saiu", "distractor": "Conversas francas significam um acordo total, e construtivas que todos assinaram", "question": "Como Tom traduz a expressão do rascunho?"},
+  "change": {"source": 2, "old": "border", "new": "trade", "topic": "Qual é a disputa"},
+  "grammar": {
+   "quote": "A limit they say they'll never cross",
+   "variant": "A boundary they promise they will not pass.",
+   "gap": "The minister said any attack on the port would cross a red ___.",
+   "right": "line",
+   "wrong": "wall",
+   "rule": "Em diplomacia, red line (linha vermelha) é o limite declarado que o outro lado não deve ultrapassar. A colocação é fixa: red line, nunca red wall.",
+   "before": "The talks were frank and constructive.",
+   "after": "The talks were brief and constructive.",
+   "task": "Escreva duas frases: numa, use um eufemismo diplomático de um comunicado; na outra, diga o que ele realmente significa.",
+   "sample": "The statement said the talks were frank. In plain English, the two sides shouted at each other for three hours.",
+   "change": "Reescreva de modo mais diplomático: We are angry about what you did."
+  },
+  "story": "Camille Okoro had drafted official statements for eleven years, and she had a private theory: the less a sentence said, the harder it was to write. Tonight she had a sentence to write about a fishing dispute between two neighbors who no longer trusted each other.\n\nThe bilateral talks had nearly collapsed twice. A hardliner from the delegation, Minister Varga, had threatened a walk-out if the text so much as mentioned his country’s boats. His counterparts had their own red line, and it was drawn, inconveniently, in the same stretch of water. The whole week had felt like brinkmanship, with both sides waiting to see who would blink first.\n\nCamille’s problem was that any honest word would offend one of them. “Disagreement” was an insult. “Tension” was a headline. After an hour, she settled on a carefully worded phrase: the parties had held frank and constructive discussions and would continue to exchange views.\n\nShe was proud of it, and slightly ashamed of being proud. Every diplomat in the building would read it correctly, and every journalist would read it as a polite way of saying “nothing has been solved.”\n\nLate that night, through a discreet backchannel, an aide passed her a message from Varga himself: he could live with the wording. She deleted the extra adjective she had been tempted to add and sent the text. Peace, she reflected, sometimes depended on a sentence nobody would remember.",
+  "words": "bilateral talks = conversas bilaterais · hardliner = linha-dura · red line = linha vermelha · brinkmanship = jogo de risco no limite · carefully worded = cuidadosamente redigido · backchannel = canal paralelo discreto",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma redatora de comunicados busca uma frase que evite ofender dois lados em disputa.", "wrong": "Uma redatora de comunicados decide tornar público um acordo secreto.", "why": "Camille precisa de uma linguagem que nenhuma delegação rejeite; o texto mostra o esforço de escolher palavras que não acendam a crise."},
+   {"q": "Por que a palavra disagreement foi descartada?", "right": "Porque seria vista como um insulto por uma das partes.", "wrong": "Porque nenhuma delegação sabia o significado dela.", "why": "O texto diz que disagreement era um insulto e tension viraria manchete; por isso ela escolhe uma expressão vaga."},
+   {"q": "O que a expressão frank and constructive discussions realmente comunica?", "right": "Que houve um desacordo sério, mas sem ruptura.", "wrong": "Que as duas partes assinaram um acordo final.", "why": "O leitor experiente entende o eufemismo como um aviso de que nada foi resolvido, apenas que a conversa continua."}
+  ],
+  "mission": {
+   "mission": "Você é assessor de um governo que discorda de um vizinho sobre o uso de um rio. Escreva de 4 a 6 frases para um comunicado, usando eufemismos diplomáticos, e depois explique a um colega o que cada um quer dizer de fato.",
+   "hint": "Use expressões como frank and constructive, we note with concern e red line; depois traduza cada uma em linguagem direta.",
+   "model": "The two delegations held frank and constructive talks on the river. We note with concern that the flow has declined, and we reaffirm that access for farmers is a red line. Both sides agreed to continue the dialogue next month. In plain terms, we argued for hours, we are worried and unhappy, and we will not accept any deal that leaves our farmers without water.",
+   "surprise": "Your minister calls: \"Remove 'we note with concern.' Say that we are outraged.\"",
+   "adapt": "Explique por que uma palavra mais dura pode fechar a porta da negociação, e ofereça uma alternativa firme, porém aceitável.",
+   "reply": "Minister, a stronger word may satisfy us tonight, but it would give the other side a reason to walk out. Perhaps 'deeply concerned' keeps the pressure without ending the talks.",
+   "live": "Com o professor, escolha três eufemismos de comunicados oficiais e traduza cada um em linguagem direta."
+  },
+  "turn": {"index": 4, "offTopic": "My brother is studying to become a dentist in Chicago.", "why": "Ele pergunta o que é uma linha vermelha; falar do irmão dentista não explica o conceito."},
+  "examples": {}
+ },
+ {
+  "n": 165,
+  "listen": {"index": 1, "fact": "Três promessas curtas com as mesmas palavras de abertura, o que é anáfora", "distractor": "Uma promessa longa com palavras sempre diferentes, o que é paráfrase", "question": "Como Noah explica a técnica do discurso?"},
+  "change": {"source": 3, "old": "nervous", "new": "bored", "topic": "Como os conselheiros pareciam"},
+  "grammar": {
+   "quote": "We will listen, we will learn, we will lead",
+   "variant": "We will listen, learn, and lead.",
+   "gap": "We will listen to the students; we will learn from the faculty; we will ___ the change.",
+   "right": "lead",
+   "wrong": "leads",
+   "rule": "Na tríade com anáfora, a estrutura se repete (we will + verbo no infinitivo). Depois de will, o verbo fica na forma base: lead, não leads.",
+   "before": "We will listen, we will learn, we will lead.",
+   "after": "We will listen, we will learn, we will serve.",
+   "task": "Escreva uma tríade com anáfora para o discurso de posse de um novo diretor de escola, repetindo as mesmas palavras de abertura.",
+   "sample": "We will show up, we will speak up, and we will never give up on a single student.",
+   "change": "Reescreva como tríade com anáfora: I will listen, learn and lead."
+  },
+  "story": "Felix Adebayo had written speeches for three university presidents, and he believed that an inaugural address should be short enough to be remembered and bold enough to be quoted. The new president, Dr. Amara Whitfield, believed the opposite: she wanted to say everything.\n\nTwo days before she was sworn in, they sat in her office with a draft of nineteen pages. Felix crossed out eleven of them. “You are not here to explain the budget,” he said. “You are here to usher in a mood.” She frowned, but she let him keep a single line: we will listen, we will learn, we will lead.\n\nOn the morning of the ceremony, the trustees sat in the front row in their robes, and the chain of office gleamed against her black gown. She took the oath of office, paused, and began. When she reached the three short promises, Felix felt the room lean forward. He saw one trustee smile for the first time all week.\n\nAfterward, the reporters ignored the budget entirely. They quoted the three promises, and the phrase was on the front page by evening. Dr. Whitfield found Felix in the hall, still holding his coffee.\n\n“You were right,” she said, “but don’t get used to hearing that.” He laughed, aware that he now had to help her rise to the occasion for every promise she had just made in public.",
+  "words": "inaugural address = discurso de posse · sworn in = empossado · usher in = inaugurar · trustees = conselheiros · chain of office = corrente do cargo · oath of office = juramento de posse · rise to the occasion = estar à altura",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um redator convence a nova reitora a reduzir o discurso a uma mensagem curta e marcante.", "wrong": "Um redator é demitido por escrever um discurso longo demais.", "why": "Felix corta onze das dezenove páginas e mantém a tríade, e esse trecho curto é o que a imprensa cita."},
+   {"q": "O que a imprensa fez depois da cerimônia?", "right": "Ignorou o orçamento e citou as três promessas.", "wrong": "Publicou o texto inteiro, página por página.", "why": "O texto diz que os repórteres ignoraram o orçamento e que a frase das três promessas estava na primeira página."},
+   {"q": "O que o final sugere?", "right": "Que o sucesso do discurso cria uma cobrança: agora ela precisa cumprir o que prometeu.", "wrong": "Que Felix não terá mais trabalho com a reitora.", "why": "Felix percebe que terá de ajudá-la a estar à altura de cada promessa feita em público."}
+  ],
+  "mission": {
+   "mission": "Você é o novo presidente do grêmio de uma escola e vai falar em sua posse. Escreva de 4 a 6 frases de discurso, com uma tríade com anáfora e uma promessa concreta que possa ser cobrada.",
+   "hint": "Repita as mesmas palavras de abertura em três frases curtas (We will...) e termine com algo verificável, não genérico.",
+   "model": "Today I stand before you honored and a little afraid. We will listen to every class, we will learn from every mistake, and we will lead with results rather than slogans. By December, the student lounge will be open on weekends. Hold me to that, because a promise nobody can check is only decoration.",
+   "surprise": "A trustee whispers: \"That is a bold date. What if the school says no?\"",
+   "adapt": "Responda mostrando que você sabe dos riscos, mas mantém o compromisso, oferecendo um plano B realista.",
+   "reply": "If the school says no, I will come back to you and explain why, and we will propose a smaller version together. A promise kept in part is better than one forgotten.",
+   "live": "Com o professor, analise um discurso de posse famoso e identifique onde aparecem anáfora e tríade."
+  },
+  "turn": {"index": 2, "offTopic": "I'm thinking of painting my kitchen a darker shade of green.", "why": "Ele comenta que o discurso roubou a cena e até a corrente do cargo parecia sem graça; falar da cozinha não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 166,
+  "listen": {"index": 3, "fact": "Ela agradeceu aos técnicos porque eles trabalharam a noite toda", "distractor": "Ela agradeceu aos técnicos porque eles financiaram a pesquisa", "question": "Por que Rosa agradeceu aos técnicos?"},
+  "change": {"source": 3, "old": "night", "new": "weekend", "topic": "Por quanto tempo os técnicos trabalharam"},
+  "grammar": {
+   "quote": "none of this would have been possible without them",
+   "variant": "Without them, none of this could have happened.",
+   "gap": "None of this would have been ___ without my team.",
+   "right": "possible",
+   "wrong": "possibly",
+   "rule": "Depois de would have been vem um adjetivo: possible. O advérbio possibly não funciona aqui. Na estrutura none of this would have been possible without..., você reconhece quem ajudou.",
+   "before": "None of this would have been possible without them.",
+   "after": "None of this would have been possible without her.",
+   "task": "Escreva duas frases de agradecimento: uma reconhecendo o trabalho de uma equipe e outra mostrando modéstia sobre o próprio mérito.",
+   "sample": "None of this would have been possible without my team. I am only the name on the certificate.",
+   "change": "Reescreva com mais modéstia: I won the prize because I worked hard."
+  },
+  "story": "When the committee announced that Dr. Sung-min Park had won the national science prize, the applause lasted nearly a minute. She stood, smoothed her jacket, and walked slowly to the podium, holding a small white card with eleven names on it.\n\nThe night before, she had faced a small dilemma. The ceremony allowed ninety seconds, and every speaker before her had used them to thank famous colleagues. She owed a debt of gratitude to them, of course, but she owed an equal one to the unsung people whose names never appeared in journals: the lab technicians who had worked through two long winter weekends, the night janitor who had kept the freezers plugged in during a storm. Mentioning only the famous would be safe. Mentioning the others might look unpolished.\n\nShe chose the others. “I am deeply moved by your kind words,” she began, “but the truth is that none of this would have been possible without people you will never see on a stage.” She read the names slowly, and when she reached Mr. Ortega, the janitor, her voice began to choke up. In the back row, someone was teary-eyed.\n\nAfterward, a journalist asked whether she regretted spending her ninety seconds on strangers. Sung-min smiled. “Strangers to you,” she said. “To me, they are collaborators, and a prize with only my name on it would have been a lie.”",
+  "words": "owe a debt of gratitude = dever gratidão · unsung = anônimo · choke up = embargar a voz · teary-eyed = com os olhos marejados · collaborators = colaboradores · kind words = palavras gentis · deeply moved = profundamente tocado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma cientista usa seu discurso de prêmio para reconhecer quem trabalhou nos bastidores.", "wrong": "Uma cientista recusa o prêmio por discordar do comitê.", "why": "Sung-min dedica o pouco tempo que tem aos técnicos e ao zelador, e isso define o tom de todo o discurso."},
+   {"q": "Qual era o dilema dela na véspera?", "right": "Agradecer apenas a colegas famosos, que era seguro, ou lembrar também os anônimos, o que parecia menos polido.", "wrong": "Escolher entre aceitar o prêmio ou continuar a pesquisa.", "why": "O texto diz que mencionar só os famosos seria seguro, e que citar os outros poderia parecer deselegante."},
+   {"q": "O que a resposta ao jornalista revela sobre ela?", "right": "Que ela vê o prêmio como fruto de um trabalho coletivo e não aceita o crédito sozinha.", "wrong": "Que ela considera o prêmio menos importante do que esperava.", "why": "Ao dizer que os desconhecidos são colaboradores e que um prêmio só com seu nome seria mentira, ela rejeita o mérito individual."}
+  ],
+  "mission": {
+   "mission": "Você acabou de receber um prêmio em sua área e tem 30 segundos no palco. Escreva de 4 a 6 frases de discurso, com modéstia, reconhecendo pessoas específicas e explicando por que elas merecem crédito.",
+   "hint": "Use none of this would have been possible without, unsung, kind words e uma pessoa concreta, e evite soar como se tivesse ganhado sozinho.",
+   "model": "I am deeply moved, and I thank you for your kind words. None of this would have been possible without my team, especially Lucy, who rebuilt our data after the server crashed. I owe a debt of gratitude to the unsung people who keep our lab running at midnight. This prize has my name on it, but it belongs to all of them.",
+   "surprise": "A guest asks: \"Modesty is nice, but didn't you also make the key decision yourself?\"",
+   "adapt": "Reconheça seu papel sem tirar o mérito da equipe, com honestidade e elegância.",
+   "reply": "I did make that decision, but only because my team gave me the evidence to trust it. Leadership is just the part of the work that gets photographed.",
+   "live": "Com o professor, compare um discurso que soa humilde de verdade com outro que só parece humilde, e discuta a diferença."
+  },
+  "turn": {"index": 2, "offTopic": "The museum closes early on Tuesdays during the summer.", "why": "Ela pergunta por que Rosa agradeceu aos técnicos antes do comitê; falar do museu não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 167,
+  "listen": {"index": 3, "fact": "Ele ensinou que uma boa aluna questiona até a professora", "distractor": "Ele ensinou que uma boa aluna nunca discute com a professora", "question": "O que o velho mestre ensinou?"},
+  "change": {"source": 1, "old": "six", "new": "three", "topic": "Quantas vezes ela reescreveu o elogio"},
+  "grammar": {
+   "quote": "We will carry him with us",
+   "variant": "He will stay with us.",
+   "gap": "If he were here, he ___ say stop crying.",
+   "right": "would",
+   "wrong": "will",
+   "rule": "If he were here é uma condição irreal, então a consequência usa would: he would say. Com will, a frase ficaria inconsistente.",
+   "before": "If he were here, he would say stop crying.",
+   "after": "If he were here, he would say keep going.",
+   "task": "Escreva duas frases de um elogio fúnebre: uma com uma anedota afetuosa e outra com um fecho coletivo (we will...).",
+   "sample": "He once taught an entire class to laugh at a broken ruler. We will carry that laughter with us.",
+   "change": "Reescreva como elogio fúnebre: He died and we miss him."
+  },
+  "story": "Lena Ostrowski had not planned to speak at the memorial service for Mr. Abbott, her old woodshop teacher. Three former students had already said no, and the family, desperate, had called her.\n\nShe almost refused as well. Mr. Abbott had once failed her project in front of the whole class, and she had spent years half-resenting him. But on the morning of the service, standing in the quiet church, she noticed something odd: the pews were full of people whose hands had once been crooked with splinters and who now held programs with his photograph.\n\nWhen she walked to the pulpit, her notes trembled. She told the story of the failed project, a bookshelf that leaned like a tired drunk. “He didn’t throw it away,” she said. “He put it on a shelf and wrote, in chalk on the chalkboard, ‘Try again.’” The audience laughed, and then the laughter softened, because everyone knew what she meant.\n\nThe last line almost broke her. “If he were here, he would tell me to stop crying and sand something. He taught us that a flawed thing can still be worth keeping. We will carry him with us.”\n\nAt the reception, a man she did not know took her hand. He had passed through the same woodshop, thirty years earlier, and had come only to pay his respects. “Sorely missed,” he said quietly, “is a bit of an understatement.” Lena nodded and, for the first time in years, felt no resentment at all.",
+  "words": "memorial service = culto em memória · pew = banco de igreja · pulpit = púlpito · chalkboard = lousa · sorely missed = fará muita falta · pay respects = prestar homenagem",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma ex-aluna, antes ressentida, faz um elogio fúnebre afetuoso e reencontra a paz.", "wrong": "Uma ex-aluna usa o elogio fúnebre para criticar publicamente o professor.", "why": "Lena começa ressentida, mas o ato de lembrar a lição de Mr. Abbott a reconcilia com ele."},
+   {"q": "Qual lição a anedota da estante transmite?", "right": "Que uma coisa imperfeita ainda pode valer a pena e merece outra tentativa.", "wrong": "Que trabalhos mal-feitos devem ser descartados imediatamente.", "why": "Ele guardou a estante torta e escreveu Try again, ensinando que a falha faz parte do aprendizado."},
+   {"q": "O que o final sugere sobre Lena?", "right": "Que ela se libertou do ressentimento depois de falar sobre o professor.", "wrong": "Que ela decidiu nunca mais voltar à igreja.", "why": "O texto diz que, pela primeira vez em anos, ela não sentiu nenhum ressentimento."}
+  ],
+  "mission": {
+   "mission": "Você foi convidado a falar no funeral de um professor querido. Escreva de 4 a 6 frases de elogio fúnebre, com uma anedota afetuosa, uma lição que ele deixou e um fecho no plural.",
+   "hint": "Use He taught us that..., If he were here, he would say... e termine com We will carry him with us, evitando exageros.",
+   "model": "Mr. Green never raised his voice, yet every student listened. Once, when I forgot my homework, he said, \"Tell me what you remember.\" That was his method: begin with what you have. If he were here, he would say stop crying and open your books. He taught us that patience is a form of respect, and we will carry him with us.",
+   "surprise": "A relative asks afterward: \"You made people laugh at a funeral. Was that appropriate?\"",
+   "adapt": "Responda explicando por que o humor pode ser uma forma de honrar quem se foi, sem desrespeitar a família.",
+   "reply": "I believe he would have wanted it. The laughter was a way of saying that his humor is still alive among us.",
+   "live": "Com o professor, debata: até onde vai o humor num elogio fúnebre, e como equilibrar emoção e contenção?"
+  },
+  "turn": {"index": 0, "offTopic": "I need to renew my passport before the end of the month.", "why": "Ele diz que se sentiu profundamente tocado pelo elogio fúnebre; falar do passaporte não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 168,
+  "listen": {"index": 1, "fact": "Ela confessa que é a pior infratora e por isso o mea culpa funciona", "distractor": "Ela nega dirigir e por isso a crítica funciona", "question": "Por que Ana acha que a coluna funciona?"},
+  "change": {"source": 3, "old": "six-month", "new": "two-year", "topic": "Duração da zona de obras"},
+  "grammar": {
+   "quote": "Call me cautious, but",
+   "variant": "You may say I'm careful, but",
+   "gap": "Call me old-fashioned, ___ I still read maps.",
+   "right": "but",
+   "wrong": "so",
+   "rule": "A fórmula Call me X, but... abre a coluna com uma confissão: assume o rótulo e logo anuncia a opinião contrária ao gosto geral. O conector é but; so não expressa contraste.",
+   "before": "I confess I'm the worst offender.",
+   "after": "I admit I'm the worst offender.",
+   "task": "Escreva duas frases de abertura de coluna: uma com Call me..., but e outra com I confess.",
+   "sample": "Call me old-fashioned, but I still print my boarding passes. I confess I have never once trusted a phone at the airport.",
+   "change": "Reescreva com a fórmula de confissão: I still read paper maps."
+  },
+  "story": "For fourteen years, Walt Greer had written a Sunday column about the sins of local drivers, and he was very good at it. He described tailgaters as people who wanted to share your trunk and lane-hoppers as poets of the passing lane. His readers adored his rants, and he adored their adoration.\n\nThen, on a gray Tuesday, stuck in bumper-to-bumper traffic on Route 9 in front of a construction zone, Walt looked in the rearview mirror and realized he was tailgating a school bus. Before he could brake, he tapped its bumper. It was a fender bender, barely a scratch, but the bus driver, a woman named Dolores, stepped out, looked at his “Drive Like a Human” bumper sticker, and laughed until she had to sit down on the curb.\n\nThe dilemma arrived that night. He could hide the story, and nobody would ever know. Or he could publish a mea culpa and risk being a hypocrite in print. His editor, a stick in the mud who disliked confession in any form, advised silence.\n\nWalt wrote it anyway. “Call me a fool,” he began, “but I have a bone to pick with the man in my mirror.” The column described the crash with merciless detail, and the reaction was immediate: letters poured in, most of them forgiving, several of them gleeful.\n\nThe following Sunday, a reader left a note on his windshield: “Guilty pleasure. Keep it up.” Walt pinned it above his desk, next to a road atlas he had never once used.",
+  "words": "bumper-to-bumper = com trânsito parado · tailgate = colar na traseira · fender bender = batidinha de carro · mea culpa = assumir o erro · stick in the mud = pessoa antiquada · guilty pleasure = prazer culposo · have a bone to pick = ter uma queixa · road atlas = atlas rodoviário",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um colunista decide admitir publicamente uma falha que contradiz o que escrevia.", "wrong": "Um colunista abandona a coluna após ser multado por trânsito.", "why": "Walt bate em um ônibus escolar e, depois de hesitar, publica um mea culpa que mantém sua credibilidade."},
+   {"q": "Por que o editor aconselhou o silêncio?", "right": "Porque ele era avesso a confissões e via o texto como um risco.", "wrong": "Porque a motorista do ônibus tinha exigido sigilo.", "why": "O texto chama o editor de stick in the mud, alguém que não gostava de confissão em nenhuma forma."},
+   {"q": "O que a reação dos leitores sugere?", "right": "Que a honestidade dele foi recebida com carinho e bom humor.", "wrong": "Que a maioria dos leitores pediu sua demissão.", "why": "O narrador diz que a maior parte das cartas era de perdão e algumas eram de pura diversão."}
+  ],
+  "mission": {
+   "mission": "Você escreve uma coluna de opinião e vai começar um texto sobre um hábito seu que contradiz o que prega. Escreva de 4 a 6 frases, com tom irônico, uma confissão e uma queixa bem-humorada.",
+   "hint": "Use Call me..., but, I confess e have a bone to pick, e deixe a ironia vir de você mesmo, não de ataques a outros.",
+   "model": "Call me old-fashioned, but I still print my boarding passes. I confess that I have lectured my friends about paper waste for years, so let this be my mea culpa. I have a bone to pick with the airline app that crashes whenever I need it, but the real culprit is the man who refuses to trust it. Let us be honest: we all fear the apps we say we love.",
+   "surprise": "Your editor writes: \"Too personal. Cut the confession and keep only the complaint.\"",
+   "adapt": "Defenda a confissão como o que dá credibilidade ao texto, e ofereça uma versão curta dela.",
+   "reply": "With all due respect, the confession is what makes the complaint believable. I can shorten it to one sentence, but I would rather not remove it.",
+   "live": "Com o professor, discuta: o que faz uma coluna de opinião ter uma voz própria e quando a ironia vira arrogância?"
+  },
+  "turn": {"index": 4, "offTopic": "The flight to Denver was delayed because of the snow.", "why": "Ele diz que a história da batidinha é a melhor parte e pede que ela a mantenha; falar do voo não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 169,
+  "listen": {"index": 5, "fact": "A biblioteca de bairro é uma tábua de salvação para idosos", "distractor": "A biblioteca de bairro é o lugar mais caro da cidade", "question": "Por que a biblioteca de bairro importa, segundo Tom?"},
+  "change": {"source": 5, "old": "seniors", "new": "students", "topic": "Quem depende da biblioteca"},
+  "grammar": {
+   "quote": "this newspaper believes the council must reverse course",
+   "variant": "We believe the council should change direction.",
+   "gap": "This newspaper believes the council ___ reverse course.",
+   "right": "must",
+   "wrong": "must to",
+   "rule": "No editorial, o jornal fala como instituição (This newspaper believes...) e usa verbos modais firmes. Depois de must vem o verbo na forma base, sem to: must reverse.",
+   "before": "This newspaper believes the council must reverse course.",
+   "after": "This newspaper believes the council should reverse course.",
+   "task": "Escreva duas frases de editorial: uma com This newspaper believes... e outra com It is time for...",
+   "sample": "This newspaper believes the mayor must explain the budget. It is time for the council to listen to its voters.",
+   "change": "Reescreva com a voz institucional do jornal: I think the city should keep the library."
+  },
+  "story": "Priscilla Moreno had edited the Harbor Gazette for nineteen years, and she had learned that a good editorial is less a shout than a verdict. Tonight, the verdict concerned the council’s plan to close the Maple Street branch library and save forty thousand dollars a year.\n\nThe publisher, Mr. Caldwell, had called twice. He was friendly with two council members, and he suggested, in his silkiest voice, that a gentler tone would be wise. Priscilla understood the hint. She also knew that the public outcry was already loud: residents had signed a petition of three thousand names, and a retired teacher had sent a letter describing how the branch library was her only lifeline to the outside world.\n\nShe wrote the first draft angry and deleted it. The second was polite and, she thought, dishonest. The third found its voice. “This newspaper believes the council must reverse course,” she wrote. “The decision is short-sighted, and the arithmetic is a false economy: the city will save a little now and pay far more later.” She added that closing the branch was, in the end, indefensible.\n\nMr. Caldwell called again at nine. “It’s a bold step,” he admitted, “and it is also ill-advised for my golf game.” Priscilla laughed, but she did not change a comma.\n\nThe editorial ran the next morning, and the council postponed the vote. Whether it would hold, nobody knew. But Priscilla slept well.",
+  "words": "reverse course = mudar de rumo · public outcry = clamor público · branch library = biblioteca de bairro · lifeline = tábua de salvação · short-sighted = míope · false economy = falsa economia · indefensible = indefensável · ill-advised = imprudente · bold step = passo ousado",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma editora mantém um editorial firme contra o fechamento de uma biblioteca, apesar da pressão do publisher.", "wrong": "Uma editora cede à pressão e publica um elogio à decisão do conselho.", "why": "Priscilla ignora os sinais do publisher e escreve uma posição firme, sem mudar uma vírgula."},
+   {"q": "Por que ela descartou os dois primeiros rascunhos?", "right": "O primeiro era raivoso demais e o segundo era educado demais, a ponto de ser desonesto.", "wrong": "Porque o publisher os havia reescrito.", "why": "O texto diz que o primeiro foi escrito com raiva e apagado, e o segundo era educado, mas desonesto."},
+   {"q": "O que o comentário do publisher no final sugere?", "right": "Que ele aceitou a derrota em tom de humor, sem abandonar seu interesse pessoal.", "wrong": "Que ele concordou com todos os pontos do editorial.", "why": "Ele admite o passo ousado, mas brinca dizendo que o texto atrapalha o golfe dele, ou seja, ainda pensa em seus interesses."}
+  ],
+  "mission": {
+   "mission": "Você é editor de um jornal estudantil e a escola quer cortar o orçamento do clube de teatro. Escreva de 4 a 6 frases de editorial, com a voz do jornal (we, this newspaper), um juízo firme e uma proposta.",
+   "hint": "Use This newspaper believes..., It is time for..., must, short-sighted e false economy, e proponha uma alternativa concreta.",
+   "model": "This newspaper believes the school must reverse course on the theater budget. Cutting the club saves little and costs much: students lose a place where shy teenagers learn to speak in public. The decision is short-sighted, and it is a false economy. It is time for the administration to meet with the students and find savings elsewhere, beginning with the new trophy case.",
+   "surprise": "The principal writes: \"We respect your view, but the budget is final. Will you print a softer version?\"",
+   "adapt": "Mantenha a firmeza, mas ofereça um tom respeitoso e um espaço de resposta para a direção.",
+   "reply": "We will gladly print your response beside our editorial, but we cannot soften our judgment. We can, however, keep the tone respectful.",
+   "live": "Com o professor, compare um editorial (voz institucional) e uma coluna (voz pessoal) sobre o mesmo tema."
+  },
+  "turn": {"index": 1, "offTopic": "I bought a new set of pencils at the downtown store.", "why": "Ele pergunta se o tom do editorial deve ser raivoso ou firme e educado; falar de lápis não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 170,
+  "listen": {"index": 1, "fact": "Ele diz que um azarão como ele deveria ser grato só por ter concorrido", "distractor": "Ele diz que o favorito deveria ser grato por ter perdido", "question": "O que Noah diz sobre si mesmo?"},
+  "change": {"source": 4, "old": "stronger", "new": "younger", "topic": "Como Mia é descrita"},
+  "grammar": {
+   "quote": "A gracious loser earns respect",
+   "variant": "Someone who loses with grace earns respect.",
+   "gap": "If she wins, I'll give a short concession ___ and thank my running mate.",
+   "right": "speech",
+   "wrong": "talk",
+   "rule": "Discurso de derrota se diz concession speech, uma expressão fixa. Talk não é usado nesse contexto.",
+   "before": "I'll thank my running mate.",
+   "after": "I'll thank my campaign manager.",
+   "task": "Escreva duas frases de um discurso de derrota: uma reconhecendo a vitória do adversário e outra agradecendo a equipe.",
+   "sample": "I congratulate Mia on a well-earned win. I thank my campaign manager, who believed in a long shot.",
+   "change": "Reescreva como bom perdedor: I lost because the other side cheated."
+  },
+  "story": "Gabriel Osei entered the student council race as a long shot, and he knew it. His rival, Clara Whitman, was the frontrunner: popular, well-funded, and followed everywhere by a small orchestra of supporters. Gabriel’s campaign had a card table, forty posters, and a campaign manager named Dana, who was also his roommate and, at the moment, his only staff.\n\nThe campaign got ugly in its final week. Someone printed a flyer accusing Clara of skipping council meetings, and another flyer, anonymous too, mocked Gabriel’s stutter. The mud-slinging divided the campus, and both camps suspected the other. Gabriel suspected neither. He had a private rule: no insult could be answered by a worse one.\n\nOn polling day, he stood by the ballot box, shaking hands and repeating his slogan until it lost all meaning. At six, the count began. Clara led from the start, and by seven the result was clear. Dana, furious, told him to demand a recount. “We have no evidence,” he said.\n\nHe wrote his concession speech on a napkin and delivered it in the cafeteria. “Clara won,” he said, “and she won fairly. I ask everyone to forget the flyers, and to help her keep her promises.” He thanked his running mate, his volunteers, and Dana, who was crying into a cup of soup.\n\nThe applause was long. Weeks later, Clara appointed him to lead the new budget committee. Gabriel, ever the gracious loser, accepted on one condition: the flyers would be investigated, whichever side they hurt.",
+  "words": "long shot = azarão · frontrunner = favorito · campaign manager = coordenador de campanha · mud-slinging = troca de ofensas · polling day = dia de votação · ballot box = urna · concession speech = discurso de derrota · running mate = candidato a vice · gracious loser = bom perdedor",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um candidato azarão perde a eleição, mas a elegância na derrota o leva a ganhar respeito.", "wrong": "Um candidato azarão vence por meio de uma campanha de ataques.", "why": "Gabriel perde e reage com dignidade, recusando contestar o resultado sem provas, o que lhe rende um cargo depois."},
+   {"q": "Por que Gabriel recusou pedir uma recontagem?", "right": "Porque não tinha evidências e preferiu aceitar o resultado.", "wrong": "Porque a escola proibia recontagens de votos.", "why": "Quando Dana sugere a recontagem, ele responde que não há evidências, mantendo a coerência com sua regra pessoal."},
+   {"q": "O que a condição final sugere sobre o caráter dele?", "right": "Que ele continua exigindo justiça para os dois lados, mesmo depois de ser convidado para o cargo.", "wrong": "Que ele só aceitou o cargo para se vingar de Clara.", "why": "Ele pede investigação dos panfletos qualquer que seja o lado prejudicado, mostrando imparcialidade."}
+  ],
+  "mission": {
+   "mission": "Você perdeu uma eleição de grêmio por poucos votos. Escreva de 4 a 6 frases de discurso de derrota: reconheça a vitória do adversário, agradeça à equipe, comente a campanha suja com elegância e proponha um próximo passo.",
+   "hint": "Use concession speech, running mate, mud-slinging e gracious loser, e mantenha o tom generoso sem soar falso.",
+   "model": "Tonight, Clara won, and she won fairly. I congratulate her and I thank my running mate and my campaign manager, who believed in a long shot. The mud-slinging hurt all of us, and I hope we can leave it behind. If she wants help with the budget, I will be the first to volunteer. A gracious loser is only a winner who has decided to keep working.",
+   "surprise": "A supporter shouts: \"Don't give up! Ask for a recount!\"",
+   "adapt": "Responda com firmeza e gentileza, explicando por que aceitar o resultado também é uma forma de liderança.",
+   "reply": "I appreciate your loyalty, but the numbers are clear. Accepting them is the best way to protect what we built together.",
+   "live": "Com o professor, debata: o que define um bom perdedor, e por que tantos candidatos têm dificuldade em ser um?"
+  },
+  "turn": {"index": 0, "offTopic": "I think the bus schedule changed again this semester.", "why": "Ela pergunta como ele se sente quanto à contagem dos votos; falar do horário do ônibus não responde a isso."},
+  "examples": {}
+ }
+]

@@ -1,0 +1,352 @@
+[
+{
+ "n": 101,
+ "listen": {"index": 3, "fact": "O líder do partido se recusou a encerrar o debate na noite anterior", "distractor": "O líder do partido se recusou a adiar a votação na noite anterior", "question": "O que o orador censura no líder do partido do adversário?"},
+ "change": {"source": 2, "old": "delays", "new": "errors", "topic": "O que, segundo a oradora, nunca foi proposital"},
+ "grammar": {
+  "quote": "Mr. Speaker, will the member give way?",
+  "variant": "Would the member yield the floor for a moment?",
+  "gap": "Mr. Speaker, will the member give ___?",
+  "right": "way",
+  "wrong": "away",
+  "rule": "Give way é a fórmula parlamentar para ceder a palavra durante um discurso. Give away significa doar ou revelar, e não serve aqui. O tratamento cerimonioso (Mr. Speaker, the member) mantém o debate formal e impessoal.",
+  "before": "Will the member give way?",
+  "after": "Will the speaker give way?",
+  "task": "Escreva duas frases formais: uma pedindo ao orador que ceda a palavra a você, com will the member give way, e outra agradecendo ao presidente da sessão por permitir a interrupção.",
+  "sample": "Mr. Speaker, will the member give way? I'd like to correct a figure. Thank you, Mr. Speaker, for allowing me to intervene.",
+  "change": "Reescreva a pergunta sem a fórmula parlamentar, em um registro informal de reunião: Can I jump in for a second?"
+ },
+ "story": "Councilwoman Adaeze Obi had waited eleven months to see her housing bill reach the floor, and now, at ten minutes to midnight, the opposition leader was picking it apart. Every sentence he uttered was laced with the suggestion that she had padded the schedule to hide a scandal. She could have let the insinuation pass, but silence, in a chamber, tends to be taken for consent.\n\n“Mr. Speaker, will the member give way?” she asked, rising before anyone could stop her. He hesitated, for the rules obliged him to yield to a direct request, yet every instinct told him to keep talking. “Briefly,” he said. “The floor is yours.” She used her ninety seconds to read aloud the committee’s minutes, which showed that three amendments, all proposed by his own party, had caused the delay. A murmur of hear hear rolled across the benches, though nobody could tell which side had started it.\n\nThe Speaker, who had been eyeing the clock, leaned forward. “The order of business is clear, and we still have two readings to complete. Does anyone wish to call the question?” Adaeze knew that ending the debate now would spare her further humiliation, yet it would also silence two newer members who had signed up to speak. She hesitated, then shook her head. “Let them rise to speak,” she said. “If the bill cannot survive an honest hearing, it does not deserve to pass.”\n\nThe debate ran another hour. When they finally put it to a vote, the bill passed by four votes, and the opposition leader, to his credit, was the first to shake her hand.",
+ "words": "call the question = encerrar o debate e pôr em votação · yield to = ceder a · rise to speak = pedir a palavra · order of business = pauta",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Adaeze escolheu defender o projeto num debate aberto, em vez de encerrá-lo para se proteger.", "wrong": "Adaeze conseguiu encerrar o debate rapidamente para evitar uma derrota na votação.", "why": "Ela recusa encerrar o debate, mesmo sabendo que isso pouparia humilhação, e deixa os outros membros falarem."},
+  {"q": "O que os registros da comissão mostraram?", "right": "Que três emendas propostas pelo partido do líder da oposição causaram o atraso.", "wrong": "Que Adaeze havia adiado o cronograma para esconder um escândalo.", "why": "Ela lê a ata da comissão, que atribui o atraso a emendas do próprio partido dele, desmentindo a insinuação."},
+  {"q": "O que se pode inferir sobre o líder da oposição no final?", "right": "Ele reconheceu o mérito dela apesar da derrota, o que mostra certa elegância.", "wrong": "Ele permaneceu hostil e recusou qualquer gesto de cortesia.", "why": "O texto diz que, “to his credit”, foi o primeiro a apertar a mão dela depois da votação."}],
+ "mission": {
+  "mission": "Em uma reunião formal, um colega critica seu projeto com dados incorretos. Escreva de 4 a 6 frases: peça a palavra com uma fórmula cerimoniosa, corrija os dados com firmeza e cortesia, e proponha que o grupo ponha a proposta em votação.",
+  "hint": "Comece com Mr. Chairman, will the member give way? e use expressões como with respect, the record shows e I move that we put it to a vote.",
+  "model": "Mr. Chairman, will the member give way? With respect, the record shows that the delay came from three amendments, not from my office. I appreciate the concern, but the figures he cited are out of date. I therefore move that we put the proposal to a vote without further delay.",
+  "surprise": "The chairman replies: \"The member may have a point about the timing. Can you make your case in thirty seconds?\"",
+  "adapt": "Condense a defesa em duas frases curtas e incisivas, mantendo o tom cerimonioso.",
+  "reply": "Certainly. The delay was procedural, not deliberate, and every member here will vote on the same text they have already read.",
+  "live": "Com o professor, simule um debate de três minutos: um de vocês interrompe com a fórmula parlamentar e o outro cede ou recusa a palavra."
+ },
+ "turn": {"index": 3, "offTopic": "The ledger shows that the premium rose by four percent this year.", "why": "O orador acabou de perguntar por que o líder se recusou a encerrar o debate; a resposta seguinte trata dos três membros que ainda queriam falar, e o prêmio do seguro não tem relação com isso."},
+ "examples": {}
+},
+{
+ "n": 102,
+ "listen": {"index": 1, "fact": "A resenhista acha o filme lento e não sabe se a paciência é recompensada", "distractor": "A resenhista acha o filme lento e tem certeza de que a paciência é recompensada", "question": "O que Rosa diz sobre o ritmo do filme?"},
+ "change": {"source": 2, "old": "violin", "new": "piano", "topic": "O instrumento que acompanhava cada momento triste"},
+ "grammar": {
+  "quote": "for all its flaws, the film earns its ending",
+  "variant": "Flawed as it is, the film deserves its ending.",
+  "gap": "For all its flaws, the film ___ its ending.",
+  "right": "earns",
+  "wrong": "wins",
+  "rule": "Earn its ending é a expressão típica da crítica para dizer que o desfecho se justifica pelo que veio antes. For all its flaws introduz a ressalva: o filme tem falhas, mas ainda assim merece o final. Win não colocaria o sentido de mérito.",
+  "before": "The film earns its ending.",
+  "after": "The film earns its praise.",
+  "task": "Escreva um veredito de duas frases sobre um filme ou livro que você conhece: uma com for all its flaws e outra com lacks depth ou heavy handed.",
+  "sample": "For all its flaws, the novel earns its ending. The lead lacks depth, but the last chapter delivers.",
+  "change": "Reescreva com a ressalva no fim: The film earns its ending, flaws included."
+ },
+ "story": "Theo Baptiste had reviewed films for twenty years, and he had never once been asked to review one directed by his oldest friend. Now the invitation sat unanswered in his inbox, and the screening started in an hour. If the film was good, the problem would solve itself. If not, he would have to choose between honesty and a friendship that had survived three decades.\n\nThe first half was, frankly, a slow burn that tested his patience. The script was heavy handed, underlining every emotion with swelling strings, and the lead, for all his brooding, lacked depth. Theo felt his stomach sink. Then, at the forty-minute mark, the film hit its stride. A supporting actress named Inés Carrow, playing the protagonist’s sister, turned every scene she entered into something alive. She was a scene stealer in the best sense, and the final twenty minutes delivered an emotional payoff that he had not seen coming. He was, to his irritation, wiping his eyes.\n\nThat night he drafted two reviews. The first was kind but dishonest; the second praised the ending and the cast while noting, without cruelty, that the characters were paper thin at the start. He sent the second. Had he chosen the first, he told himself, he would have betrayed both his readers and his friend.\n\nThe director called at dawn. For a long moment he said nothing, and Theo braced himself. “That was the most useful thing anyone has written about my work,” the director finally said. “Also, slightly annoying. Lunch?”",
+ "words": "a slow burn = filme de ritmo lento · heavy handed = pesado, sem sutileza · scene stealer = quem rouba a cena · emotional payoff = recompensa emocional",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Theo escolheu escrever uma crítica honesta, equilibrando elogios e ressalvas, sobre o filme do amigo.", "wrong": "Theo decidiu não publicar nenhuma crítica para proteger a amizade com o diretor.", "why": "Ele escreve duas versões e envia a segunda, que elogia o final e o elenco mas aponta falhas sem crueldade."},
+  {"q": "O que mudou no filme aos quarenta minutos?", "right": "A trama ganhou ritmo, e a atriz coadjuvante deu vida às cenas.", "wrong": "O diretor trocou a trilha sonora, e os violinos desapareceram.", "why": "O texto diz que o filme “hit its stride” e que Inés Carrow transformou cada cena em que entrava."},
+  {"q": "O que se pode inferir sobre a reação do diretor?", "right": "Ele valorizou a franqueza, embora tenha ficado um pouco incomodado.", "wrong": "Ele ficou ofendido e encerrou a amizade com Theo.", "why": "Ele diz que foi o comentário mais útil que já leu, “também um pouco irritante”, e convida Theo para o almoço."}],
+ "mission": {
+  "mission": "Um amigo pediu sua opinião sobre um filme, um livro ou um restaurante de que ele muito se orgulha, mas que tem falhas reais. Escreva de 4 a 6 frases: dê um veredito com ressalvas, cite pelo menos uma falha e um ponto forte, e conclua com um conselho delicado.",
+  "hint": "Use for all its flaws, lacks depth, heavy handed ou hits its stride, e um conector como that said ou even so.",
+  "model": "For all its flaws, your film earns its ending. The first half is a slow burn, and the dialogue can feel heavy handed. That said, the supporting cast is a real highlight, and the last twenty minutes deliver a genuine emotional payoff. If you trim the opening, I think the whole film will hit its stride sooner.",
+  "surprise": "Your friend says: \"So you're telling me the first half doesn't work?\"",
+  "adapt": "Suavize a crítica sem retirar a falha, em um tom mais caloroso.",
+  "reply": "Not that it doesn't work, just that it asks for patience. With a tighter first act, the payoff will land even harder.",
+  "live": "Com o professor, escreva um veredito de três linhas sobre um filme ou série que vocês viram e justifique as estrelas."
+ },
+ "turn": {"index": 2, "offTopic": "The auditor said the inventory count is off by two hundred units.", "why": "Rosa acabou de dizer que achou o filme pesado demais; a resposta seguinte admite isso, mas defende o final. A contagem de estoque do auditor não tem relação com a conversa."},
+ "examples": {}
+},
+{
+ "n": 103,
+ "listen": {"index": 3, "fact": "Ela propõe cortar a fala para “I think so”", "distractor": "Ela propõe cortar a fala para “I guess so”", "question": "Em que versão curta a fala seria reduzida, segundo a legendista?"},
+ "change": {"source": 6, "old": "dishes", "new": "glasses", "topic": "O que faz barulho e esconde a troca de falante"},
+ "grammar": {
+  "quote": "I have to condense each speech without losing meaning",
+  "variant": "I must shorten every line and still keep the meaning.",
+  "gap": "I have to condense each speech without ___ meaning.",
+  "right": "losing",
+  "wrong": "to lose",
+  "rule": "Depois de uma preposição como without, o verbo vai para a forma -ing: without losing, não without to lose. Em legendagem, condensar é cortar palavras desnecessárias e preservar o sentido e o tom.",
+  "before": "I have to condense each speech.",
+  "after": "I have to condense each scene.",
+  "task": "Reescreva em duas versões curtas a fala Well, you know, I kind of think so: uma que mantenha a dúvida da personagem e outra mais direta, e explique a diferença.",
+  "sample": "I guess so. / I think so. The first keeps a flicker of doubt; the second sounds more confident.",
+  "change": "Condense sem perder o sentido: Well, you know, I sort of wanted to say thank you."
+ },
+ "story": "Camila Reyes had forty-eight hours to subtitle a Korean drama for a streaming platform, and by the second night she was losing an argument with a single line of dialogue. The actress spoke for six seconds, yet the screen could hold only two lines of forty characters each. Something had to go. Camila stared at the subtitle file and weighed what to sacrifice: the joke, the politeness, or the grief underneath.\n\nShe began with the filler words, which never survive translation anyway. Then she shortened the sentence, replaced a clumsy phrase with a briefer one, and added a dash to mark a speaker change. Still, the result felt flat. The character’s hesitation, the very thing that made her human, had vanished. Camila restored a single “I guess,” reasoning that a flicker of doubt was worth three extra characters.\n\nThe next morning her supervisor, Dale, called about a sync issue. The frame rate of the master had changed, so every caption drifted half a second late. Camila fixed it, but not before receiving an unexpected email from a viewer who was hard of hearing. “Yours are the first captions that sound like people,” she wrote. “Most of them read like legal notices.”\n\nDale had wanted the fastest possible turnaround. Camila had wanted the truest. In the end, the platform kept her version, and the credits at the end of the episode, for the first time, carried her name.",
+ "words": "filler words = palavras de enchimento · speaker change = troca de falante · sync issue = problema de sincronia · frame rate = taxa de quadros · hard of hearing = com deficiência auditiva",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Camila tentou condensar as falas sem perder a emoção e a humanidade das personagens.", "wrong": "Camila escolheu traduzir tudo literalmente, ignorando o limite de caracteres.", "why": "Ela corta palavras de enchimento, mas devolve um “I guess” para preservar a hesitação da personagem."},
+  {"q": "Qual foi o problema técnico que o supervisor apontou?", "right": "As legendas estavam atrasadas meio segundo por causa da mudança na taxa de quadros.", "wrong": "As legendas tinham mais de duas linhas em várias cenas.", "why": "Dale ligou por causa de um sync issue: o frame rate do arquivo mestre havia mudado, e as legendas ficaram atrasadas."},
+  {"q": "O que se pode inferir sobre o e-mail da espectadora?", "right": "Ela percebeu que as legendas de Camila soavam naturais, ao contrário das demais.", "wrong": "Ela reclamou que as legendas estavam muito longas para acompanhar.", "why": "Ela diz que essas são as primeiras legendas que “sound like people”, enquanto as outras parecem avisos jurídicos."}],
+ "mission": {
+  "mission": "Você legenda um vídeo curto para uma empresa, e o cliente quer que todas as falas caibam em duas linhas, mesmo que algumas percam nuances. Escreva de 4 a 6 frases defendendo o que deve ser cortado, o que deve ser mantido e por quê.",
+  "hint": "Use condense, filler words, without losing e um conector como even so ou on the other hand.",
+  "model": "I understand the two-line limit, and I'll condense every speech to fit. I'll cut the filler words first, since they add nothing on screen. However, I'd like to keep one hesitation in the second scene, because it shows the character's doubt. Without losing that nuance, the captions will still read quickly and stay faithful to the speaker.",
+  "surprise": "The client writes: \"We don't have time for nuance. Can you just cut anything that runs long?\"",
+  "adapt": "Proponha um meio-termo prático, em um tom firme e profissional.",
+  "reply": "I can cut the long lines, but I'd suggest keeping the three that carry the emotion. Everything else will be shortened without losing the main meaning.",
+  "live": "Com o professor, condense cinco falas longas de um trecho de série em legendas de até duas linhas."
+ },
+ "turn": {"index": 2, "offTopic": "The judge adjourned the hearing until nine tomorrow morning.", "why": "A legendista acabou de pedir um exemplo de fala longa; a resposta seguinte argumenta que é longa demais para duas linhas. A suspensão de uma audiência não tem relação com o assunto."},
+ "examples": {}
+},
+{
+ "n": 104,
+ "listen": {"index": 1, "fact": "Ela anota símbolos em vez de palavras e reconstrói cada frase", "distractor": "Ela grava tudo em áudio e repete cada frase depois", "question": "Como Lia acompanha falas de dois minutos sem parar?"},
+ "change": {"source": 5, "old": "tiring", "new": "exciting", "topic": "Como a intérprete descreve a interpretação sussurrada"},
+ "grammar": {
+  "quote": "I interpret in the first person",
+  "variant": "I speak as the speaker does, saying “we” and “I.”",
+  "gap": "I say “I am ready,” not “He says he ___ ready.”",
+  "right": "is",
+  "wrong": "am",
+  "rule": "Na interpretação consecutiva, o intérprete fala na primeira pessoa, como se fosse o orador. Na fala reportada, o sujeito muda: he says he is ready, não he says he am ready. Reproduzir em primeira pessoa evita o ele diz que, que distancia o ouvinte.",
+  "before": "We are committed to a lasting peace.",
+  "after": "We are committed to a lasting agreement.",
+  "task": "Reproduza em primeira pessoa, como intérprete, a frase He says that his government is ready to negotiate, e explique por que a primeira pessoa é preferível.",
+  "sample": "We are ready to negotiate. Using the first person keeps the speaker's voice direct and avoids adding a narrator between him and the listener.",
+  "change": "Reescreva, trocando a terceira pessoa pela primeira: The minister says that he is concerned about the delay."
+ },
+ "story": "Hiroshi Tanabe had interpreted for ministers and mayors, but he had never been asked to say something he found unkind. The Japanese trade delegate, a courtly man, had just described the rival company’s proposal, and the phrase he chose, rendered literally, meant roughly “a house built on sand.” In consecutive interpreting, there are no second takes; Hiroshi had perhaps four seconds before the room expected his voice.\n\nHe glanced at his notes, a tangle of arrows and symbols, and felt briefly at a loss for words. Rendering the idiom word for word would sound absurd in English. Softening it would betray the delegate, who had chosen his turn of phrase on purpose. Being faithful to the original, Hiroshi reminded himself, does not mean copying the grammar; it means carrying the intent. He stood, spoke in the first person, and said, “We believe this proposal rests on a weak foundation.”\n\nThe American negotiators nodded gravely. Later, over tea, the delegate leaned toward him. “You said ‘we,’ not ‘he says.’ Most interpreters hide behind that second phrase.” Hiroshi smiled. “If I hide, the listener never meets you.” His working language was English, but his mother tongue still whispered corrections in his ear, and he had learned to trust the whisper.\n\nThe talks ended without a deal, yet both sides agreed on one point: nobody had been misunderstood. In Hiroshi’s profession, that is as close to victory as it gets.",
+ "words": "at a loss for words = sem saber o que dizer · turn of phrase = modo de dizer · faithful to the original = fiel ao original · working language = língua de trabalho",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Hiroshi manteve a intenção do orador e falou em primeira pessoa, em vez de traduzir palavra por palavra.", "wrong": "Hiroshi suavizou a crítica do delegado para evitar um desentendimento entre as delegações.", "why": "Ele diz que ser fiel ao original é transmitir a intenção, e não copiar a gramática, e mantém a crítica sem exagerá-la."},
+  {"q": "Por que a tradução literal era um problema?", "right": "A expressão, vertida palavra por palavra, soaria absurda em inglês.", "wrong": "O delegado falou rápido demais para que Hiroshi anotasse tudo.", "why": "O texto diz que o idioma traduzido literalmente soaria absurdo, por isso ele buscou um equivalente natural."},
+  {"q": "O que se pode inferir sobre o delegado ao elogiar Hiroshi?", "right": "Ele valoriza que o intérprete assuma a voz do orador, sem se esconder atrás de um ele diz.", "wrong": "Ele preferiria que o intérprete tivesse suavizado mais a frase.", "why": "O delegado observa que a maioria dos intérpretes se esconde atrás de “he says”, e Hiroshi responde que esconder-se impede o ouvinte de conhecer o orador."}],
+ "mission": {
+  "mission": "Você precisa interpretar, em primeira pessoa, o discurso de um diretor que diz algo delicado sobre demissões. Escreva de 4 a 6 frases: reproduza a fala em primeira pessoa, explique por que não usaria he says e diga como lida com uma expressão que não tem equivalente.",
+  "hint": "Use we, I em vez de he says, faithful to the original, at a loss for words ou turn of phrase.",
+  "model": "We regret that we must reduce the team by ten percent. I interpret in the first person because it keeps the speaker's voice direct. When an expression has no equivalent, I don't translate it word for word; I look for a turn of phrase that carries the same intent. Being faithful to the original means preserving tone as well as content.",
+  "surprise": "The director whispers: \"That sounded harsher in English. Can you soften it a little?\"",
+  "adapt": "Explique que você pode ajustar o tom sem alterar o conteúdo, em um registro diplomático.",
+  "reply": "I can choose gentler wording, but I cannot change what you said. If you wish to soften the message, I suggest you say it differently and I will follow.",
+  "live": "Com o professor, faça uma interpretação consecutiva de um discurso de um minuto, usando apenas a primeira pessoa."
+ },
+ "turn": {"index": 0, "offTopic": "The zoning board meets on the first Thursday of every month.", "why": "O colega acabou de perguntar como Lia acompanha falas longas; a resposta seguinte explica a tomada de notas. A agenda da comissão de zoneamento não responde à pergunta."},
+ "examples": {}
+},
+{
+ "n": 105,
+ "listen": {"index": 5, "fact": "Ela situa a hora da morte entre dez e meia-noite", "distractor": "Ela situa a hora da morte entre oito e dez da noite", "question": "Em que intervalo a legista situa a hora da morte?"},
+ "change": {"source": 1, "old": "fall", "new": "blow", "topic": "A causa provável das lesões, segundo a legista"},
+ "grammar": {
+  "quote": "The injuries are consistent with a fall",
+  "variant": "A fall could explain the injuries.",
+  "gap": "The injuries are consistent ___ a fall.",
+  "right": "with",
+  "wrong": "to",
+  "rule": "Consistent with é a fórmula cautelosa do perito: não afirma que foi uma queda, apenas que as lesões são compatíveis com ela. A preposição é sempre with. Essa cautela separa a evidência física da conclusão final.",
+  "before": "The injuries are consistent with a fall.",
+  "after": "The injuries are consistent with a blow.",
+  "task": "Escreva duas frases de laudo: uma dizendo que as lesões são consistent with um acidente e outra explicando que ainda não é possível descartar outra hipótese até sair o laudo toxicológico.",
+  "sample": "The injuries are consistent with an accidental fall. However, I cannot rule out other causes until the toxicology report is complete.",
+  "change": "Reescreva de modo mais cauteloso: The injuries were caused by a fall."
+ },
+ "story": "Dr. Ibrahim Farouk had signed more than two thousand death certificates, and he could still feel the weight of every pen stroke. On Tuesday morning, Detective Hale stood at the foot of the table in the autopsy suite and asked the question everyone asks. “Was it homicide?” The dead man, a retired jeweler, had been found at the bottom of his basement stairs, and the neighbors had already decided that a robbery had gone wrong.\n\nIbrahim was less certain. The blunt force trauma to the skull was real, and the fracture pattern was consistent with a fall. Yet he had noticed a faint bruise on the forearm, the kind left by a grip, and the time of death, estimated from body temperature, fell an hour later than the neighbors’ story allowed. “The cause of death is plain,” he told Hale. “The manner of death is not. I won’t write ‘homicide’ until the toxicology report is back, and I won’t write ‘accident’ either.”\n\nHale sighed and reminded him that the captain wanted an answer by Friday. Ibrahim replied that the dead deserve better than a convenient guess. Had the jeweler been poisoned, he explained, the head trauma would hardly matter; had he not, the bruise might still tell another story.\n\nThe report arrived Thursday night. It showed a sedative in the blood, at a dose no one takes by accident. Ibrahim changed only one word in his draft, and the case, which had been closing itself quietly, opened again.",
+ "words": "blunt force trauma = trauma contundente · time of death = hora da morte · manner of death = circunstância da morte · toxicology report = laudo toxicológico",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "O legista recusou uma conclusão apressada e esperou pelo laudo toxicológico antes de definir a circunstância da morte.", "wrong": "O legista concluiu desde o início que se tratava de homicídio, apesar da pressão do capitão.", "why": "Ele diz que não escreverá “homicide” nem “accident” até a chegada do laudo toxicológico."},
+  {"q": "O que o legista notou que contrariava a versão dos vizinhos?", "right": "Uma marca no antebraço e uma hora da morte uma hora mais tarde que a da versão deles.", "wrong": "Um ferimento de faca e a falta de fraturas no crânio.", "why": "O texto menciona um hematoma no antebraço, como de uma pegada, e uma hora da morte incompatível com a história dos vizinhos."},
+  {"q": "O que se pode inferir da mudança de uma palavra no rascunho?", "right": "O laudo toxicológico indicou que a morte não foi acidental, e o caso passou a ser investigado como crime.", "wrong": "O laudo confirmou uma queda acidental, e o caso foi arquivado.", "why": "Um sedativo em dose que ninguém toma por acidente reabre o caso, que vinha sendo encerrado."}],
+ "mission": {
+  "mission": "Você é perito e o delegado quer uma conclusão rápida sobre um incidente, mas ainda faltam exames. Escreva de 4 a 6 frases: explique o que as evidências indicam até agora com cautela, o que ainda falta e por que não pode adiantar uma conclusão.",
+  "hint": "Use consistent with, cause of death, manner of death e cautelas como at this stage ou I cannot rule out.",
+  "model": "At this stage, the injuries are consistent with a fall, and the cause of death appears to be blunt force trauma. However, the manner of death remains undetermined until the toxicology report is in. I cannot rule out other explanations, and a premature conclusion could harm the investigation. I will send my full report as soon as the laboratory confirms the results.",
+  "surprise": "The detective says: \"The captain is asking for a one-word answer. Accident or homicide?\"",
+  "adapt": "Recuse a resposta de uma palavra, explicando seus motivos de forma firme e respeitosa.",
+  "reply": "I understand the pressure, but I can't give a one-word answer yet. If I guess wrong, it may cost someone their freedom, or let someone go free.",
+  "live": "Com o professor, redija três frases de um laudo simulado usando consistent with e time of death."
+ },
+ "turn": {"index": 2, "offTopic": "The subtitle file needs a dash wherever the speaker changes.", "why": "O detetive acabou de reclamar da expressão consistent with; a resposta seguinte justifica a cautela com o risco de envenenamento. Os travessões da legenda não têm relação com o diálogo."},
+ "examples": {}
+},
+{
+ "n": 106,
+ "listen": {"index": 3, "fact": "A tábua de mortalidade serve para estimar quanto vive cada grupo", "distractor": "A tábua de mortalidade serve para estimar quanto cada grupo gasta em sinistros", "question": "Para que a atuária diz que usa a tábua de mortalidade?"},
+ "change": {"source": 1, "old": "age", "new": "income", "topic": "O fator da faixa que também pesa no prêmio"},
+ "grammar": {
+  "quote": "the premium reflects the risk pool",
+  "variant": "The price depends on how risky the whole group is.",
+  "gap": "The premium ___ the risk pool, not only you.",
+  "right": "reflects",
+  "wrong": "reflect",
+  "rule": "Premium é singular, por isso o verbo leva -s: the premium reflects. Em seguros, o prêmio não depende só do perfil individual, mas do risco do grupo segurado (risk pool). Por isso ele pode subir mesmo sem sinistro pessoal.",
+  "before": "The premium reflects the risk pool.",
+  "after": "The premium reflects the risk level.",
+  "task": "Explique em duas frases por que o prêmio de uma pessoa saudável pode subir, usando risk pool e loss ratio.",
+  "sample": "The premium reflects the risk pool, so one person's health is not the only factor. When the loss ratio rises, everyone in the group may pay more.",
+  "change": "Reescreva de forma mais técnica: The price goes up when the group gets sicker."
+ },
+ "story": "Priscilla Nwosu had spent fifteen years turning uncertainty into arithmetic, and she rarely lost sleep over a spreadsheet. The Harlan County farmers’ cooperative, however, was a different matter. Its small risk pool had been healthy for a decade, but last year two major claims pushed the loss ratio to ninety-four percent, and the board now wanted an answer to a simple question: should premiums rise?\n\nPriscilla opened the mortality table and the age band data. Rising rates would fall hardest on the youngest members, who paid the most relative to their risk. If they left, the pool would drift older and sicker, a textbook case of adverse selection that would force still higher premiums. She called it the spiral. “We raise prices to cover losses,” she told the board, “the healthy leave, and then the losses grow again.” The chairman, a gruff man named Dunmore, folded his arms. “So what’s the alternative? Lose money forever?”\n\nShe proposed a modest increase combined with a discount for members who joined a wellness program. The expected value of the plan was positive, though only narrowly, and she said so plainly. She also warned that a coverage gap for older members might emerge if the board trimmed benefits instead. Dunmore grumbled, but a claims adjuster who had attended the meeting quietly backed her figures.\n\nThe vote was close. Priscilla went home convinced that mathematics had done its part; the rest depended on whether seventy farmers would believe a number.",
+ "words": "risk pool = grupo segurado · loss ratio = sinistralidade · adverse selection = seleção adversa · coverage gap = lacuna de cobertura",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Priscilla buscou uma solução que equilibrasse preços e permanência dos membros, para evitar que o grupo adoecesse cada vez mais.", "wrong": "Priscilla recomendou aumentar os prêmios de todos os membros na mesma proporção.", "why": "Ela propõe um aumento modesto com desconto para quem aderir a um programa de saúde, e não um reajuste uniforme."},
+  {"q": "O que ela chama de espiral?", "right": "O ciclo em que os preços sobem, os saudáveis saem e as perdas crescem de novo.", "wrong": "O ciclo em que os sinistros diminuem e os prêmios caem a cada ano.", "why": "O texto descreve a seleção adversa como preço alto, saída dos saudáveis e aumento das perdas."},
+  {"q": "O que se pode inferir sobre a honestidade dela?", "right": "Ela admite que o plano só é ligeiramente positivo, em vez de exagerar suas vantagens.", "wrong": "Ela esconde do conselho o risco de uma lacuna de cobertura.", "why": "O texto diz que ela admitiu claramente que o valor esperado era positivo, mas só por pouco, e alertou sobre a lacuna."}],
+ "mission": {
+  "mission": "Uma associação de moradores reclama que o prêmio do seguro coletivo subiu, embora ninguém tenha feito sinistro. Escreva de 4 a 6 frases explicando o motivo, apresentando duas opções para conter o aumento e recomendando uma delas.",
+  "hint": "Use risk pool, loss ratio, age band ou adverse selection, e expressões como one option is e I would recommend.",
+  "model": "The premium reflects the risk pool, not only your personal history. Last year the loss ratio rose, so the insurer adjusted the base rate. One option is to raise rates evenly, which risks losing healthier members. Another is to offer a discount for safety measures. I would recommend the second, because it keeps the group balanced and avoids adverse selection.",
+  "surprise": "A resident objects: \"But we're being punished for other people's claims.\"",
+  "adapt": "Reconheça a frustração e explique o princípio do grupo segurado em linguagem simples.",
+  "reply": "I understand why it feels unfair. But insurance works because everyone shares the risk; the same pool protects you if your turn comes.",
+  "live": "Com o professor, explique em um minuto como funciona um prêmio de seguro, usando risk pool e expected value."
+ },
+ "turn": {"index": 0, "offTopic": "The lid is hinged, so the jar opens with one hand.", "why": "O cliente perguntou por que seu prêmio sobe todo ano; a resposta seguinte fala do grupo segurado e da faixa etária. A tampa articulada de um pote não tem relação com o prêmio."},
+ "examples": {}
+},
+{
+ "n": 107,
+ "listen": {"index": 5, "fact": "O auditor não pode dar um parecer sem ressalva neste ano", "distractor": "O auditor pode dar um parecer sem ressalva, mas só no ano seguinte", "question": "O que o auditor diz sobre o parecer deste ano?"},
+ "change": {"source": 1, "old": "payments", "new": "refunds", "topic": "O que tem problema de aprovação, segundo o auditor"},
+ "grammar": {
+  "quote": "Except for the inventory, the accounts are fairly stated",
+  "variant": "Apart from the inventory, the accounts are fairly stated.",
+  "gap": "Except ___ the inventory, the accounts are fairly stated.",
+  "right": "for",
+  "wrong": "of",
+  "rule": "Except for introduz a exceção no parecer com ressalva (qualified opinion): o restante das contas está adequado, salvo o item mencionado. A preposição correta é for, não of. É a fórmula clássica do parecer com ressalva.",
+  "before": "Except for the inventory, the accounts are fairly stated.",
+  "after": "Except for the payroll, the accounts are fairly stated.",
+  "task": "Escreva duas frases de um relatório de auditoria: uma com except for apontando a ressalva e outra recomendando a separação de funções.",
+  "sample": "Except for the inventory, the accounts are fairly stated. We recommend separating the duties of recording and approving payments.",
+  "change": "Reescreva com outra ressalva: Except for the payroll, the accounts are fairly stated."
+ },
+ "story": "When Lucía Ferreira arrived at the furniture manufacturer for the year end audit, the chief financial officer greeted her with coffee and a remark that the company had never received anything but a clean opinion. It was meant as a welcome. She heard it as a warning.\n\nFor three weeks she ran sample testing on invoices, receipts, and payroll. The numbers were tidy, almost too tidy. Then she noticed that one employee, a longtime clerk named Walt, both recorded purchases and approved the payments. Without segregation of duties, even an honest clerk could not prove his honesty, and the fraud risk, while not proven, was impossible to dismiss. Lucía also found that the inventory count had been done in a hurry, with several warehouses missing from the list.\n\nShe took her findings to the CFO, who turned pale and then turned persuasive. “Surely this is a technicality,” he said. “A management letter would be enough.” Lucía considered it. A management letter is a polite nudge; a qualified opinion is a public flag. She weighed the company’s loan renewal against her duty to the readers of the report, none of whom would ever meet her.\n\nIn the end, she wrote that, except for the inventory, the accounts were fairly stated, and she described the weakness in internal controls without drama. The CFO did not speak to her for a week. Then, unexpectedly, he hired a second clerk and sent her a note: “Thank you for not being kind.”",
+ "words": "clean opinion = parecer sem ressalva · segregation of duties = separação de funções · fraud risk = risco de fraude · management letter = carta de recomendações",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Lucía manteve sua independência e emitiu um parecer com ressalva, apesar da pressão do diretor financeiro.", "wrong": "Lucía aceitou o pedido do diretor e emitiu apenas uma carta de recomendações.", "why": "Ela escreve que, com exceção do estoque, as contas estão adequadas, e descreve a fraqueza nos controles internos."},
+  {"q": "Qual foi o problema que ela encontrou nos controles?", "right": "Um mesmo funcionário registrava as compras e aprovava os pagamentos.", "wrong": "Vários funcionários aprovavam os mesmos pagamentos sem registro.", "why": "O texto diz que Walt fazia as duas etapas, sem separação de funções."},
+  {"q": "O que se pode inferir da nota final do diretor?", "right": "Ele reconheceu, a contragosto, que a franqueza dela foi útil para a empresa.", "wrong": "Ele ironizou o trabalho dela e pretendia trocar de auditora.", "why": "Ele contratou um segundo funcionário e agradeceu, de forma irônica, por ela não ter sido gentil."}],
+ "mission": {
+  "mission": "Você é auditor(a) independente e o cliente pede que você esqueça uma falha nos controles. Escreva de 4 a 6 frases: recuse o pedido com respeito, explique a diferença entre uma carta de recomendações e um parecer com ressalva e proponha um caminho para o cliente corrigir o problema.",
+  "hint": "Use qualified opinion, material weakness, internal controls e expressões como I'm afraid ou in good conscience.",
+  "model": "I appreciate your concern, but I cannot overlook a material weakness in the internal controls. A management letter is appropriate for minor points, whereas this issue calls for a qualified opinion. Except for the inventory, the accounts are fairly stated, and I will say so clearly. If you separate the approval and recording duties before year end, I will gladly reassess next year.",
+  "surprise": "The client says: \"A qualified opinion will jeopardize our loan renewal.\"",
+  "adapt": "Reconheça o risco para o cliente, mas mantenha a posição profissional, em tom empático e firme.",
+  "reply": "I understand the risk, and I'm sorry. But an unqualified opinion I can't stand behind would do more harm later. Let us discuss how to present the corrections to the bank.",
+  "live": "Com o professor, escreva três frases de um parecer com ressalva sobre uma empresa fictícia."
+ },
+ "turn": {"index": 3, "offTopic": "The critic gave the film three and a half stars.", "why": "O auditor acabou de dizer que, quando uma pessoa controla as duas etapas, o risco cresce; a resposta seguinte pergunta se haverá uma deficiência relevante no relatório. As estrelas do filme não têm relação com a conversa."},
+ "examples": {}
+},
+{
+ "n": 108,
+ "listen": {"index": 3, "fact": "“Said lid” remete a uma tampa específica mencionada antes", "distractor": "“Said lid” remete a qualquer tampa do mesmo tipo", "question": "O que Tom explica sobre a expressão said lid?"},
+ "change": {"source": 1, "old": "list", "new": "letter", "topic": "Com que tipo de texto a reivindicação deve se parecer"},
+ "grammar": {
+  "quote": "A device comprising a lid, wherein said lid is hinged",
+  "variant": "A device that includes a lid, and the lid has a hinge.",
+  "gap": "A device ___ a lid, wherein said lid is hinged.",
+  "right": "comprising",
+  "wrong": "comprised",
+  "rule": "Comprising é a palavra padrão nas reivindicações: introduz a lista de elementos do dispositivo. Wherein acrescenta uma característica e said remete exatamente ao elemento já mencionado. A reivindicação deve ser uma única frase precisa.",
+  "before": "A device comprising a lid.",
+  "after": "A device comprising a lock.",
+  "task": "Escreva uma reivindicação independente de uma frase para uma garrafa térmica, com comprising e wherein said, citando duas partes.",
+  "sample": "A bottle comprising a body and a cap, wherein said cap is threaded to said body.",
+  "change": "Transforme em reivindicação: It is a jar with a lid, and the lid has a hinge."
+ },
+ "story": "Yara Haddad had invented a jar that opened with one hand, and she was so proud of it that she described it to everyone at the farmers’ market, including, unfortunately, a man who sold kitchenware. Her patent attorney, Mr. Brandt, groaned when he heard. “Your priority date matters more than your pride,” he said. “Tell me you haven’t shown a prototype in public.”\n\nShe had, but only once, and within the grace period. Brandt ran a prior art search and found two older jars with similar lids. The question was whether her design involved an inventive step or merely rearranged known parts. He drafted an independent claim: a container comprising a housing and a hinged lid, wherein said lid is biased closed by a spring. Then he added three dependent claims, each narrowing the scope in case the first was rejected. Yara thought the language sounded like a robot reading a manual. “Precision,” Brandt replied, “is cheaper than a lawsuit.”\n\nSix months later, an office action arrived. The examiner argued that one earlier patent anticipated her spring mechanism. Yara panicked; Brandt merely smiled. He amended the independent claim to require a specific ratchet, which none of the prior art mentioned. She felt the claim had shrunk to a sliver of her idea.\n\n“Better a narrow patent that stands,” he said, “than a broad one that falls.” The jar now carries the words patent pending, and Yara has stopped talking about it at the market.",
+ "words": "priority date = data de prioridade · prior art search = busca de anterioridade · independent claim = reivindicação independente · office action = exigência do escritório de patentes",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Yara aprendeu que proteger uma invenção exige precisão jurídica e concessões, mesmo que a proteção fique mais estreita.", "wrong": "Yara conseguiu uma patente ampla graças à divulgação do protótipo no mercado.", "why": "Brandt restringe a reivindicação para superar a exigência, e ela fica com uma proteção mais estreita, mas mais sólida."},
+  {"q": "Por que o advogado ficou preocupado no início?", "right": "Porque a divulgação pública do protótipo poderia afetar a data de prioridade.", "wrong": "Porque a inventora não tinha dinheiro para pagar o depósito.", "why": "Ele pergunta se ela mostrou o protótipo em público, o que põe em risco o pedido e a data de prioridade."},
+  {"q": "O que se pode inferir sobre a visão de Brandt a respeito de patentes?", "right": "Ele prefere uma proteção estreita e sólida a uma ampla e frágil.", "wrong": "Ele acredita que linguagem vaga protege melhor o inventor.", "why": "Ele diz que é melhor uma patente estreita que se sustenta do que uma ampla que cai."}],
+ "mission": {
+  "mission": "Você é inventor(a) e seu advogado diz que sua reivindicação está ampla demais e pode ser rejeitada. Escreva de 4 a 6 frases: defenda o que é realmente novo no seu produto, aceite restringir a reivindicação e peça que ele acrescente reivindicações dependentes.",
+  "hint": "Use inventive step, independent claim, dependent claim, prior art search e comprising / wherein said.",
+  "model": "I understand that the claim is too broad. What is truly new is the spring that keeps the lid closed, which the prior art search did not show. I'm willing to narrow the independent claim to a device comprising a housing and a hinged lid, wherein said lid is spring-loaded. Could you also add dependent claims for the ratchet and the seal? That way, we protect the inventive step without losing everything if one claim fails.",
+  "surprise": "The attorney replies: \"The examiner may still argue that your spring is obvious. What else is unique?\"",
+  "adapt": "Aponte uma segunda característica que reforce o passo inventivo, em tom técnico e seguro.",
+  "reply": "The ratchet lets the lid hold at three angles, and none of the earlier jars do that. I'd like to make it a separate claim.",
+  "live": "Com o professor, redija uma reivindicação independente de uma frase para um objeto do dia a dia."
+ },
+ "turn": {"index": 2, "offTopic": "The premium rose because the loss ratio climbed last year.", "why": "Tom foi perguntado por que se usa said em vez de the; a resposta seguinte explica que a reivindicação precisa ser exata. O aumento do prêmio não tem relação com a pergunta."},
+ "examples": {}
+},
+{
+ "n": 109,
+ "listen": {"index": 2, "fact": "Ele teme que uma torre ao lado bloqueie o sol do seu terreno", "distractor": "Ele teme que uma torre ao lado aumente o barulho da rua", "question": "Qual é a preocupação do morador com a torre?"},
+ "change": {"source": 1, "old": "special", "new": "simple", "topic": "Como são as regras dentro da zona de sobreposição"},
+ "grammar": {
+  "quote": "the board rezoned the lot for mixed use without asking us first",
+  "variant": "The board changed the lot's zoning to mixed use and never consulted us.",
+  "gap": "The board rezoned the lot for mixed use ___ asking us first.",
+  "right": "without",
+  "wrong": "not",
+  "rule": "Depois de without, o verbo vai para a forma -ing: without asking. Not asking não funciona como preposição nesse contexto. Rezone é o verbo para mudar a classificação de uso de um terreno, e mixed use combina moradia e comércio.",
+  "before": "The board rezoned the lot for mixed use.",
+  "after": "The board rezoned the lot for office use.",
+  "task": "Escreva duas frases para uma audiência: uma criticando uma mudança de zoneamento com without e outra propondo uma condição, como um height limit mais baixo.",
+  "sample": "The board rezoned the lot without consulting the neighbors. I would support the project if the height limit were lowered by two stories.",
+  "change": "Reescreva de modo a defender a mudança: The board rezoned the lot after asking the neighbors."
+ },
+ "story": "Elena Vasquez had lived on Alder Street for thirty-one years, and she had never spoken at a public hearing. But when the notice arrived, announcing that the planning board would rezone the lot beside hers for mixed use, she read it four times and then began to draft a statement. The developer wanted an eight-story building with shops below and apartments above, under a density bonus granted to projects that included affordable units.\n\nAt the hearing, the developer’s attorney spoke smoothly about the comprehensive plan and the overlay district, as though the neighborhood had invited the tower. Elena waited her turn. She wasn’t against housing; her own daughter had spent two years searching for a place she could afford. Her objection was narrower and, she hoped, harder to dismiss. The floor area ratio would allow a wall of concrete within ten feet of her lot line, and the site plan showed no setback at all.\n\n“I’m not asking you to say no,” she told the board. “I’m asking you to lower the height limit by two stories and move the building back.” A board member asked whether the change would make the project unprofitable. Elena admitted she did not know, but she added that a neighborhood that accepts every plan without question soon has no voice left.\n\nThe board delayed its vote. Two weeks later, it approved a revised site plan, six stories and a garden along the boundary. Elena attended the opening, and she brought a plant.",
+ "words": "density bonus = bônus de densidade · floor area ratio = coeficiente de aproveitamento · lot line = divisa do terreno · height limit = limite de altura",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Elena não se opôs ao projeto como um todo, mas pediu ajustes específicos e obteve um resultado de meio-termo.", "wrong": "Elena conseguiu barrar o projeto inteiro com um abaixo-assinado dos vizinhos.", "why": "Ela pede redução de altura e recuo, e a comissão aprova uma versão revisada com seis andares e um jardim."},
+  {"q": "Qual era o problema concreto da planta do projeto?", "right": "Permitia um paredão de concreto a poucos metros da divisa, sem recuo.", "wrong": "Previa um estacionamento subterrâneo maior que o terreno.", "why": "O texto diz que o coeficiente permitiria uma parede a dez pés da divisa e que a planta não mostrava nenhum recuo."},
+  {"q": "O que se pode inferir sobre a postura de Elena ao dizer que não sabe se a mudança tornaria o projeto inviável?", "right": "Ela é honesta sobre o que ignora e mantém o foco no interesse da vizinhança.", "wrong": "Ela esconde dados financeiros para favorecer o incorporador.", "why": "Ela admite não saber, mas argumenta que um bairro que aceita tudo sem questionar perde a voz."}],
+ "mission": {
+  "mission": "Você mora perto de um terreno que será reclassificado para uso misto e vai falar em uma audiência pública. Escreva de 4 a 6 frases: apresente-se, diga o que aceita no projeto, explique sua principal objeção e proponha uma condição concreta.",
+  "hint": "Use zoning, height limit, lot line ou floor area ratio, e uma estrutura como I'm not against..., but.",
+  "model": "Good evening. I've lived next to this lot for thirty years, and I'm not against housing. My objection is that the site plan leaves no setback from my lot line, and the height limit is too generous for a street this narrow. I would support the project if the building were lowered by two stories and moved back ten feet. I hope the board will consider this before it votes.",
+  "surprise": "A board member asks: \"If we lower the height, the developer may withdraw. Would you accept that risk?\"",
+  "adapt": "Responda com um argumento que equilibre interesse público e interesse do bairro.",
+  "reply": "I'd accept that risk, since a better-designed project is better for everyone, including future residents. If the developer withdraws, another will come.",
+  "live": "Com o professor, simule uma audiência de três minutos: um morador e um membro da comissão debatem uma mudança de zoneamento."
+ },
+ "turn": {"index": 4, "offTopic": "The film hits its stride after the first forty minutes.", "why": "O morador acabou de reclamar que a comissão reclassificou o terreno sem consultar os vizinhos; a resposta seguinte pede desculpas e cita os engenheiros. O ritmo de um filme não tem relação com isso."},
+ "examples": {}
+},
+{
+ "n": 110,
+ "listen": {"index": 1, "fact": "O pedido de arquivamento da advogada quase funcionou", "distractor": "O pedido de arquivamento da advogada foi aceito pelo juiz", "question": "O que a testemunha diz sobre o pedido de arquivamento?"},
+ "change": {"source": 3, "old": "autopsy", "new": "toxicology", "topic": "O tipo de exame que, com o laudo, decidiu o dia"},
+ "grammar": {
+  "quote": "The judge had to adjourn the hearing",
+  "variant": "The judge was forced to suspend the session before deciding.",
+  "gap": "The judge had to ___ the hearing before ruling.",
+  "right": "adjourn",
+  "wrong": "adjourned",
+  "rule": "Depois de had to, o verbo fica no infinitivo sem to: had to adjourn. Adjourn significa suspender ou encerrar temporariamente uma audiência ou sessão. O passado fica em had, não no verbo principal.",
+  "before": "The judge had to adjourn the hearing.",
+  "after": "The judge had to adjourn the session.",
+  "task": "Escreva duas frases sobre um julgamento simulado: uma com adjourn e outra com cross examine ou leading question.",
+  "sample": "The judge had to adjourn the hearing for lunch. The attorney tried to cross examine the witness with a leading question.",
+  "change": "Reescreva no passado: The judge must adjourn the hearing before ruling."
+ },
+ "story": "Professor Renata Castellanos had organized the mock trial for years, and this time she gave the role of expert witness to a quiet engineer named Felix, who had never spoken in front of more than five people. His expert report, thirty pages on a collapsed footbridge, was excellent. His nerves, she suspected, were not.\n\nThe prosecutor’s opening statement was theatrical; the defense attorney’s legal brief was airtight, and her motion to dismiss almost ended the proceeding before it began. The judge, played by a retired teacher, denied it and ordered the case file opened. When it was time to cross examine Felix, the defense attorney asked a leading question: “Isn’t it true that the bolts were fine?” Felix paused, then answered, “I cannot agree with that framing.” The room went silent, and Renata, watching from the back, felt a small flush of pride.\n\nThen the prosecutor, trying to help, cited case law that did not apply, and the defense attorney pounced. For several minutes everything unraveled. Felix could have stayed quiet, but he raised his hand and politely corrected the citation himself, which made the prosecutor blush and the judge laugh.\n\nAfterward Renata asked him how he had managed. “I read my own report again on the train,” he said. “Everything else was just somebody asking me to repeat it.” She wrote his name at the top of her list for next year’s panel.",
+ "words": "expert witness = perito, testemunha especialista · leading question = pergunta sugestiva · motion to dismiss = pedido de arquivamento · case law = jurisprudência",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Felix, apesar do nervosismo, mostrou domínio do seu laudo e reagiu bem a perguntas capciosas num julgamento simulado.", "wrong": "Felix desistiu de depor depois que o advogado de defesa o interrompeu várias vezes.", "why": "Ele rejeita a pergunta sugestiva, corrige a citação e mostra segurança porque conhece bem o próprio laudo."},
+  {"q": "O que Felix fez diante da pergunta sugestiva?", "right": "Recusou educadamente a formulação da pergunta.", "wrong": "Concordou imediatamente para evitar conflito.", "why": "Ele responde que não pode concordar com aquele enquadramento."},
+  {"q": "O que se pode inferir da resposta final de Felix?", "right": "Ele se preparou relendo o próprio laudo, e isso lhe deu confiança.", "wrong": "Ele decorou todo o processo antes do julgamento simulado.", "why": "Ele diz que leu o laudo no trem e que o resto era só repetir o que já sabia."}],
+ "mission": {
+  "mission": "Você será a testemunha especialista em um julgamento simulado do seu curso e o advogado adversário tentará confundi-lo(a) com uma pergunta sugestiva. Escreva de 4 a 6 frases: responda com firmeza e educação, corrija a premissa da pergunta e retome o que consta no seu laudo.",
+  "hint": "Use expert report, leading question, cross examine e uma fórmula cortês como with respect ou I'm afraid I can't agree.",
+  "model": "With respect, I cannot agree with the way that question is framed. My expert report states that the bolts showed corrosion, and I can point to the page if the court wishes. A simple yes or no would be misleading. I would be glad to explain each finding, and I will stay within what the evidence supports.",
+  "surprise": "The attorney says: \"Just answer the question, doctor. Yes or no?\"",
+  "adapt": "Mantenha-se firme sem ser hostil, e peça permissão para explicar.",
+  "reply": "I'd be happy to, your Honor, but a yes or no would misstate the evidence. May I please explain briefly?",
+  "live": "Com o professor, reproduza uma interrogação em que um de vocês faz perguntas sugestivas e o outro responde como perito."
+ },
+ "turn": {"index": 4, "offTopic": "The hinged lid needs a second dependent claim.", "why": "A pergunta era se o parecer com ressalva do auditor mudou a opinião de alguém; a resposta seguinte fala do alerta sobre controles internos. A tampa articulada e suas reivindicações não têm relação com o júri."},
+ "examples": {}
+}
+]
