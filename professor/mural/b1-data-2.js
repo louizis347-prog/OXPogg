@@ -333,8 +333,8 @@
       "A parte do corpo que pode estar dormente"
     ],
     "grammar": [
-      "I described the pain to the physician, and he checked my foot.",
-      "I told the physician about the pain, and he checked my foot.",
+      "I described the pain to the physician, and he checked my knee and my foot.",
+      "I told the physician about the pain, and he checked my knee and my foot.",
       "The doctor explained the diagnosis ___ me very slowly.",
       "to",
       "for",

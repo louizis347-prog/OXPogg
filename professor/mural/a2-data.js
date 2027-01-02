@@ -2253,8 +2253,8 @@ window.poggieA2 = [
       "O que ela vai preparar"
     ],
     "grammar": [
-      "It might rain this afternoon.",
-      "It may rain this afternoon.",
+      "It might rain on Saturday afternoon.",
+      "It may rain on Saturday afternoon.",
       "Take an umbrella. It ___ rain later.",
       "might",
       "might to",

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Learning with Poggie · Pogglot</title>
-<meta name="description" content="2.000 aulas guiadas em missões, do A1 ao B2, com homework depois de cada uma. Estude com o Poggie e, se quiser, acompanhe com um tutor.">
+<meta name="description" content="2.100 aulas em forma de mural, do A1 ao C2, com homework e progresso para cada uma. Estude com o Poggie e, se quiser, acompanhe com um tutor.">
 <meta name="theme-color" content="#0b3d36">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
@@ -18,6 +18,7 @@
 .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.tools input,.tools select{padding:10px 14px;border:3px solid var(--ink);border-radius:99px;font:700 15px 'Plus Jakarta Sans';color:var(--ink);background:#fff}.tools input{flex:1 1 180px;min-width:0}.tools select{max-width:100%;flex:1 1 180px;min-width:0}
 .stats{color:var(--mut);font-size:14px}
 .uh{margin:22px 0 10px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.uh b{font-size:18px}.uh small{color:var(--mut)}
+.lvbar{display:inline-block;vertical-align:middle;width:180px;height:12px;border-radius:99px;border:2px solid var(--ink);background:#fff;overflow:hidden}.lvbar i{display:block;height:100%;background:var(--teal)}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
 .tile{padding:0;overflow:hidden;display:flex;flex-direction:column}.tile .im{aspect-ratio:16/10;background:#12352e;position:relative}.tile img{width:100%;height:100%;object-fit:cover;display:block}
 .tile .num{position:absolute;left:8px;top:8px;padding:3px 10px;border-radius:99px;background:#12352e;color:#fff;font-size:12px;font-weight:800;border:2px solid #fff}
@@ -34,7 +35,7 @@
 <body>
 <header class="top">
   <a class="logo" href="./" aria-label="Pogglot, início"><span>P</span>Pogg<b>lot</b></a>
-  <nav aria-label="Seções"><a href="./">← Início</a><a href="universo.html">🌌 Universo</a><a href="learning-with-poggie.html" class="on">🦫 Learning with Poggie</a><a hidden style="display:none" href="homework.html">📝 Homework</a><a href="poglodict.html">🔎 PoggloDict</a><a hidden style="display:none" href="tutor.html">🎓 Tutor</a></nav>
+  <nav aria-label="Seções"><a href="./">← Início</a><a href="universo.html">🌌 Universo</a><a href="learning-with-poggie.html" class="on">🦫 Learning with Poggie</a><a href="homework.html">📝 Meu homework</a><a href="poglodict.html">🔎 PoggloDict</a><a hidden style="display:none" href="tutor.html">🎓 Tutor</a></nav>
 </header>
 
 <div class="hero">
@@ -79,14 +80,19 @@ var E=LWP.esc,$=function(s){return document.querySelector(s)},CUR=[],lvl='A1',un
 var LV=['A1','A2','B1','B2','C1','C2'];
 $('#lv').innerHTML=LV.map(function(l){return'<button type="button" data-l="'+l+'" aria-pressed="'+(l==='A1')+'">'+l+'</button>'}).join('');
 function pad(n){return String(n).padStart(3,'0')}
+var P=LWP.rd('lwp-prog',{});
+function pr(n){return P[lvl+'-'+n]||null}
+function hwc(n){var h=LWP.hwOf(lvl,n);return h?' '+h.c+'/'+h.tt:''}
+function chip(n){var p=pr(n),h=LWP.hwOf(lvl,n);if(p&&p.s>=6)return'<span class="st">'+(h&&h.c>=h.tt?'✅ Aula + homework':'✅ Concluída')+'</span>';if(p&&p.s>=1)return'<span class="st" style="background:#b6531d">▶ Passo '+Math.min(p.s,5)+' de 5</span>';return''}
+function levelBar(){var s=LWP.progLevel(lvl),pc=Math.round(s.done/350*100);return'<div class="lvbar" title="'+s.done+' de 350 aulas concluídas"><i style="width:'+pc+'%"></i></div><span class="fine"> '+s.done+' de 350 aulas concluídas no '+lvl+(s.going?' · '+s.going+' em andamento':'')+'</span>'}
 function units(){var o='<option value="0">Todas as aulas</option>';for(var i=0;i<CUR.length;i+=10)o+='<option value="'+(i/10+1)+'">Aulas '+(i+1)+' a '+Math.min(i+10,CUR.length)+'</option>';$('#un').innerHTML=o}
-function draw(){var f=CUR.filter(function(c){return(!unit||Math.ceil(c.n/10)===unit)&&(!q||(c.title+' '+c.goal+' '+c.grammar).toLowerCase().indexOf(q)>-1)});
+function draw(){P=LWP.rd('lwp-prog',{});var f=CUR.filter(function(c){return(!unit||Math.ceil(c.n/10)===unit)&&(!q||(c.title+' '+c.goal+' '+c.grammar).toLowerCase().indexOf(q)>-1)});
  var part=f.slice(0,shown),last=-1,h='',open=false;
  part.forEach(function(c){var b=Math.ceil(c.n/10);if(b!==last){if(open)h+='</div>';last=b;open=true;h+='<div class="uh"><b>Aulas '+((b-1)*10+1)+' a '+Math.min(b*10,CUR.length)+'</b></div><div class="tiles">'}
   var id=lvl+'-'+pad(c.n);
-  h+='<article class="card tile"><div class="im"><img loading="lazy" src="professor/mural/img/'+id+'/cena.webp" alt="" onerror="this.style.visibility=\'hidden\'"><span class="num">'+lvl+' · Lição '+pad(c.n)+'</span></div><div class="bd"><h3>'+E(c.title)+'</h3><p>'+E(c.goal)+'</p><div class="ac"><a class="btn teal" href="professor/mural/index.html?l='+lvl+'&n='+c.n+'">▶ Aula</a></div></div></article>'});
+  h+='<article class="card tile"><div class="im"><img loading="lazy" src="professor/mural/img/'+id+'/cena.webp" alt="" onerror="this.style.visibility=\'hidden\'"><span class="num">'+lvl+' · Lição '+pad(c.n)+'</span>'+chip(c.n)+'</div><div class="bd"><h3>'+E(c.title)+'</h3><p>'+E(c.goal)+'</p><div class="ac"><a class="btn teal" href="professor/mural/index.html?l='+lvl+'&n='+c.n+'">'+(pr(c.n)&&pr(c.n).s>=6?'▶ Rever':pr(c.n)&&pr(c.n).s>=1?'▶ Continuar':'▶ Aula')+'</a><a class="btn ghost" href="homework.html?l='+lvl+'&n='+c.n+'">📝 Homework'+hwc(c.n)+'</a></div></div></article>'});
  if(open)h+='</div>';$('#out').innerHTML=h||'<div class="empty">Nenhuma aula encontrada.</div>';
- $('#more').hidden=f.length<=shown;$('#cnt').textContent=f.length+' aula'+(f.length===1?'':'s')+' no '+lvl+(q?' para “'+q+'”':'')+'. Total: 2.100 aulas, do A1 ao C2.'}
+ $('#more').hidden=f.length<=shown;$('#cnt').innerHTML=E(f.length+' aula'+(f.length===1?'':'s')+' no '+lvl+(q?' para “'+q+'”':'')+'. Total: 2.100 aulas, do A1 ao C2.')+'<br>'+levelBar()}
 function load(l){if(CACHE[l]){CUR=CACHE[l];units();draw();return}
  $('#cnt').textContent='Carregando as aulas…';
  fetch('professor/mural/data/'+l+'.json').then(function(r){return r.json()}).then(function(d){CACHE[l]=d;if(l===lvl){CUR=d;units();draw()}}).catch(function(){$('#cnt').textContent='Não consegui carregar as aulas agora. Tente de novo em instantes.'})}

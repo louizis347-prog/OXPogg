@@ -1687,8 +1687,8 @@
       "O que é melhor neste celular"
     ],
     "grammar": [
-      "I want THIS one!",
-      "I want THAT one!",
+      "THIS one is the best!",
+      "THAT one is the best!",
       "The red phone is better. I want ___ one!",
       "this",
       "these",
@@ -2664,9 +2664,9 @@
   {
     "listen": [
       "4",
-      "O lagarto é alimentado duas vezes por semana.",
-      "O lagarto é alimentado todos os dias.",
-      "Com que frequência o lagarto come?"
+      "O furão é alimentado duas vezes por semana.",
+      "O furão é alimentado todos os dias.",
+      "Com que frequência o furão come?"
     ],
     "change": [
       "8",
@@ -2675,8 +2675,8 @@
       "O preço do aquário"
     ],
     "grammar": [
-      "how often do you feed the lizard?",
-      "How often does he eat?",
+      "how often do you feed the ferret?",
+      "How often does it eat?",
       "___ fast can your dog run?",
       "How",
       "What",

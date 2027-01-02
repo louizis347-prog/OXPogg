@@ -1568,7 +1568,7 @@
   {
     "listen": [
       "1",
-      "Ele acha que um técnico mais sábio teria poupado o capitão no intervalo",
+      "Ele acha que um técnico mais sábio não teria tirado o capitão do time no intervalo",
       "Ele acha que o técnico deveria ter trocado o goleiro no início",
       "O que o falante pensa sobre o técnico no jogo?"
     ],
@@ -1579,8 +1579,8 @@
       "Quem teria virado o jogo com mais tempo"
     ],
     "grammar": [
-      "A wiser coach would have rested the captain at halftime.",
-      "If the coach had been wiser, he would have rested the captain at halftime.",
+      "A wiser coach wouldn’t have benched the captain at halftime.",
+      "If the coach had been wiser, he wouldn’t have benched the captain at halftime.",
       "___ more time, the team would have won.",
       "Given",
       "Giving",

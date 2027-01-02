@@ -1805,8 +1805,8 @@
       "O equipamento que deve ser inspecionado"
     ],
     "grammar": [
-      "Yes. The operator shall inspect it daily, and it should log the results.",
-      "Under this standard, the operator must inspect it daily and is advised to log the results.",
+      "The operator shall inspect it daily, and the results should be logged.",
+      "The operator must inspect it daily, and the results are advised to be logged.",
       "In this standard, shall is mandatory and ___ is only a recommendation.",
       "should",
       "shall",

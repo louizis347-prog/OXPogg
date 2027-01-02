@@ -46,11 +46,13 @@ textarea{resize:vertical}
   <nav aria-label="Seções"><a href="universo.html">🌌 Universo</a><a href="learning-with-poggie.html">🦫 Learning with Poggie</a><a href="homework.html" class="on">📝 Homework</a><a href="poglodict.html">🔎 PoggloDict</a><a href="tutor.html">🎓 Tutor</a></nav>
 </header>
 <div id="app"></div>
-<script src="js/lwp-share.js?v=1"></script>
+<script src="js/lwp-share.js?v=2"></script>
+<script src="js/lwp-hw.js?v=1"></script>
 <script>
 (function(){
 var $=function(s,r){return(r||document).querySelector(s)},E=LWP.esc,app=$('#app');
-var n=+(new URLSearchParams(location.search).get('n')||0);
+var qs=new URLSearchParams(location.search),n=+(qs.get('n')||0),ML=qs.get('l');if(ML&&LWP.LV.indexOf(ML)>-1&&n>=1&&n<=350)n=LWP.mid(ML,n);
+function hwHref(k){if(k>=10000){var m=LWP.mparts(k);return'homework.html?l='+m.l+'&n='+m.n}return'homework.html?n='+k}
 
 function lev(a,b){var m=a.length,k=b.length,d=[],i,j;for(i=0;i<=m;i++){d[i]=[i]}for(j=1;j<=k;j++)d[0][j]=j;
  for(i=1;i<=m;i++)for(j=1;j<=k;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][k]}
@@ -59,7 +61,7 @@ function grade(ans,target){var a=LWP.norm(ans),t=LWP.norm(target);if(!a)return 0
 /* ---------- histórico (sem n) ---------- */
 function history(){
  var list=LWP.hwList().slice().reverse(),rows=list.map(function(k){var h=LWP.hw(k);if(!h)return'';var c=cnt(h);
-  return'<a class="card" href="homework.html?n='+k+'"><img src="'+LWP.cover(k)+'" alt="" onerror="this.style.visibility=\'hidden\'"><div><b>'+E(h.title||'Aula '+k)+'</b><br><small class="fine">'+LWP.label(k)+' · '+E(h.at||'')+'</small></div><span class="pill'+(c.done>=c.total?' g':'')+'">'+c.done+'/'+c.total+(c.done>=c.total?' ✓':'')+'</span></a>'}).join('');
+  return'<a class="card" href="'+hwHref(k)+'"><img src="'+LWP.cover(k)+'" alt="" onerror="this.style.visibility=\'hidden\'"><div><b>'+E(h.title||'Aula '+k)+'</b><br><small class="fine">'+LWP.label(k)+' · '+E(h.at||'')+'</small></div><span class="pill'+(c.done>=c.total?' g':'')+'">'+c.done+'/'+c.total+(c.done>=c.total?' ✓':'')+'</span></a>'}).join('');
  app.innerHTML='<div class="head"><div class="in"><small>Learning with Poggie</small><h1>Meu homework</h1><p>As tarefas que você fez depois das aulas. Cada aula tem a sua.</p></div></div><main><h2 class="sec">Suas <em>tarefas</em></h2>'+
  (rows?'<div class="hist">'+rows+'</div>':'<div class="card"><p style="margin:0">Você ainda não abriu nenhum homework. Faça uma aula do <b>Learning with Poggie</b> e toque em <b>“📝 Meu homework”</b> (ou use o botão da lista de aulas).</p><p style="margin:14px 0 0"><a class="btn teal" href="learning-with-poggie.html">Escolher uma aula</a></p></div>')+
  (rows?'<div class="send"><h2>🎓 Acompanhamento</h2><p>Gere um link com o seu histórico para um tutor ou professor ver tudo de uma vez.</p><label for="sn">Seu nome</label><input id="sn" type="text" value="'+E(LWP.rd('lwp-student-name',''))+'" placeholder="Como o tutor te conhece"><div class="acts"><button class="btn" id="hl">🔗 Gerar link do histórico</button></div><p id="hm" role="status" style="margin-top:10px"></p></div>':'')+'</main>';
@@ -69,7 +71,7 @@ function history(){
 }
 
 /* ---------- lição ---------- */
-function cnt(h){var t=h.tasks||{},done=0;
+function cnt(h){if(h.m)return LWPHW.count(h.tasks,{read:!!h.hasRead});var t=h.tasks||{},done=0;
  if(t.shadow&&t.shadow.done)done++;
  if(t.recall&&t.recall.answers&&t.recall.answers.length&&t.recall.graded)done++;
  if(t.pattern&&(t.pattern.text||'').trim().length>=15)done++;
@@ -81,15 +83,93 @@ function cnt(h){var t=h.tasks||{},done=0;
 function pack(k,h){var t=h.tasks||{};return{n:k,title:h.title,at:h.at,upd:h.upd,lv:LWP.level(k),
  shadow:!!(t.shadow&&t.shadow.done),recall:t.recall&&t.recall.graded?{ok:t.recall.score,of:t.recall.total,a:t.recall.answers}:null,
  pattern:(t.pattern&&t.pattern.text)||'',words:(t.words&&t.words.a)||{},write:(t.write&&t.write.text)||'',qa:(t.qa&&t.qa.a)||null,speak:!!(t.speak&&t.speak.done),note:(t.speak&&t.speak.note)||'',
- review:t.review||{},msg:h.msg||'',c:cnt(h).done,tt:cnt(h).total}}
+ read:t.read&&t.read.done?{ok:t.read.score,of:t.read.total}:null,review:t.review||{},msg:h.msg||'',c:cnt(h).done,tt:cnt(h).total}}
 async function link(rep){var base=location.href.replace(/homework\.html.*$/,'tutor.html');return base+'#r='+await LWP.enc(rep)}
 function share(l,title,msgEl){
  var txt=title+'\n'+l;
  msgEl.innerHTML='<div class="acts"><button class="btn sm" id="cp">📋 Copiar link</button><a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(txt)+'">WhatsApp</a><a class="btn sm" href="mailto:?subject='+encodeURIComponent(title)+'&body='+encodeURIComponent(txt)+'">E-mail</a></div><p class="fine" style="color:#d6f5e9;margin-top:8px">O link leva o seu relatório dentro dele. Quem receber abre na página do tutor. '+(l.length>1800?'Este link é longo; se algum app cortar, copie e cole em vez de reenviar.':'')+'</p>';
  $('#cp',msgEl).onclick=function(){(navigator.clipboard?navigator.clipboard.writeText(l):Promise.reject()).then(function(){$('#cp',msgEl).textContent='✅ Copiado'},function(){prompt('Copie o link:',l)})}}
 
-if(n)LWP.fetchLesson(n).then(lesson,function(){app.innerHTML='<main><div class="card" style="margin-top:30px"><h2>Aula não encontrada</h2><p>Não consegui abrir a aula '+E(n)+'. <a href="learning-with-poggie.html">Escolha outra no catálogo.</a></p></div></main>'});
+if(n>=10000)LWP.fetchMural(n).then(mlesson,function(){app.innerHTML='<main><div class="card" style="margin-top:30px"><h2>Aula não encontrada</h2><p>Não consegui abrir esta aula. <a href="learning-with-poggie.html">Escolha outra no catálogo.</a></p></div></main>'});
+else if(n)LWP.fetchLesson(n).then(lesson,function(){app.innerHTML='<main><div class="card" style="margin-top:30px"><h2>Aula não encontrada</h2><p>Não consegui abrir a aula '+E(n)+'. <a href="learning-with-poggie.html">Escolha outra no catálogo.</a></p></div></main>'});
 else history();
+
+/* ---------- lição do mural (A1–C2 × 1–350): tarefas montadas a partir da própria aula ---------- */
+function mlesson(d){
+ var L=d.L,A=d.A,H=LWPHW.build(L,A),mid=n;
+ var h=LWP.hw(mid)||{n:mid,title:L.title,at:LWP.today(),tasks:{}};h.title=L.title;h.m=1;h.hasRead=!!H.read;var T=h.tasks;
+ T.shadow=T.shadow||{};T.recall=T.recall||{answers:[]};T.pattern=T.pattern||{};T.words=T.words||{a:{}};T.write=T.write||{checks:[]};T.speak=T.speak||{};T.review=T.review||{};if(H.read)T.read=T.read||{a:{}};
+ function save(){h.upd=LWP.today();var c=cnt(h);h.c=c.done;h.tt=c.total;LWP.hwSave(mid,h);bar()}
+ var steps={shadow:['🎧','Ouça e repita',5],recall:['🧠','Traduza de memória',5],pattern:['🧩','Use o molde',5],words:['🔤','Palavras da aula',6],read:['📖','Releia a história',5],write:['✍️','Escreva',8],speak:['🗣️','Fale',5],review:['🔁','Revisão espaçada',0]};
+ var html='<div class="head"><div class="in"><small>Homework · '+LWP.label(mid)+'</small><h1>'+E(L.title)+'</h1><p>'+E(L.goal||'')+'</p><div class="prog" aria-label="Progresso do homework"><i id="pb"></i></div><p id="pt" style="margin-top:6px;font-size:14px"></p></div></div><main>';
+ html+='<p style="margin:18px 0 0"><a class="btn sm ghost" href="professor/mural/index.html?l='+d.l+'&n='+d.n+'">← Voltar à aula</a> <a class="btn sm ghost" href="learning-with-poggie.html">Catálogo</a> <button class="btn sm ghost" onclick="print()">🖨 Imprimir / PDF</button></p>';
+ var no=0;function box(k,body,how){var s=steps[k];no++;return'<section class="card task" id="t-'+k+'"><h3><span class="n">'+no+'</span>'+s[0]+' '+s[1]+'<span class="t">'+(s[2]?'~'+s[2]+' min':'em 1, 3 e 7 dias')+'</span></h3><p class="how">'+how+'</p>'+body+'</section>'}
+ /* 1 ouça e repita: o diálogo da aula */
+ html+=box('shadow',H.shadow.map(function(l,i){return'<div class="line"><button class="play" data-say="'+i+'" aria-label="Ouvir">▶</button><div><b>'+E(l.en)+'</b><small>'+E(l.pt)+'</small></div></div>'}).join('')+'<label class="chk"><input type="checkbox" id="shd" '+(T.shadow.done?'checked':'')+'> Li em voz alta 3 vezes, imitando o áudio</label>','Ouça cada fala do diálogo da aula, depois leia junto, depois leia sem o áudio. Repita 3 vezes.');
+ /* 2 traduza de memória: falas do diálogo e frases de exemplo das palavras */
+ if(H.recall.length)html+=box('recall','<div class="recall">'+H.recall.map(function(x,i){var a=T.recall.answers[i]||'';return'<div><div class="q">'+(i+1)+'. '+E(x.cue)+'</div><div class="r"><input type="text" data-rc="'+i+'" value="'+E(a)+'" autocomplete="off" autocapitalize="off" placeholder="Escreva em inglês"><button class="btn sm" data-ck="'+i+'">Conferir</button></div><div class="res" id="rs'+i+'"></div></div>'}).join('')+'</div><p class="fine" style="margin-top:10px" id="rsum"></p>','Escreva em inglês, sem olhar a aula. Depois confira.');
+ /* 3 molde da gramática */
+ var P=H.pattern;
+ html+=box('pattern','<div class="model"><b>'+E(P.quote||P.rulePt)+'</b></div><p class="fine" style="margin:8px 0">'+E(P.rule||'')+'</p><p style="margin:8px 0"><b>'+E(P.task||'')+'</b></p><textarea id="pat" rows="4" placeholder="1. …&#10;2. …&#10;3. …">'+E(T.pattern.text||'')+'</textarea>'+(P.sample?'<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:800">Ver um exemplo (só depois de tentar)</summary><div class="model">'+E(P.sample)+'</div></details>':''),'Escreva 3 frases suas com o modelo da aula ('+E(P.rulePt)+'), usando coisas da sua vida.');
+ /* 4 palavras */
+ if(H.words.length)html+=box('words',H.words.map(function(w,i){return'<div class="line"><button class="play" data-w="'+i+'" aria-label="Ouvir">▶</button><div><b>'+E(w.en)+'</b> <small>'+E(w.pt)+'</small>'+(w.ex?'<div class="fine">Na aula: '+E(w.ex)+'</div>':'')+'<input type="text" data-wd="'+i+'" value="'+E((T.words.a||{})[w.en]||'')+'" placeholder="Uma frase sua com “'+E(w.en)+'”" autocomplete="off"><div class="res" id="wr'+i+'"></div></div></div>'}).join(''),'Escreva uma frase sua com cada palavra. Mínimo de 3 frases para contar como feita.');
+ /* 5 releitura: a história da aula e as 3 perguntas */
+ if(H.read){var rd=T.read;html+=box('read','<details'+(rd.done?'':' open')+'><summary style="cursor:pointer;font-weight:800">Ler a história da aula</summary>'+H.read.story.split(/\n\s*\n/).map(function(p){return'<p style="margin:8px 0">'+E(p)+'</p>'}).join('')+'<p><button class="play" data-story="1" aria-label="Ouvir a história">▶</button> <span class="fine">Ouvir a história</span></p></details>'+H.read.qs.map(function(q,i){var a=(rd.a||{})['q'+i];return'<div class="line" style="grid-template-columns:1fr"><div><b>'+(i+1)+'. '+E(q.q)+'</b><div class="acts" style="margin-top:6px"><button class="btn sm ghost" data-rq="'+i+'" data-o="a">'+E(q.a)+'</button><button class="btn sm ghost" data-rq="'+i+'" data-o="b">'+E(q.b)+'</button></div><div class="res" id="rq'+i+'"></div></div></div>'}).join('')+'<p class="fine" id="rqs" style="margin-top:8px"></p>','Releia a história da aula e responda às 3 perguntas. Você vê a correção na hora.')}
+ /* 6 escreva: a missão da aula */
+ var W=H.write;
+ html+=box('write','<p style="margin:0 0 8px"><b>'+E(W.task||'Escreva um pequeno texto sobre a aula.')+'</b></p>'+(W.hint?'<p class="fine" style="margin:0 0 8px">Dica: '+E(W.hint)+'</p>':'')+(W.kw.length?'<div class="kw" id="kw">'+W.kw.map(function(k){return'<span data-k="'+E(k)+'">'+E(k)+'</span>'}).join('')+'</div>':'')+'<textarea id="wtx" rows="5" placeholder="Escreva aqui em inglês">'+E(T.write.text||'')+'</textarea><p class="fine" id="wc"></p>'+(W.model?'<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:800">Ver um modelo (só depois de tentar)</summary><div class="model">'+E(W.model)+'</div></details>':''),'Escreva primeiro, depois compare com o modelo. As palavras em destaque são da aula; tente usar algumas.');
+ /* 7 fale */
+ html+=box('speak','<div class="model">'+E(H.speak.text)+'</div><div class="acts" style="margin-top:6px"><button class="btn sm" id="rec">⏺ Gravar</button><button class="btn sm ghost" id="stop" disabled>⏹ Parar</button></div><audio id="au" controls hidden style="margin-top:10px;width:100%"></audio><p class="fine" id="rmsg"></p><label class="chk"><input type="checkbox" id="spk" '+(T.speak.done?'checked':'')+'> Falei em voz alta (gravando ou não)</label><label class="fine" for="spn" style="display:block;margin-top:10px;font-weight:800">Quer deixar um recado para o tutor sobre esta tarefa? (opcional)</label><input type="text" id="spn" value="'+E(T.speak.note||'')+'" placeholder="Ex.: tive dificuldade com o som de “th”">','Grave de 30 a 60 segundos. A gravação fica só no seu aparelho (o link para o tutor não leva áudio).');
+ /* 8 revisão espaçada */
+ var base=h.at||LWP.today(),rv=[1,3,7].map(function(k){return{k:'d'+k,d:LWP.addDays(base,k)}});
+ html+=box('review','<div class="rev">'+rv.map(function(r){return'<label class="'+(T.review[r.k]?'on':'')+'"><input type="checkbox" data-rv="'+r.k+'" '+(T.review[r.k]?'checked':'')+'><b>'+LWP.fmt(r.d)+'</b><span>'+(r.k==='d1'?'Dia 1':r.k==='d3'?'Dia 3':'Dia 7')+'</span></label>'}).join('')+'</div>','Nessas datas, refaça a tarefa 2 sem olhar. Marque quando fizer. O espaçamento ajuda a memória a durar.');
+ html+='<section class="send" id="send"><h2>🎓 Enviar ao tutor</h2><p>Se você estuda com um tutor ou professor, gere um link com este homework. Ele abre na página do tutor, vê suas respostas e devolve um retorno.</p><label for="nm">Seu nome</label><input id="nm" type="text" value="'+E(LWP.rd('lwp-student-name',''))+'" placeholder="Como o tutor te conhece"><label for="ms">Mensagem para o tutor (opcional)</label><textarea id="ms" rows="2" placeholder="Dúvidas, o que achou difícil…">'+E(h.msg||'')+'</textarea><div class="acts"><button class="btn" id="mk">🔗 Gerar link para o tutor</button></div><div id="sm" role="status" style="margin-top:12px"></div><p class="fine" style="color:#d6f5e9">Só vai o que você escreveu aqui e o seu nome, e só quando você compartilhar o link. Não há conta nem servidor.</p></section></main>';
+ app.innerHTML=html;
+ function showFb(){var f=h.fb;if(!f||!f.text)return;var old=$('#fbk');if(old)old.remove();var m=document.createElement('section');m.id='fbk';m.className='card task done';m.innerHTML='<h3><span class="n">💬</span> Retorno do seu tutor</h3><p class="how">'+E(f.by||'Tutor')+' · '+E(f.at||'')+'</p><div class="model" style="white-space:pre-wrap">'+E(f.text)+'</div>';var mn=$('main');mn.insertBefore(m,mn.children[1])}
+ if(/^#fb=/.test(location.hash)){LWP.dec(location.hash.slice(4)).then(function(f){if(f&&f.n===mid&&f.text){h.fb={text:f.text,by:f.by,at:f.at};save();showFb()}}).catch(function(){})}
+ showFb();
+ function bar(){var c=cnt(h);$('#pb').style.width=Math.round(c.done/c.total*100)+'%';$('#pt').textContent=c.done+' de '+c.total+' tarefas feitas'+(c.done>=c.total?' ✅ Homework completo!':'');
+  var ok={shadow:T.shadow.done,recall:T.recall.graded,pattern:(T.pattern.text||'').trim().length>=15,words:Object.keys(T.words.a||{}).filter(function(k){return(T.words.a[k]||'').trim().length>3}).length>=3,read:T.read&&T.read.done,write:(T.write.text||'').trim().length>=20,speak:T.speak.done};
+  Object.keys(ok).forEach(function(k){var s=$('#t-'+k);if(s)s.classList.toggle('done',!!ok[k])})}
+ bar();
+ function rqShow(i,o){var q=H.read.qs[i],r=$('#rq'+i),good=o===q.ok;[].forEach.call(document.querySelectorAll('[data-rq="'+i+'"]'),function(b){b.disabled=true;b.classList.toggle('teal',b.dataset.o===q.ok)});r.className='res '+(good?'good':'bad');r.innerHTML=(good?'✅ Certo! ':'❌ Não foi essa. ')+E(q.why||'')}
+ function rqSum(){var rd=T.read;if(!rd)return;var got=Object.keys(rd.a||{}).length;if(got>=H.read.qs.length){var sc=H.read.qs.filter(function(q,i){return rd.a['q'+i]===q.ok}).length;rd.done=true;rd.score=sc;rd.total=H.read.qs.length;$('#rqs').textContent='Você acertou '+sc+' de '+rd.total+'.'}}
+ if(H.read){Object.keys(T.read.a||{}).forEach(function(k){rqShow(+k.slice(1),T.read.a[k])});rqSum()}
+ app.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+  if(b.dataset.say!=null)LWP.speak(H.shadow[+b.dataset.say].en);
+  if(b.dataset.w!=null)LWP.speak(H.words[+b.dataset.w].en,.8);
+  if(b.dataset.story)LWP.speak(H.read.story.replace(/\n\s*\n/g,' '));
+  if(b.dataset.rq!=null){var i=+b.dataset.rq;if((T.read.a||{})['q'+i])return;T.read.a['q'+i]=b.dataset.o;rqShow(i,b.dataset.o);rqSum();save()}
+  if(b.dataset.ck!=null){var i2=+b.dataset.ck,inp=$('[data-rc="'+i2+'"]'),g=grade(inp.value,H.recall[i2].target),r=$('#rs'+i2);T.recall.answers[i2]=inp.value;
+   r.className='res '+(g===2?'good':g===1?'near':'bad');r.innerHTML=g===2?'✅ Perfeito!':g===1?'🟡 Quase: '+E(H.recall[i2].target):'❌ Resposta: '+E(H.recall[i2].target);
+   T.recall.res=T.recall.res||[];T.recall.res[i2]=g;var all=H.recall.every(function(_,j){return(T.recall.res||[])[j]!=null});
+   if(all){T.recall.graded=true;T.recall.total=H.recall.length;T.recall.score=T.recall.res.filter(function(x){return x>=1}).length;$('#rsum').textContent='Você acertou '+T.recall.score+' de '+H.recall.length+'.'}
+   save()}});
+ app.addEventListener('input',function(e){var t=e.target;
+  if(t.id==='pat'){T.pattern.text=t.value;save()}
+  else if(t.dataset.wd!=null){var w=H.words[+t.dataset.wd].en;(T.words.a=T.words.a||{})[w]=t.value;var ok=LWP.norm(t.value).indexOf(LWP.norm(w))>-1,r=$('#wr'+t.dataset.wd);r.className='res '+(ok?'good':'');r.textContent=t.value.trim()?(ok?'✅ Usou a palavra':'Inclua a palavra “'+w+'” na frase'):'';save()}
+  else if(t.id==='wtx'){T.write.text=t.value;kw();save()}
+  else if(t.id==='spn'){T.speak.note=t.value;save()}
+  else if(t.id==='ms'){h.msg=t.value;save()}
+  else if(t.id==='nm'){LWP.wr('lwp-student-name',t.value)}});
+ app.addEventListener('change',function(e){var t=e.target;
+  if(t.id==='shd'){T.shadow.done=t.checked;save()}
+  else if(t.id==='spk'){T.speak.done=t.checked;save()}
+  else if(t.dataset.rv){T.review[t.dataset.rv]=t.checked;t.closest('label').classList.toggle('on',t.checked);save()}});
+ function kw(){var tx=LWP.norm(T.write.text||'');var words=tx?tx.split(' ').length:0;$('#wc').textContent=words+' palavra'+(words===1?'':'s');
+  document.querySelectorAll('#kw span').forEach(function(s){s.classList.toggle('on',(' '+tx+' ').indexOf(' '+LWP.norm(s.dataset.k)+' ')>-1)})}
+ kw();
+ (T.recall.res||[]).forEach(function(g,i){if(g==null||!H.recall[i])return;var r=$('#rs'+i);if(!r)return;r.className='res '+(g===2?'good':g===1?'near':'bad');r.innerHTML=g===2?'✅ Perfeito!':g===1?'🟡 Quase: '+E(H.recall[i].target):'❌ Resposta: '+E(H.recall[i].target)});
+ if(T.recall.graded)$('#rsum').textContent='Você acertou '+T.recall.score+' de '+T.recall.total+'.';
+ (function(){var mr,chunks=[];
+  $('#rec').onclick=async function(){try{var st=await navigator.mediaDevices.getUserMedia({audio:true});mr=new MediaRecorder(st);chunks=[];mr.ondataavailable=function(ev){chunks.push(ev.data)};
+   mr.onstop=function(){st.getTracks().forEach(function(t){t.stop()});var a=$('#au');a.src=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType}));a.hidden=false;$('#spk').checked=true;T.speak.done=true;save();$('#rmsg').textContent='Gravado. Ouça e compare com a aula.'};
+   mr.start();$('#rec').disabled=true;$('#stop').disabled=false;$('#rmsg').textContent='Gravando…'}catch(err){$('#rmsg').textContent='Não consegui usar o microfone. Fale em voz alta e marque a caixa abaixo.'}};
+  $('#stop').onclick=function(){if(mr&&mr.state!=='inactive')mr.stop();$('#rec').disabled=false;$('#stop').disabled=true}})();
+ $('#mk').onclick=async function(){var name=$('#nm').value.trim();LWP.wr('lwp-student-name',name);h.msg=$('#ms').value;save();
+  var l=await link({v:1,kind:'one',name:name,at:LWP.today(),items:[pack(mid,h)]});share(l,'Homework '+LWP.label(mid)+' · '+L.title,$('#sm'))};
+ save();
+}
 
 function lesson(d){
  var P=d.pages,by=function(k){return P.filter(function(p){return p.kind===k})},

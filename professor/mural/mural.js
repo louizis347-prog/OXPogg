@@ -172,11 +172,18 @@
     $$('.card').forEach(function (c) { c.dataset.pg = '1'; });
     step = 0; paint();
   }
+  /* atalho para o homework da aula; fica em destaque quando a aula termina */
+  function hwLink() {
+    var a = $('#hwl'); if (!a) return;
+    a.href = '../../homework.html?l=' + L.level + '&n=' + L.n; a.classList.toggle('pulse', step >= 6);
+    var h = window.LWP && LWP.hwOf(L.level, L.n); a.textContent = '📝 Homework' + (h ? ' ' + h.c + '/' + h.tt : '');
+  }
   function fitTitle() {
     var t = $('#title'), n = L.title.length; t.style.fontSize = n > 40 ? '28px' : n > 28 ? '34px' : '40px';
   }
   function paint() {
     var done = step >= 6;
+    try { if (window.LWP && L) { LWP.progSet(L.level, L.n, step); hwLink(); } } catch (e) {}
     $('#title').textContent = done ? 'Aula concluída! Parabéns!' : L.title; fitTitle();
     $('#tag').textContent = 'LEARNING WITH POGGIE · ' + L.level + ' · AULA ' + L.n;
     $('#nextLabel').textContent = LABELS[step];
