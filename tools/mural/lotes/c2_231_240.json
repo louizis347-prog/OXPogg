@@ -1,0 +1,362 @@
+[
+ {
+  "n": 231,
+  "listen": {"index": 3, "fact": "Que o total é n mais um, ao quadrado", "distractor": "Que o total é n ao quadrado mais um", "question": "O que a explicação conclui depois de somar dois n mais um?"},
+  "change": {"source": 1, "old": "trivial", "new": "base", "topic": "Como se chama o primeiro caso que deve ser conferido na indução"},
+  "grammar": {
+   "quote": "it follows that the total is n plus one, squared",
+   "variant": "Therefore, the total is n plus one, squared.",
+   "gap": "Suppose p is even; it ___ that p squared is even.",
+   "right": "follows",
+   "wrong": "follow",
+   "rule": "A expressão fixa é it follows that, com o verbo no singular porque o sujeito é it. Ela liga uma etapa da prova à anterior, como se dissesse que o passo seguinte é consequência necessária.",
+   "before": "Suppose n is odd; it follows that n squared is odd.",
+   "after": "Suppose n is odd; it follows that n squared is even.",
+   "task": "Escreva duas frases de prova: uma começando com Suppose, for contradiction e outra com it follows that.",
+   "sample": "Suppose, for contradiction, that the list of primes is finite. It follows that we can multiply them all and add one.",
+   "change": "Reescreva com without loss of generality: We may assume that a is the smaller number."
+  },
+  "story": "Inês Carvalho had agreed to cover a colleague’s geometry class for one afternoon, and she expected nothing more demanding than a quiet review. Then a student named Rafael raised his hand and announced, with the serenity of a sixteen-year-old who has watched too many videos, that the square root of two was “obviously” a fraction, and that mathematicians were merely being stubborn.\n\nRather than dismiss him, Inês picked up the marker. “Suppose, for contradiction, that it is a fraction, p over q, in lowest terms,” she said. “Then p squared equals two q squared, so p squared is even, and it follows that p is even too. Since two divides p squared, p must be divisible by two. Without loss of generality, we may write p as two k.” Rafael folded his arms. “That’s a lot of words for one line.” She kept going: q squared turned out to be even as well, so the fraction was not in lowest terms after all. By then the room had gone quiet.\n\n“But you skipped the trivial case,” Rafael said, hoping for a flaw. Inês smiled. “There is none to skip; this argument has no base to check, only a contradiction to reach.” She wrote Q.E.D. beneath the last line with a flourish, though she suspected that nobody in the back row knew what the letters meant.\n\nAfterward, the regular teacher found the board covered in symbols and sent an amused email. Inês replied that she had won the argument but lost ten minutes of the lesson plan. Rafael, to everyone’s surprise, asked whether the same method could show that every number has a prime factor and that there are infinitely many primes. She promised to show him, provided he read the proof twice before arguing with it.",
+  "words": "divisible = divisível · prime factor = fator primo · flourish = floreio, gesto elegante · stubborn = teimoso",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Inês enfrenta a dúvida de um aluno conduzindo, passo a passo, uma prova por contradição.", "wrong": "Inês descobre que o aluno tinha razão e que a raiz de dois é uma fração.", "why": "O texto mostra que a hipótese de uma fração em termos mínimos leva a uma contradição, e o aluno fica em silêncio."},
+   {"q": "Por que a fração deixa de estar em termos mínimos?", "right": "Porque p e q acabam sendo ambos pares.", "wrong": "Porque p ao quadrado é ímpar.", "why": "Inês mostra que p é par e, depois, que q ao quadrado também é par, então os dois são divisíveis por dois."},
+   {"q": "O que se pode inferir sobre a reação final de Rafael?", "right": "Ele deixou de desafiar por teimosia e passou a ter curiosidade pelo método.", "wrong": "Ele continuou achando que a prova era palavrório inútil.", "why": "Ao perguntar se o método prova que há infinitos primos, Rafael mostra interesse genuíno, e Inês o convida a ler a prova com atenção."}
+  ],
+  "mission": {
+   "mission": "Um colega de estudos acha que a prova da raiz de dois é só um jogo de palavras. Explique em voz alta, em 4 a 6 frases, como uma prova por contradição funciona, usando a linguagem própria de provas.",
+   "hint": "Comece com Suppose, for contradiction, depois encadeie as etapas com it follows that e feche com Q.E.D.",
+   "model": "Suppose, for contradiction, that the square root of two is a fraction in lowest terms. Then p squared is twice q squared, so p squared is even, and it follows that p is even too. Without loss of generality, we write p as two k, and the same reasoning shows that q is even as well. That contradicts lowest terms, so the assumption fails. Q.E.D.",
+   "surprise": "Your classmate asks: \"But why is it enough to assume the fraction is in lowest terms? Couldn't it be written another way?\"",
+   "adapt": "Responda justificando a escolha dos termos mínimos, de forma breve e paciente, sem perder o rigor.",
+   "reply": "Any fraction can be reduced, so we lose nothing by starting from lowest terms. That is the point of the phrase without loss of generality: it narrows the case without changing the claim.",
+   "live": "Com o professor, escolha outra prova curta (por exemplo, a soma de dois pares é par) e conduza-a em voz alta, usando Suppose e it follows that."
+  },
+  "turn": {"index": 5, "offTopic": "I think the library closes at six on Fridays.", "why": "A fala propõe provar a contrapositiva no problema quatro, e a resposta natural retoma esse enunciado; o horário da biblioteca não tem relação com a prova."},
+  "examples": {}
+ },
+ {
+  "n": 232,
+  "listen": {"index": 1, "fact": "O sistema falha, mas tê-la não garante nada", "distractor": "A democracia continua funcionando normalmente", "question": "Segundo Aiko, o que acontece quando se tira a imprensa livre?"},
+  "change": {"source": 5, "old": "vacuous", "new": "weak", "topic": "Como ficaria a tese se a lista fosse incompleta"},
+  "grammar": {
+   "quote": "Necessary but not sufficient.",
+   "variant": "It is needed, but it is not enough.",
+   "gap": "A free press is necessary but not ___ for democracy.",
+   "right": "sufficient",
+   "wrong": "sufficiently",
+   "rule": "Depois de is/are, a construção necessary but not sufficient pede um adjetivo: sufficient. O advérbio sufficiently modifica verbos ou adjetivos, mas aqui falta um adjetivo para completar a ideia de condição.",
+   "before": "Fertile soil is a necessary condition for a good harvest.",
+   "after": "Fertile soil is a sufficient condition for a good harvest.",
+   "task": "Formule uma definição com if and only if, por exemplo sobre números pares.",
+   "sample": "A number is even if and only if it is divisible by two.",
+   "change": "Reescreva usando necessary but not sufficient: Rain is needed for a flood, but rain alone does not guarantee one."
+  },
+  "story": "Noor Haddad had run the Lindqvist Scholarship for eleven years, and she had never dreaded an email as much as the one from Mr. Bailey. His daughter, Tess, had a 3.9 GPA, and the rules said a 3.5 was required. “Then she qualifies,” he wrote, with the confidence of a man who had read only half the handbook.\n\nNoor replied patiently. A 3.5 was a necessary condition, but not a sufficient one. An applicant also had to show financial need, provide two references, and write an essay. “A strong GPA is necessary but not sufficient,” she explained. “By itself, it settles nothing.” Mr. Bailey answered that the handbook should then say so plainly, and Noor, to her irritation, had to admit that the wording was vague. The committee had once written that students qualify “if and only if” they meet the criteria, yet the list of criteria appeared on a different page.\n\nWhat troubled her was a deeper problem. If the rule were read literally, it would be nearly vacuous: anyone could claim to satisfy the condition and point to any number they liked. Noor spent the weekend rewriting the rules so that each requirement stood alone and the word “all” appeared where it should. She also wrote a one-paragraph summary for families, in plain language.\n\nOn Monday she sent Mr. Bailey the new version and a short apology for the confusion. Tess turned out to have strong references and a moving essay, so the committee approved her anyway. Mr. Bailey sent flowers, but Noor kept the handbook on her desk, open to the page she had fixed.",
+  "words": "by itself = por si só · satisfy the condition = cumprir a condição · vacuous = vazio, sem conteúdo · vague = vago",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Ter uma nota alta é necessário, mas não basta para receber a bolsa, e Noor precisa deixar as regras mais claras.", "wrong": "Noor decide recusar todos os candidatos com nota inferior a 3,9.", "why": "O texto mostra que a nota de 3,5 é só uma das exigências e que Noor reescreve o regulamento para evitar confusão."},
+   {"q": "Além da nota, o que a candidata precisava apresentar?", "right": "Necessidade financeira, duas cartas de referência e um ensaio.", "wrong": "Uma entrevista e um projeto de pesquisa.", "why": "Noor lista financial need, two references e an essay como requisitos adicionais."},
+   {"q": "O que se pode inferir sobre o regulamento antes da revisão?", "right": "Ele tinha redação ambígua, com os critérios espalhados em páginas diferentes.", "wrong": "Ele era claro, e o pai simplesmente não o leu.", "why": "Noor admite que a redação era vaga e que a lista de critérios ficava em outra página, por isso ela reescreve o texto."}
+  ],
+  "mission": {
+   "mission": "Um candidato a um programa de intercâmbio acha que a média alta já garante a vaga. Escreva de 4 a 6 frases explicando, com tato, a diferença entre condição necessária e suficiente e o que ainda falta.",
+   "hint": "Use necessary but not sufficient, by itself e if and only if, e cite pelo menos dois outros requisitos.",
+   "model": "I understand why you expected a place, but a high GPA is necessary but not sufficient. By itself, it does not guarantee admission. You are accepted if and only if you also submit two references and complete the interview. I would recommend asking your professors now, since the deadline is close.",
+   "surprise": "The applicant replies: \"So my grades don't matter at all?\"",
+   "adapt": "Corrija o exagero com precisão: as notas importam, mas não decidem sozinhas.",
+   "reply": "They matter a great deal; without them you would not be considered at all. They simply don't decide the outcome alone.",
+   "live": "Com o professor, dê um exemplo do dia a dia de condição necessária mas não suficiente (como ter uma chave e abrir uma porta)."
+  },
+  "turn": {"index": 4, "offTopic": "Let's move the rehearsal to the small auditorium on Tuesday.", "why": "A pergunta é se a lista e a tese original são logicamente equivalentes, e a resposta seguinte trata disso; mudar o ensaio de sala não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 233,
+  "listen": {"index": 3, "fact": "Cerca de quarenta por cento, por isso um erro do tipo II era provável", "distractor": "Cerca de noventa por cento, por isso o resultado era confiável", "question": "Que poder estatístico o estudo tinha, segundo a fala?"},
+  "change": {"source": 3, "old": "sixty", "new": "six hundred", "topic": "O número de pacientes do estudo"},
+  "grammar": {
+   "quote": "a type II error was likely",
+   "variant": "We probably missed a real effect.",
+   "gap": "With only sixty patients, the study was ___, so a real effect could easily be missed.",
+   "right": "underpowered",
+   "wrong": "overpowered",
+   "rule": "Underpowered descreve um estudo com amostra pequena demais para detectar um efeito real. Overpowered seria o contrário e não explica por que um efeito real passaria despercebido.",
+   "before": "The result does not reach significance at the 0.05 level.",
+   "after": "The result does not reach significance at the 0.01 level.",
+   "task": "Escreva duas frases sobre um resultado limítrofe: uma dizendo o que o valor p mostra e outra dizendo o que ele não prova.",
+   "sample": "A p-value of 0.06 is borderline significant, so we cannot reject the null hypothesis. It does not prove that the drug has no effect.",
+   "change": "Reescreva de forma cautelosa: The drug works."
+  },
+  "story": "Leila Haddad had covered health for the newspaper for nine years, and she had learned to distrust any press release that used the word “significantly” before the second paragraph. The one on her screen announced that a new sleep drug “significantly reduced anxiety” in older patients. It did not mention that the trial had failed to reach significance overall.\n\nShe called the lead author, Dr. Brandt, who was refreshingly candid. The full study had a p-value of 0.08, so it missed the significance level. Then the team had split the data into subgroups, and in one of them, women over seventy, the value happened to dip below 0.05. “That’s p-hacking, frankly,” Dr. Brandt admitted. “Slice the data enough ways and a false positive, a type I error, is almost guaranteed. The company wrote that release, not me.”\n\nLeila faced a dilemma. Her editor wanted a headline by five, and a promising drug made a better story than a borderline one. Yet she had also spoken to a daughter whose mother was desperate for any treatment. The effect, even if real, was two points on a twenty-point scale, hardly clinically meaningful.\n\nShe decided to write the cautious version. Her article said that the study was underpowered, that the overall result was borderline significant, and that a larger trial was needed. The editor grumbled about the lost clicks. But by Friday, three other outlets had corrected their stories, and Dr. Brandt sent a one-line email: “Thank you for not making me look like a fool.”",
+  "words": "p-hacking = manipular análises até o p sair bom · subgroup = subgrupo · underpowered = com poder estatístico insuficiente · candid = franco",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Leila escolhe divulgar um resultado com cautela em vez de exagerar o efeito de um medicamento.", "wrong": "Leila prova que o remédio não funciona e exige que a empresa o retire do mercado.", "why": "O artigo dela diz que o estudo tinha poder insuficiente e que o resultado era limítrofe, sem afirmar nem negar a eficácia."},
+   {"q": "Como o valor p abaixo de 0,05 apareceu no comunicado?", "right": "Ele surgiu em um subgrupo específico, depois que os dados foram divididos.", "wrong": "Ele veio da análise completa do estudo com todos os pacientes.", "why": "O valor geral era 0,08; só o subgrupo de mulheres acima de setenta anos ficou abaixo de 0,05."},
+   {"q": "O que se pode inferir sobre o comunicado à imprensa?", "right": "Ele foi redigido pela empresa para enfatizar o resultado mais favorável.", "wrong": "Ele foi escrito por Dr. Brandt, que queria exagerar o efeito.", "why": "O pesquisador diz que a empresa escreveu o comunicado, não ele, o que indica uma escolha de ênfase comercial."}
+  ],
+  "mission": {
+   "mission": "Seu chefe quer divulgar que um novo método de ensino \"melhorou significativamente\" as notas, mas o resultado é limítrofe. Escreva de 4 a 6 frases propondo uma formulação honesta.",
+   "hint": "Use borderline significant, underpowered e clinically meaningful (ou educationally meaningful), e sugira um estudo maior.",
+   "model": "I would avoid saying that the method improved grades significantly. The result is borderline significant, and the study was underpowered, with only forty students. The average gain is also small, so it may not be meaningful in practice. I suggest we report the confidence interval and plan a larger trial before making any claim.",
+   "surprise": "Your boss answers: \"But the parents want good news, and the school board meets tomorrow.\"",
+   "adapt": "Mantenha a posição, mas ofereça uma frase positiva e verdadeira que possa ser usada amanhã.",
+   "reply": "We can honestly say that early results are encouraging and that a larger study is under way. That is positive, and it is true.",
+   "live": "Com o professor, pratique explicar, em linguagem simples, o que um valor p de 0,06 quer dizer e o que ele não quer dizer."
+  },
+  "turn": {"index": 4, "offTopic": "I'd rather postpone the meeting until the printer is fixed.", "why": "Hana sugere dividir os dados por idade, e a resposta seguinte critica exatamente isso como p-hacking; falar da impressora não responde à proposta."},
+  "examples": {}
+ },
+ {
+  "n": 234,
+  "listen": {"index": 1, "fact": "Quebra com faturas vazias", "distractor": "Demora demais para carregar", "question": "Qual é o problema apontado no comentário bloqueante?"},
+  "change": {"source": 3, "old": "awful", "new": "fine", "topic": "Como o revisor descreve o nome da variável tmp2"},
+  "grammar": {
+   "quote": "don't hold up the merge",
+   "variant": "Go ahead and merge; this is not urgent.",
+   "gap": "Nit: rename this variable, but this comment is not ___ the merge.",
+   "right": "blocking",
+   "wrong": "blocked",
+   "rule": "Um comentário blocking é o que impede a aprovação. O particípio blocked descreveria algo que foi impedido, e não o comentário em si. Por isso, com a ideia de não atrasar o merge, usamos blocking.",
+   "before": "One blocking comment: it crashes on empty invoices.",
+   "after": "One blocking comment: it crashes on empty orders.",
+   "task": "Escreva dois comentários de revisão: um nit e um blocking comment, cada um com uma justificativa breve.",
+   "sample": "Nit: this variable name is unclear, so please rename it. Blocking: this function crashes on an empty list, so we need a guard before merging.",
+   "change": "Reescreva de modo mais educado: This code is bad."
+  },
+  "story": "Priyanka Rao had reviewed hundreds of pull requests, but the one open on her screen at four o’clock on the day before Thanksgiving made her hesitate. Tomasz, a junior developer, had rewritten the billing module, and the tests were green. Half the team was already on the road, and the release freeze began at five. Everything in her body said to type LGTM and tell him to ship it.\n\nThen she noticed a loop that assumed every customer had at least one invoice. With an empty list, the code would crash, and the failure would hit precisely on the busiest shopping weekend of the year. It was an edge case nobody had written a unit test for. Priyanka could easily have let it go, but she knew what a crash would cost.\n\nShe wrote one blocking comment, explaining the problem and suggesting a fix, and added two nits about variable names so that the review did not feel like an attack. She also admitted, in a separate note, that the whole module was tech debt she had postponed for two years, and that a full refactor was out of scope today. Tomasz replied within ten minutes. He added a guard, wrote the missing test, and resolved a small merge conflict with a colleague’s branch.\n\nAt 4:50 Priyanka wrote the words she had wanted to write an hour earlier: “LGTM. Ship it.” The release went out quietly. On Monday, the error dashboard showed zero crashes, and Tomasz left a note on her desk: “Thanks for the blocking comment. It would have been a long weekend.”",
+  "words": "blocking comment = comentário que bloqueia a aprovação · edge case = caso extremo · tech debt = dívida técnica · guard = proteção (no código)",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Priyanka resiste à pressa e bloqueia a aprovação até que um erro grave seja corrigido.", "wrong": "Priyanka aprova o código às pressas e resolve os erros depois do feriado.", "why": "Ela escreve um comentário bloqueante, espera a correção e só então escreve LGTM."},
+   {"q": "Que problema havia no código de Tomasz?", "right": "O laço supunha que todo cliente tinha ao menos uma fatura, então quebraria com uma lista vazia.", "wrong": "O código tinha um conflito de merge que impedia a compilação.", "why": "O texto diz que o laço falharia com uma lista vazia; o conflito de merge era um detalhe menor, resolvido depois."},
+   {"q": "O que se pode inferir sobre a escolha de incluir dois nits?", "right": "Ela quis equilibrar a crítica séria com observações leves para que a revisão parecesse construtiva.", "wrong": "Ela queria atrasar a aprovação para sair mais tarde.", "why": "O narrador explica que os nits foram acrescentados para que a revisão não parecesse um ataque."}
+  ],
+  "mission": {
+   "mission": "Você precisa revisar o pull request de um colega novo que está com pressa antes de uma entrega. Escreva de 4 a 6 frases, com um comentário bloqueante e um nit, mantendo um tom respeitoso.",
+   "hint": "Use blocking comment, nit, edge case e termine com a condição para dizer LGTM.",
+   "model": "Thanks for the quick turnaround. I have one blocking comment: the function crashes on an empty list, which is an edge case we will hit in production. Could you add a guard and a unit test? Nit: tmp2 is a confusing name, but that should not hold up the merge. Once the tests pass, I will write LGTM right away.",
+   "surprise": "Your colleague replies: \"We don't have time for a unit test. Can we just ship it and fix it later?\"",
+   "adapt": "Mantenha o bloqueio, mas ofereça um caminho mais rápido, como um teste mínimo.",
+   "reply": "I understand the time pressure, but a crash on launch would cost more. A five-line test is enough, and I can review it within ten minutes.",
+   "live": "Com o professor, simule a leitura de um comentário de revisão duro e responda de forma profissional, sem ficar na defensiva."
+  },
+  "turn": {"index": 3, "offTopic": "I'm going to order lunch from the new Thai place today.", "why": "O revisor acabou de pedir que a variável seja renomeada sem atrasar o merge, e a resposta natural é confirmar que isso foi feito; o almoço não tem relação com o código."},
+  "examples": {}
+ },
+ {
+  "n": 235,
+  "listen": {"index": 3, "fact": "Oitenta e um por cento", "distractor": "Noventa e oito por cento", "question": "Qual foi a acurácia do modelo nas fotos de outra fazenda?"},
+  "change": {"source": 3, "old": "eight hundred", "new": "two thousand", "topic": "A quantidade de fotos separadas para o teste final"},
+  "grammar": {
+   "quote": "That score was overfitting",
+   "variant": "The model had memorized the examples instead of learning the pattern.",
+   "gap": "The model scored perfectly on the training set, but it performed poorly on the ___ data.",
+   "right": "held-out",
+   "wrong": "held-on",
+   "rule": "Held-out descreve dados separados, que o modelo não viu durante o treino. Eles mostram se o aprendizado generaliza. A forma held-on não existe nesse uso.",
+   "before": "The model scored perfectly on the training set.",
+   "after": "The model scored perfectly on the validation set.",
+   "task": "Escreva duas frases comparando o desempenho no conjunto de treino e em dados separados, e explique o que a diferença sugere.",
+   "sample": "The model reached ninety-nine percent on the training set, but only seventy percent on held-out data. That gap suggests overfitting.",
+   "change": "Reescreva de forma mais técnica: The model just memorized the answers."
+  },
+  "story": "Sofia Marchetti had been a data scientist at a regional hospital for two years, and the result on her screen was the best of her career. Her model detected pneumonia in chest X-rays with ninety-nine percent accuracy on the training set. Her manager, Dr. Okafor, wanted to present it to the board on Thursday.\n\nSofia, however, felt uneasy. The validation set had given eighty-four percent, a noticeable drop, and she could not say why. She ran an ablation, removing parts of the image one region at a time, and found that the model was looking at a small tag in the corner of the scans. That tag marked X-rays taken with a portable machine, used for the sickest patients. The model had learned the tag, not the lungs. It was classic overfitting to a shortcut, and the class imbalance, with few healthy scans from the portable machine, made it worse.\n\nThe dilemma was obvious. If she reported the truth, the launch would slip by months, and her manager’s enthusiasm would cool. If she stayed quiet, the model could mislead doctors in the emergency room. She prepared a held-out batch from another hospital and cropped the tags from every image, and the accuracy fell to seventy-one percent.\n\nOn Thursday, she presented both numbers side by side. Dr. Okafor frowned, then asked how long a proper fix would take. Six months, she said, plus a request for new ground truth labels from radiologists. The board approved the budget, and Sofia’s honest slide became the talk of the building.",
+  "words": "overfitting = sobreajuste · ablation = ablação · held-out = separado, não usado no treino · ground truth = verdade de referência",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Sofia descobre que seu modelo parecia excelente por aprender um atalho e decide apresentar os resultados reais.", "wrong": "Sofia prova que o modelo é confiável e consegue aprovação imediata para usá-lo.", "why": "A ablação revela que o modelo olhava uma etiqueta na imagem, e Sofia apresenta os dois números ao conselho."},
+   {"q": "O que a ablação revelou?", "right": "O modelo se baseava em uma etiqueta que indicava o tipo de aparelho, não nos pulmões.", "wrong": "O modelo ignorava totalmente as imagens dos pacientes mais graves.", "why": "O texto explica que a etiqueta marcava radiografias feitas em aparelho portátil, usado nos casos mais graves."},
+   {"q": "O que se pode inferir sobre a postura de Sofia?", "right": "Ela prefere um resultado honesto e mais lento a um resultado impressionante e enganoso.", "wrong": "Ela queria sabotar o projeto do gerente.", "why": "O narrador mostra que ela corre risco de atrasar o projeto, mas escolhe proteger os pacientes e mostra ao conselho os dois números."}
+  ],
+  "mission": {
+   "mission": "Seu modelo tem ótima nota no treino, mas cai muito em dados novos. Escreva de 4 a 6 frases para a equipe, explicando o problema e propondo dois passos para investigar.",
+   "hint": "Use overfitting, held-out, ablation e training set; proponha um teste concreto.",
+   "model": "Our model scores almost perfectly on the training set, but the held-out data tells a different story, so I suspect overfitting. Before we present anything, I suggest running an ablation to see which features it really relies on. We should also collect a second held-out batch from another source. Until then, we should not call the result reliable.",
+   "surprise": "Your manager says: \"The demo is tomorrow. Can't we just show the training score?\"",
+   "adapt": "Discorde com firmeza e educação e proponha uma alternativa honesta para a demonstração.",
+   "reply": "I'd rather not, because it would be misleading. We could show both scores and explain that we are still validating the model.",
+   "live": "Com o professor, explique em poucas frases, para um público leigo, por que nota alta no treino não garante bom desempenho."
+  },
+  "turn": {"index": 4, "offTopic": "The conference dinner starts at seven, right?", "why": "A pergunta é se o desbalanceamento empurrou a fronteira de decisão, e a resposta seguinte aborda isso; perguntar sobre o jantar da conferência não responde nada."},
+  "examples": {}
+ },
+ {
+  "n": 236,
+  "listen": {"index": 1, "fact": "Às nove e dois, e às nove e dez já havia um pico de latência", "distractor": "Às nove e dez, e às nove e vinte já havia um pico de latência", "question": "Quando a configuração desatualizada entrou no ar, e o que se viu depois?"},
+  "change": {"source": 3, "old": "outdated", "new": "missing", "topic": "Como o endereço no arquivo de configuração é descrito"},
+  "grammar": {
+   "quote": "it was a contributing factor",
+   "variant": "It made the problem worse, but it did not start it.",
+   "gap": "The retry storm made things worse, but it was only a contributing ___, not the root cause.",
+   "right": "factor",
+   "wrong": "reason",
+   "rule": "A expressão técnica é contributing factor, um fator que agrava o problema sem ser a causa raiz. Contributing reason não é usada nesse sentido e soaria estranho em um relatório de incidente.",
+   "before": "The root cause was one outdated address in the config file.",
+   "after": "The root cause was one outdated password in the config file.",
+   "task": "Escreva duas frases de um relatório: uma identificando a causa raiz e outra identificando um fator contribuinte.",
+   "sample": "The root cause was a stale configuration file that was never updated. The retry storm was a contributing factor because it overloaded the server.",
+   "change": "Reescreva sem apontar culpados: Carlos broke the system."
+  },
+  "story": "At 7:40 on a Saturday morning, Nadia Petrova’s phone buzzed with a message that no site reliability engineer wants: tickets for the year’s biggest concert were on sale, and the checkout page had stopped loading. By the time she reached her laptop, the timeline of events already showed a latency spike, followed by a cascade of errors that reached the payment service.\n\nThe cause turned out to be modest. An intern named Lukas had deployed a stale configuration late on Friday, pointing the checkout to an old server. Then thousands of customers kept refreshing, and the apps launched a retry storm that made everything worse. The problem went undetected for half an hour, partly because the team received two hundred alerts a week and had learned to ignore them. It was a textbook case of alert fatigue.\n\nThe temptation was obvious. The director wanted a name for the weekly report, and Lukas, shaken, offered to resign. Nadia refused to write it that way. “A single engineer pressed one button,” she told the director. “But our process let one stale file take down checkout, and nobody was warned.” She insisted on a blameless post-incident review and spent Sunday mapping each failure mode, from the unreviewed deploy to the muted alerts.\n\nThe report did not please everyone, but it changed things. The team added a check that blocked outdated addresses, trimmed the alert list to twenty useful messages, and scheduled a drill. Lukas stayed. Three months later, he caught the next bad configuration himself, and the director, somewhat sheepishly, asked Nadia to present her method to the whole company.",
+  "words": "stale configuration = configuração desatualizada · retry storm = tempestade de novas tentativas · alert fatigue = fadiga de alertas · blameless = sem culpados",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Nadia defende uma análise sem culpados que foque nas falhas do processo, e não em uma pessoa.", "wrong": "Nadia demite o estagiário e mostra como o sistema deveria funcionar.", "why": "Ela se recusa a apontar Lukas como culpado e mapeia os modos de falha do processo; Lukas continua na equipe."},
+   {"q": "Por que a falha ficou sem ser detectada por meia hora?", "right": "Porque os engenheiros recebiam alertas demais e haviam aprendido a ignorá-los.", "wrong": "Porque o sistema de alertas estava desligado desde sexta-feira.", "why": "O texto aponta fadiga de alertas: duzentos alertas por semana, a maioria inútil."},
+   {"q": "O que se pode inferir sobre o diretor no final?", "right": "Ele mudou de ideia e passou a valorizar o método de Nadia.", "wrong": "Ele continuou achando que o estagiário deveria ser punido.", "why": "Ao pedir, meio sem jeito, que ela apresente seu método à empresa, o diretor reconhece o valor da abordagem."}
+  ],
+  "mission": {
+   "mission": "Uma falha derrubou o serviço da sua equipe por uma hora. Escreva de 4 a 6 frases para o relatório pós-incidente, distinguindo a causa raiz de um fator contribuinte, em tom sem culpados.",
+   "hint": "Use root cause, contributing factor, timeline of events e blameless; descreva o que o sistema permitiu, não quem errou.",
+   "model": "The root cause was a stale configuration that pointed checkout to an old server. The retry storm was a contributing factor, because it multiplied the load. According to the timeline of events, the problem went undetected for thirty minutes. This review is blameless: it describes what our process allowed, not who made the change. We will add an automated check and reduce the number of alerts.",
+   "surprise": "A manager writes: \"I still need to know who pushed the change. Leadership will ask.\"",
+   "adapt": "Responda com diplomacia: você pode dar o fato, mas sem transformá-lo em culpa individual.",
+   "reply": "The change log already shows which account deployed it, and that is a fact, not a verdict. The report should focus on why our process allowed it.",
+   "live": "Com o professor, pratique contar uma falha passada (real ou inventada) em ordem cronológica, separando causa raiz e fatores contribuintes."
+  },
+  "turn": {"index": 4, "offTopic": "I think the cafeteria should open earlier on Mondays.", "why": "A pergunta é por que a falha se propagou para os pagamentos e se o gateway é um ponto único de falha; a resposta seguinte aborda isso, e o horário da cantina não tem relação."},
+  "examples": {}
+ },
+ {
+  "n": 237,
+  "listen": {"index": 5, "fact": "Não é uma previsão, é um \"e se\" que define uma forçante diferente", "distractor": "É uma previsão exata do que as pessoas vão fazer", "question": "Como a cientista descreve um cenário de emissões?"},
+  "change": {"source": 1, "old": "fifty", "new": "five hundred", "topic": "Quantas vezes o modelo é rodado no conjunto"},
+  "grammar": {
+   "quote": "Each scenario sets a different forcing",
+   "variant": "Every scenario assumes a different level of emissions.",
+   "gap": "A narrow uncertainty envelope does not mean ___ certainty; it may hide shared assumptions.",
+   "right": "complete",
+   "wrong": "completely",
+   "rule": "Antes de um substantivo (certainty), usamos o adjetivo complete. O advérbio completely modifica verbos e adjetivos, não substantivos. Por isso, complete certainty é a forma correta.",
+   "before": "We run the model fifty times as an ensemble.",
+   "after": "We run the model fifty times as a single simulation.",
+   "task": "Escreva duas frases para leigos: uma explicando o que é um cenário de emissões e outra dizendo o que ele não é.",
+   "sample": "An emissions scenario is a what-if about future pollution. It is not a prediction of what people will actually do.",
+   "change": "Reescreva com cautela: The temperature will rise by two degrees."
+  },
+  "story": "Elena Vargas, the city planner of a coastal town, needed a single number. The council was meeting in three weeks to decide how high to build a new sea wall, and every councilor kept asking the same question: how much will the water rise? She had spent a month with climate projections and received, instead of an answer, a spread of values that ranged from thirty to ninety centimeters.\n\nShe drove to the university and asked Dr. Emeka Eze to explain why the numbers would not converge. “That’s the uncertainty envelope,” he said, drawing it on a napkin. “We run the model many times as an ensemble, under different emissions scenarios. The scenarios are not forecasts; they are what-ifs about how much carbon the world will emit.” He added that the coarse grid cell of the global model was far too large for her town, so he had applied downscaling to sharpen the picture, even though that introduced additional error.\n\nElena’s instinct was to pick the middle value and move on. Dr. Eze shook his head. “If you build for the average and the high scenario occurs, you’ll be rebuilding in thirty years.” She thought of the council’s budget, then of the flooded streets her own children had walked through the previous spring.\n\nAt the meeting, she did not present a single figure. She presented the envelope, explained each scenario in plain words, and recommended a design that could be raised later if the high path materialized. One councilor complained that this sounded like hedging. Elena answered that hedging was precisely what responsible planning meant when the future was a range, not a point. The council approved the flexible wall by a narrow vote.",
+  "words": "uncertainty envelope = faixa de incerteza · emissions scenario = cenário de emissões · downscaling = regionalização · grid cell = célula da grade",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Elena aprende a apresentar a incerteza climática como uma faixa e propõe um projeto flexível.", "wrong": "Elena consegue um número exato do aumento do mar e constrói o muro com base nele.", "why": "O texto mostra que ela apresenta o envelope de incerteza e recomenda um muro que possa ser elevado depois."},
+   {"q": "Para que serve a regionalização (downscaling), segundo o texto?", "right": "Para refinar a escala do modelo global e dar mais nitidez ao cenário da cidade, embora acrescente erro.", "wrong": "Para eliminar a incerteza dos cenários de emissões.", "why": "O Dr. Eze diz que a célula da grade global era grande demais e que a regionalização dá nitidez à imagem, mas traz erro adicional."},
+   {"q": "O que se pode inferir sobre o vereador que falou em hedging?", "right": "Ele via a cautela como indecisão, enquanto Elena a via como responsabilidade.", "wrong": "Ele concordava totalmente com a proposta de Elena.", "why": "Ele reclamou, e Elena respondeu que, diante de uma faixa de futuros, cobrir riscos é planejar com responsabilidade."}
+  ],
+  "mission": {
+   "mission": "Um vereador pede um único número para o aumento do nível do mar. Escreva de 4 a 6 frases explicando, em linguagem simples, por que você apresenta uma faixa e como ela deve ser lida.",
+   "hint": "Use uncertainty envelope, ensemble, emissions scenario e baseline period; diga o que a faixa mostra e o que ela não mostra.",
+   "model": "I understand that a single number is easier, but the model gives us an uncertainty envelope instead. We run an ensemble of simulations under different emissions scenarios, and the spread shows what is plausible. The envelope is measured against a clear baseline period, so the numbers are comparable. If we choose a design that can be raised later, we are protected in either case.",
+   "surprise": "The councilor answers: \"Scientists always hedge. Why should I trust a range?\"",
+   "adapt": "Responda com um exemplo do cotidiano e sem tom defensivo.",
+   "reply": "Weather forecasts work the same way: a seventy percent chance of rain is a range of outcomes, and it still helps you decide whether to bring an umbrella.",
+   "live": "Com o professor, explique o que é um cenário de emissões a alguém que nunca estudou ciência, em 4 frases."
+  },
+  "turn": {"index": 6, "offTopic": "Could you remind me when the next city council meeting is?", "why": "O jornalista pergunta o que fazer quando a célula da grade tem cem quilômetros de largura; a resposta seguinte fala de regionalização, e a data da reunião é outro assunto."},
+  "examples": {}
+ },
+ {
+  "n": 238,
+  "listen": {"index": 4, "fact": "Um linfonodo envolvido e nenhum sinal de metástase", "distractor": "Três linfonodos envolvidos e sinais de metástase", "question": "O que o exame de estadiamento mostra?"},
+  "change": {"source": 0, "old": "left", "new": "right", "topic": "O lado do pulmão onde está o tumor"},
+  "grammar": {
+   "quote": "I'm afraid the results show a small tumor",
+   "variant": "Unfortunately, the results show a small tumor.",
+   "gap": "I'm afraid the results ___ a small tumor in your left lung.",
+   "right": "show",
+   "wrong": "shows",
+   "rule": "O sujeito é the results, plural, então o verbo fica sem s: show. A abertura I'm afraid suaviza a notícia e funciona como um aviso prévio antes da informação difícil.",
+   "before": "I'm afraid the results show a small tumor.",
+   "after": "I'm afraid the results suggest a small tumor.",
+   "task": "Escreva duas frases para dar uma notícia difícil: um aviso prévio e a informação em si, com empatia.",
+   "sample": "I'm afraid I have difficult news. The scan shows a small growth, and we will go through what this means for you.",
+   "change": "Reescreva com mais delicadeza: You have a serious problem."
+  },
+  "story": "Dr. Mateus Lima had practiced the conversation for a week. In the teaching hospital’s simulation room, an actor had played a patient who wept, a patient who shouted, and a patient who said nothing at all. He had memorized the steps: sit down, fire a warning shot, say the result, and stop talking. Yet when Mrs. Ferreira entered his office, the script felt like a costume that no longer fit.\n\nShe was seventy-three, a retired seamstress, and she had brought her neighbor Celia for company. Mateus took a breath. “I’m afraid the scan shows something we need to talk about,” he said. It was the warning shot, and he watched her shoulders drop before he finished. “It is a small tumor in the left breast. It does not appear to have spread to any lymph node, and that is good news.” He stopped and let the silence sit, though it was the longest of his career.\n\nMrs. Ferreira asked a question he had not rehearsed: “What does this mean for me? Will I still be able to sew?” Mateus realized that she was not asking about metastasis or staging. She wanted to know about her life. He answered honestly that treatment would be demanding, but that many patients returned to their hobbies within months. Then he offered to go over her treatment options another day, if she needed time to take it in.\n\nAfter she left, he wrote two lines in his notebook: let it sink in, and answer the question they actually ask. Weeks later, Mrs. Ferreira sent him a tiny pillow she had sewn, with his initials on it. It sat on his desk for years.",
+  "words": "warning shot = aviso prévio · lymph node = linfonodo · take it in = assimilar · treatment options = opções de tratamento",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um jovem médico aprende, na prática, que dar uma má notícia exige empatia e atenção à pergunta real do paciente.", "wrong": "Um médico descobre que o roteiro de simulação funciona perfeitamente em qualquer consulta.", "why": "O roteiro parece \"uma fantasia que não serve mais\", e a lição final é responder à pergunta que o paciente de fato faz."},
+   {"q": "Qual foi a pergunta inesperada de Mrs. Ferreira?", "right": "Se ela ainda poderia costurar depois do tratamento.", "wrong": "Se o tumor tinha se espalhado para outros órgãos.", "why": "Ela pergunta o que a notícia significa para sua vida, não sobre estadiamento ou metástase."},
+   {"q": "O que o presente final sugere?", "right": "Que ela se sentiu respeitada e acolhida pela forma como o médico conduziu a conversa.", "wrong": "Que ela queria trocar de médico e deixou o travesseiro como despedida.", "why": "Ela mandou um travesseiro com as iniciais dele, gesto de gratidão, e ele o guardou por anos."}
+  ],
+  "mission": {
+   "mission": "Você precisa dizer a um familiar que um exame deu um resultado preocupante (invente a situação, sem detalhes médicos reais). Escreva de 4 a 6 frases com um aviso prévio, a informação e uma oferta de tempo e apoio.",
+   "hint": "Use I'm afraid, warning shot (ou \"I have difficult news\"), let it sink in e treatment options; não use jargão.",
+   "model": "I have some difficult news, and I'd like to share it gently. I'm afraid the results show a small problem that needs treatment. It is serious, but it is treatable, and we caught it early. Please take your time to let it sink in. We can talk about the treatment options whenever you are ready.",
+   "surprise": "The relative asks: \"Just tell me straight. What does this mean for me?\"",
+   "adapt": "Passe para um registro mais direto e claro, mantendo o acolhimento.",
+   "reply": "It means you will need surgery, followed by a short course of treatment. The outlook is good, and I will be with you at every step.",
+   "live": "Com o professor, pratique uma versão curta de uma conversa difícil (por exemplo, recusar um pedido importante) com aviso prévio e empatia."
+  },
+  "turn": {"index": 5, "offTopic": "Could you hand me the pen on the desk, please?", "why": "O paciente pede um momento para assimilar a notícia, e a resposta seguinte concede esse tempo; pedir uma caneta ignora a fala e soa insensível."},
+  "examples": {}
+ },
+ {
+  "n": 239,
+  "listen": {"index": 5, "fact": "Que a detecção perturba a partícula, e que a medição é um problema mais profundo", "distractor": "Que a consciência humana altera o resultado do experimento", "question": "O que o físico diz sobre o efeito do observador?"},
+  "change": {"source": 1, "old": "probability", "new": "color", "topic": "O que acompanha cada resultado na lista"},
+  "grammar": {
+   "quote": "in layman's terms",
+   "variant": "in plain language, for people outside the field",
+   "gap": "Can you explain it ___ layman's terms?",
+   "right": "in",
+   "wrong": "on",
+   "rule": "A expressão fixa é in layman's terms, com a preposição in. Ela pede uma explicação simples, sem jargão, para quem não é da área.",
+   "before": "The electron is in a superposition of places.",
+   "after": "The electron is in a superposition of states.",
+   "task": "Escreva duas frases: uma explicação técnica e outra in layman's terms sobre a mesma ideia.",
+   "sample": "Technically, the system is in a superposition of states. In layman's terms, it has not settled on one answer yet.",
+   "change": "Reescreva em linguagem simples: The wavefunction encodes the probabilities of all outcomes."
+  },
+  "story": "Yusuf Demir was three months from finishing his physics PhD, and he felt he understood quantum mechanics rather well. Then his sister’s wedding dinner arrived, and Uncle Selim, a retired bus driver with a famous appetite for arguments, leaned across the table. “So, professor, is it true that the moon isn’t there when nobody looks at it?”\n\nYusuf’s first instinct was to begin with the wavefunction and the measurement problem, but the words died in his mouth when he saw twenty guests waiting politely. He had a choice: win the argument with jargon or explain the idea in layman’s terms. He decided to try the harder option. “Think of a coin spinning in the air,” he said. “While it spins, it is neither heads nor tails. Physicists describe that with a superposition: the quantum state lists every outcome with a probability. The moon is not vanishing; it is the tiniest things, like electrons, that behave this way.”\n\nUncle Selim was not satisfied. “And this spooky action that Einstein hated?” Yusuf hesitated. Entanglement was difficult to wrap your head around even for specialists. He finally said, “Imagine two gloves packed in separate boxes. Open one and find the left glove, and you instantly know that the other is the right. Nothing traveled between the boxes.” He added that the analogy was imperfect, and that he would rather say so than pretend.\n\nThe table went quiet for a moment, and then his grandmother said, “I finally understood something in physics.” Uncle Selim raised his glass. “Fine, you win,” he said, “but next year you explain the moon again.”",
+  "words": "in layman's terms = em termos leigos · superposition = superposição · entanglement = emaranhamento · wrap your head around = conseguir entender",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Yusuf escolhe explicar física quântica com analogias simples em vez de usar jargão para vencer uma discussão.", "wrong": "Yusuf desiste de explicar e muda de assunto para evitar brigas em família.", "why": "Ele decide explicar em termos leigos, usa as analogias da moeda e das luvas e admite que elas são imperfeitas."},
+   {"q": "Qual analogia Yusuf usa para o emaranhamento?", "right": "Duas luvas guardadas em caixas separadas.", "wrong": "Uma moeda girando no ar.", "why": "A moeda é usada para a superposição; as luvas nas caixas ilustram o emaranhamento."},
+   {"q": "O que se pode inferir sobre a atitude de Yusuf ao dizer que a analogia era imperfeita?", "right": "Ele valoriza a honestidade intelectual e prefere admitir limites a exagerar.", "wrong": "Ele estava inseguro e queria que o tio o corrigisse.", "why": "O narrador diz que ele preferia dizer isso a fingir, o que mostra compromisso com a precisão."}
+  ],
+  "mission": {
+   "mission": "Um amigo que trabalha com marketing pergunta o que é a superposição quântica. Escreva de 4 a 6 frases que a expliquem em termos leigos, com uma analogia e uma ressalva sobre seus limites.",
+   "hint": "Use in layman's terms, superposition, quantum state e uma comparação; acrescente \"the analogy is imperfect\".",
+   "model": "In layman's terms, superposition means that a quantum system can be in several possible states at once until it is measured. Think of a spinning coin that is not yet heads or tails. The quantum state lists every outcome with its probability. The analogy is imperfect, because a real coin always has a definite side, but it helps you picture the idea.",
+   "surprise": "Your friend asks: \"So does the cat in the box really die and live at the same time?\"",
+   "adapt": "Corrija o mito com delicadeza e explique o que o experimento mental queria ilustrar.",
+   "reply": "Not exactly. Schrödinger meant it as a warning: if we carry quantum rules to everyday objects, we reach absurd conclusions.",
+   "live": "Com o professor, explique outro conceito técnico da sua área em termos leigos, em 4 frases e com uma analogia."
+  },
+  "turn": {"index": 4, "offTopic": "Did you remember to bring the microphone cables today?", "why": "O apresentador pergunta se a consciência muda o resultado ao medir, e a resposta seguinte trata disso como mito; a pergunta sobre os cabos muda de assunto."},
+  "examples": {}
+ },
+ {
+  "n": 240,
+  "listen": {"index": 8, "fact": "O julgamento fecha às quatro e o grande prêmio sai às cinco", "distractor": "O julgamento fecha às cinco e o grande prêmio sai às seis", "question": "Quais horários o juiz menciona?"},
+  "change": {"source": 1, "old": "classifier", "new": "scanner", "topic": "O que rotula a folha em cerca de dois segundos"},
+  "grammar": {
+   "quote": "I used a held-out batch",
+   "variant": "I tested on photos the model had never seen.",
+   "gap": "It overfit at first, so I used a ___ batch the model had never seen.",
+   "right": "held-out",
+   "wrong": "held-on",
+   "rule": "Held-out se refere a dados separados, que o modelo não viu no treino, e serve para testar se ele generaliza. A forma held-on não existe nesse uso.",
+   "before": "The p-value is 0.03, but the effect size is tiny.",
+   "after": "The p-value is 0.03, but the effect size is large.",
+   "task": "Escreva duas frases para os jurados: uma sobre o valor p e outra sobre o tamanho do efeito.",
+   "sample": "The p-value is 0.03, which suggests a real difference. However, the effect size is small, so I would not overstate it.",
+   "change": "Reescreva em termos leigos: The model overfit the training set."
+  },
+  "story": "Tomasz Kowalski had been up since five, and his tabletop rig was finally ready for the science fair. A small camera photographed a tomato leaf, and a classifier labeled it healthy or diseased in two seconds. He had built a scale model of the greenhouse beside it, and a hand-lettered poster explained what every part did. All he needed was one judge who would stop and listen.\n\nThat judge turned out to be Ms. Whitfield, a retired biologist with sharp eyes. She asked for a live demo, and the rig, as if it had heard her, froze. The screen flashed an error. Tomasz felt his face warm, but he remembered his own trial run from the night before. “May I show you the held-out results instead?” he asked. “Honestly, the score dropped from ninety-eight to eighty-one percent once the model saw photos it had never seen. That was overfitting, and I’d rather show you the real number.”\n\nMs. Whitfield leaned closer. “And the effect size?” He explained that the p-value of 0.03 looked impressive, but the difference between the old and new model was modest. “In layman’s terms, it helps a little, not a lot,” he said. She smiled for the first time.\n\nThe rig restarted while he was still talking, and the demo worked perfectly. At five o’clock, the grand prize went to a team with a robotic arm, and the blue ribbon to a solar oven. Tomasz received an honorable mention, with a note from Ms. Whitfield on the back: “For telling the truth about your own results. That is rarer than any prize.”",
+  "words": "live demo = demonstração ao vivo · held-out = separado, não usado no treino · tabletop = de bancada · honorable mention = menção honrosa",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Tomasz ganha o respeito da juíza por apresentar seus resultados com honestidade, mesmo quando a demonstração falha.", "wrong": "Tomasz ganha o grande prêmio porque seu aparato funciona sem falhas.", "why": "A demonstração congela e ele fala a verdade sobre os números; o prêmio que recebe é uma menção honrosa, com elogio à honestidade."},
+   {"q": "Por que a nota do modelo caiu de noventa e oito para oitenta e um por cento?", "right": "Porque o modelo foi testado com fotos que nunca tinha visto, o que revelou sobreajuste.", "wrong": "Porque a câmera do aparato estava mal posicionada.", "why": "Tomasz explica que a queda ocorreu no teste com dados separados e que isso indica overfitting."},
+   {"q": "O que a observação sobre o valor p e o tamanho do efeito revela sobre Tomasz?", "right": "Ele entende que significância estatística não é o mesmo que um efeito grande.", "wrong": "Ele acha que o valor p de 0,03 prova que o modelo é excelente.", "why": "Ele admite que o valor p parece impressionante, mas a diferença entre os modelos é modesta."}
+  ],
+  "mission": {
+   "mission": "Você apresenta um projeto técnico a jurados e a demonstração falha no meio. Escreva de 4 a 6 frases que salvem a apresentação, explicando o que funcionou, o que limita o resultado e o que você faria a seguir.",
+   "hint": "Use live demo, held-out, effect size e in layman's terms; admita o problema sem se desculpar demais.",
+   "model": "I apologize for the glitch in the live demo; the rig needs a restart, so let me show you the held-out results meanwhile. The score dropped after the first test, which showed that the model had overfit. The p-value is small, but the effect size is modest, and I would not overstate it. In layman's terms, the system helps a little, and the next step is a larger test.",
+   "surprise": "A judge asks: \"If the effect is so modest, why should we consider this project a success?\"",
+   "adapt": "Mude para um tom persuasivo: justifique o valor do projeto sem exagerar nos números.",
+   "reply": "Because it is honest, reproducible, and built from low-cost parts. A modest but real improvement is a good starting point for a larger study.",
+   "live": "Com o professor, apresente em 1 minuto um projeto seu (real ou inventado) com um problema, um resultado e um limite."
+  },
+  "turn": {"index": 2, "offTopic": "I'm thinking of taking the bus home after the fair.", "why": "O juiz pergunta se houve um ensaio com fotos que o modelo nunca viu, e a resposta seguinte conta o que aconteceu; falar do ônibus para casa não responde."},
+  "examples": {}
+ }
+]

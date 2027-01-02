@@ -1,0 +1,362 @@
+[
+{
+ "n": 131,
+ "listen": {"index": 0, "fact": "O calor residual pode queimar por uma hora", "distractor": "O calor residual some em dez minutos", "question": "O que a seção de avisos diz sobre o calor residual?"},
+ "change": {"source": 5, "old": "blizzard", "new": "heat wave", "topic": "Em que situação do clima eles cozinham o dia todo"},
+ "grammar": {
+  "quote": "Failure to comply may result in injury",
+  "variant": "If you do not follow these instructions, injury may result.",
+  "gap": "WARNING: Failure to ___ with these instructions may result in injury.",
+  "right": "comply",
+  "wrong": "obey",
+  "rule": "A expressão fixa dos avisos é comply with (cumprir, seguir as instruções); obey não combina com with nesse contexto e soa estranho em manuais.",
+  "before": "Do not leave the oven mitt near an open flame.",
+  "after": "Do not leave the oven mitt near an open window.",
+  "task": "Escreva um aviso de duas frases para um aparelho de cozinha: uma com Do not e outra com Ensure that.",
+  "sample": "WARNING: Do not tamper with the door seal. Ensure that the child lock is on before you leave the kitchen.",
+  "change": "Transforme em aviso formal: Be careful, because the oven stays hot for an hour."
+ },
+ "story": "Teodoro Vasquez, seventy-one and proudly allergic to instruction booklets, had just bought a new oven, and he intended to install it the way he had done everything else in his life: by instinct. His granddaughter Ilse, visiting for the weekend, found the manual on the counter, still in its plastic sleeve, and began reading the warnings aloud in the solemn voice of a lawyer.\n\n\"Failure to comply may result in injury,\" she announced. \"Keep out of reach of children. Do not tamper with the door seal. Residual heat may remain inside for an hour.\" Teodoro waved a spatula at her. He had cooked for forty years, he said, and no appliance had ever defeated him. Ilse pointed out, politely, that the child lock was switched off, and that a dish towel lay beside an open flame on the stovetop, with his only oven mitt draped over it like a flag of surrender.\n\nThe dilemma was not really about the oven. It was about pride. If he admitted that the manual had a point, he would have to concede that his nineteen-year-old granddaughter understood something he did not. If he ignored her, he risked a burn, and Ilse would never let him forget it.\n\nHe sighed, rescued the mitt, and moved it to a drawer. Then he pressed the child lock, although nobody under forty lived in the house. \"For the record,\" he said, \"I was about to do that.\" Ilse smiled and said nothing, which was the kindest thing she could have done.\n\nThat evening he baked bread, and when the timer rang, he waited a full minute before touching the tray. The manual, he noticed, lay open on the counter. Quietly, he had read page four twice.",
+ "words": "failure to comply = descumprimento · tamper with = mexer indevidamente · residual heat = calor residual · oven mitt = luva de forno",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um avô orgulhoso acaba aceitando as regras de segurança do manual, sem admitir abertamente.", "wrong": "Uma neta convence o avô a devolver o forno à loja por ser perigoso.", "why": "O texto mostra Teodoro resistindo por orgulho e depois seguindo os avisos, dizendo que já ia fazer aquilo."},
+  {"q": "Que perigos Ilse aponta na cozinha?", "right": "A trava estava desligada e um pano e a luva ficavam perto de uma chama aberta.", "wrong": "O forno estava sem manual e a porta não fechava direito.", "why": "Ilse menciona a trava para crianças desligada e o pano de prato e a luva ao lado da chama do fogão."},
+  {"q": "Por que o silêncio final de Ilse é considerado gentil?", "right": "Porque poupa o orgulho do avô, que cedeu sem ser forçado a reconhecer o erro.", "wrong": "Porque ela estava com raiva e preferiu não discutir.", "why": "O narrador diz que calar foi a coisa mais gentil: ela evita humilhá-lo depois de ele ter cedido."}
+ ],
+ "mission": {
+  "mission": "Você está deixando uma casa de hóspedes com um forno novo e um hóspede teimoso. Escreva de 4 a 6 frases de aviso (estilo manual), explicando o que não fazer, o que garantir e o risco de ignorar.",
+  "hint": "Use Do not..., Ensure that... e Failure to comply may result in..., e justifique um dos avisos com because.",
+  "model": "WARNING: Do not tamper with the door seal or leave the oven mitt near an open flame. Ensure that the child lock is on whenever young guests are present, because the buttons are easy to press. Residual heat may remain inside for an hour after use, so keep out of reach of children. Failure to comply may result in injury and void the warranty.",
+  "surprise": "The guest says: \"I have cooked for forty years. Surely these rules are meant for beginners, not for me.\"",
+  "adapt": "Responda com firmeza educada, aceitando a experiência dele, mas mantendo o aviso e explicando o motivo.",
+  "reply": "I respect your experience, but these rules apply to everyone, since residual heat burns experts just as easily as beginners. I would ask you to follow them this once.",
+  "live": "Com o professor, escreva um aviso de segurança de cinco linhas para um aparelho da sua casa e leia em voz alta."
+ },
+ "turn": {"index": 2, "offTopic": "The bakery on Main Street opens at seven every morning.", "why": "Ela pergunta se precisam da trava para crianças sem crianças em casa. Falar da padaria não responde a essa dúvida."},
+ "examples": {}
+},
+{
+ "n": 132,
+ "listen": {"index": 1, "fact": "200 adultos examinados num laboratório do sono", "distractor": "50 estudantes examinados numa sala de aula", "question": "Quem foi examinado no estudo de Noor?"},
+ "change": {"source": 1, "old": "200", "new": "80", "topic": "Quantos adultos foram examinados"},
+ "grammar": {
+  "quote": "We examined 200 adults in a sleep lab",
+  "variant": "Two hundred adults were studied in a sleep lab.",
+  "gap": "Findings ___ that sleep quality predicts memory.",
+  "right": "indicate",
+  "wrong": "indicates",
+  "rule": "Findings é plural, então o verbo fica sem -s: findings indicate. No abstract, o presente com indicate, suggest ou show apresenta os resultados.",
+  "before": "We examined 200 adults in a sleep lab.",
+  "after": "We examined 200 adults in a hospital.",
+  "task": "Escreva um abstract de quatro frases sobre um estudo de sua escolha: contexto, método, resultados e conclusão.",
+  "sample": "Background: screen time may affect teenagers' attention. We examined 300 students for one semester. Findings indicate that heavy use predicts lower focus. These results suggest a need for clearer school guidelines.",
+  "change": "Reescreva no estilo de abstract: We looked at 200 adults and saw that bad sleep hurt their memory."
+ },
+ "story": "Dr. Noor Haddad had spent three years on her sleep study, so she felt entitled to a small celebration when the journal accepted her paper. The celebration lasted until the university press office sent a draft headline: \"Scientists Prove That Lack of Sleep Destroys Your Brain.\" Below it sat a cheerful note asking her to approve it by noon.\n\nNoor read the headline twice. As the lead author, she knew the study design better than anyone. The sample population was modest, drawn from one city and observed in a single sleep lab. The key findings showed that poor sleep quality was associated with weaker memory, nothing more dramatic. Sleep deprivation was involved, certainly, but no one could honestly say it destroyed anything.\n\nThe press officer, a brisk woman named Carla, called before she could reply. \"Look, nobody clicks on an article that says results are associated with modest differences,\" she said. \"Headlines have to be bold.\" Noor understood the argument, and she also understood that a bold claim would follow her into every future grant review and every interview.\n\nShe proposed a compromise, rewriting the headline herself: \"Poor Sleep Linked to Weaker Memory in New Study.\" Carla sighed, but admitted it was clear enough. Noor added one sentence to the release explaining that scientists should not draw conclusions about every adult from one sample.\n\nThe story ran that Friday, less dramatic than the original, and received fewer clicks. But a senior colleague emailed Noor to say it was the most responsible coverage of a sleep paper he had seen in years, which, in academic life, counts as a standing ovation.",
+ "words": "study design = desenho do estudo · sample population = população amostral · key findings = principais resultados · sleep lab = laboratório do sono",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma pesquisadora precisa escolher entre uma manchete chamativa e uma formulação fiel ao que o estudo mostra.", "wrong": "Uma pesquisadora perde o emprego por discordar da assessoria de imprensa.", "why": "O conflito gira em torno de aprovar a manchete exagerada ou reescrevê-la de modo honesto, e ela escolhe a segunda."},
+  {"q": "O que, segundo Noor, o estudo realmente mostrou?", "right": "Que pior qualidade do sono estava associada a memória mais fraca.", "wrong": "Que a falta de sono destrói o cérebro de qualquer adulto.", "why": "O texto diz que os resultados apontavam uma associação modesta e que ninguém poderia afirmar que o sono ruim destruía algo."},
+  {"q": "O que a reação do colega sugere?", "right": "Que, no meio acadêmico, a cautela honesta é reconhecida e valorizada, ainda que gere menos cliques.", "wrong": "Que a manchete original teria sido mais respeitada pelos cientistas.", "why": "O colega elogiou a cobertura como a mais responsável em anos; o narrador ironiza chamando isso de ovação de pé."}
+ ],
+ "mission": {
+  "mission": "Você é pesquisador(a) e a assessoria quer uma manchete exagerada sobre seu estudo. Escreva de 4 a 6 frases: resuma o estudo em formato de abstract e explique por que prefere uma manchete mais cautelosa.",
+  "hint": "Organize em contexto, método, resultados e conclusão, com We examined... e Findings indicate..., e use however ou although para ponderar.",
+  "model": "Background: poor sleep is often blamed for many problems. We examined 200 adults in a sleep lab over six weeks. Findings indicate that sleep quality predicts memory, even after adjusting for age. However, our sample population was small, so we cannot draw conclusions about everyone. A cautious headline is therefore more accurate than a dramatic one.",
+  "surprise": "The editor replies: \"Our readers want certainty. Can you at least say that sleep deprivation causes memory loss?\"",
+  "adapt": "Responda mantendo a cautela, mas oferecendo uma alternativa honesta que ainda seja atraente.",
+  "reply": "I would rather not say causes, because our study design cannot support that. Could we say poor sleep is strongly linked to weaker memory? That is both accurate and interesting.",
+  "live": "Com o professor, resuma oralmente em quatro frases um estudo que você leu, usando o esquema de abstract."
+ },
+ "turn": {"index": 2, "offTopic": "I think the conference dinner starts at eight tonight.", "why": "Ele pergunta sobre o desenho do estudo e se havia grupo de controle. Falar do jantar da conferência não responde."},
+ "examples": {}
+},
+{
+ "n": 133,
+ "listen": {"index": 3, "fact": "Foram aprovados primeiro pelo comitê de ética", "distractor": "Foram aprovados depois do experimento pelo orientador", "question": "Quem aprovou os critérios de inclusão e o protocolo, e quando?"},
+ "change": {"source": 1, "old": "two", "new": "three", "topic": "Em quantos grupos os participantes foram designados"},
+ "grammar": {
+  "quote": "Participants were randomly assigned to two groups",
+  "variant": "We randomly assigned the participants to two groups.",
+  "gap": "Blood samples ___ collected early in the morning.",
+  "right": "were",
+  "wrong": "was",
+  "rule": "Na seção de métodos usa-se a voz passiva no passado, e o verbo concorda com o sujeito: blood samples (plural) pede were collected.",
+  "before": "The data were analyzed by an outside team.",
+  "after": "The data were reviewed by an outside team.",
+  "task": "Descreva em três frases na voz passiva como você faria um pequeno experimento: participantes, procedimento e análise.",
+  "sample": "Participants were recruited through flyers. They were randomly assigned to two groups, and each group was tested twice. The results were analyzed by a researcher who did not know the group labels.",
+  "change": "Passe para a voz passiva: The team collected blood samples from every participant."
+ },
+ "story": "Lia Moreau had four days until the submission deadline, and her methods section was finally clean. The inclusion criteria were listed, the exclusion criteria were justified, and the double blind design was described in a single elegant paragraph. She was reading the appendix one last time when she noticed something that made her stomach drop.\n\nThe folder of signed forms contained ninety-nine documents. The study had a hundred participants. Somewhere in the chaos of the first month, one written consent form had gone missing, and Lia could not remember whether it had ever been signed. The participant had provided a blood sample, and his data sat quietly inside the analysis.\n\nHer supervisor, Professor Bellamy, was blunt. \"Delete his data, submit on time, and nobody will ever know,\" he said. \"Ninety-nine is still a fine sample.\" Lia understood the logic. It was efficient, and it might even be invisible. But random assignment had placed that man in a group, and removing him after the fact meant changing the analysis in a way she would have to hide.\n\nShe wrote to the ethics committee instead, explained the problem, and asked how to proceed. The answer came in two days: the participant was located, he confirmed that he had consented, and he signed a form on the spot. The committee recorded a minor procedural note.\n\nThe paper went out three days late. Professor Bellamy grumbled about the delay, but the reviewers later praised the transparency of the methods, and one of them called the study not only rigorous but unusually ethical. Lia pinned that sentence above her desk.",
+ "words": "inclusion criteria = critérios de inclusão · double blind = duplo-cego · written consent = consentimento por escrito · ethics committee = comitê de ética",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma pesquisadora escolhe a honestidade processual em vez de apagar um dado para cumprir o prazo.", "wrong": "Uma pesquisadora perde o estudo inteiro porque esqueceu de pedir os consentimentos.", "why": "Lia poderia apagar os dados do participante, mas consulta o comitê de ética e resolve o problema às claras."},
+  {"q": "Qual era o problema descoberto no apêndice?", "right": "Faltava um formulário de consentimento dos cem participantes.", "wrong": "Faltavam duas amostras de sangue no laboratório.", "why": "Havia noventa e nove formulários para cem participantes; um consentimento por escrito tinha sumido."},
+  {"q": "O que a reação dos revisores sugere?", "right": "Que a transparência nos métodos foi reconhecida e compensou o atraso.", "wrong": "Que o atraso fez o artigo ser rejeitado por descumprir o prazo.", "why": "Os revisores elogiaram a transparência e chamaram o estudo de rigoroso e ético; o atraso teve custo pequeno."}
+ ],
+ "mission": {
+  "mission": "Você descobriu um erro de procedimento na sua pesquisa faltando poucos dias para o prazo. Escreva de 4 a 6 frases (em parte na voz passiva) descrevendo o erro, as opções que você considerou e o que decidiu fazer.",
+  "hint": "Use a voz passiva no passado (was obtained, were analyzed) para descrever o procedimento e although ou however para comparar as opções.",
+  "model": "One written consent form was missing from the folder, although the participant's blood sample had already been analyzed. Deleting the data would have saved time, but it would also have changed the results without anyone knowing. The ethics committee was contacted, and the participant was asked to confirm his consent. Although the paper was submitted late, the procedure was documented honestly.",
+  "surprise": "Your supervisor says: \"The deadline matters more than one missing form. Can you really afford to be this cautious?\"",
+  "adapt": "Responda com respeito, ponderando o custo do atraso contra o risco para a credibilidade do estudo.",
+  "reply": "I understand the pressure, but a retraction would cost far more than three days. If the committee agrees, we lose nothing and we gain a clean record.",
+  "live": "Com o professor, descreva na voz passiva, em cinco frases, os métodos de um experimento imaginário."
+ },
+ "turn": {"index": 4, "offTopic": "My flight to Lisbon leaves early on Saturday morning.", "why": "Ele pergunta se a atribuição foi aleatória e se o consentimento foi coletado de todos. Falar do voo não responde."},
+ "examples": {}
+},
+{
+ "n": 134,
+ "listen": {"index": 3, "fact": "Os resultados podem refletir quem se voluntariou", "distractor": "Os resultados refletem toda a população", "question": "O que a Dra. Reyes admite sobre os resultados?"},
+ "change": {"source": 2, "old": "volunteers", "new": "students", "topic": "Quem eram os participantes do estudo"},
+ "grammar": {
+  "quote": "These findings suggest, but do not prove, a causal link",
+  "variant": "The findings point to a causal link but fall short of proving it.",
+  "gap": "These findings ___, but do not prove, a causal link.",
+  "right": "suggest",
+  "wrong": "confirm",
+  "rule": "O hedging pede verbos brandos como suggest, indicate ou point to. Confirm afirma certeza e contradiz a ressalva do do not prove.",
+  "before": "These findings suggest a causal link.",
+  "after": "These findings prove a causal link.",
+  "task": "Escreva duas frases cautelosas sobre um resultado de pesquisa: uma que sugira uma relação e outra que admita uma limitação.",
+  "sample": "These results may reflect who chose to take part. They should be interpreted with caution, and further research is needed.",
+  "change": "Atenue com hedging: The results prove that coffee makes people live longer."
+ },
+ "story": "Professor Ingrid Lindqvist had reviewed more than two hundred manuscripts, and she could usually guess the verdict by the end of the abstract. This one, submitted by an ambitious young team, announced that drinking three cups of coffee a day causes longer life. The title ended with an exclamation mark, which, in her experience, was rarely a good sign.\n\nShe read on with an open mind. The data were interesting. But the participants were volunteers recruited from a gym chain, which suggested a serious selection bias, and the authors had not accounted for income, diet, or exercise. Any of these could be a confounding factor. The study limitation section, tucked at the end, was a single sentence long.\n\nHer dilemma was familiar. She could write a harsh review and recommend rejection, which would be fast and satisfying. Or she could spend a weekend writing detailed comments that might help the authors rescue a good dataset. The first option protected her reputation for rigor, and the second might protect a young team from its own enthusiasm.\n\nShe chose the second. Her report said the findings were far from conclusive, that no firm conclusions could be drawn about causation, and that the abstract should be rewritten to say the results suggest an association. She listed four analyses that would address the bias and recommended further research with a broader sample.\n\nSix months later, the revised paper arrived with a modest title, no exclamation mark, and a long limitations section. Professor Lindqvist recommended acceptance, and privately allowed herself a cup of coffee to celebrate.",
+ "words": "selection bias = viés de seleção · confounding factor = fator de confusão · far from conclusive = longe de ser conclusivo · further research = pesquisa adicional",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma revisora escolhe orientar uma equipe jovem a ser mais cautelosa em vez de simplesmente rejeitar o artigo.", "wrong": "Uma revisora aceita o artigo sem ler porque o título era empolgante.", "why": "O dilema é entre rejeitar com dureza ou ajudar os autores; Lindqvist escolhe escrever comentários detalhados."},
+  {"q": "Quais fragilidades ela encontra no estudo?", "right": "Participantes voluntários de uma rede de academias e fatores como renda e dieta não controlados.", "wrong": "Uma amostra pequena demais e a falta de um resumo.", "why": "O texto aponta o viés de seleção pelos voluntários das academias e a falta de controle de renda, dieta e exercício."},
+  {"q": "O que o final sugere?", "right": "Que a revisão cuidadosa funcionou e a equipe passou a apresentar os resultados com mais prudência.", "wrong": "Que a equipe manteve o título exagerado e mesmo assim foi publicada.", "why": "O artigo revisado veio com título modesto, sem exclamação e com uma longa seção de limitações."}
+ ],
+ "mission": {
+  "mission": "Você é revisor(a) de um artigo que afirma que um hábito causa um benefício. Escreva de 4 a 6 frases de parecer, reconhecendo o valor do trabalho, apontando limitações e sugerindo uma formulação mais cautelosa.",
+  "hint": "Use may reflect, should be interpreted with caution, cannot be ruled out e these findings suggest, e contraste com although ou however.",
+  "model": "The data are interesting, and the authors clearly worked hard. However, the participants were volunteers, so selection bias cannot be ruled out. Income and diet may also be confounding factors. These findings suggest an association, but they should be interpreted with caution, and further research is needed before any firm conclusions are drawn.",
+  "surprise": "The author replies: \"Reviewers always want more hedging. Our result is statistically significant, so why not state it plainly?\"",
+  "adapt": "Responda explicando que significância estatística não elimina viés, mas reconhecendo o mérito do resultado.",
+  "reply": "Statistical significance tells us the pattern is unlikely to be chance, not that coffee is the cause. A plain but accurate claim will protect your paper from criticism.",
+  "live": "Com o professor, reescreva três afirmações fortes de notícias como afirmações cautelosas."
+ },
+ "turn": {"index": 4, "offTopic": "The cafeteria ran out of coffee before lunch today.", "why": "Ela pergunta se um fator de confusão, como a renda, poderia explicar o padrão. Falar da cafeteria não responde."},
+ "examples": {}
+},
+{
+ "n": 135,
+ "listen": {"index": 1, "fact": "A implementação da política levou a uma queda acentuada", "distractor": "A política levou a um aumento acentuado", "question": "Que exemplo de nominalização Rosa dá?"},
+ "change": {"source": 3, "old": "formal", "new": "casual", "topic": "Que tom o autor principal prefere"},
+ "grammar": {
+  "quote": "The implementation of the policy led to a sharp decline",
+  "variant": "They implemented the policy, and then it declined sharply.",
+  "gap": "___ to the approval of the budget, the committee adjourned.",
+  "right": "Subsequent",
+  "wrong": "Subsequently",
+  "rule": "Subsequent to é uma locução preposicional formal (posterior a) e exige o adjetivo subsequent; o advérbio subsequently não forma essa expressão.",
+  "before": "In the event of complaints, call the office.",
+  "after": "In the event of fire, call the office.",
+  "task": "Reescreva uma frase verbal como nominalização: The city approved the plan, so costs rose.",
+  "sample": "The approval of the plan by the city led to a rise in costs.",
+  "change": "Condense numa nominalização: They failed to respond, and that caused the delay."
+ },
+ "story": "Rosa Almeida worked in the communications office of a mid-sized city, and her least favorite task was rewriting the flood warning. The draft from the legal department said: \"Subsequent to the issuance of the advisory, the evacuation of affected residents is to be undertaken in the event of further deterioration of conditions.\" It was correct, and it was nearly impossible to read.\n\nThe lawyers had their reasons. Dense prose sounded authoritative, and every abstract noun made the sentence harder to challenge in court. Her director, Mr. Fenwick, agreed. \"We are not writing a poem,\" he said. \"We are protecting the city.\" Rosa thought the text was heavy going even for a trained reader, and she worried about the residents of the river district, many of whom read English as a second language.\n\nShe faced a real dilemma. If she changed the wording too much, the legal department might object, and she would lose a week to revisions. If she left the text alone, people could misunderstand it on the one night when misunderstanding was dangerous.\n\nShe stripped away the nominalizations and wrote: \"If the river keeps rising, leave your home. We will tell you when.\" Then she sent both versions to Mr. Fenwick with a short note: with respect to clarity, she argued, the second version would be obeyed, and the first would merely be admired.\n\nHe read it twice, grunted, and asked the lawyers to approve the short one. The river crested the following Tuesday, a little below the flood line, and nobody had to evacuate. Rosa framed the note, just in case.",
+ "words": "subsequent to = posterior a · in the event of = na eventualidade de · dense prose = prosa densa · heavy going = difícil de ler · strip away = eliminar · with respect to = com relação a",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma comunicadora defende trocar linguagem jurídica densa por um aviso claro, pensando nos moradores.", "wrong": "Uma advogada convence a prefeitura a manter o texto complicado por segurança.", "why": "Rosa escolhe simplificar o aviso, e o diretor acaba aceitando a versão curta."},
+  {"q": "Por que o diretor e os advogados preferiam o texto original?", "right": "Porque a prosa densa soava autoritária e era mais difícil de contestar.", "wrong": "Porque o texto original era curto e fácil de entender.", "why": "O texto diz que cada substantivo abstrato deixava a frase mais difícil de contestar na Justiça."},
+  {"q": "O que o comentário de Rosa sobre os textos sugere?", "right": "Que só a versão simples seria realmente seguida, enquanto a outra seria apenas admirada.", "wrong": "Que as duas versões tinham o mesmo efeito sobre os moradores.", "why": "Ela afirma com ironia que a segunda seria obedecida e a primeira apenas admirada."}
+ ],
+ "mission": {
+  "mission": "Você precisa reescrever um aviso oficial cheio de nominalizações para moradores comuns. Escreva de 4 a 6 frases: cite como era o texto original, explique por que o tornou claro e apresente sua versão simplificada.",
+  "hint": "Contraste nominalização e verbos diretos (The implementation of... / They implemented...) e use on the grounds of, with respect to ou in the event of.",
+  "model": "The original notice said: \"Subsequent to the issuance of the advisory, the evacuation of residents is to be undertaken.\" On the grounds of clarity, I rewrote it as: \"If the river keeps rising, leave your home.\" The first version was heavy going, whereas the second is impossible to misread. With respect to legal precision, the lawyers can still keep the long text on file.",
+  "surprise": "The director objects: \"If something goes wrong, the short version won't protect us in court. Are you willing to take responsibility?\"",
+  "adapt": "Responda ponderando risco jurídico e clareza, e sugerindo uma solução intermediária.",
+  "reply": "I understand the risk. Perhaps we can publish the short version for residents and keep the formal text in the official record, so both needs are covered.",
+  "live": "Com o professor, pegue uma frase longa e cheia de substantivos abstratos e reescreva com verbos diretos."
+ },
+ "turn": {"index": 2, "offTopic": "The printer on the second floor is out of paper again.", "why": "Ele propõe reescrever com verbos, dizendo que fica mais claro. Falar da impressora não responde a essa proposta."},
+ "examples": {}
+},
+{
+ "n": 136,
+ "listen": {"index": 2, "fact": "Reunião do comitê de orçamento do conselho municipal", "distractor": "Reunião do conselho de orçamento da prefeitura", "question": "Como o colega reformula a manchete?"},
+ "change": {"source": 0, "old": "postponed", "new": "canceled", "topic": "O que aconteceu com a reunião"},
+ "grammar": {
+  "quote": "From right to left",
+  "variant": "Start with the last noun and work backward.",
+  "gap": "In a noun stack, the last noun is the ___ noun.",
+  "right": "main",
+  "wrong": "mainly",
+  "rule": "Antes de um substantivo entra um adjetivo: the main noun. Mainly é advérbio e não pode modificar um substantivo.",
+  "before": "The meeting was postponed.",
+  "after": "The meeting was canceled.",
+  "task": "Crie uma pilha de três ou quatro substantivos para um projeto de sua escola ou empresa e explique em uma frase o que ela significa.",
+  "sample": "A school lunch budget review meeting is a meeting to review the budget for school lunches.",
+  "change": "Desfaça a pilha: a city council budget committee meeting."
+ },
+ "story": "Desmond Okoye had written headlines for a local newspaper for twenty years, and he believed in two rules: be accurate, and be short. The second rule was the problem that Tuesday night. Page one had room for forty characters, and the story was about a library that was closing because of a budget cut.\n\nHis first draft read: \"Library Funding Reduction Oversight Committee Vote Delayed.\" He stared at it. It was a string of nouns so long that a reader might need a pencil to decode it. The correct order was clear to him, because he read noun stacks from right to left, but he doubted that the average commuter did. \"A mouthful,\" he muttered.\n\nThe night editor, Priya, leaned over his shoulder. \"Readers know what a task force is,\" she said. \"They even know what a steering committee does. But nobody understands an oversight board that oversees a working group.\" She suggested a plain meaning headline: \"Library Vote Delayed.\" Desmond objected that it left out the committee, and the committee's chairman, a sensitive man, would call the next morning to complain.\n\nHe faced a choice between precision and comprehension. A long headline would protect him from the chairman, and a short one would serve the reader. He tried a compromise, \"Panel Delays Vote on Library Cuts,\" which fit in thirty-four characters and stripped the stack into verbs.\n\nThe chairman did call, but only to say he liked it. Desmond pinned a note above his keyboard: when in doubt, break the stack.",
+ "words": "task force = força-tarefa · steering committee = comitê gestor · oversight board = conselho de fiscalização · working group = grupo de trabalho · budget cut = corte de orçamento · a mouthful = um trava-língua · string of nouns = fileira de substantivos · plain meaning = sentido claro",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um editor de manchetes troca uma pilha confusa de substantivos por uma formulação mais clara.", "wrong": "Um editor perde a paciência e decide nunca mais escrever manchetes curtas.", "why": "Desmond percebe que a pilha de substantivos prejudica o leitor e adota a versão com verbos."},
+  {"q": "O que preocupava Desmond na versão curta?", "right": "Que ela deixasse de fora o comitê e o presidente reclamasse.", "wrong": "Que a versão curta tivesse mais de quarenta caracteres.", "why": "Ele objeta que Library Vote Delayed omitia o comitê e temia a reação do presidente."},
+  {"q": "O que o final sugere?", "right": "Que a solução de compromisso agradou até quem ele temia desagradar.", "wrong": "Que o presidente do comitê exigiu uma correção pública.", "why": "O presidente telefonou apenas para dizer que gostou, e Desmond guardou a lição."}
+ ],
+ "mission": {
+  "mission": "Você é editor(a) e precisa criar uma manchete curta sobre uma decisão de um comitê. Escreva de 4 a 6 frases explicando como você desfez uma pilha de substantivos e por que a nova versão é melhor.",
+  "hint": "Compare a pilha original com a versão com verbos, e use because, although ou however para justificar a escolha.",
+  "model": "The first headline was a string of nouns: \"Library Funding Reduction Oversight Committee Vote Delayed.\" It was a mouthful, and many readers would not find its plain meaning. I rewrote it as \"Panel Delays Vote on Library Cuts\" because verbs make the action visible. Although the committee's full name disappeared, the reader now understands what happened.",
+  "surprise": "The chairman calls: \"My committee's full name should appear in the headline. Otherwise, people will think we are not important.\"",
+  "adapt": "Responda com diplomacia, oferecendo um lugar no texto para o nome completo, sem sacrificar a clareza da manchete.",
+  "reply": "We will print the full name in the first paragraph, where readers have room to absorb it. The headline has to stay short so that people actually read on.",
+  "live": "Com o professor, desfaça três pilhas de substantivos de manchetes reais em frases claras."
+ },
+ "turn": {"index": 0, "offTopic": "I usually read the news on my phone during the commute.", "why": "Ele pergunta como ler a manchete. Falar do celular no trajeto não explica como se lê a pilha de substantivos."},
+ "examples": {}
+},
+{
+ "n": 137,
+ "listen": {"index": 1, "fact": "Tendo estabelecido o custo, passa aos benefícios", "distractor": "Tendo estabelecido os benefícios, passa ao custo", "question": "Que sinalização a autora do ensaio dá como exemplo?"},
+ "change": {"source": 0, "old": "thousand", "new": "hundred", "topic": "Quantas palavras tem o ensaio"},
+ "grammar": {
+  "quote": "Having established the cost, I now turn to the benefits",
+  "variant": "Now that I have established the cost, I will discuss the benefits.",
+  "gap": "___ established the cost, I now turn to the benefits.",
+  "right": "Having",
+  "wrong": "Had",
+  "rule": "Having + particípio forma uma oração participial perfeita que sinaliza a passagem de uma etapa a outra do texto; Had isolado não funciona nessa posição.",
+  "before": "Having reviewed the data, I now turn to the conclusion.",
+  "after": "Having reviewed the notes, I now turn to the conclusion.",
+  "task": "Escreva três frases de sinalização para um ensaio longo: uma de roteiro, uma de transição e uma de retomada do argumento.",
+  "sample": "This essay first examines the cost of housing. Having established the cost, I now turn to its effects. As argued above, the burden falls mostly on young renters.",
+  "change": "Reescreva com sinalização formal: Now I will talk about the benefits after explaining the cost."
+ },
+ "story": "Inês Carvalho's thesis chapter on urban life had reached eleven thousand words, and her advisor, Dr. Okonkwo, had returned it with a single sentence on the first page: \"I got lost in section three.\" Inês felt insulted. She had worked for a year on that section. Then she read it again as a stranger might, and the insult began to fade.\n\nThe chapter was full of good ideas. But each paragraph began somewhere new, and the argument never seemed to loop back to itself. There was no road map in the introduction, and the topic sentences announced details instead of claims. In the final analysis, it read like a collection of excellent notes, not an essay.\n\nHer dilemma was practical. She could add a few transitions and hope for the best, which would take an afternoon. Or she could reorganize the whole chapter around a clear spine, which would take a week she did not have. Dr. Okonkwo, asked for advice, shrugged. \"By the same token,\" she said, \"you can spend a week now or a month later, when the committee reads it.\"\n\nInês chose the week. She wrote a road map, rewrote every topic sentence, and added phrases like \"as argued above\" only where a reader truly needed a reminder. To recapitulate, she wrote before the conclusion, the argument had three parts, and she showed how each part led to the next. In the last paragraph, she let the chapter come full circle to the opening image of a crowded bus.\n\nDr. Okonkwo's reply was one line again: \"I was never lost.\"",
+ "words": "road map = roteiro · topic sentence = frase-tópico · in the final analysis = em última análise · by the same token = pela mesma razão · to recapitulate = recapitulando · as argued above = como argumentado acima · come full circle = fechar o ciclo",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma doutoranda reorganiza um capítulo longo com sinalização clara para que o leitor não se perca.", "wrong": "Uma doutoranda desiste do capítulo porque a orientadora o considerou ruim.", "why": "Inês começa insultada, mas reconhece o problema e dedica uma semana à reestruturação."},
+  {"q": "Que falhas a autora reconhece no capítulo original?", "right": "Faltava um roteiro na introdução e as frases-tópico anunciavam detalhes em vez de afirmações.", "wrong": "Faltavam citações de outros autores e uma conclusão.", "why": "O texto aponta a falta de road map e de topic sentences que fizessem afirmações."},
+  {"q": "O que a última frase da orientadora sugere?", "right": "Que a nova versão ficou tão clara que a leitura fluiu sem esforço.", "wrong": "Que a orientadora nunca leu o capítulo original com atenção.", "why": "Ela diz que nunca se perdeu, o que, depois do primeiro comentário, mostra a melhora da nova versão, com ironia."}
+ ],
+ "mission": {
+  "mission": "Você precisa orientar um colega que escreveu um texto longo e confuso. Escreva de 4 a 6 frases de conselho, explicando como usar roteiro, frases-tópico e retomadas para guiar o leitor.",
+  "hint": "Use expressões de sinalização (Having established..., as argued above, to recapitulate, by the same token) e argumente com because.",
+  "model": "I suggest starting with a short road map, because long essays lose readers quickly. Each paragraph should begin with a topic sentence that loops back to your main claim. Having established your central argument, turn to each objection in order. By the same token, use as argued above only when a reminder is truly needed. To recapitulate, let the conclusion come full circle.",
+  "surprise": "Your colleague replies: \"But signposts make the text sound mechanical, like a school essay. Won't readers find it patronizing?\"",
+  "adapt": "Responda ponderando o risco de soar mecânico e sugerindo variar e usar a sinalização com moderação.",
+  "reply": "That is a fair concern. Signposts are irritating only when they are repeated, so use each one sparingly and vary the wording.",
+  "live": "Com o professor, escreva em voz alta o roteiro de um ensaio de mil palavras sobre o tema de sua escolha."
+ },
+ "turn": {"index": 2, "offTopic": "I left my umbrella on the train this morning.", "why": "Ele pergunta se uma frase-tópico no começo de cada parágrafo ajuda. Falar do guarda-chuva não responde."},
+ "examples": {}
+},
+{
+ "n": 138,
+ "listen": {"index": 3, "fact": "Dizem bated breath, e ninguém diz baited", "distractor": "Dizem baited breath, e ninguém diz bated", "question": "Qual é a forma correta da expressão sobre esperar ansioso?"},
+ "change": {"source": 4, "old": "armies", "new": "teams", "topic": "Entre quem acontece uma batalha campal"},
+ "grammar": {
+  "quote": "they waited with bated breath",
+  "variant": "They waited anxiously, barely breathing.",
+  "gap": "The builders left a ___ hole in the wall.",
+  "right": "gaping",
+  "wrong": "gaped",
+  "rule": "Antes de hole entra um adjetivo: gaping hole é a colocação natural para um buraco enorme. Gaped é o passado do verbo e não modifica substantivo.",
+  "before": "They waited with bated breath.",
+  "after": "They waited with held breath.",
+  "task": "Escreva duas frases usando duas colocações fixas da aula, como abject poverty e stark contrast.",
+  "sample": "The village lived in abject poverty. The stark contrast with the wealthy town across the river was hard to ignore.",
+  "change": "Troque o adjetivo por uma colocação mais natural: He felt a big heat in the desert."
+ },
+ "story": "Mateus Ribeiro had translated forty novels, and he loved them unevenly. The forty-first, a sweeping saga set in a drought, irritated him from the first page. The author, a brilliant and stubborn woman, used striking phrases that did not exist in English, and her editor insisted that Mateus preserve every one.\n\nHe began with the easy passages. The villagers waited with bated breath for rain, a phrase that happened to be exactly right. The river had left a gaping hole in the landscape, and the effect was vivid. Then he reached the sentence that stopped him: \"a poverty so naked that it embarrassed the sun.\" In English, he knew, people spoke of abject poverty, not naked poverty. A literal version would be poetic in Portuguese and strange in English.\n\nHe faced the translator's eternal dilemma. If he chose the natural collocation, the text would read smoothly, but the author's boldness would be lost. If he kept her strange image, readers might think the translator had simply made a mistake. The searing heat of the drought seemed to press against his window while he thought about it.\n\nIn the end, he chose a middle path. He kept the bold images in the passages where the meaning stayed clear, and he used familiar collocations, like idle chatter and blissful ignorance, wherever the literal words would distract the reader. He added a note to the editor explaining each choice.\n\nThe author read the note and was silent for a day. Then she replied: \"You were more faithful to the book than I was. Keep it.\"",
+ "words": "bated breath = respiração suspensa · gaping hole = buraco enorme · abject poverty = pobreza extrema · searing heat = calor escaldante · idle chatter = conversa fiada · blissful ignorance = ignorância feliz",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um tradutor equilibra fidelidade à autora e naturalidade em inglês, usando colocações fixas onde é necessário.", "wrong": "Um tradutor abandona o livro porque a autora exigia tradução literal de tudo.", "why": "Mateus segue um caminho intermediário, mantendo imagens ousadas quando possível e usando colocações familiares quando a tradução literal atrapalharia."},
+  {"q": "Por que a frase sobre a pobreza nua era um problema?", "right": "Porque em inglês se diz abject poverty, e a versão literal soaria estranha.", "wrong": "Porque a frase era longa demais para caber na página.", "why": "O texto explica que a tradução literal seria poética em português e estranha em inglês."},
+  {"q": "O que a resposta final da autora sugere?", "right": "Que ela reconheceu que as escolhas do tradutor preservaram o espírito do livro.", "wrong": "Que ela se irritou e exigiu uma nova tradução literal.", "why": "Ela diz que ele foi mais fiel ao livro do que ela mesma e pede que ele mantenha o trabalho."}
+ ],
+ "mission": {
+  "mission": "Você precisa explicar a um colega por que certas combinações de palavras soam naturais em inglês e outras não. Escreva de 4 a 6 frases com pelo menos três colocações da aula, dando exemplos e uma dica de estudo.",
+  "hint": "Use exemplos como bated breath, gaping hole, abject poverty, stark contrast, e mostre a alternativa que não soa natural; feche com uma dica usando because.",
+  "model": "Some combinations feel fixed, so learners should not replace a word with a synonym. We say abject poverty, not huge poverty, and a gaping hole, not a wide hole. Readers waited with bated breath, and the stark contrast between the two towns was obvious. I suggest keeping a notebook of collocations, because you will remember them better as complete phrases.",
+  "surprise": "Your colleague objects: \"But language evolves. Why can't I say huge poverty if everyone understands me?\"",
+  "adapt": "Responda ponderando: compreensão versus naturalidade, e dê um exemplo de situação em que isso importa.",
+  "reply": "People will understand you, but native readers will notice the oddness, especially in formal writing. Collocations are a quiet sign of fluency.",
+  "live": "Com o professor, escolha cinco colocações da aula e use cada uma em uma frase sobre um livro ou filme."
+ },
+ "turn": {"index": 2, "offTopic": "My brother just moved into a tiny studio near the station.", "why": "Ela pergunta como dizer que as pessoas esperavam ansiosas. Falar do estúdio do irmão não responde."},
+ "examples": {}
+},
+{
+ "n": 139,
+ "listen": {"index": 3, "fact": "Governo de mesas e formulários", "distractor": "Governo de poucos nobres", "question": "Qual é a piada sobre a burocracia?"},
+ "change": {"source": 4, "old": "heights", "new": "water", "topic": "De que medo se fala"},
+ "grammar": {
+  "quote": "A bureaucracy is rule by desks and forms",
+  "variant": "A bureaucracy is government run by offices and paperwork.",
+  "gap": "The suffix -phobia means ___ of something.",
+  "right": "fear",
+  "wrong": "fearful",
+  "rule": "Depois de means, o complemento é um substantivo: fear of something. Fearful é adjetivo e exigiria outra estrutura.",
+  "before": "Acrophobia is the fear of heights.",
+  "after": "Acrophobia is the fear of spiders.",
+  "task": "Explique em duas frases o sentido de duas palavras com sufixos gregos, como democracy e claustrophobia.",
+  "sample": "Democracy is rule by the people, from the Greek roots for people and power. Claustrophobia is the fear of closed spaces.",
+  "change": "Reformule com palavra erudita: the fear of open spaces."
+ },
+ "story": "Petra Lindholm made her living inventing names, and her newest client was the most exhausting of her career. Gideon Marsh, the founder of a shipping start-up, wanted a word that sounded ancient, powerful, and impossible to forget. \"Something with -cracy,\" he said, leaning back in a glass office forty floors above the harbor. \"A learned word. People should feel we have been around for centuries.\"\n\nPetra, who had studied classical roots at university, felt the familiar tug between professional duty and private amusement. In Greek and Latin, she explained, -cracy meant rule. An aristocracy was rule by the few, a democracy was rule by the people, and a bureaucracy, as every office worker knew, was rule by desks and forms. Did he really want his shipping company to suggest that it was governed by desks?\n\nGideon laughed, then fell silent. He walked to the window, took one step back, and admitted that he had a fear of heights, which was why he had chosen an office with a desk facing the wall. \"Is there a word for that?\" he asked. \"Acrophobia,\" said Petra. \"It's a borrowed word from Greek, of course.\"\n\nThe moment changed the meeting. Gideon dropped the -cracy idea and agreed to coin a word from simpler parts. Petra proposed \"Meridian,\" a borrowed word with a clean Latin meaning and no hidden jokes. He accepted it the next morning.\n\nPetra billed for the full week anyway, and in the invoice she listed one item as \"word formation, including ancient embarrassment.\"",
+ "words": "classical roots = raízes clássicas · rule by the few = governo de poucos · fear of heights = medo de altura · borrowed word = palavra emprestada · coin a word = cunhar uma palavra · word formation = formação de palavras · learned word = palavra erudita",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma criadora de nomes usa seu conhecimento de raízes clássicas para desviar um cliente de um nome inadequado.", "wrong": "Uma criadora de nomes perde o cliente por rejeitar todas as ideias dele.", "why": "Petra explica o sentido de -cracy e o cliente muda de ideia, aceitando um nome mais simples."},
+  {"q": "Por que Petra questiona o sufixo -cracy?", "right": "Porque uma burocracia é governo de mesas e formulários, o que sugeriria uma empresa engessada.", "wrong": "Porque -cracy só existe em latim e ninguém o reconheceria.", "why": "Ela pergunta se ele quer que a empresa sugira ser governada por mesas, referindo-se à definição de burocracia."},
+  {"q": "O que a nota da fatura sugere?", "right": "Que Petra achou graça do episódio e o registrou com humor.", "wrong": "Que Petra ficou envergonhada por cobrar pelo trabalho.", "why": "A expressão ancient embarrassment é uma piada discreta sobre a situação constrangedora do cliente."}
+ ],
+ "mission": {
+  "mission": "Uma empresa quer um nome com ar erudito. Escreva de 4 a 6 frases propondo um nome criado a partir de raízes clássicas, explicando o sentido das partes e convencendo o cliente.",
+  "hint": "Use expressões como Greek root, coin a word, word formation e explique o sentido das partes; justifique com because ou since.",
+  "model": "I would coin a word from classical roots, because the company wants to sound established. The Greek root philo means love, and the Latin root nav means ship, so a name like Philonav suggests love of the sea. Since it is a borrowed word in spirit, it sounds learned without being pompous. Unlike a -cracy word, it carries no hidden jokes.",
+  "surprise": "The client answers: \"Nobody understands Greek roots anymore. Isn't that too obscure for customers?\"",
+  "adapt": "Responda ponderando: clareza para o cliente comum versus prestígio de um nome erudito.",
+  "reply": "Customers do not need to decode it. They only need to remember it, and a learned word adds a sense of tradition that a generic name cannot.",
+  "live": "Com o professor, explique em voz alta o sentido de cinco palavras com sufixos gregos e crie uma nova."
+ },
+ "turn": {"index": 0, "offTopic": "I think the train to the airport leaves in twenty minutes.", "why": "Ela pergunta por que tantas palavras sofisticadas terminam em -cracy. Falar do trem do aeroporto não responde."},
+ "examples": {}
+},
+{
+ "n": 140,
+ "listen": {"index": 3, "fact": "O júri adorou o capítulo três", "distractor": "O júri adorou o capítulo final", "question": "Que capítulo o júri adorou?"},
+ "change": {"source": 2, "old": "prize", "new": "medal", "topic": "O que o livro ganhou"},
+ "grammar": {
+  "quote": "In the final analysis, I think it's a page turner",
+  "variant": "All things considered, I think it's a gripping read.",
+  "gap": "In the final ___, I think the book is a page turner.",
+  "right": "analysis",
+  "wrong": "analyses",
+  "rule": "A expressão fixa é in the final analysis, com o substantivo no singular: em última análise.",
+  "before": "The book won a literary prize.",
+  "after": "The book won a literary award.",
+  "task": "Escreva duas frases de resenha para um livro que você conhece, usando uma expressão de conclusão e um elogio.",
+  "sample": "In the final analysis, this novel is a page turner. By the same token, its ending will divide readers.",
+  "change": "Reescreva de forma mais formal: To sum up, the book is hot off the press and already popular."
+ },
+ "story": "Harriet Boyd ran the only independent bookstall at the campus book fair, and she did not expect much. The big publishers had shiny tables and free tote bags. Harriet had a folding chair, a thermos, and a shelf of back catalogue titles that nobody had asked about in years.\n\nHer secret weapon sat in a locked case: a rare edition of a poetry collection from 1952. It was worth more than everything else on her table, and a collector named Mr. Adeyemi had already offered a generous sum, asking her to hold it until evening. Then a first-year student named Camille appeared, holding a reading list with the title circled three times. She had thirty-four dollars.\n\nHarriet faced a small dilemma with large emotions. Mr. Adeyemi was offering a fortune, and she could use it to keep the shop open another year. Camille needed the book for a class she was clearly excited about, and a rare edition was not the only copy in the world. But the poems, in that particular printing, were not the same as the paperback.\n\nShe thought for a minute. Then she sold Camille a reading copy, a battered paperback, for eight dollars, and promised to order a better one. She wrote on the flyleaf: \"In the final analysis, a book is meant to be read.\" Mr. Adeyemi got the rare edition and paid the full price.\n\nThe next day, Camille returned with three classmates. By closing time, Harriet had sold two best seller novels and a personalized copy of the poetry book to a professor. Her table was no longer the quietest at the fair.",
+ "words": "book fair = feira do livro · rare edition = edição rara · back catalogue = catálogo antigo de uma editora · reading list = lista de leitura · best seller = best-seller · personalized copy = exemplar autografado · in the final analysis = em última análise",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma livreira resolve um dilema entre vender uma edição rara por muito dinheiro e atender uma estudante com poucos recursos.", "wrong": "Uma livreira perde a edição rara porque esqueceu de trancar a vitrine.", "why": "Harriet vende a edição rara ao colecionador e um exemplar simples à estudante, atendendo às duas pessoas."},
+  {"q": "Quanto Camille tinha para gastar e o que recebeu?", "right": "Trinta e quatro dólares; recebeu uma brochura usada por oito dólares e a promessa de encomendar uma melhor.", "wrong": "Oito dólares; recebeu a edição rara de 1952.", "why": "O texto diz que ela tinha trinta e quatro dólares e comprou um exemplar surrado por oito."},
+  {"q": "O que o final sugere sobre a decisão de Harriet?", "right": "Que gerou boa vontade e atraiu novos clientes para a banca.", "wrong": "Que a decisão prejudicou as vendas e a deixou sem clientes.", "why": "No dia seguinte, Camille voltou com três colegas e Harriet vendeu vários livros."}
+ ],
+ "mission": {
+  "mission": "Você participa de uma feira do livro e precisa recomendar um livro a um visitante indeciso. Escreva de 4 a 6 frases de resenha-recomendação, com um argumento principal, uma ressalva e uma conclusão.",
+  "hint": "Use expressões como page turner, best seller, literary prize, in the final analysis, by the same token; inclua uma ressalva com although ou however.",
+  "model": "I would recommend this novel, which is hot off the press and already a best seller. It won a literary prize, and it is a genuine page turner. However, the middle chapters are slow, and some readers might give up. By the same token, the ending rewards patience. In the final analysis, it is worth your reading list.",
+  "surprise": "The visitor says: \"Best sellers are often overrated. Why should I trust a prize committee over my own taste?\"",
+  "adapt": "Responda admitindo o ponto, mas oferecendo um critério pessoal para decidir.",
+  "reply": "You should not trust a prize blindly. Read the first chapter here at the stall, and if it does not grab you, put it back.",
+  "live": "Com o professor, faça uma resenha oral de um livro, filme ou série, usando pelo menos quatro expressões da revisão."
+ },
+ "turn": {"index": 6, "offTopic": "The library closes early on Sundays during the summer.", "why": "Ele pergunta se há uma edição rara do primeiro romance da autora. Falar do horário da biblioteca não responde."},
+ "examples": {}
+}
+]

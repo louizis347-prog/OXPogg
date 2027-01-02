@@ -1,0 +1,402 @@
+[
+{
+ "n": 241,
+ "listen": {"index": 5, "fact": "A oferta-âncora de seis milhões de dólares garante um valor mínimo numa eventual venda", "distractor": "A oferta-âncora de seis milhões de dólares cobre toda a dívida de trinta milhões", "question": "O que a oferta-âncora garante, segundo a advogada?"},
+ "change": {"source": 0, "old": "forty-one", "new": "fifty-two", "topic": "Quanto o fornecedor de farinha tem a receber"},
+ "grammar": {
+  "quote": "provided the owner keeps buying my flour",
+  "variant": "as long as the owner keeps buying my flour",
+  "gap": "I'll accept the payment plan, ___ the company keeps paying its new invoices on time.",
+  "right": "provided",
+  "wrong": "unless",
+  "rule": "Provided (that) introduz uma condição que precisa ser cumprida e equivale a as long as. Unless significa if not, ou seja, inverteria o sentido: aceitaria o plano a menos que a empresa pague em dia.",
+  "before": "I'll vote yes provided the owner pays.",
+  "after": "I'll vote yes unless the owner pays.",
+  "task": "Escreva duas frases sobre um credor: numa, ele aceita esperar desde que uma condição seja cumprida (provided); na outra, ele recusa a menos que algo aconteça (unless).",
+  "sample": "I'll wait another year, provided the company pays the interest monthly. I won't vote for the plan unless the secured lenders take a smaller share.",
+  "change": "Reescreva com provided: I'll vote yes if the owner keeps buying my flour."
+ },
+ "story": "Teodoro Ilves had rented skis in Bozeman for thirty-one years, and he had never once missed a payment to the bank. Then two mild winters in a row emptied his shop, and the lender sent a letter that used the word foreclose three times on a single page. He read it standing in the stockroom, surrounded by racks nobody wanted.\n\nHis daughter Mirela, an accountant, laid out the choices on the kitchen table. He could hold a fire sale, sell everything for pennies, and still owe the bank. Or he could file for bankruptcy, which sounded to him like a public confession. “It is a tool, Papa, not a verdict,” she said. “Once you file, the automatic stay stops the bank from touching the building, and every unsecured creditor has to wait in line, including your cousin who sold you the boots.”\n\nThat last detail troubled him most. The cousin had trusted him. Yet Teodoro also understood that, had he kept paying everyone in order of friendship, the business would have collapsed by March, and nobody would have received anything.\n\nHe signed the petition on a Monday. As debtor in possession, he kept the doors open, and the judge granted a ninety-day moratorium on the loan. Together, he and Mirela drew up a plan to restructure: rent bicycles in summer, shrink the inventory, and pay down the smallest debts first.\n\nIt was not glorious. His cousin stopped speaking to him for a month. But in July a dozen tourists left with bicycles and smiling faces, and on the register tape Teodoro saw his first profit in two years. He pinned it above the counter, not as a trophy, but as a reminder that filing had saved what pride alone could not.",
+ "words": "file for bankruptcy = pedir falência · unsecured creditor = credor sem garantia · automatic stay = suspensão automática de cobranças · debtor in possession = devedor que continua na posse dos bens · fire sale = venda a preço de banana · moratorium = moratória",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Pedir falência, apesar do orgulho e da culpa, ajudou Teodoro a salvar o negócio que a inadimplência ameaçava destruir.", "wrong": "Teodoro conseguiu pagar todos os credores em ordem de amizade e evitou o tribunal.", "why": "O texto mostra que, sem o pedido de falência, o negócio teria colapsado e ninguém receberia nada; com ele, a loja se recuperou."},
+  {"q": "O que Mirela explica sobre a suspensão automática?", "right": "Que ela impede o banco de tocar no prédio e obriga os credores sem garantia a esperar na fila.", "wrong": "Que ela cancela as dívidas de Teodoro com o primo que vendeu as botas.", "why": "Mirela diz que a suspensão automática barra o banco e coloca todos os credores sem garantia na fila, sem apagar dívida alguma."},
+  {"q": "O que se pode inferir sobre a decisão de Teodoro?", "right": "Ela foi difícil para ele, pois envolvia orgulho e a relação com o primo, mas a razão prevaleceu.", "wrong": "Ele decidiu sem hesitar, porque não se importava com o que os outros pensariam.", "why": "O narrador diz que o detalhe do primo o incomodou e que o pedido lhe soava como uma confissão pública, mostrando o conflito interno."}
+ ],
+ "mission": {
+  "mission": "Você é um fornecedor que tem a receber de uma empresa em recuperação judicial e precisa explicar a um colega por que vai votar a favor do plano. Escreva de 4 a 6 frases: descreva sua posição como credor sem garantia, pese o risco de uma venda a preço de banana e diga sob que condição você aceita esperar.",
+  "hint": "Use unsecured creditor, automatic stay ou fire sale e a estrutura provided (that) para fixar a condição do seu voto.",
+  "model": "As an unsecured creditor, I'm last in line, so I had to weigh my options carefully. If the company goes through a fire sale, I'd probably recover only pennies on the dollar. The automatic stay already protects the business while it works on the plan, and that gives us a real chance of a better result. I'll vote yes, provided the owner keeps buying from me and sends the payment schedule in writing. Otherwise, I'd rather take my chances in court.",
+  "surprise": "Your colleague objects: \"But a fire sale would pay you faster, and three years is a very long time to wait.\"",
+  "adapt": "Reconheça a vantagem da rapidez, mas sustente sua escolha com argumentos sobre o valor final recuperado, em tom calmo e profissional.",
+  "reply": "That's a fair point, and speed matters. Still, the numbers say a quick sale returns less than the plan, and waiting costs me less than losing the customer altogether.",
+  "live": "Com o professor, simule a reunião de credores: um de vocês defende o plano e o outro defende a venda imediata, usando unsecured creditor, automatic stay e moratorium."
+ },
+ "turn": {
+  "index": 4,
+  "offTopic": "I think the delivery trucks need new tires before winter.",
+  "why": "O credor acabou de perguntar se o tribunal poderia nomear um administrador judicial e vender tudo; a resposta seguinte fala da oferta-âncora como piso, e os pneus dos caminhões não têm relação com a pergunta."
+ },
+ "examples": {}
+},
+{
+ "n": 242,
+ "listen": {"index": 5, "fact": "A multa por desistência seria de dois milhões de dólares", "distractor": "A multa por desistência seria de vinte milhões de dólares", "question": "Qual seria o valor da multa por desistência, segundo Marcus?"},
+ "change": {"source": 7, "old": "tonight", "new": "tomorrow", "topic": "Quando Marcus propõe assinar o acordo"},
+ "grammar": {
+  "quote": "we won't walk away over rumors",
+  "variant": "we will not abandon the deal because of rumors.",
+  "gap": "The buyer promised it would not ___ away from the deal if the lenders grew nervous.",
+  "right": "walk",
+  "wrong": "run",
+  "rule": "Walk away from é o phrasal verb usado para desistir de um negócio ou uma negociação. Run away indica fuga física, e não aparece nesse sentido em contratos e fusões.",
+  "before": "We won't walk away over rumors.",
+  "after": "We won't back away over rumors.",
+  "task": "Escreva duas frases sobre uma negociação: em uma, uma parte promete não desistir do negócio (walk away); na outra, ela pode recuar se uma condição falhar.",
+  "sample": "The seller refused to walk away from the table, even after the first offer fell apart. The buyer may back out if the lenders invoke the clause.",
+  "change": "Reescreva com walk away: We won't abandon the deal over rumors."
+ },
+ "story": "Bea Cavanaugh built Tideline Kayaks in a converted cannery, and after twenty years she knew every weld by name. So when Summit Outdoor, a much larger acquirer, sent a letter of intent offering thirty million dollars, she did not feel flattered. She felt hunted.\n\nThe offer was generous on paper. Part of the price came as an earn-out tied to the next two years of sales, and Summit's executives spoke confidently about synergies in shipping and marketing. Bea's lawyer, however, underlined a sentence on page six. If Summit's lenders claimed a material adverse change, the buyer could walk away, and the only protection was a modest break-up fee.\n\nThe dilemma sharpened when a second company, a distant rival nobody had heard from, floated a hostile bid. Bea's board, frightened, wanted to adopt a poison pill immediately. She resisted. A pill would delay the rival, but it would also insult Summit, and she suspected Summit was the only buyer who would keep her workers.\n\nShe called Summit's chief executive and asked three questions, slowly. Would the fee increase? Would the earn-out count revenue rather than profit? Would any jobs be cut? He hesitated on the third. That hesitation told her more than all his promises.\n\nIn the end she accepted a slightly smaller price, a higher fee, and a written guarantee on staffing, plus a divestiture of Summit's duplicate kayak line, which calmed both the regulators and her board. It was not the richest deal she could have signed. But when the first boats of the new season slid down the ramp, every worker she had hired was still there to wave.",
+ "words": "letter of intent = carta de intenções · earn-out = pagamento condicionado a resultados futuros · synergies = sinergias · material adverse change = mudança material adversa · break-up fee = multa por desistência · hostile bid = oferta hostil de compra · poison pill = pílula de veneno · divestiture = venda de ativos",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Bea escolheu um acordo menos lucrativo, mas que protegia os empregos e trazia mais segurança jurídica.", "wrong": "Bea rejeitou todas as ofertas e manteve a empresa sozinha para evitar qualquer risco.", "why": "O texto diz que ela aceitou um preço menor em troca de multa maior e garantia por escrito sobre os funcionários."},
+  {"q": "Por que a advogada sublinhou uma frase na página seis?", "right": "Porque a cláusula de mudança material adversa permitia que a compradora desistisse, e a proteção era só uma multa modesta.", "wrong": "Porque a cláusula obrigava Bea a demitir funcionários antes do fechamento.", "why": "O trecho diz que, se os financiadores alegassem uma mudança material adversa, a compradora poderia desistir e a única proteção era uma multa modesta."},
+  {"q": "O que se pode inferir da hesitação do executivo na terceira pergunta?", "right": "Que cortar empregos provavelmente estava nos planos da compradora, o que preocupou Bea.", "wrong": "Que ele não entendeu a pergunta e precisou de tempo para traduzi-la.", "why": "A narradora diz que a hesitação revelou mais do que as promessas, sugerindo que havia cortes de pessoal em mente."}
+ ],
+ "mission": {
+  "mission": "Você é o dono de uma pequena empresa e recebeu uma carta de intenções de uma compradora maior. Escreva de 4 a 6 frases para o advogado dela: diga o que aceita, o que exige (earn-out, multa por desistência) e o que fará se surgir uma oferta hostil.",
+  "hint": "Use earn-out, break-up fee e material adverse change, e walk away para dizer o que cada parte pode fazer.",
+  "model": "Thank you for the letter of intent. I'm open to the price, but the earn-out must depend on revenue, not profit, for the first two years. I also need a break-up fee of two million dollars in case your lenders invoke a material adverse change clause. If a hostile bid appears, I'd rather negotiate with you than adopt a poison pill, provided you guarantee every editorial job in writing. Otherwise, I won't hesitate to walk away.",
+  "surprise": "The acquirer's lawyer replies: \"We can't guarantee the jobs, and the fee would have to be cut in half.\"",
+  "adapt": "Negocie em um tom firme mas flexível, oferecendo uma concessão em troca de algo que você considera essencial.",
+  "reply": "I can accept a smaller fee if the staffing guarantee stays in writing for at least two years. Those two points matter more to me than the headline price.",
+  "live": "Com o professor, faça uma rodada de negociação: você defende a empresa e ele a compradora, cada um com dois pontos inegociáveis."
+ },
+ "turn": {
+  "index": 3,
+  "offTopic": "I think the printing schedule for the spring catalog is running late.",
+  "why": "Marcus acabou de dizer que, depois de dois anos, o lucro deve contar para o earn-out; a resposta seguinte aceita e pergunta sobre a cláusula de mudança material adversa, e o cronograma do catálogo não responde nada disso."
+ },
+ "examples": {}
+},
+{
+ "n": 243,
+ "listen": {"index": 1, "fact": "Dois membros votaram contra a decisão, a favor de um corte nos juros", "distractor": "Dois membros votaram contra a decisão, a favor de uma alta nos juros", "question": "O que os dois membros divergentes defenderam na votação?"},
+ "change": {"source": 8, "old": "two", "new": "four", "topic": "Até que horas o rascunho será enviado"},
+ "grammar": {
+  "quote": "so I read it as a hawkish shift",
+  "variant": "which is why I see it as a hawkish change.",
+  "gap": "The statement dropped the word accommodative, ___ most analysts read it as a hawkish shift.",
+  "right": "so",
+  "wrong": "because",
+  "rule": "So introduz a consequência: o comunicado retirou a palavra, portanto os analistas o interpretaram como mais duro. Because introduz a causa e inverteria a lógica da frase.",
+  "before": "Rates held, so I waited.",
+  "after": "Rates held, but I waited.",
+  "task": "Escreva duas frases sobre um comunicado do banco central: numa, uma mudança de palavra leva a uma conclusão (so); na outra, uma conclusão contraria o que se esperava (but).",
+  "sample": "The bank dropped the word patient, so traders expect a cut later this year. Inflation expectations rose, but the bank still held rates steady.",
+  "change": "Reescreva ligando as duas ideias com so: The statement dropped the word accommodative. I read it as hawkish."
+ },
+ "story": "Dorothea Achterberg managed bonds for a teachers' pension fund, and she distrusted anyone who claimed to know what a central bank really meant. On Wednesday afternoon she read the new statement three times. The committee had removed the word accommodative, which traders called a hawkish signal, yet the chair's press conference sounded almost dovish, full of caution and hedges.\n\nHer boss wanted a decision by morning. Should the fund shorten its bond maturities now, before yields rose, or wait? She spread the numbers across her desk. Inflation expectations had crept up for four months. Wage pressures, which the bank had once called easing, were now described as persistent. Against that, two policymakers had cast a dissenting vote in favor of a cut, and the chair insisted that every move would remain data-dependent.\n\nDorothea recognized the trap. If the bank was truly data-dependent, then any forecast built on its words was really a forecast of the next jobs report. Guessing the tone meant guessing the data, with extra steps.\n\nShe therefore proposed something unfashionable: shift only a third of the portfolio, and hold the rest until the balance sheet runoff was clearer, since that process would quietly drain liquidity whatever anyone said about rates. Her boss grumbled that it was timid.\n\nThree weeks later, a strong employment report sent yields up half a point. The full shift would have paid well, but a wrong reading of the committee's tone could have cost the retirees dearly. Dorothea filed her memo under “prudence” and, for once, allowed herself a small, dry smile.",
+ "words": "dovish = favorável a juros baixos · hawkish = favorável a juros altos e combate à inflação · data-dependent = dependente dos dados · accommodative = estimulativo · inflation expectations = expectativas de inflação · wage pressures = pressões salariais · dissenting vote = voto divergente · policymaker = formulador de política monetária · balance sheet runoff = redução do balanço do banco central",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Diante de sinais contraditórios do banco central, Dorothea escolheu uma mudança parcial e prudente em vez de apostar tudo na interpretação do tom.", "wrong": "Dorothea descobriu que o banco central estava mentindo sobre a inflação e vendeu todos os títulos.", "why": "O texto mostra que ela mudou apenas um terço da carteira porque o tom do comunicado era ambíguo e os dados decidiriam o resto."},
+  {"q": "Por que Dorothea diz que adivinhar o tom equivale a adivinhar os dados?", "right": "Porque, se o banco é dependente de dados, suas decisões seguem o próximo relatório de emprego e não as palavras do comunicado.", "wrong": "Porque os dados do relatório de emprego sempre confirmam o tom do presidente do banco.", "why": "Ela observa que um banco data-dependent não se compromete com nada; o que vale é o próximo dado, não a retórica."},
+  {"q": "O que se pode inferir sobre o resultado final?", "right": "A decisão cautelosa se mostrou razoável, embora a mudança total teria rendido mais.", "wrong": "A decisão cautelosa causou perdas pesadas aos aposentados da carteira.", "why": "O texto diz que a mudança total teria rendido mais, mas que uma leitura errada poderia custar caro; Dorothea sorri com a prudência."}
+ ],
+ "mission": {
+  "mission": "Você é analista e precisa resumir para um cliente o comunicado do banco central, que tem sinais mistos. Escreva de 4 a 6 frases: diga se o tom foi dovish ou hawkish, aponte um dado que sustenta sua leitura e admita uma incerteza.",
+  "hint": "Use hawkish ou dovish, inflation expectations e data-dependent; a estrutura so ajuda a ligar uma evidência à sua conclusão.",
+  "model": "The statement dropped the word accommodative, so I read it as slightly hawkish. Inflation expectations have crept up for four months, and the bank now describes wage pressures as persistent. On the other hand, two members cast a dissenting vote for a cut, which suggests the mood isn't unanimous. Because the bank calls itself data-dependent, I wouldn't bet on a fast change. My advice is to wait for the next jobs report before moving more than a third of the portfolio.",
+  "surprise": "Your client interrupts: \"My CEO just wants one word: is it hawkish or dovish? No hedging.\"",
+  "adapt": "Mude para um registro direto e executivo, escolhendo uma palavra mas mantendo uma ressalva curta.",
+  "reply": "Hawkish, on balance, though not by much. If the jobs report is weak, I'd change my answer.",
+  "live": "Com o professor, leia duas frases de comunicados diferentes e classifique o tom de cada uma como dovish ou hawkish, justificando."
+ },
+ "turn": {
+  "index": 3,
+  "offTopic": "I think the elevator in the newsroom is out of order again.",
+  "why": "Tomás acabou de pedir uma manchete sobre o que o leitor deve entender da decisão; a resposta seguinte traz a manchete sobre juros e expectativas de inflação, e o elevador não responde ao pedido."
+ },
+ "examples": {}
+},
+{
+ "n": 244,
+ "listen": {"index": 5, "fact": "Uma opinião de pluralidade orienta os tribunais inferiores, mas com força bem menor", "distractor": "Uma opinião de pluralidade vincula todos os tribunais com força total", "question": "Qual é o efeito de uma opinião de pluralidade, segundo o professor?"},
+ "change": {"source": 9, "old": "Thursday", "new": "Monday", "topic": "Quando o aluno deve entregar o memorando"},
+ "grammar": {
+  "quote": "the government must prove a compelling interest and the narrowest means",
+  "variant": "the state has to demonstrate a very strong reason and the least restrictive method.",
+  "gap": "Under that test, the state must ___ a compelling interest before it can restrict speech.",
+  "right": "prove",
+  "wrong": "approve",
+  "rule": "Prove significa provar ou demonstrar, e é o verbo usado para o ônus da prova em direito. Approve significa aprovar, e não combina com interest: a frase perderia sentido.",
+  "before": "The state must prove a real harm.",
+  "after": "The state must show a real harm.",
+  "task": "Escreva duas frases sobre um caso constitucional: uma dizendo o que o governo deve provar e outra dizendo o que a parte contrária pode alegar em resposta.",
+  "sample": "The government must prove that the law serves a compelling interest. The challengers can argue that a narrower rule would protect the same goal.",
+  "change": "Reescreva usando prove: The government has to demonstrate a compelling interest."
+ },
+ "story": "Adaeze Nwosu had clerked for Justice Ferreira for eleven months when the draft reached her desk: a concurring opinion that agreed with the result and rejected nearly all of the reasoning. The case was already a landmark ruling in the making. The state's highest court had granted certiorari, if only to settle whether a ban on campaign leaflets deserved strict scrutiny.\n\nOnly a plurality of the court had applied that test. Adaeze knew what it meant: the strongest paragraph of the opinion could not bind anyone, and lower courts would have to guess at its force. The justice's concurrence, built on originalism, would make the confusion worse, because it proposed a different path to the same conclusion.\n\nShe also knew the justice admired judicial restraint and hated writing separately. When Adaeze raised this, Ferreira answered, “A separate opinion is a luxury. A muddled law is a cost.” Then she said nothing more, which was how she invited disagreement.\n\nAdaeze took the invitation. She argued that an amicus brief from a coalition of small publishers had already exposed the flaw in the originalist reading, and that the dissenting opinion, though wrong on the outcome, had correctly spotted a gap in the precedent. Should the concurrence ignore that, it might read as vanity rather than principle.\n\nThe justice cut the draft from twenty pages to six, keeping one careful paragraph. Months later, a law review called that short concurrence the clearest writing in the whole decision. Adaeze never mentioned her part, but she kept the first draft in her desk drawer, heavily marked, as a reminder that the best advice is sometimes to write less.",
+ "words": "strict scrutiny = controle rigoroso de constitucionalidade · judicial restraint = autocontenção judicial · landmark ruling = decisão histórica · concurring opinion = voto concordante · plurality = pluralidade (sem maioria) · originalism = originalismo · certiorari = certiorari (aceitação do recurso) · amicus brief = memorial de amigo da corte · dissenting opinion = voto divergente",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Adaeze convenceu a ministra a encurtar seu voto concordante para não aumentar a confusão jurídica causada pela pluralidade.", "wrong": "Adaeze escreveu sozinha o voto divergente e conseguiu mudar o resultado do julgamento.", "why": "O texto mostra a assistente convencendo a juíza a cortar o rascunho de vinte para seis páginas, evitando confundir ainda mais a lei."},
+  {"q": "Por que a pluralidade era um problema para o caso?", "right": "Porque o trecho mais forte da decisão não obrigava ninguém e os tribunais inferiores teriam de adivinhar seu peso.", "wrong": "Porque a pluralidade anulava o certiorari concedido pela corte.", "why": "Adaeze explica que, sem maioria, o parágrafo principal não vincula ninguém, o que deixa os tribunais inferiores sem orientação clara."},
+  {"q": "O que se pode inferir sobre o jeito de trabalhar da ministra Ferreira?", "right": "Ela valoriza o debate franco, pois convida a discordância sem dizer nada mais.", "wrong": "Ela pune qualquer assistente que discorde de suas ideias.", "why": "O narrador diz que o silêncio era a forma como ela convidava ao desacordo, e ela acabou aceitando os argumentos de Adaeze."}
+ ],
+ "mission": {
+  "mission": "Você é assistente de um juiz e discorda do rascunho de um voto concordante. Escreva de 4 a 6 frases respeitosas: diga o que o voto acerta, por que ele aumenta a incerteza para os tribunais inferiores e o que sugere cortar.",
+  "hint": "Use plurality, concurring opinion e strict scrutiny, e verbos de cautela como may, might ou could para discordar com tato.",
+  "model": "Your Honor, I agree with the result, and the concurring opinion makes some strong points. However, only a plurality applied strict scrutiny, so lower courts will already struggle to decide what binds them. A second reasoning based on originalism may add confusion rather than clarity. I would suggest keeping one short paragraph that explains your disagreement with the test. That way, the separate opinion would guide courts without competing with the main one.",
+  "surprise": "The judge replies: \"But if I stay silent, people will think I approve of the whole reasoning.\"",
+  "adapt": "Reconheça a preocupação e proponha uma forma de marcar sua posição sem ampliar o problema.",
+  "reply": "That is a fair worry. A single sentence stating that you join the judgment but not the reasoning would make your position clear without the extra pages.",
+  "live": "Com o professor, debata em duas rodadas: um defende o voto curto e o outro um voto longo sobre judicial restraint, usando plurality e dissenting opinion."
+ },
+ "turn": {
+  "index": 2,
+  "offTopic": "I think the library closes early on Fridays this semester.",
+  "why": "A aluna acabou de perguntar sobre strict scrutiny e sua força contra a lei contestada; a resposta seguinte explica que o governo deve provar um interesse imperioso, e o horário da biblioteca não tem relação."
+ },
+ "examples": {}
+},
+{
+ "n": 245,
+ "listen": {"index": 3, "fact": "O seguro de título protege a compradora caso outro problema apareça depois", "distractor": "O seguro de título cobre apenas o ônus antigo já encontrado na busca", "question": "Por que vale a pena pagar pelo seguro de título, segundo Ms. Whitfield?"},
+ "change": {"source": 4, "old": "five", "new": "eight", "topic": "Quanto foi pago como caução (earnest money)"},
+ "grammar": {
+  "quote": "Keys come after the lender confirms the wire",
+  "variant": "You get the keys once the lender verifies the transfer.",
+  "gap": "You'll get the keys after the lender ___ the wire.",
+  "right": "confirms",
+  "wrong": "will confirm",
+  "rule": "Em orações de tempo introduzidas por after, when ou once, o inglês usa o presente simples mesmo quando o sentido é futuro. Will confirm depois de after é um erro comum de quem traduz do português.",
+  "before": "You get the keys after the lender confirms the wire.",
+  "after": "You get the keys after the lender confirmed the wire.",
+  "task": "Escreva duas frases sobre um fechamento imobiliário usando after e when com verbos no presente para ações futuras, e explique a ordem dos fatos.",
+  "sample": "We'll sign the papers when the title company confirms the balance. After the lender sends the wire, you receive the keys.",
+  "change": "Reescreva corrigindo o tempo verbal: You will get the keys after the lender will confirm the wire."
+ },
+ "story": "Bao Tran had been saving for nine years, and on the morning of the closing in Portland she arrived forty minutes early with a folder thicker than a phone book. She was a night-shift nurse who trusted checklists, and her checklist had twenty-two items.\n\nEverything had gone well until the final walkthrough, two days earlier. In the bathroom, she had noticed a ceiling stain the size of a dinner plate. The seller insisted it was old. Her agent reminded her that her contingent offer gave her the right to walk away, and her earnest money, six thousand dollars, would return to her if she did.\n\nThat was the dilemma. The lender's pre-approval expired on Friday, and rates had risen since spring. Walking away meant starting again with worse numbers. Staying meant risking a leak she could not see. She asked the seller to hire a roofer, and she asked the title company whether the title search had revealed any encumbrance that might complicate a repair. Nothing had.\n\nThe roofer found a cracked vent pipe and fixed it, at the seller's expense, in a single afternoon. At the table, Bao studied the closing costs line by line, asked why the proration of property taxes showed up as a credit in her favor, and understood it only when the closing agent drew a tiny calendar on a napkin.\n\nShe had expected the moment to feel triumphant. Instead it felt quiet. She signed twenty-six pages, received two keys, and drove home slowly, already wondering how a thirty-year amortization would look after the first payment.",
+ "words": "closing costs = custos de fechamento · title search = busca de título · earnest money = caução de boa-fé · encumbrance = ônus (sobre o imóvel) · contingent offer = oferta condicionada · final walkthrough = vistoria final · pre-approval = pré-aprovação · proration = rateio proporcional · amortization = amortização",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Bao resolveu um problema descoberto na vistoria final sem perder a casa nem a caução, e fechou o negócio com calma.", "wrong": "Bao cancelou a compra ao encontrar a mancha no teto e recuperou o dinheiro da caução.", "why": "O texto mostra que ela pediu um reparo, o vendedor pagou e o fechamento aconteceu normalmente."},
+  {"q": "Por que a pré-aprovação aumentava a pressão sobre Bao?", "right": "Porque ela expirava na sexta-feira e os juros tinham subido, então recomeçar seria mais caro.", "wrong": "Porque o banco havia cancelado a pré-aprovação depois da vistoria final.", "why": "O texto diz que a pré-aprovação expirava na sexta e que as taxas estavam mais altas desde a primavera, tornando pior recomeçar."},
+  {"q": "O que se pode inferir sobre a personalidade de Bao?", "right": "Ela é metódica e cautelosa, confia em listas e prefere verificar antes de decidir.", "wrong": "Ela é impulsiva e costuma assinar documentos sem ler.", "why": "A narradora descreve uma enfermeira que confia em checklists, chega cedo e examina os custos linha por linha."}
+ ],
+ "mission": {
+  "mission": "Você está no fechamento de uma compra e descobriu uma surpresa na papelada. Escreva de 4 a 6 frases dirigidas ao agente de fechamento: peça que ele explique uma cobrança ou um ônus, diga o que precisa saber antes de assinar e combine quando espera receber as chaves.",
+  "hint": "Use closing costs, title search ou encumbrance, e after/when com verbo no presente para falar do que vai acontecer.",
+  "model": "Before I sign, could you walk me through the closing costs on page two? The title search found an old encumbrance, and I want to confirm that the title insurance covers it. I'll sign the rest once you explain the proration of property taxes. After the lender confirms the wire, when will I receive the keys? I'd also like a copy of every document, in case I have questions next week.",
+  "surprise": "The closing agent says: \"There's a fee we forgot to list, about eight hundred dollars, and the lender needs it today.\"",
+  "adapt": "Peça uma explicação do novo custo antes de concordar, em tom educado, e proponha um prazo para resolver.",
+  "reply": "I understand, but I'd like to see it in writing first. If you send a revised statement in the next hour, I can approve it before the lender's deadline.",
+  "live": "Com o professor, faça a encenação do fechamento: um é o agente e o outro o comprador, que questiona três itens da lista de custos."
+ },
+ "turn": {
+  "index": 2,
+  "offTopic": "I think the neighbors are planning a garage sale on Saturday.",
+  "why": "O comprador acabou de perguntar por que pagar seguro de título se a busca veio limpa; a resposta seguinte explica que a busca achou um ônus antigo, e a venda de garagem dos vizinhos não responde à dúvida."
+ },
+ "examples": {}
+},
+{
+ "n": 246,
+ "listen": {"index": 7, "fact": "O pagamento seria pelo valor real após depreciação, e ela estaria subsegurada em cerca de nove mil dólares", "distractor": "O pagamento seria pelo custo de reposição, e ela estaria segurada em cerca de nove mil dólares", "question": "Como a apólice de Ms. Park calcula o pagamento e qual é o efeito disso?"},
+ "change": {"source": 7, "old": "nine", "new": "twelve", "topic": "Quanto Ms. Park está subsegurada"},
+ "grammar": {
+  "quote": "you can appeal the decision within sixty days",
+  "variant": "you have up to sixty days to challenge the ruling.",
+  "gap": "If that's true, you can appeal the decision ___ sixty days.",
+  "right": "within",
+  "wrong": "during",
+  "rule": "Within indica um prazo máximo: qualquer momento dentro desses sessenta dias. During indica a duração de um evento e não combina com prazo legal para recorrer.",
+  "before": "You can appeal within sixty days.",
+  "after": "You can appeal after sixty days.",
+  "task": "Escreva duas frases sobre prazos de um seguro: uma usando within para um prazo de recurso e outra usando by para uma data limite.",
+  "sample": "You must file the proof of loss within thirty days. The company will confirm its answer in writing by Friday.",
+  "change": "Reescreva com within: You can appeal the decision for up to sixty days."
+ },
+ "story": "Gloria Castellanos kept four hundred beehives in the foothills, and for nineteen years her insurance company had treated her like a model customer. Then a small wildfire singed her property, and the same company began using a new word about her: uninsurable.\n\nThe second letter was worse. A burst pipe in her honey house had flooded the extraction room and ruined the equipment, and the company's reply was a stamped claim denied and two lines blaming “gradual deterioration.” Gloria, who had replaced that pipe herself two years earlier, stared at the paper until the words blurred.\n\nShe could have shouted at the phone. Instead she did what her late husband, a retired claims clerk, had taught her: she built the file. She photographed the fitting, saved the plumber's statement that it was defective, gathered invoices for the equipment, and filled out a proof of loss with every serial number. Then she read her policy, paragraph by paragraph, and discovered something unpleasant. It paid actual cash value rather than replacement cost, and she was underinsured by more than the company had admitted.\n\nThat discovery changed her plan. She decided to appeal the decision, but she also asked her agent to move her to a policy with full replacement cost while she still could. Winning the appeal, she realized, would only repair the past.\n\nThe company reversed its denial six weeks later. The settlement was smaller than she had hoped, yet it arrived, and with it a note that the insurer would pursue the fitting's manufacturer through subrogation. Gloria framed the note, laughing, beside a jar of her best clover honey.",
+ "words": "subrogation = sub-rogação · claim denied = sinistro negado · proof of loss = comprovante de prejuízo · appeal the decision = recorrer da decisão · burst pipe = cano estourado · replacement cost = valor de reposição · actual cash value = valor real em dinheiro · underinsured = subsegurado · uninsurable = não segurável",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Gloria contestou a negativa com provas organizadas e, ao mesmo tempo, corrigiu a falha de cobertura da própria apólice.", "wrong": "Gloria desistiu da indenização e trocou de seguradora sem recorrer.", "why": "O texto mostra que ela montou o dossiê, recorreu e pediu uma apólice com valor de reposição, e a seguradora acabou revertendo a negativa."},
+  {"q": "O que Gloria descobriu ao ler a apólice?", "right": "Que ela pagava pelo valor real em dinheiro, e não pelo de reposição, deixando-a subsegurada.", "wrong": "Que ela tinha direito a receber o dobro do valor dos equipamentos.", "why": "O texto diz que a apólice cobria o valor real após depreciação e que ela estava subsegurada em mais do que a empresa admitira."},
+  {"q": "O que se pode inferir da última cena, em que Gloria emoldura o bilhete?", "right": "Ela encara o desfecho com bom humor, vendo no bilhete uma vitória simbólica, apesar do valor menor.", "wrong": "Ela ficou furiosa com a seguradora e quer processá-la pelo valor restante.", "why": "O narrador diz que ela emoldura o bilhete rindo, o que mostra satisfação irônica com o resultado."}
+ ],
+ "mission": {
+  "mission": "Sua seguradora negou um sinistro e você quer contestar. Escreva de 4 a 6 frases para o atendente: explique por que discorda, diga que provas vai anexar e pergunte como fica a diferença entre valor real e valor de reposição.",
+  "hint": "Use claim denied ou appeal the decision, proof of loss, e within para falar de prazos.",
+  "model": "I'm writing about my claim denied on March third. The burst pipe was caused by a faulty fitting, not long-term corrosion, and the plumber's report proves it. I'd like to appeal the decision and will attach the report, photos, and a proof of loss within the sixty-day period. Could you also explain why the policy pays actual cash value rather than replacement cost? I'd like a written answer by Friday.",
+  "surprise": "The agent answers: \"The appeal will take up to ninety days, and the payout could still be reduced.\"",
+  "adapt": "Reaja com firmeza e calma, pedindo uma garantia ou um prazo mais curto, sem acusar o atendente.",
+  "reply": "I understand the process takes time, but I'd like a commitment that the appeal will be reviewed within forty-five days, given that the repairs cannot wait.",
+  "live": "Com o professor, faça um diálogo em que você contesta uma negativa e ele interpreta o atendente que explica cobertura, valor de reposição e sub-rogação."
+ },
+ "turn": {
+  "index": 4,
+  "offTopic": "I think the parking lot behind your office needs repainting.",
+  "why": "Ms. Park acabou de dizer que o encanador atribui o estouro a uma conexão defeituosa; a resposta seguinte orienta sobre o prazo de recurso, e a pintura do estacionamento não tem relação."
+ },
+ "examples": {}
+},
+{
+ "n": 247,
+ "listen": {"index": 3, "fact": "Com vida útil de sete anos, o valor contábil cai quase um quarto", "distractor": "Com vida útil de sete anos, o valor contábil cai quase pela metade", "question": "O que acontece com o valor contábil se a vida útil for reduzida para sete anos?"},
+ "change": {"source": 2, "old": "ten", "new": "twelve", "topic": "Quantos anos a depreciação das colheitadeiras usa"},
+ "grammar": {
+  "quote": "We'll post an adjusting entry today and reverse the duplicate",
+  "variant": "We'll record a correcting entry today and cancel the second one.",
+  "gap": "We'll post an adjusting entry today and ___ the duplicate.",
+  "right": "reverse",
+  "wrong": "revert",
+  "rule": "Em contabilidade, reverse an entry é estornar um lançamento, isto é, desfazê-lo com um lançamento oposto. Revert significa voltar a um estado anterior e não se usa com um lançamento como complemento direto.",
+  "before": "We'll reverse the duplicate entry.",
+  "after": "We'll repeat the duplicate entry.",
+  "task": "Escreva duas frases sobre uma auditoria: uma dizendo o que a empresa vai estornar e outra dizendo o que vai lançar como ajuste.",
+  "sample": "We'll reverse the duplicate accrual this afternoon. Then we'll post an adjusting entry for the unsold inventory.",
+  "change": "Reescreva usando reverse: We'll cancel the duplicate accrual today."
+ },
+ "story": "Harlan Pike had been controller of Brightwick Toys for exactly nine days when he found the drones. They sat in a warehouse in Ohio, eleven thousand boxes of a model the company had stopped selling two years earlier, and the balance sheet still valued each one at full cost. It was obsolete inventory, and it was hiding a hole of nearly two million dollars.\n\nHe checked the inventory valuation twice, then the depreciation schedule for the packing machines, then the accruals for the winter rush. Each review turned up something small. Together, they formed a pattern: someone had been keeping the numbers cheerful.\n\nHis predecessor, Vera, was now a vice president, and Harlan liked her. The dilemma was uncomfortable. He could write the inventory down quietly, in an adjusting entry, and let the next quarter absorb the loss. That might avoid a scene. But if the total was large enough to be a material misstatement, a quiet fix could look like concealment, which was worse than the original error.\n\nHe brought the schedules to the chair of the audit committee, a retired accountant named Odile Marchetti, who listened without interrupting. When he finished, she said, “Then you are telling me we must consider a restatement.” He said yes. She said that Vera would not enjoy this. He said he knew.\n\nThe restatement cut two years of profit and made the board furious for a month. Vera, surprisingly, thanked him for not letting it happen in the dark. The following spring, with cleaner books and a smaller but honest book value, Brightwick borrowed money on better terms, and Harlan stopped checking the warehouse every morning.",
+ "words": "accruals = provisões (despesas acumuladas) · depreciation = depreciação · restatement = reapresentação das demonstrações · book value = valor contábil · material misstatement = distorção relevante · inventory valuation = avaliação de estoque · obsolete inventory = estoque obsoleto · audit committee = comitê de auditoria · adjusting entry = lançamento de ajuste",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Harlan escolheu a transparência com o comitê de auditoria, mesmo sabendo que isso prejudicaria uma colega e os resultados.", "wrong": "Harlan escondeu o prejuízo em um ajuste discreto para proteger a empresa.", "why": "O texto mostra que ele levou os números ao comitê e aceitou a reapresentação, em vez de corrigir tudo em silêncio."},
+  {"q": "Por que um ajuste silencioso seria arriscado?", "right": "Porque, se o valor fosse uma distorção relevante, a correção discreta poderia parecer ocultação, o que seria pior que o erro.", "wrong": "Porque o ajuste discreto reduziria o lucro em mais de dois milhões de dólares.", "why": "Harlan pondera que uma correção silenciosa de uma distorção relevante pareceria encobrimento e seria mais grave que o erro original."},
+  {"q": "O que se pode inferir da reação de Vera no final?", "right": "Ela reconheceu, ainda que a contragosto, que era melhor a verdade vir à tona a ser escondida.", "wrong": "Ela ficou irritada e pediu a demissão de Harlan.", "why": "O texto diz que Vera agradeceu por Harlan não deixar o problema ser resolvido no escuro, o que mostra reconhecimento."}
+ ],
+ "mission": {
+  "mission": "Você é controller e encontrou erros de contabilidade em uma empresa. Escreva de 4 a 6 frases para o comitê de auditoria: descreva o problema, explique o impacto no valor contábil e proponha como corrigir, justificando por que a reapresentação é melhor do que um ajuste silencioso.",
+  "hint": "Use obsolete inventory ou depreciation, adjusting entry e restatement, e reverse para falar de lançamentos duplicados.",
+  "model": "During the year-end review, I found that obsolete inventory is still carried at full cost, and the accruals for December were booked twice. If we correct both, the book value drops by almost two million dollars. A quiet adjusting entry would hide the size of the error, so I recommend a restatement of the last two years. We'll reverse the duplicate accrual immediately and explain every change in writing. I believe that openness will protect our credibility with lenders.",
+  "surprise": "A committee member says: \"A restatement will scare our lenders. Can't you just fix it this quarter?\"",
+  "adapt": "Responda com um registro diplomático, reconhecendo o risco e defendendo sua recomendação com um argumento sobre confiança.",
+  "reply": "I understand the concern. However, if the error comes out later, the damage to trust would be much greater than a restatement now.",
+  "live": "Com o professor, simule a reunião do comitê: você explica uma depreciação revisada e ele pergunta por que não basta um ajuste no próximo trimestre."
+ },
+ "turn": {
+  "index": 6,
+  "offTopic": "I think the cafeteria runs out of coffee before noon.",
+  "why": "O auditor acabou de dizer que o lucro do ano passado cairia e que o comitê provavelmente exigiria uma reapresentação; a resposta seguinte aceita isso com um lamento, e o café da cafeteria não responde ao comentário."
+ },
+ "examples": {}
+},
+{
+ "n": 248,
+ "listen": {"index": 5, "fact": "Há e-mails em que ele encaminhou a receita para a conta pessoal em fevereiro", "distractor": "Há e-mails em que ele encaminhou a receita para a conta pessoal em abril", "question": "O que Jonas diz que pode mostrar como prova?"},
+ "change": {"source": 3, "old": "April", "new": "March", "topic": "Quando o fundador contratou o ex-químico"},
+ "grammar": {
+  "quote": "A judge could enjoin the sale if we show likely confusion and real harm",
+  "variant": "A court might stop the sale if we prove likely confusion and real damage.",
+  "gap": "A judge could stop the sale ___ we show likely confusion and real harm.",
+  "right": "if",
+  "wrong": "unless",
+  "rule": "If introduz a condição que precisa ser cumprida para o juiz agir: se mostrarmos confusão provável e dano real. Unless significa a menos que, o que inverteria a lógica: o juiz barraria a venda exceto se provássemos o dano.",
+  "before": "A judge could stop the sale if we show real harm.",
+  "after": "A judge could stop the sale unless we show real harm.",
+  "task": "Escreva duas frases sobre uma disputa de marca: numa, o juiz pode agir se uma prova existir (if); na outra, o juiz não pode agir a menos que algo seja provado (unless).",
+  "sample": "A judge could enjoin the product if the confusion is likely. The court won't act unless we can show real harm.",
+  "change": "Reescreva com if: A judge could enjoin the sale provided that we show real harm."
+ },
+ "story": "Odalys Reyes built a pet-feeder app in her garage over two winters, and the morning a certified letter arrived from a firm called Harbor Licensing, she assumed it was a fan letter. It accused her app of infringing a patent on “remote dispensing of consumables.” The sender owned no product, no factory, and no customers. Her lawyer, Mr. Adair, called it what it was: a patent troll.\n\nThe demand was thirty thousand dollars, a sum chosen carefully to cost less than a lawsuit. Adair laid out the risks. If the case went forward, the troll might seek a preliminary injunction, and a judge could enjoin the app from the store for months. Losing her listing would kill the business faster than any verdict.\n\nYet Odalys hesitated. Paying meant inviting more letters, because trolls talk to one another. Fighting meant spending her savings on a long argument about claim construction, in which lawyers would spend weeks debating the meaning of a single word in the patent: “dispensing.”\n\nShe read the patent herself at night. The claim, it turned out, required a mechanical valve. Her app only sent a signal to a feeder made by someone else. If she was right, the product was not infringing at all, and the strongest argument was simply to say so, early and firmly, in writing.\n\nAdair sent a short letter with a chart comparing each claim term to her software. Eleven days later, Harbor Licensing withdrew. No apology, no explanation, just silence. Odalys printed the letter anyway and taped it above her monitor, beside a feeder prototype, as proof that reading carefully can be a form of self-defense.",
+ "words": "patent troll = troll de patentes · preliminary injunction = liminar · claim construction = interpretação das reivindicações da patente · enjoin = impedir por ordem judicial · infringing = que viola (direito) · trade dress = identidade visual do produto · trade secret = segredo industrial · misappropriation = apropriação indevida",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Ao ler a patente com atenção, Odalys encontrou uma defesa simples e fez a empresa recuar sem acordo nem processo.", "wrong": "Odalys pagou os trinta mil dólares para evitar um processo longo e caro.", "why": "O texto diz que ela leu a patente, viu que exigia uma válvula mecânica e que seu app não a tinha, e a empresa retirou a cobrança."},
+  {"q": "Por que a liminar era o maior risco do caso?", "right": "Porque perder o aplicativo na loja por meses acabaria com o negócio mais rápido do que qualquer sentença.", "wrong": "Porque a liminar obrigaria Odalys a pagar a multa imediatamente.", "why": "O advogado explica que um juiz poderia impedir a venda do aplicativo, e isso destruiria o negócio antes de qualquer veredito."},
+  {"q": "O que se pode inferir sobre a atitude de Odalys?", "right": "Ela prefere agir com informação e método, e não por medo ou impulso.", "wrong": "Ela gosta de enfrentar conflitos só pelo prazer de vencer.", "why": "O texto mostra que ela hesitou, leu o documento sozinha e só então escolheu uma resposta firme e bem fundamentada."}
+ ],
+ "mission": {
+  "mission": "Uma concorrente copiou a embalagem do seu produto e você procura uma advogada. Escreva de 4 a 6 frases: descreva a semelhança, explique o que quer que o juiz faça e diga quais provas pode apresentar e quais ainda faltam.",
+  "hint": "Use trade dress, preliminary injunction e enjoin, e if para falar do que o juiz pode fazer conforme as provas.",
+  "model": "The rival's box copies our trade dress so closely that customers think it's ours. I'd like to ask for a preliminary injunction, because a judge could enjoin the sale if we show real confusion and harm. We have photos of both boxes, and our sales team has recorded several mistaken orders. I don't have proof yet that they acted deliberately, so I'd wait on willful infringement. What do you think is the strongest claim?",
+  "surprise": "The lawyer warns you: \"A judge will only grant this if you can prove you'll suffer damage before the trial, and that's hard to show.\"",
+  "adapt": "Responda com registro objetivo, apontando uma prova concreta de dano iminente e oferecendo reunir mais documentos.",
+  "reply": "I understand. Our distributor has already canceled one order because of the confusion, and I can get a written statement from them this week.",
+  "live": "Com o professor, simule uma consulta em que você descreve uma possível violação de marca e ele pergunta que provas você tem."
+ },
+ "turn": {
+  "index": 2,
+  "offTopic": "I think the delivery van needs an oil change this week.",
+  "why": "Jonas acabou de ouvir que um juiz poderia impedir a venda se houvesse confusão e dano; a resposta seguinte traz a dúvida sobre o segredo da receita, e a troca de óleo da van não tem relação."
+ },
+ "examples": {}
+},
+{
+ "n": 249,
+ "listen": {"index": 3, "fact": "Mesmo em um estado at-will, pode haver demissão ilegal se o verdadeiro motivo for retaliação", "distractor": "Em um estado at-will, a empresa pode demitir por qualquer motivo, inclusive retaliação", "question": "O que a advogada afirma sobre demissão em um estado at-will?"},
+ "change": {"source": 9, "old": "tomorrow", "new": "Monday", "topic": "Quando a advogada vai enviar o contrato de representação"},
+ "grammar": {
+  "quote": "Signing would waive your right to sue",
+  "variant": "If you sign, you give up your right to take legal action.",
+  "gap": "Signing the release would ___ your right to sue the company.",
+  "right": "waive",
+  "wrong": "waiver",
+  "rule": "Waive é o verbo: renunciar a um direito. Waiver é o substantivo, a renúncia em si. Depois de would é preciso um verbo: waive your right, e não waiver your right.",
+  "before": "Signing would waive your right to sue.",
+  "after": "Signing would protect your right to sue.",
+  "task": "Escreva duas frases sobre um acordo de saída: uma com o verbo waive e outra com o substantivo waiver, explicando a diferença.",
+  "sample": "If you sign, you waive your right to sue. The waiver must be signed before the company pays the severance.",
+  "change": "Reescreva usando o verbo waive: Signing means giving up your right to sue."
+ },
+ "story": "Cal Brennan had sold wine for Marlowe Distributors for fourteen years, so when his manager closed the door on a Tuesday and slid a folder across the desk, Cal expected a bonus. What he got was a severance package, a thin stack of pages, and the words “restructuring of the territory.”\n\nThe timing bothered him. Three weeks earlier, Cal had told human resources that a senior colleague shouted at younger staff and made jokes that silenced the room. Nothing had happened then. Now he was the one leaving.\n\nThe package required him to sign a release of claims and accept a non-compete that barred him from the industry in three states for two years. He took it home and read it on the porch. His wife, a paralegal, circled one clause and wrote beside it: “They are buying your silence.”\n\nCal consulted an employment lawyer, who explained that the state was at-will, so the company did not need a reason to fire him, but it could not retaliate against a complaint. If the restructuring story was a pretext, he might have a claim of wrongful termination. The lawyer warned him, however, that nothing was certain and that to litigate would cost money and time.\n\nHe considered signing, because the severance was decent. He considered suing, because his pride wanted a fight. Eventually, he did something less dramatic: he asked the company to narrow the non-compete to a single county and to extend his pay by three months, in exchange for a signed release.\n\nThey agreed within a week. It was not justice, and Cal knew it. But he left with his reputation intact and a clear plan for the next job.",
+ "words": "wrongful termination = demissão ilegal · non-compete = cláusula de não concorrência · at-will = contratação sem justa causa exigida · severance package = pacote de rescisão · release of claims = termo de renúncia a ações · retaliate = retaliar · pretext = pretexto · litigate = litigar",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Cal trocou uma briga judicial incerta por um acordo negociado que protegia seu futuro profissional.", "wrong": "Cal recusou o pacote e processou a empresa por demissão ilegal.", "why": "O texto diz que ele pediu para reduzir a não concorrência e estender o pagamento em troca do termo assinado, e a empresa concordou."},
+  {"q": "Por que o momento da demissão incomodou Cal?", "right": "Porque ele havia feito uma queixa contra um colega três semanas antes e nada foi feito na ocasião.", "wrong": "Porque ele tinha acabado de receber um bônus por bom desempenho.", "why": "O texto sugere que a demissão veio logo após a queixa, o que fazia Cal desconfiar de retaliação."},
+  {"q": "O que se pode inferir da frase final do texto?", "right": "Cal aceitou um resultado imperfeito, mas que preservava sua reputação e seu futuro.", "wrong": "Cal se sentiu plenamente vingado pelo acordo alcançado.", "why": "O narrador diz que não foi justiça, mas que ele saiu com a reputação intacta e um plano claro, mostrando um resultado pragmático."}
+ ],
+ "mission": {
+  "mission": "Você foi demitido logo após fazer uma queixa e recebeu um pacote de rescisão. Escreva de 4 a 6 frases para sua advogada: descreva o que aconteceu, diga por que acha que o motivo declarado é um pretexto e pergunte se deve assinar o termo de renúncia.",
+  "hint": "Use pretext, retaliate, severance package e release of claims; waive serve para falar do direito de processar.",
+  "model": "I was fired three weeks after I reported a safety problem, and the company says it's because of performance. I believe that reason is a pretext, because my last review said I exceeded expectations. They offered a severance package, but it includes a release of claims and a broad non-compete. Should I sign, or would that waive my right to sue? I'd like to understand my options before I decide.",
+  "surprise": "The lawyer answers: \"The offer expires on Friday, and litigating could take two years with no guarantee.\"",
+  "adapt": "Pese a pressa e o risco com calma, sugerindo uma contraproposta em vez de aceitar ou recusar de imediato.",
+  "reply": "Then let's ask for a short extension and a narrower non-compete. If they refuse, I'll decide whether the risk of a lawsuit is worth it.",
+  "live": "Com o professor, simule a consulta: você relata a demissão e ele, como advogado, pergunta por que o motivo declarado seria um pretexto."
+ },
+ "turn": {
+  "index": 1,
+  "offTopic": "I think the office plants need more sunlight near the window.",
+  "why": "A advogada acabou de dizer que é preciso mostrar que o motivo declarado foi um pretexto; a resposta seguinte apresenta a avaliação de desempenho que contradiz a alegação, e as plantas do escritório não têm relação."
+ },
+ "examples": {}
+},
+{
+ "n": 250,
+ "listen": {"index": 7, "fact": "A mãe quer um voto de confiança para os dois irmãos", "distractor": "A mãe quer um voto de confiança só para Zsófi", "question": "O que a mãe disse que quer na assembleia?"},
+ "change": {"source": 1, "old": "cousins", "new": "uncles", "topic": "Quem quer uma saída limpa da empresa este ano"},
+ "grammar": {
+  "quote": "I'd rather not dilute the family's shares",
+  "variant": "I would prefer not to reduce the family's stake.",
+  "gap": "I'd rather not ___ the family's shares by inviting outsiders.",
+  "right": "dilute",
+  "wrong": "to dilute",
+  "rule": "Would rather é seguido do verbo no infinitivo sem to, e na forma negativa usa-se rather not + verbo. Por isso, I'd rather not dilute, e não I'd rather not to dilute.",
+  "before": "I'd rather not sell to outsiders.",
+  "after": "I'd rather not talk to outsiders.",
+  "task": "Escreva duas frases usando would rather not para recusar uma ideia sobre uma empresa de família e proponha uma alternativa com would rather.",
+  "sample": "I'd rather not sell shares to a stranger. I'd rather offer installments to the cousins.",
+  "change": "Reescreva com would rather not: I don't want to dilute the family's shares."
+ },
+ "story": "Clementine Rourke's family-owned maple syrup company had survived three generations, two floods, and one disastrous attempt at selling syrup-flavored coffee. It had never survived a disagreement between her grandmother and her uncle Desmond, and the annual meeting was eight days away.\n\nDesmond wanted to buy out two elderly cousins using the retained earnings, and he wanted to do it fast. Clementine, who managed the sugarhouse, worried that emptying the account would leave nothing for a new evaporator, the machine that made the whole operation possible. Worse, Desmond had floated raising money from an outside investor, which would dilute the family's stake and give a stranger a voice in every decision.\n\nHer grandmother Odette, the matriarch, refused to take sides in public. Her late husband, the patriarch, had believed that a company should only have one loud voice at a time, and she had kept that rule for forty years. So Clementine had to make her own case, and she had to do it without sounding like an ambitious niece.\n\nShe asked for a board seat, which Desmond resisted until she reminded him that every director owed a fiduciary duty to all shareholders, including the cousins he was about to retire. He could not argue with that. Together they drafted a plan that paid the cousins in installments over four years, left the evaporator fund untouched, and kept the outside investor out of the room.\n\nAt the meeting, Odette finally spoke. She said only, “I have watched this family argue for sixty years. Today I watched it agree.” The vote of confidence was unanimous, and Clementine, who had expected applause, got something better: a quiet nod from her uncle.",
+ "words": "board seat = cadeira no conselho · fiduciary duty = dever fiduciário · annual meeting = assembleia anual · dilute = diluir · buy out = comprar a parte de alguém · family-owned = de propriedade familiar · retained earnings = lucros retidos · patriarch = patriarca · matriarch = matriarca · vote of confidence = voto de confiança",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Clementine e o tio chegaram a um plano de compromisso que protegeu a empresa e reuniu a família na assembleia.", "wrong": "A avó assumiu o controle da empresa depois de expulsar o tio Desmond do conselho.", "why": "O texto mostra o acordo sobre o pagamento parcelado aos primos e a votação unânime de confiança na assembleia."},
+  {"q": "Por que Clementine temia usar todos os lucros retidos?", "right": "Porque não sobraria dinheiro para o novo evaporador, essencial para a produção.", "wrong": "Porque os primos exigiam o dobro do valor combinado pela compra.", "why": "O texto diz que esvaziar a conta deixaria a empresa sem recursos para o evaporador, a máquina da qual toda a operação depende."},
+  {"q": "O que se pode inferir sobre a fala final da avó Odette?", "right": "Ela mostra orgulho por ver a família superar o conflito depois de décadas de discussões.", "wrong": "Ela critica a família por discutir demais durante a assembleia.", "why": "A frase contrasta sessenta anos de discussão com o acordo do dia, e o tom é de satisfação, o que reforça o final positivo."}
+ ],
+ "mission": {
+  "mission": "Você faz parte de uma empresa familiar e precisa convencer um parente a aceitar um plano. Escreva de 4 a 6 frases: proponha comprar a parte de alguns sócios em parcelas, explique por que não quer diluir a participação da família e peça um voto de confiança na assembleia.",
+  "hint": "Use buy out, retained earnings, dilute e family-owned; would rather (not) ajuda a dizer o que você prefere evitar.",
+  "model": "I'd like to buy out our cousins in installments, using the retained earnings carefully. I'd rather not dilute the family's shares by bringing in outside investors, because I want the company to stay family-owned. If I get a board seat, I'll remember that every decision must serve all shareholders, including them. At the annual meeting, I hope you'll give us a vote of confidence, so we can present one plan together.",
+  "surprise": "Your uncle objects: \"Installments will take four years, and the cousins want their money now.\"",
+  "adapt": "Reconheça o desejo dos primos e proponha um ajuste (um pagamento inicial maior) sem abandonar o princípio de não diluir.",
+  "reply": "That's reasonable. We could pay a larger first installment this year, as long as the evaporator fund stays untouched and no outsider joins the board.",
+  "live": "Com o professor, simule uma assembleia de família: você apresenta o plano e ele, como parente cético, questiona o dever fiduciário e o prazo."
+ },
+ "turn": {
+  "index": 5,
+  "offTopic": "I think the forklift in the yard needs a new tire.",
+  "why": "Tomás acabou de dizer que o pai e a mãe apoiarão Zsófi por confiarem nos números dela; a resposta seguinte pergunta se a mãe dirá isso na assembleia, e o pneu da empilhadeira não tem relação."
+ },
+ "examples": {}
+}
+]

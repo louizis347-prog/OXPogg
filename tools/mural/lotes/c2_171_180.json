@@ -1,0 +1,362 @@
+[
+ {
+  "n": 171,
+  "listen": {"index": 3, "fact": "Ele exige informação de bastidor, então escrevem “uma fonte familiarizada com o assunto”", "distractor": "Ele exige ver o nome dele impresso, então escrevem o nome completo", "question": "Como o banqueiro será identificado na matéria?"},
+  "change": {"source": 1, "old": "March", "new": "June", "topic": "O mês em que o fundo foi movimentado"},
+  "grammar": {
+   "quote": "According to documents seen by this paper, the fund was moved in March.",
+   "variant": "Documents seen by this paper suggest that the fund was moved in March.",
+   "gap": "The spreadsheet was leaked, but the claim could not be independently ___.",
+   "right": "verified",
+   "wrong": "verify",
+   "rule": "Depois de could not be, a voz passiva pede o particípio: verified. A fórmula could not be independently verified avisa o leitor de que a informação ainda não foi confirmada por outra fonte.",
+   "before": "The mayor's office declined to comment.",
+   "after": "The mayor's office declined to respond.",
+   "task": "Escreva duas frases de atribuição cautelosa sobre uma acusação: uma com according to e outra com a source familiar with the matter.",
+   "sample": "According to documents seen by this paper, the contract was signed in secret. A source familiar with the matter said the terms were never made public.",
+   "change": "Reescreva sem atribuição, como afirmação direta, e depois com cautela: The fund was moved in March. → According to documents seen by this paper, the fund was moved in March."
+  },
+  "story": "Dana Whitfield had spent eleven months following the money, and by Thursday it had led her to a shell company registered in a tax haven she could barely find on a map. A wire transfer of four million dollars had purportedly paid for a new water-treatment plant. The plant, however, existed only on paper.\n\nHer editor, Marcus Bell, was cautious by temperament and by scar tissue; a retraction years earlier had nearly ended his career. “Documents are not corroboration,” he said. “Anyone can leak a spreadsheet, and a spreadsheet can lie.” Dana had one source who would confirm the transfer, but only on condition of anonymity, and the city's lawyers had already warned that the paper would be sued if a single adjective overreached.\n\nShe could have published that night and let momentum carry the story. Instead she spent three days driving to the town where the plant was supposedly being built, photographing an empty field and interviewing a retired surveyor who had never been asked to survey anything. Should anything fail to add up, she told herself, the story would wait.\n\nIt did not wait long. On Monday the bank's compliance officer, who had ignored her calls for weeks, quietly confirmed the account. Marcus read the final draft twice, replaced “alleged” with “according to records reviewed by this newspaper,” and approved it. The story ran with a line noting that the mayor's office had declined to comment. Within a week, further irregularities began to come to light, and Dana concluded that patience, though unglamorous, is what separates a major investigation from a rumor.",
+  "words": "follow the money = siga o dinheiro · shell company = empresa de fachada · corroboration = confirmação por outra fonte · purportedly = supostamente · come to light = vir à tona",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma repórter decide verificar a história por mais tempo para publicá-la com segurança, e a cautela se mostra acertada.", "wrong": "Uma repórter é obrigada pelo editor a abandonar a investigação por medo de processos.", "why": "Dana não desiste: ela passa três dias checando os fatos e só publica quando o funcionário do banco confirma a conta."},
+   {"q": "Por que Marcus resistia a publicar logo no início?", "right": "Porque uma planilha vazada, sozinha, não era confirmação suficiente.", "wrong": "Porque a fonte anônima se recusou a falar com o jornal.", "why": "Ele diz que documentos não são corroboração e que uma planilha pode mentir; a fonte, aliás, confirmava a transferência."},
+   {"q": "O que se pode inferir sobre o passado de Marcus?", "right": "Um erro anterior do jornal o deixou mais prudente com acusações.", "wrong": "Ele nunca havia trabalhado com reportagens investigativas.", "why": "O narrador menciona uma retratação anos antes que quase encerrou a carreira dele, o que explica a prudência."}
+  ],
+  "mission": {
+   "mission": "Você é editor(a) de um jornal local e recebeu de uma repórter uma denúncia baseada em uma única planilha vazada e em uma fonte anônima. Escreva de 4 a 6 frases explicando o que falta para publicar, como atribuir com cautela o que já se sabe e o que dirá sobre quem se recusou a comentar.",
+   "hint": "Use according to documents seen by this paper, a source familiar with the matter, declined to comment e could not be independently verified.",
+   "model": "We can't run this yet; a leaked spreadsheet is not corroboration. According to documents seen by this paper, the money was moved in March, but that claim could not be independently verified. We need a second source, ideally someone at the bank, and we should describe him only as a source familiar with the matter. The company's spokesman declined to comment, and we'll say so plainly. Once we have confirmation, I'll gladly approve it.",
+   "surprise": "The publisher says: \"A rival paper is about to run it. Can we publish tonight with what we have?\"",
+   "adapt": "Defenda a cautela sem parecer lento(a), propondo uma versão mais curta e bem atribuída.",
+   "reply": "I understand the pressure, but being second and right beats being first and wrong. If we must move tonight, we run a shorter version that says exactly what the documents show and nothing more.",
+   "live": "Com o professor, leia uma manchete alarmista e reescreva-a com atribuição cautelosa."
+  },
+  "turn": {"index": 4, "offTopic": "Yes, the train to the airport leaves at six tomorrow morning.", "why": "Rita pergunta se alguém do gabinete do prefeito respondeu; a fala seguinte informa que recusaram comentar. Falar do trem não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 172,
+  "listen": {"index": 1, "fact": "Filha de arrendatários, a dra. Li passou a mapear o genoma do arroz", "distractor": "Filha de médicos, a dra. Li passou a mapear o genoma do milho", "question": "Como Mia resume a vida da dra. Li?"},
+  "change": {"source": 1, "old": "farmers", "new": "miners", "topic": "A origem social dos pais da dra. Li"},
+  "grammar": {
+   "quote": "Born to tenant farmers, she went on to map the genome of rice.",
+   "variant": "She was born to tenant farmers, and later she mapped the genome of rice.",
+   "gap": "Born to tenant farmers, she ___ on to map the genome of rice.",
+   "right": "went",
+   "wrong": "go",
+   "rule": "Went on to é a expressão que resume uma trajetória no passado: o que alguém fez depois de um começo. Aqui, o verbo precisa estar no passado simples (went), e não na forma base.",
+   "before": "She is best known for the rice project.",
+   "after": "She is best known for the clinic project.",
+   "task": "Resuma em duas frases a vida de alguém que você admira usando born to e went on to.",
+   "sample": "Born to a family of bakers, my aunt went on to become a judge. She is best known for her fair rulings on housing cases.",
+   "change": "Una as duas frases em uma só com born to: She was born to tenant farmers. She mapped the genome of rice."
+  },
+  "story": "Helen Park had written forty profiles, and she knew exactly what her editor wanted for the forty-first: a rags-to-riches story about Dr. Amara Osei, the geneticist whose work on drought-resistant crops had made her a household name. “Poor girl, brilliant scientist, triumph,” he said. “Readers love it.”\n\nBut Dr. Osei, it turned out, despised the formula. When Helen visited the lab, the scientist put down her coffee and said, “My parents were tenant farmers, yes. They were not tragic. They were competent people who taught me to measure rainfall.” Her rise to prominence had been less a leap than a long accumulation of unglamorous years, most of them spent in a borrowed office with a broken heater.\n\nHelen faced a choice. The formula would delight her editor, and it would certainly sell; the truth was quieter and, frankly, harder to write. Were she to flatter the myth, she would betray the person she had promised to portray. So she discarded her opening about “humble beginnings” and began instead with the rainfall charts that a nine-year-old Amara had kept in a school notebook.\n\nThe editor grumbled for a day and then ran the piece as written. Readers wrote in by the hundreds, not to admire a fairy tale, but to say that they recognized themselves in the notebook. Dr. Osei sent Helen a short note: “Thank you for treating my childhood as information, not as a plot.”",
+  "words": "rags to riches = da miséria à riqueza · household name = nome conhecido de todos · rose to prominence = ganhou destaque · humble beginnings = origens humildes · geneticist = geneticista",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Helen recusa o clichê da miséria à riqueza e escreve um perfil mais fiel à vida da cientista.", "wrong": "Helen convence a dra. Osei a aceitar o ângulo dramático que o editor queria.", "why": "A cientista rejeita a fórmula, e Helen troca a abertura por algo concreto: os gráficos de chuva do caderno."},
+   {"q": "O que a dra. Osei diz sobre os pais dela?", "right": "Eram arrendatários competentes, sem nada de trágico.", "wrong": "Eram cientistas que a incentivaram a estudar genética.", "why": "Ela afirma que eles eram pessoas competentes que a ensinaram a medir a chuva, e não figuras trágicas."},
+   {"q": "O que o agradecimento final da dra. Osei sugere?", "right": "Ela se sentiu respeitada porque a infância dela foi tratada como fato, não como enredo.", "wrong": "Ela gostou porque o perfil exagerou as dificuldades que enfrentou.", "why": "Ao escrever “informação, não enredo”, ela elogia justamente a ausência de dramatização."}
+  ],
+  "mission": {
+   "mission": "Você escreve o perfil de um(a) chef que saiu de uma cidade pequena e virou referência nacional, mas detesta o clichê da superação. Escreva de 4 a 6 frases: resuma a trajetória com born to e went on to, explique por que evitou o ângulo dramático e diga pelo que a pessoa é mais conhecida.",
+   "hint": "Use born to, went on to, is best known for e uma expressão como rose to prominence.",
+   "model": "Born to a family of fishermen, Lucas went on to run one of the country's most respected kitchens. He rose to prominence after his first restaurant was named best in the region. He is best known for simple dishes made with ingredients he grew up eating. I avoided the rags-to-riches angle because he dislikes it, and because his story needs no decoration.",
+   "surprise": "Your editor says: \"Readers want drama. Can you at least mention how poor he was?\"",
+   "adapt": "Responda com tato, oferecendo um detalhe factual em vez de dramatização.",
+   "reply": "I can include one concrete detail, such as the small kitchen where he first cooked, but I won't turn his family into a tragedy. The facts are interesting enough on their own.",
+   "live": "Com o professor, resuma a vida de uma pessoa famosa em duas frases, com born to e went on to."
+  },
+  "turn": {"index": 2, "offTopic": "I think the lab's new microscope arrives on Friday.", "why": "Rob pergunta se o ângulo da miséria à riqueza é necessário; a resposta explica que a própria cientista o detesta. A chegada do microscópio não responde a isso."},
+  "examples": {}
+ },
+ {
+  "n": 173,
+  "listen": {"index": 1, "fact": "O lápis dele congelou antes dos pensamentos", "distractor": "O caderno dele congelou antes da tinta", "question": "O que Noah diz sobre o lápis dele?"},
+  "change": {"source": 3, "old": "breakfast", "new": "dinner", "topic": "A refeição de hardtack"},
+  "grammar": {
+   "quote": "Reached camp at noon. Wind fierce. Spirits low.",
+   "variant": "We reached camp at noon. The wind was fierce. Our spirits were low.",
+   "gap": "Reached camp at noon. Wind ___. Spirits low.",
+   "right": "fierce",
+   "wrong": "fiercely",
+   "rule": "No estilo de diário, omitem-se sujeito, artigo e verbo be, mas a classe das palavras se mantém: Wind fierce equivale a The wind was fierce, então vem o adjetivo, não o advérbio.",
+   "before": "Camp stove lit at dusk.",
+   "after": "Camp stove lit at dawn.",
+   "task": "Escreva uma entrada de diário de quatro fragmentos sobre um dia difícil, sem sujeito nem artigo.",
+   "sample": "Left home at six. Train late. Rain heavy. Arrived soaked, spirits surprisingly high.",
+   "change": "Reescreva em estilo de diário, cortando sujeito e artigo: We pitched the tent at dusk, and the wind was terrible."
+  },
+  "story": "Elin Sørensen had joined the expedition as its radio operator, but by the twelfth week she had become, unofficially, its conscience. The sponsors in Oslo wanted a vivid account of the journey across the ice floe, with glorious prose for their newsletter. Elin wrote four words a day.\n\n“Dogs fed. Wind relentless. Toes numb.” That was a typical entry, and the expedition leader, Captain Holm, found it infuriating. “Where is the poetry?” he asked. “The world is watching, Sørensen.” She answered, without looking up from the stove, that poetry was for people whose fingers still worked. Each night she had to trudge through drifting snow to check the antenna, and her pencil froze whenever she lifted it from her mitten.\n\nStill, the argument troubled her. Perhaps the sponsors deserved more than fragments. She tried a longer entry once, describing the windchill and the silence of the white horizon in full sentences, and then read it back. It sounded like someone performing bravery, not living it. She tore out the page and fed it to the stove.\n\nMonths later, when the team returned, a publisher asked to print her diary exactly as written. Critics called the clipped entries “devastating in their restraint.” Captain Holm, reading them on a quiet train, admitted that he had missed the point. “Pitch camp. Hardtack. Sleep,” he read aloud. “Four words. You were right, and I was wrong, and I shall say so in the foreword.”",
+  "words": "relentless = implacável · trudge = arrastar-se · windchill = sensação térmica · pitch camp = montar acampamento · hardtack = biscoito duro",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "A radiotelegrafista mantém entradas curtas no diário, e o estilo seco acaba sendo reconhecido como valioso.", "wrong": "A radiotelegrafista muda o estilo para agradar aos patrocinadores e é elogiada.", "why": "Elin experimenta frases longas, descarta a página e mantém o estilo enxuto, que depois é elogiado pela crítica."},
+   {"q": "Por que o capitão se irritava com o diário dela?", "right": "Ele queria prosa poética para o público e recebia apenas fragmentos.", "wrong": "Ele achava que ela gastava tempo demais escrevendo em vez de trabalhar.", "why": "Ele pergunta onde está a poesia, lembrando que o mundo estava de olho na expedição."},
+   {"q": "O que se pode inferir da atitude final do capitão?", "right": "Ele percebeu que a concisão transmitia a realidade melhor que a eloquência.", "wrong": "Ele continuou achando o diário pobre, mas cedeu à opinião dos críticos.", "why": "Ele admite que tinha errado e promete dizer isso no prefácio, o que mostra uma mudança genuína de opinião."}
+  ],
+  "mission": {
+   "mission": "Você acampou em uma trilha de montanha com o seu grupo e resolveu registrar o dia num diário elíptico. Escreva de 4 a 6 frases curtas e fragmentadas (sem sujeito nem artigo) sobre a chegada, o clima, o estado de ânimo e o jantar, e feche com uma frase que revele o que você sentiu.",
+   "hint": "Use fragmentos como Reached camp at noon, Wind fierce, Spirits low, Camp stove lit at dusk.",
+   "model": "Reached camp at dusk. Rain steady. Tent pitched, barely. Stove lit, soup hot, hands finally warm. Spirits low at three o'clock, high by eight. Best meal of the year.",
+   "surprise": "A friend reads it and says: \"Why so short? I can't picture anything.\"",
+   "adapt": "Acrescente uma imagem concreta sem abandonar o estilo seco do diário.",
+   "reply": "Fair point. Here is one more line: Steam rising from the pot, our breath rising with it. Nothing else needed.",
+   "live": "Com o professor, transforme um parágrafo comum em entrada de diário de quatro fragmentos."
+  },
+  "turn": {"index": 2, "offTopic": "I think the train to the station leaves at nine.", "why": "Rosa pergunta se a sensação térmica era mesmo tão ruim ao montar acampamento; a resposta descreve o frio. O horário do trem não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 174,
+  "listen": {"index": 1, "fact": "Um telhado em balanço sobre um átrio cheio de luz, sustentado por uma estrutura de aço escondida", "distractor": "Um telhado plano sobre um pátio aberto, sustentado por colunas de madeira visíveis", "question": "Como Ana descreve o telhado do museu?"},
+  "change": {"source": 4, "old": "titanium", "new": "copper", "topic": "O material do revestimento"},
+  "grammar": {
+   "quote": "It's a cantilevered roof over a light-filled atrium, held by a hidden steel frame.",
+   "variant": "The roof juts out over a bright atrium, supported by a concealed steel frame.",
+   "gap": "The facade is restrained, almost polite; the concrete is exposed, not ___.",
+   "right": "rough",
+   "wrong": "roughly",
+   "rule": "Depois de is/not, a descrição da construção pede adjetivo: rough. Roughly é advérbio e mudaria o sentido (aproximadamente). Na crítica de arquitetura, adjetivos compostos como light-filled dão precisão à imagem.",
+   "before": "The colonnade leads to the forecourt.",
+   "after": "The colonnade leads to the entrance.",
+   "task": "Descreva um prédio que você conhece em duas frases, com um adjetivo composto (como light-filled) e um material.",
+   "sample": "The library has a glass atrium and a spiral staircase. Its exposed concrete walls feel imposing, yet the light-filled reading room is warm.",
+   "change": "Reescreva com um adjetivo composto: The atrium is full of light and the roof extends far out."
+  },
+  "story": "Ravi Menon had been asked to review the new Harlow Museum, and he wished he had declined. The architect, Celia Brandt, had once been his mentor, and she had taught him to read a building the way one reads a sentence: by its structure, its rhythm, and what it leaves out.\n\nHe arrived early, before the crowds, and walked slowly. The exposed concrete was imposing from the forecourt, yet the facade was oddly restrained, almost courteous. Inside, a glass atrium flooded the lobby with pale light, and a sculptural spiral staircase curled upward like a question. The roof, cantilevered far beyond its supports, seemed to hover. He felt genuine admiration. Then he noticed the flaws: the galleries were cramped, the acoustics merciless, and the cladding already stained after a single rainy month.\n\nThe dilemma was obvious. Had a stranger designed the building, he would have praised the atrium and criticized the galleries without losing sleep. But Celia would read every word. Flattery would insult her, and bluntness might wound her. He wrote three drafts, one glowing, one severe, and one honest, and recognized at once that the third was the only one he could sign.\n\nThe review appeared on Sunday. It called the building “magnificent in its gestures and careless in its details.” Celia phoned him that evening. “Thank you,” she said. “Nobody else noticed the galleries.” He laughed, relieved. Sincerity, he reflected, is sometimes the kindest form of respect.",
+  "words": "glass atrium = átrio de vidro · exposed concrete = concreto aparente · imposing = imponente · sculptural = escultural · cladding = revestimento · spiral staircase = escada em espiral",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um crítico precisa equilibrar admiração e franqueza ao avaliar o prédio de sua antiga mentora.", "wrong": "Um crítico descobre que o museu é um projeto medíocre e decide não escrever a resenha.", "why": "Ravi admira o prédio, mas nota falhas; ele escreve uma resenha honesta, que é publicada no domingo."},
+   {"q": "Quais falhas Ravi percebeu no museu?", "right": "Galerias apertadas, acústica ruim e revestimento manchado.", "wrong": "Um átrio escuro, uma escada instável e um telhado com infiltrações.", "why": "O texto cita galerias apertadas, acústica implacável e revestimento já manchado; o átrio, ao contrário, é iluminado."},
+   {"q": "O que o comentário de Celia ao final sugere?", "right": "Ela valorizou a crítica sincera e considerou as observações úteis.", "wrong": "Ela ficou magoada, mas escondeu o sentimento por educação.", "why": "Ela agradece e diz que ninguém mais notou as galerias, o que mostra que recebeu a crítica como ajuda."}
+  ],
+  "mission": {
+   "mission": "Você escreve para um jornal a crítica de um prédio público novo (biblioteca, estação ou museu) cujo arquiteto é seu amigo. Escreva de 4 a 6 frases: descreva a forma e os materiais com vocabulário de crítica, elogie o que funciona e aponte, com tato, um defeito.",
+   "hint": "Use termos como exposed concrete, glass atrium, cladding, sculptural, imposing e um conector como yet ou although.",
+   "model": "The new library is imposing from the street, yet its exposed concrete feels restrained rather than harsh. The glass atrium is the finest moment, a light-filled space that makes even a quiet afternoon feel generous. The spiral staircase is sculptural without being showy. Although the cladding already looks stained, the building succeeds in what matters most: it invites you in.",
+   "surprise": "The architect calls you and says: \"Did you really have to mention the cladding?\"",
+   "adapt": "Defenda o comentário com cortesia e reconheça o valor do projeto.",
+   "reply": "I did, because readers would notice it anyway, and I'd rather they hear it from someone who admires your work. The rest of the review is generous, and I meant every word.",
+   "live": "Com o professor, descreva um prédio da sua cidade com três termos de crítica de arquitetura."
+  },
+  "turn": {"index": 2, "offTopic": "I think the museum café closes early on Mondays.", "why": "Rui pergunta sobre o estilo e as paredes brutalistas; a resposta fala da fachada e do concreto. O horário do café não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 175,
+  "listen": {"index": 1, "fact": "Porque a neblina não fica parada; ela se agacha", "distractor": "Porque a neblina sobe depressa como fumaça", "question": "Por que Tom acha que lay low funciona na abertura?"},
+  "change": {"source": 0, "old": "moorland", "new": "harbor", "topic": "O lugar coberto pela neblina"},
+  "grammar": {
+   "quote": "The fog lay low over the moorland.",
+   "variant": "The fog hung low over the moorland.",
+   "gap": "The mist clung ___ the hedgerows.",
+   "right": "to",
+   "wrong": "at",
+   "rule": "O verbo cling pede a preposição to: clung to the hedgerows, a névoa se agarrava às cercas vivas. Verbos expressivos de presença e luz (lay low, clung to, rolled away) pintam a paisagem sem precisar de adjetivos.",
+   "before": "The hills rolled away to the east.",
+   "after": "The hills rolled away to the west.",
+   "task": "Escreva duas frases descrevendo um lugar ao amanhecer, com um verbo expressivo em cada uma.",
+   "sample": "The fog crouched in the valley. Pale light crept over the fence and touched the gnarled tree.",
+   "change": "Troque o verbo simples por um expressivo: The mist was on the hills."
+  },
+  "story": "Clara Whitmore had published four novels, and her editor now wanted a fifth with “a little less weather.” Clara bristled. The weather was the point. But she also knew that her last manuscript had suffered from adjectives, and so she drove north, alone, to the farmstead where her grandmother had once lived.\n\nA fog bank lay low over the moorland when she arrived. The hedgerows were dark and gnarled, and the hills rolled away toward a horizon that the pale light could barely find. Nothing had changed, and nothing was as she remembered. The house had a collapsed roof and an open door that swung, rather haughtily, in the wind. Clara stood at the gate with her notebook and, for an hour, wrote nothing at all.\n\nThen she began, not with a paragraph, but with a list: rusted gate, a single crow, wet stone, a chair left facing the view. She realized that she had always described the landscape from a distance, as if it were a painting, and never as a place where someone had lived. Were she to write the novel now, it would have to begin with people, and the weather would follow them, not lead them.\n\nWhen she returned to the city, she deleted forty pages and started again. The new first line read: “The mist clung to the hedgerows as though it, too, had nowhere else to go.” Her editor, reading it, found nothing to cut.",
+  "words": "fog bank = banco de neblina · hedgerow = cerca viva · gnarled = retorcido · farmstead = sítio · pale light = luz pálida · moorland = charneca",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Ao visitar o antigo sítio da avó, a romancista encontra uma nova forma de descrever a paisagem a partir de pessoas e detalhes.", "wrong": "A romancista decide abandonar a escrita porque o sítio da avó está em ruínas.", "why": "Ela reescreve o romance com uma nova abertura, guiada por detalhes concretos e pela presença de pessoas."},
+   {"q": "O que Clara fez durante a primeira hora no portão?", "right": "Ficou observando e não escreveu nada.", "wrong": "Escreveu quarenta páginas sobre o sítio.", "why": "O texto diz que ela parou no portão com o caderno e, por uma hora, não escreveu nada."},
+   {"q": "O que se pode inferir sobre o problema do manuscrito anterior?", "right": "A descrição era distante e carregada de adjetivos, sem a presença humana.", "wrong": "A trama era confusa e faltava clima ao texto.", "why": "Clara percebe que descrevia a paisagem à distância, como um quadro, e que sofria com o excesso de adjetivos."}
+  ],
+  "mission": {
+   "mission": "Você está escrevendo a abertura de um romance que se passa no campo, ao amanhecer. Escreva de 4 a 6 frases: pinte a paisagem com verbos expressivos, inclua pelo menos dois detalhes concretos e termine com uma frase que insinue um segredo a ponto de vir à tona.",
+   "hint": "Use lay low, clung to, rolled away e detalhes como gate, gnarled tree ou hedgerow.",
+   "model": "The fog lay low over the valley, and the first light came slowly, pale and uncertain. Mist clung to the hedgerows, and the hills rolled away until they dissolved into sky. A gnarled apple tree leaned over a rusted gate that no one had opened in years. In the farmhouse, a single window glowed. Whatever the family had hidden there was about to come to light.",
+   "surprise": "Your writing group says: \"It's pretty, but where is the character?\"",
+   "adapt": "Acrescente uma personagem à cena sem perder o tom descritivo.",
+   "reply": "Good point. A woman stood at the gate, her coat damp, watching the window as though it might speak first.",
+   "live": "Com o professor, transforme uma frase simples (The hills are far) em uma imagem com verbo expressivo."
+  },
+  "turn": {"index": 2, "offTopic": "I think the train for the coast leaves at noon.", "why": "Ana pergunta se o verbo clung é dramático demais; a resposta opina sobre a escolha do verbo. O horário do trem não tem relação com a pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 176,
+  "listen": {"index": 1, "fact": "Uma única imagem: o haicai quer um só momento", "distractor": "Uma sílaba a mais no último verso", "question": "O que falta no haicai de Ben, segundo a professora?"},
+  "change": {"source": 3, "old": "snowfall", "new": "thunder", "topic": "O exemplo de palavra de estação"},
+  "grammar": {
+   "quote": "A season word names the time of year, like cherry blossom or snowfall.",
+   "variant": "A season word tells the reader when the poem takes place, for example cherry blossom or snowfall.",
+   "gap": "A haiku has seventeen syllables, arranged in lines of five, seven, and ___.",
+   "right": "five",
+   "wrong": "fifth",
+   "rule": "O padrão 5-7-5 usa números cardinais: five, seven, five. Fifth é ordinal e não cabe em uma sequência de quantidades de sílabas.",
+   "before": "A calm image beside a sharp one.",
+   "after": "A calm image beside a loud one.",
+   "task": "Escreva um haicai de 5-7-5 sílabas com uma única imagem e uma palavra de estação, e diga qual é a palavra de estação.",
+   "sample": "Cherry blossoms fall / onto the quiet river / and the boat drifts on. Season word: cherry blossoms.",
+   "change": "Reescreva com justaposição (uma imagem calma ao lado de uma aguda): The morning is quiet and the ice is breaking."
+  },
+  "story": "Walter Brandt had spent forty years as a structural engineer, and he believed, with the confidence of a man who had never been wrong about a bridge, that poetry was a matter of counting. So when he joined the Tuesday poetry class at the library, he arrived armed with a calculator and a haiku that contained exactly seventeen syllables.\n\n“Five, seven, five,” he announced. “Perfect.” The instructor, Ms. Okonkwo, smiled politely. “It is perfect arithmetic,” she said. “But you have given me a river, a train, a cherry tree, and your late wife in a single poem. A haiku wants one moment, not an inventory.” Walter bristled. In his profession, more information was never a flaw. Yet she had touched something, because the wife in the poem was the only line he had felt while writing it.\n\nThat night he sat at the kitchen table and crossed out everything except the cherry blossom and the empty chair. He added no rhyme and no explanation. What remained was spare, almost embarrassing in its plainness, and he hesitated before showing it to anyone. Were the white space on the page not so generous, he thought, the poem would have nothing to hide behind.\n\nThe following Tuesday, when Ms. Okonkwo read it aloud, the room fell silent. Walter, who had always measured success in load-bearing capacity, understood for the first time that a poem can carry weight precisely by leaving most of itself unsaid.",
+  "words": "seventeen syllables = dezessete sílabas · cherry blossom = flor de cerejeira · white space = espaço em branco · haiku = haicai · juxtaposition = justaposição",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um engenheiro descobre que um haicai depende de uma imagem concentrada, não apenas da contagem de sílabas.", "wrong": "Um engenheiro prova que a contagem exata das sílabas é o que torna um haicai bom.", "why": "A professora diz que o poema tem aritmética perfeita, mas falta o momento único; ao reduzi-lo, Walter o melhora."},
+   {"q": "O que a instrutora criticou no primeiro haicai de Walter?", "right": "Tinha imagens demais em um só poema.", "wrong": "Tinha menos de dezessete sílabas.", "why": "Ela diz que ele reuniu rio, trem, cerejeira e a esposa, quando um haicai quer um único momento."},
+   {"q": "O que a reação do grupo no final sugere?", "right": "O poema enxuto comoveu os ouvintes, mostrando que dizer menos pode ser mais forte.", "wrong": "O grupo achou o poema vazio, mas elogiou por cortesia.", "why": "A sala fica em silêncio e o narrador conclui que o poema tem peso justamente por deixar muito por dizer."}
+  ],
+  "mission": {
+   "mission": "Uma amiga escreveu um haicai com a contagem certa, mas com três imagens que não combinam. Escreva de 4 a 6 frases: elogie o que funciona, explique por que falta uma única imagem, oriente sobre a palavra de estação e sugira uma justaposição.",
+   "hint": "Use a single image, season word, juxtaposition, no rhyme e seventeen syllables.",
+   "model": "Your haiku has exactly seventeen syllables, and the rhythm is lovely. However, it holds three images, and a haiku wants a single moment. Keep the cherry blossom, because it works as a season word and tells us it is spring. Then place something sharp beside it, like a siren in the distance, so the two images collide. There is no need for rhyme; the white space will do the work.",
+   "surprise": "Your friend answers: \"But I worked so hard on all three images!\"",
+   "adapt": "Seja encorajador(a) e sugira guardar as outras imagens para outros poemas.",
+   "reply": "I know, and none of that work is wasted. Save the other two images for separate poems, and each of them will have room to breathe.",
+   "live": "Com o professor, componha um haicai 5-7-5 sobre o caminho de casa e identifique a palavra de estação."
+  },
+  "turn": {"index": 2, "offTopic": "I think the poetry club meets in the library on Friday.", "why": "Ben pergunta se luz pálida basta como palavra de estação; a resposta explica o que é uma palavra de estação. O dia da reunião do clube não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 177,
+  "listen": {"index": 2, "fact": "A palavra keys é desvio de atenção; é para pensar em música", "distractor": "A palavra keys é uma dica literal; é para pensar em metal", "question": "O que Ana diz sobre a palavra keys?"},
+  "change": {"source": 0, "old": "locks", "new": "doors", "topic": "O que a charada diz que a coisa não abre"},
+  "grammar": {
+   "quote": "Most people get stumped because they picture a keyhole, not a keyboard.",
+   "variant": "Most people get stumped because they imagine a keyhole instead of a keyboard.",
+   "gap": "Most people get stumped because they picture a keyhole, ___ a keyboard.",
+   "right": "not",
+   "wrong": "no",
+   "rule": "Para contrastar duas opções, usa-se not: a keyhole, not a keyboard. No é usado antes de substantivos (no keys) ou como resposta, não para contrastar.",
+   "before": "That was a trick question.",
+   "after": "That was a tricky question.",
+   "task": "Invente uma charada curta sobre um objeto do dia a dia, com uma palavra que leve o ouvinte para o caminho errado, e escreva a resposta.",
+   "sample": "What has a face but no eyes? A clock. The word face is the misdirection.",
+   "change": "Transforme em pergunta-pegadinha: What has keys? → What has keys but can't open locks?"
+  },
+  "story": "Every Friday, the fourth-floor team at Pemberton Logistics ate lunch together and solved a brainteaser. The tradition had survived two reorganizations and a flood, and it was guarded with a fervor that the company's actual strategy never inspired. When a new manager, Gideon Shaw, joined in March, he was warmly invited to the table, and then quietly observed.\n\nGideon considered himself a lateral thinker. He had a reputation for it, even a framed award. So when the riddle appeared (“What has a head and a tail but no body?”) he smiled and ordered a sandwich. Ten minutes later he was still racking his brains. The junior analyst, Mei, had already answered, and she was too polite to show how easy it had been. The answer, of course, was a coin. “It is a stumper only if you picture an animal,” she said.\n\nHe could have laughed it off. Instead, Gideon stayed after lunch, opened his laptop and studied riddles the way he once studied financial models. What he discovered, to his annoyance, was that every clever riddle depends on misdirection; the puzzle is never hard, merely deceptively phrased.\n\nThe next Friday, he arrived with a riddle of his own: “What has keys but opens no locks?” Mei answered in three seconds. Gideon sighed and said, “I think I deserve a demotion.” The team applauded, and from then on he paid for lunch whenever he lost, which turned out to be most Fridays, and nobody was happier about it than he was.",
+  "words": "brainteaser = quebra-cabeça mental · rack one's brains = quebrar a cabeça · stumper = enigma difícil · misdirection = desvio de atenção · deceptively = enganosamente",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um gerente orgulhoso aprende a lidar com a derrota nas charadas e acaba se integrando à equipe.", "wrong": "Um gerente decide acabar com o almoço de sexta-feira porque a equipe perde tempo com charadas.", "why": "Gideon estuda charadas, perde quase toda sexta e é acolhido pela equipe, que aplaude o humor dele."},
+   {"q": "Qual era a resposta da charada da cabeça e da cauda?", "right": "Uma moeda.", "wrong": "Um cachorro.", "why": "Mei explica que só é difícil para quem imagina um animal; a resposta é uma moeda, que tem cara e coroa."},
+   {"q": "O que se pode inferir sobre a reação de Gideon ao perder?", "right": "Ele aceitou a derrota com bom humor, o que o aproximou dos colegas.", "wrong": "Ele ficou ressentido e passou a evitar os almoços.", "why": "Ele brinca pedindo um rebaixamento e paga o almoço quando perde, e o narrador diz que ninguém estava mais feliz que ele."}
+  ],
+  "mission": {
+   "mission": "Você é novo(a) numa equipe que resolve charadas no almoço e acaba de perder uma. Escreva de 4 a 6 frases: reconheça a derrota com bom humor, explique qual foi a pista enganosa da charada e proponha uma charada sua, com a resposta.",
+   "hint": "Use trick question, misdirection, stumper, rack my brains e deceptively.",
+   "model": "I must admit I racked my brains for ten minutes and still missed it. The word keys was pure misdirection; I kept picturing metal instead of music. It's a deceptively simple riddle, the kind that makes you feel clever and foolish at once. Here is mine: What has a face and two hands but no arms? A clock. Let's see whether it's a stumper for you.",
+   "surprise": "A colleague says: \"That one is too easy. Do you have a real head-scratcher?\"",
+   "adapt": "Proponha uma charada mais difícil, com uma palavra de duplo sentido, em um tom brincalhão.",
+   "reply": "Fine, you asked for it. What can you catch but not throw? A cold. The word catch is doing all the misdirecting.",
+   "live": "Com o professor, invente uma charada com duplo sentido e explique qual palavra leva o ouvinte ao caminho errado."
+  },
+  "turn": {"index": 2, "offTopic": "I think the cafeteria runs out of soup by noon.", "why": "Leo pergunta se é uma pergunta-pegadinha; a resposta diz que keys é um desvio de atenção. A sopa da cantina não responde à pergunta."},
+  "examples": {"rack one's brains": ["I racked my brains for an hour and still couldn't solve the riddle.", "Quebrei a cabeça por uma hora e mesmo assim não consegui resolver a charada."]}
+ },
+ {
+  "n": 178,
+  "listen": {"index": 1, "fact": "Broken indica anagrama, e tales é o material a embaralhar", "distractor": "Broken indica homófono, e tales deve ser ouvida no rádio", "question": "O que Rosa explica sobre a dica Broken tales?"},
+  "change": {"source": 0, "old": "five", "new": "seven", "topic": "A quantidade de letras da resposta"},
+  "grammar": {
+   "quote": "Broken is the anagram indicator, and tales is the fodder.",
+   "variant": "The word broken signals an anagram, and tales supplies the letters to rearrange.",
+   "gap": "In a cryptic clue, the word broken is the anagram ___.",
+   "right": "indicator",
+   "wrong": "indicate",
+   "rule": "Depois de the anagram, é preciso um substantivo: indicator (indicador). Indicate é verbo. Na dica críptica, o indicador (broken, at sea, awful) sinaliza o anagrama, e o fodder é o material embaralhado.",
+   "before": "The setter wants wordplay.",
+   "after": "The setter wants trickery.",
+   "task": "Explique em duas frases como resolver a dica Awful tale, five letters, apontando o indicador e o material.",
+   "sample": "Awful is the anagram indicator, and tale is the fodder. Rearranged, the letters of tale give teal or late, depending on the length the clue asks for.",
+   "change": "Reescreva a explicação usando solver e setter: Whoever wrote the clue hid a trick for whoever reads it."
+  },
+  "story": "Every Sunday, Inês Carvalho and her grandson Theo sat at the kitchen table with the cryptic crossword and two mugs of coffee. Inês had solved them for fifty years. Theo, who was seventeen, had solved exactly one, and it had been an accident.\n\nThat morning he stared at the clue “Broken tales, not fresh, five letters” and felt the familiar despair. “It's about stories,” he announced. “Stories that aren't fresh. Old stories?” Inês raised an eyebrow. “That's the surface reading,” she said. “The setter wants you to see a story. Look at the mechanism instead: broken is an anagram indicator, and tales is the fodder.” Theo rearranged the letters on the margin. Stale appeared, as if it had been waiting there all along.\n\nHe laughed, delighted, and then grew thoughtful. “So the clue lies to you, but fairly.” “Precisely,” Inês said. “A good setter never cheats; she merely misleads.” Theo, who had always considered crosswords an elaborate way to feel stupid, began to see something else: a private language between two strangers, one who writes and one who solves.\n\nThe following week he arrived with a clue of his own, written on the back of a receipt: “Awful tale, it's a tail.” Inês studied it for a long minute, then smiled. It was slightly broken, as cryptic clues go, and it was the best thing anyone had ever given her. She took out her pen and wrote the answer in the margin, very neatly.",
+  "words": "cryptic crossword = palavras cruzadas crípticas · anagram = anagrama · setter = autor das dicas · fodder = material a embaralhar · surface reading = leitura de superfície",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma avó ensina o neto a decifrar dicas crípticas, e ele passa a ver o jogo como uma linguagem entre autor e leitor.", "wrong": "Um neto se frustra com as palavras cruzadas e desiste de fazê-las com a avó.", "why": "Theo entende o mecanismo das dicas e na semana seguinte cria uma dica própria para a avó."},
+   {"q": "Qual era a resposta da dica Broken tales, not fresh?", "right": "Stale.", "wrong": "Tales.", "why": "Rearranjando as letras de tales (o material), o indicador broken leva à palavra stale, que significa não fresco."},
+   {"q": "O que se pode inferir do gesto final de Inês?", "right": "Ela se emocionou com a dica do neto, mesmo imperfeita, e a tratou com carinho.", "wrong": "Ela corrigiu duramente a dica e pediu que ele estudasse mais.", "why": "Ela reconhece a falha (“slightly broken”), mas diz que foi a melhor coisa que já recebeu e escreve a resposta com capricho."}
+  ],
+  "mission": {
+   "mission": "Um amigo nunca resolveu uma dica críptica e pediu ajuda com Broken tales, not fresh (stale). Escreva de 4 a 6 frases: explique qual é o indicador de anagrama, qual é o material, por que a leitura de superfície engana e como um homófono funcionaria de outra maneira.",
+   "hint": "Use anagram indicator, fodder, surface reading, setter, homophone.",
+   "model": "Start by ignoring what the clue seems to say, because the surface reading is a decoy. Here, broken is the anagram indicator and tales is the fodder, so you shuffle the letters until you get stale. A homophone clue works differently: words like we hear signal that the answer sounds like another word. The setter is not trying to cheat you; the setter is trying to mislead you fairly.",
+   "surprise": "Your friend says: \"But how do I know whether a word is an indicator or just part of the story?\"",
+   "adapt": "Dê uma dica prática, com um exemplo de indicador comum, em tom de conversa.",
+   "reply": "Usually an indicator is a word that suggests movement or damage, like broken, wild or at sea. If it sounds slightly odd in the sentence, that's your hint that it's doing a job.",
+   "live": "Com o professor, crie uma dica críptica simples com anagrama e explique o mecanismo."
+  },
+  "turn": {"index": 4, "offTopic": "I think the newspaper arrives before the café opens.", "why": "Teo pergunta como funciona uma dica de homófono; a resposta explica o sinal de som. A chegada do jornal não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 179,
+  "listen": {"index": 1, "fact": "Melhor de todos! soa como vendedor, por isso escondem o elogio", "distractor": "Nada mal soa como vendedor, por isso exageram o elogio", "question": "Por que Ben evita dizer Best ever!?"},
+  "change": {"source": 7, "old": "lunch", "new": "dinner", "topic": "O que a colega vai pagar"},
+  "grammar": {
+   "quote": "Watch the face: dry humor stays deadpan, while brash humor beams at you.",
+   "variant": "Dry humor keeps a straight face, but brash humor grins at you.",
+   "gap": "Dry humor stays deadpan, while brash humor ___ at you.",
+   "right": "beams",
+   "wrong": "beam",
+   "rule": "Humor é substantivo não contável e singular, então o verbo leva -s no presente: beams. A mesma concordância vale para dry humor stays.",
+   "before": "Not bad at all, that sitcom.",
+   "after": "Not bad at all, that comedy.",
+   "task": "Reescreva um elogio efusivo em estilo britânico, com understatement, e explique a diferença em uma frase.",
+   "sample": "Best show ever! becomes Not bad at all, actually. The first sounds brash, while the second hides the praise behind understatement.",
+   "change": "Transforme em understatement: This dinner is the best I've ever had!"
+  },
+  "story": "Jamal Reyes had written comedy for American television for fifteen years, and he considered himself an expert on what made people laugh. Then a London network hired him to adapt his own hit sitcom for British viewers, and within a week he was forced to consider that he might be an expert on one audience only.\n\nHis co-writer, a dry, soft-spoken woman named Philippa, read the first script and said, “It's not terrible.” Jamal glowed. He assumed this was a compliment. Philippa, it turned out, had meant it as one of the highest she could offer. Every joke he had written announced itself with a drumroll, whereas hers arrived quietly, like a cat entering a room, and was often missed by people who were listening for a punchline. “You Americans poke fun at others,” she observed. “We prefer to poke fun at ourselves.”\n\nHe resisted, at first. In Los Angeles, the laugh track had always told viewers when to react, and he had never trusted a joke that did not come with applause. But after a few weeks of rewriting, he started noticing how often understatement carried more weight than volume. A character who said “That went rather well” while standing in a burning kitchen drew bigger laughs than any one-liner he had ever crafted.\n\nThe show aired in October and was praised in both countries, though for opposite reasons. Jamal, asked by an interviewer what he had learned, paused and said, “That quite good can mean magnificent.” Philippa, watching from the audience, smiled and whispered, “Not bad, Reyes.”",
+  "words": "laugh track = risadas gravadas · one-liner = piada de uma só frase · dry humor = humor seco · poke fun at = zombar de · self-deprecation = autodepreciação · effusive = efusivo",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Um roteirista americano aprende que o humor britânico se apoia na atenuação e na autodepreciação.", "wrong": "Um roteirista americano prova que o humor de Los Angeles funciona igualmente bem em Londres.", "why": "Jamal reescreve as piadas depois das observações de Philippa e aprende o valor da atenuação."},
+   {"q": "Como Jamal interpretou o comentário de Philippa?", "right": "Achou que era um elogio, e era mesmo, só que em registro britânico.", "wrong": "Achou que era uma crítica, mas era apenas uma observação técnica.", "why": "Philippa disse It's not terrible como elogio alto; Jamal, surpreendentemente, acertou ao supor um elogio."},
+   {"q": "O que a frase final de Philippa sugere?", "right": "Ela aprovou o trabalho dele usando o próprio estilo contido.", "wrong": "Ela ironizou o trabalho dele, ainda insatisfeita.", "why": "Not bad é, nesse registro, um elogio; o sorriso dela reforça a aprovação."}
+  ],
+  "mission": {
+   "mission": "Você apresentou um projeto a colegas britânicos e recebeu o comentário “Not bad at all”. Escreva de 4 a 6 frases: explique como interpretou o comentário, contraste o estilo britânico com o americano, e reescreva um elogio efusivo em versão com atenuação.",
+   "hint": "Use understatement, effusive, brash, dry humor e a versão Not bad at all.",
+   "model": "At first, I wasn't sure whether Not bad at all was praise or polite disappointment. Then I remembered that British understatement often hides real approval, while American enthusiasm tends to be effusive and a little brash. Where I would say This is the best project ever!, my colleagues would say It's quite good, actually. Once I read it that way, I relaxed and took the comment as a compliment.",
+   "surprise": "A British colleague says: \"We rather liked it, you know. Though the ending was a bit much.\"",
+   "adapt": "Responda em estilo contido, aceitando a crítica com leve humor seco.",
+   "reply": "I suspected as much. A bit much is the British way of saying it was a lot, I believe. I'll trim it, and with any luck it will become merely adequate.",
+   "live": "Com o professor, reescreva três elogios americanos no estilo britânico."
+  },
+  "turn": {"index": 2, "offTopic": "I think the sitcom airs on Thursdays at eight.", "why": "Ben comenta que, na terra dele, ser efusivo é normal; a resposta diz que aqui é o contrário. O horário da comédia não tem relação com o comentário."},
+  "examples": {}
+ },
+ {
+  "n": 180,
+  "listen": {"index": 4, "fact": "Uma casa cheia percebe comediantes nervosos", "distractor": "Uma casa vazia percebe comediantes nervosos", "question": "O que Lia diz que uma plateia lotada consegue perceber?"},
+  "change": {"source": 1, "old": "cryptic", "new": "haiku", "topic": "O tema do trecho que o público adorou"},
+  "grammar": {
+   "quote": "Then next time, let me warm up the crowd with a visual poem about your jokes.",
+   "variant": "Next time, I'll get the audience ready with a visual poem about your jokes.",
+   "gap": "A ___ house can smell nervous comics.",
+   "right": "packed",
+   "wrong": "packing",
+   "rule": "Packed house é a expressão fixa para casa cheia: o particípio packed funciona como adjetivo (lotado). Packing descreveria a ação de empacotar.",
+   "before": "A sold-out show feels different.",
+   "after": "A sold-out concert feels different.",
+   "task": "Escreva duas frases sobre uma apresentação ao vivo que você viu (ou imagina), usando packed house e uma expressão de comédia.",
+   "sample": "The comedy club had a packed house on Friday. The comic had to warm up the crowd before trying any new material.",
+   "change": "Reescreva usando uma expressão de palco: The comedian made the audience relax before the main act."
+  },
+  "story": "Vera Castillo had worked as a paralegal for nine years, and she was genuinely good at it. Her secret ambition, however, was the open-mic night at the Copper Kettle comedy club, where she had performed eleven times, to indifferent rooms and one very loyal uncle. On Saturday, for reasons no one could explain, the house was packed.\n\nShe stood backstage, holding an index card with her opening joke, and reviewed her options. She could play safe with the old routine about jury duty, which had never died on stage. Or she could try the new material she had written at three in the morning: a bit about a cryptic crossword solver, a minimalist poet, and an architecture critic who all meet at the same café and argue about whether a sandwich has a facade.\n\nThe new material was risky, almost certainly too clever, and it could embarrass her in front of a sold-out show. Yet the old routine was a comfortable cage. Were she to play safe tonight, she suspected, she would be playing safe for the rest of her life.\n\nShe walked out, warmed up the crowd with a self-deprecating remark about her day job, and worked the room slowly, learning its temperature. The first joke landed weakly. The second drew a laugh. By the time the poet began arguing with the sandwich, the audience was roaring. Afterward, the owner asked whether she could return next Saturday, and Vera, who had expected to be pitied, said only, “I'll check my calendar,” and then, once outside, shouted with joy.",
+  "words": "open-mic = noite de microfone aberto · comedy club = clube de comédia · packed house = casa lotada · new material = material novo · work the room = conquistar a plateia · warm up the crowd = aquecer a plateia",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma comediante amadora arrisca material novo diante de uma casa cheia e é bem recebida.", "wrong": "Uma comediante amadora desiste do palco depois de uma apresentação fracassada.", "why": "Vera escolhe o material novo, enfrenta uma plateia lotada e termina convidada a voltar na semana seguinte."},
+   {"q": "Qual era a alternativa segura que Vera tinha?", "right": "A rotina antiga sobre convocação para júri.", "wrong": "Um número de autodepreciação sobre o trabalho dela.", "why": "O texto diz que a rotina sobre jury duty nunca havia fracassado; a autodepreciação foi só a abertura."},
+   {"q": "O que se pode inferir sobre a reação final de Vera?", "right": "Ela reagiu com calma diante do dono, mas ficou exultante assim que saiu.", "wrong": "Ela recusou o convite porque ainda não se sentia preparada.", "why": "Ela diz que vai verificar a agenda, mas depois grita de alegria do lado de fora, mostrando entusiasmo contido."}
+  ],
+  "mission": {
+   "mission": "Você é um(a) comediante amador(a) e vai subir ao palco de um clube lotado. Escreva de 4 a 6 frases: explique se vai usar material novo ou antigo, diga como vai aquecer a plateia e como vai reagir se a primeira piada não funcionar.",
+   "hint": "Use packed house, warm up the crowd, new material, work the room e die on stage.",
+   "model": "Tonight the club is a packed house, so I'm tempted to play safe. Still, I'll risk the new material, because the old routine no longer surprises even me. I'll warm up the crowd with a joke about my terrible singing, then work the room until I find its rhythm. If the first joke dies on stage, I'll laugh at myself and move on, since a calm comic is always more likable than a perfect one.",
+   "surprise": "The host whispers: \"The crowd's tougher than usual tonight. Still doing the new stuff?\"",
+   "adapt": "Reavalie a decisão com cautela, sem abandonar totalmente o material novo.",
+   "reply": "Then I'll open with one safe joke to earn their trust, and slip the new material in afterward. If it works, great; if not, I still have the old routine.",
+   "live": "Com o professor, apresente em um minuto uma piada curta e aqueça a plateia com uma frase de abertura."
+  },
+  "turn": {"index": 2, "offTopic": "I think the comedy club needs a new microphone.", "why": "Lia comenta que o Noah gosta de zombar de poetas; a resposta dele começa com “Thanks” e fala da plateia. O microfone do clube não responde à fala."},
+  "examples": {}
+ }
+]
