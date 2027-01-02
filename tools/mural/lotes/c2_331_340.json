@@ -1,0 +1,362 @@
+[
+{
+ "n": 331,
+ "listen": {"index": 3, "fact": "Ele acha que foi depois das nove, talvez alguns minutos mais tarde", "distractor": "Ele tem certeza de que o carro saiu antes das nove", "question": "O que a testemunha diz sobre o horário?"},
+ "change": {"source": 2, "old": "bakery", "new": "pharmacy", "topic": "Atrás de que estabelecimento fica o estacionamento"},
+ "grammar": {
+  "quote": "To the best of my recollection",
+  "variant": "As far as I can remember",
+  "gap": "Under oath, he said, “To the best of my ___, the car left after nine.”",
+  "right": "recollection",
+  "wrong": "recollect",
+  "rule": "Depois de my, a expressão pede um substantivo: to the best of my recollection (pelo que me recordo). Recollect é verbo e não cabe nessa posição.",
+  "before": "To the best of my recollection, it was after nine.",
+  "after": "To the best of my recollection, it was before nine.",
+  "task": "Escreva duas frases de uma testemunha: numa ela responde com cautela usando to the best of my recollection; na outra, ela corrige um detalhe com Let me rephrase.",
+  "sample": "To the best of my recollection, the car left around nine. Let me rephrase: I saw it leave, but I didn't see the driver.",
+  "change": "Reescreva com a expressão de cautela: It was after nine."
+ },
+ "story": "Delfina Okafor had treated burns, broken wrists, and one very stubborn goose bite, but nothing had ever made her break out in a sweat like the witness chair. She had seen a pharmacy robbery from across Dell Street, and now, on the stand, a man's freedom was at stake.\n\nThe night before, the prosecutor's assistant had rehearsed the questions with her, and the session had been polite, almost too polite. When he suggested that Delfina say she was “certain” about the robber's green jacket, she frowned. She had seen it only under a flickering streetlight. “I can't say certain,” she told him. “That would be guessing.” The assistant smiled stiffly and changed the subject, and Delfina suspected she had just been coached, gently but unmistakably. She disliked the feeling more than she would admit.\n\nThe defense attorney, a calm man in a gray suit, began kindly and then tried to impeach her by pointing out that she wore glasses. Her hands shook. A bundle of nerves, she remembered what her mother used to say: pull yourself together, breathe, answer only what is asked.\n\n“Was the jacket green?” he asked.\n\n“It looked green to me,” she said, “but the light was poor, and I wouldn't swear to the color.”\n\nPerhaps that answer cost the prosecution a little. Yet as she stepped down, the judge gave her a small nod, and Delfina understood that an honest “I don't know” had carried more weight than any rehearsed certainty. Whatever the verdict, nobody could say she had perjured herself.",
+ "words": "recollection = lembrança · stubborn = teimoso · flickering = tremeluzente · verdict = veredicto · rehearse = ensaiar",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Delfina preferiu admitir a incerteza a fingir certeza, e isso deu peso ao seu depoimento.", "wrong": "Delfina foi desacreditada pelo advogado de defesa porque usava óculos.", "why": "O texto mostra que a honestidade dela, ao dizer que não juraria sobre a cor, pesou mais do que uma certeza ensaiada."},
+  {"q": "Por que Delfina recusou dizer que tinha certeza sobre a jaqueta?", "right": "Porque ela só a viu sob um poste de luz que piscava e isso seria chutar.", "wrong": "Porque a jaqueta era de outra cor e ela queria ajudar o acusado.", "why": "Ela diz ao assistente que dizer certeza seria chutar, já que só viu a jaqueta sob uma luz tremeluzente."},
+  {"q": "O que se pode inferir sobre o ensaio da noite anterior?", "right": "Delfina sentiu que o assistente tentou orientá-la indevidamente, mesmo de forma educada.", "wrong": "Delfina achou o ensaio útil e adotou todas as sugestões do assistente.", "why": "O narrador diz que ela suspeitou ter sido orientada, com delicadeza mas de modo inconfundível, e que não gostou da sensação."}
+ ],
+ "mission": {
+  "mission": "Você é uma testemunha ensaiando com um advogado antes do julgamento. Escreva de 4 a 6 frases: descreva o que viu com cautela, deixe claro o que não sabe e explique por que prefere admitir dúvida a arriscar um perjúrio.",
+  "hint": "Use to the best of my recollection, Let me rephrase e uma expressão como at stake ou on the stand para mostrar a seriedade do momento.",
+  "model": "To the best of my recollection, the car left the lot after nine, but I didn't see the driver's face. I was standing across the street, and the light was poor. Let me rephrase: I saw a dark sedan, not necessarily a blue one. I know a man's freedom is at stake, so I'd rather say I don't know than guess. If I perjured myself, I would be doing more harm than good.",
+  "surprise": "The lawyer presses you: “You wear glasses, don't you? Why should the jury trust what you saw at night?”",
+  "adapt": "Responda com calma, admita o limite da sua visão e reafirme apenas o que você tem certeza, sem ficar na defensiva.",
+  "reply": "That's true, I wear glasses, and I've told you what I could and couldn't see. I'm only describing what I remember, and I won't claim more than that.",
+  "live": "Com o professor, simule o interrogatório: um de vocês é o advogado e o outro a testemunha, usando on the stand, impeach a witness e Let me rephrase."
+ },
+ "turn": {"index": 5, "offTopic": "The bakery opens at six every morning, I think.", "why": "A testemunha acabou de perguntar o que fazer quando o juiz disser Sustained; a resposta seguinte explica que ela deve esperar a nova pergunta, e o horário da padaria não tem relação com isso."},
+ "examples": {"perjure oneself": ["He refused to perjure himself, even to protect a friend.", "Ele se recusou a cometer perjúrio, mesmo para proteger um amigo."]}
+},
+{
+ "n": 332,
+ "listen": {"index": 7, "fact": "Um pedido de desculpas e a promessa de que ele retribuirá o esforço dela", "distractor": "Uma compensação em dinheiro e a saída dele da sociedade", "question": "O que ela pede para seguir em frente?"},
+ "change": {"source": 1, "old": "year", "new": "month", "topic": "Há quanto tempo ele parou de ouvi-la"},
+ "grammar": {
+  "quote": "What I'm hearing is that trust has eroded",
+  "variant": "It sounds as though trust has eroded.",
+  "gap": "You keep saying the shop is failing, but ___ I'm hearing is that you feel unappreciated.",
+  "right": "what",
+  "wrong": "which",
+  "rule": "What I'm hearing is… é a estrutura pseudoclivada que reenquadra o que o outro disse. Which não funciona como sujeito dessa construção.",
+  "before": "It sounds as though he stopped listening.",
+  "after": "It sounds as though he started listening.",
+  "task": "Escreva duas frases de um mediador: numa ele valida o que ouviu com What I'm hearing is…; na outra, ele reenquadra o problema com It sounds as though…",
+  "sample": "What I'm hearing is that you both want the shop to survive. It sounds as though the real issue is respect, not money.",
+  "change": "Reescreva com a estrutura de mediação: You are angry because nobody listens to you."
+ },
+ "story": "For three months, Hector Villanueva and Priya Raman, co-owners of a bicycle repair shop in Tucson, had communicated only through sticky notes. They were at odds with each other over a loan, a lease, and, most painfully, a joke Hector had made at a customer party. Their accountant, exhausted, finally suggested a mediator, and they hired Gwen Tate, a retired school principal with a gift for silence.\n\nGwen opened with an airing of grievances, though she warned that it would not be therapy. “I'm not here to pacify anyone,” she said. “I'm here to act as an honest broker.” Hector, who had planned to say almost nothing, heard the words tumbling out. He got something off his chest about the sticky notes, which he called cowardly. Priya, stunned, answered that she had started them only because every conversation ended in shouting.\n\nHad Gwen rushed to fix things, the session would have collapsed. Instead, she repeated what she heard, and slowly the tone softened. Priya admitted she had second thoughts about the partnership weeks ago, and Hector confessed that he had been afraid to hear it.\n\nThen came the hard part. Gwen asked each of them to draw a line: one thing they could no longer tolerate. Priya named the interruptions. Hector named the silence. It was not forgiveness, but it was a map. “If I make an effort,” Priya said carefully, “will you reciprocate?” Hector looked at the note still in his hand, crumpled it, and said yes.\n\nBy evening, they had agreed to meet every Friday, face to face, with no paper at all.",
+ "words": "co-owner = co-proprietário · lease = contrato de locação · sticky note = bilhete adesivo · tolerate = tolerar · crumple = amassar",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma mediação imparcial permitiu que dois sócios trocassem bilhetes por uma conversa honesta.", "wrong": "Os sócios decidiram encerrar a loja depois de a mediadora revelar quem tinha razão.", "why": "Gwen não julgou ninguém: ajudou cada sócio a falar, e eles terminaram combinando encontros semanais, sem bilhetes."},
+  {"q": "Por que Priya começou a usar bilhetes?", "right": "Porque todas as conversas entre eles terminavam em gritaria.", "wrong": "Porque Hector pediu que tudo fosse feito por escrito por causa da locação.", "why": "Ela explica que só começou os bilhetes porque cada conversa terminava em gritos, e não por pedido de Hector."},
+  {"q": "O que se pode inferir sobre o futuro da sociedade?", "right": "Ainda é incerto, mas houve um primeiro gesto concreto de reconciliação.", "wrong": "Está garantido, pois ambos se perdoaram completamente naquela tarde.", "why": "O texto diz que não foi perdão, mas um mapa; o acordo de se encontrar toda sexta é um começo, não uma garantia."}
+ ],
+ "mission": {
+  "mission": "Você é mediador de dois sócios que não se falam. Escreva de 4 a 6 frases: valide o que cada um disse, reenquadre o problema real, proponha um limite que ambos aceitem e explique por que você será um mediador imparcial.",
+  "hint": "Use What I'm hearing is…, It sounds as though… e uma expressão como honest broker ou draw a line.",
+  "model": "What I'm hearing is that both of you feel unheard, and that the money is only part of the story. It sounds as though the silence hurts more than the disagreement itself. Let's draw a line: no interrupting, and no notes, only conversations. I'll act as an honest broker, so I won't take sides. If each of you makes an effort, I think the other will reciprocate.",
+  "surprise": "One partner objects: “You're just saying what he wants to hear. Why should I believe you're neutral?”",
+  "adapt": "Reconheça a desconfiança sem se defender demais e mostre com um exemplo concreto que você escuta os dois lados.",
+  "reply": "That's a fair concern, and I'd rather you voice it now. I've asked you both the same questions, and I'll keep asking until each of you feels accurately heard.",
+  "live": "Com o professor, simule a sessão: um de vocês é o mediador e o outro um sócio irritado, usando get something off your chest e have second thoughts."
+ },
+ "turn": {"index": 4, "offTopic": "The new bicycle tires arrive on Thursday morning.", "why": "A mediadora acabou de dizer que o dinheiro parece ser só a superfície de um problema mais profundo; a resposta seguinte fala de ceder se ele parar de interrompê-la, e a entrega de pneus não tem relação com isso."},
+ "examples": {}
+},
+{
+ "n": 333,
+ "listen": {"index": 5, "fact": "Seria por pouco, mas o tribunal provavelmente favoreceria o inquilino que nunca recebeu aviso", "distractor": "O tribunal certamente favoreceria o proprietário do imóvel", "question": "O que a advogada conclui sobre o caso?"},
+ "change": {"source": 7, "old": "nine", "new": "ten", "topic": "Até que horas o parecer reescrito ficará pronto"},
+ "grammar": {
+  "quote": "the court would likely hold the clause unenforceable",
+  "variant": "the court would probably rule that the clause can't be enforced",
+  "gap": "If the judge read the statute strictly, the court ___ likely hold the clause unenforceable.",
+  "right": "would",
+  "wrong": "did",
+  "rule": "Would marca uma previsão cautelosa e hipotética, típica de pareceres: the court would likely hold. Did não combina com likely hold nessa posição.",
+  "before": "The court would likely hold the clause unenforceable.",
+  "after": "The court would never hold the clause unenforceable.",
+  "task": "Escreva duas frases de um parecer: numa você prevê o resultado com cautela usando would likely; na outra, diferencia um precedente antigo.",
+  "sample": "The court would likely side with the tenant, since she never received notice. The earlier case is distinguishable because it involved a commercial lease.",
+  "change": "Reescreva com cautela epistêmica: The court will hold the clause unenforceable."
+ },
+ "story": "On Tuesday afternoon, Camila Reyes, a second-year associate, was asked at short notice to produce a memorandum by Friday. The client was Mr. Okonkwo, a retired bus driver whose landlord had raised the rent under a clause buried on page nine of a lease he had signed in 1994. It was not a lot of money, but to Mr. Okonkwo it was a matter of principle.\n\nCamila read until midnight, and then she found the problem. A respected decision, Harlan v. Brooks, had upheld a nearly identical clause. Worse, stare decisis meant the court would feel bound to follow it. She could have left the case out. Her supervisor, Bernard Lowell, was a man who liked clean conclusions, and nobody would have blamed her for hoping the other side missed it.\n\nShe chose to confront the case. On the third reading, she noticed that the key sentence in Harlan was obiter dictum: the judge had mentioned the clause in passing, without deciding its validity. She could also distinguish the facts, because that tenant had been warned in writing, while Mr. Okonkwo had never received a notice at all.\n\nThe memorandum she delivered was careful. It acknowledged the adverse ruling, explained why it was not controlling, and concluded that the court would likely hold the clause unenforceable, though it was a close call. Bernard read it twice, frowned, and then asked a simple question: “Would you stake your reputation on this?”\n\nCamila did not answer right away. She knew the case would be a long haul, and she knew honesty had just made it harder.",
+ "words": "associate = advogada júnior · adverse = desfavorável · in passing = de passagem · controlling = vinculante · stake = arriscar",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Camila preferiu enfrentar um precedente desfavorável a escondê-lo, mesmo sabendo que isso tornaria o caso mais difícil.", "wrong": "Camila escondeu o precedente desfavorável para entregar uma conclusão mais limpa ao supervisor.", "why": "O texto diz que ela escolheu confrontar Harlan v. Brooks e reconhecê-lo no parecer, em vez de omiti-lo."},
+  {"q": "Como Camila diferenciou o precedente?", "right": "Mostrou que a frase central era só observação incidental e que aquele inquilino havia sido avisado por escrito.", "wrong": "Argumentou que a decisão era muito antiga e por isso perdeu a validade.", "why": "Ela apontou o obiter dictum e a diferença de fatos: o outro inquilino recebera aviso por escrito; o Sr. Okonkwo nunca recebeu."},
+  {"q": "O que se pode inferir da pergunta final de Bernard?", "right": "Que ele reconhece a conclusão como ousada e quer saber se Camila tem convicção nela.", "wrong": "Que ele já decidiu rejeitar o parecer por causa do precedente.", "why": "Bernard leu duas vezes, franziu o cenho e perguntou se ela apostaria a reputação; isso sinaliza cautela, não rejeição."}
+ ],
+ "mission": {
+  "mission": "Você é um associado que precisa concluir um parecer sobre uma cláusula abusiva em um contrato. Escreva de 4 a 6 frases: resuma o problema, reconheça um precedente desfavorável, explique por que ele pode ser diferenciado e conclua com cautela sobre o que o tribunal provavelmente decidiria.",
+  "hint": "Use the court would likely hold…, distinguish ou obiter dictum e uma frase como it's a close call para ponderar.",
+  "model": "The issue is whether the rent clause is enforceable against a tenant who never received notice. An earlier case upheld a similar clause, but I believe we can distinguish it, since that tenant was warned in writing. The key passage is also obiter dictum, so it is not binding. Given these facts, the court would likely hold the clause unenforceable, although it is a close call. For the client, this is a matter of principle, and we should say so.",
+  "surprise": "Your supervisor objects: “The older ruling still stands. Why shouldn't the court simply follow stare decisis and end the case?”",
+  "adapt": "Reconheça a força do precedente, mas sustente com argumentos jurídicos concretos por que ele não se aplica, mantendo o tom técnico.",
+  "reply": "That's a serious risk, and I've flagged it in the memo. Still, the passage is dicta, and the facts differ on notice, so the court has room to distinguish it.",
+  "live": "Com o professor, simule uma reunião de revisão: um de vocês defende o parecer e o outro questiona o risco do precedente, usando stare decisis e at short notice."
+ },
+ "turn": {"index": 2, "offTopic": "The office printer has been jammed since lunch.", "why": "A colega acabou de sugerir dizer que o tribunal provavelmente consideraria a cláusula inexequível; a resposta seguinte discute a decisão antiga, e a impressora quebrada não tem relação com isso."},
+ "examples": {}
+},
+{
+ "n": 334,
+ "listen": {"index": 5, "fact": "O banco teria oferecido um preço menor pouco antes do fim das conversas", "distractor": "O banco confirmou oficialmente que subiu o preço da proposta", "question": "O que o repórter diz sobre o banco?"},
+ "change": {"source": 7, "old": "staffer", "new": "accountant", "topic": "Quem está disposta a falar se o nome ficar fora"},
+ "grammar": {
+  "quote": "According to people familiar with the matter",
+  "variant": "Sources close to the situation say",
+  "gap": "___ people familiar with the matter, the merger collapsed on Tuesday night.",
+  "right": "According to",
+  "wrong": "Accordingly to",
+  "rule": "A expressão correta para atribuir uma informação é according to. Accordingly significa por isso, consequentemente, e não é seguido de to.",
+  "before": "The mayor is said to have met the bankers.",
+  "after": "The mayor is known to have met the bankers.",
+  "task": "Escreva duas frases de uma reportagem: numa você atribui a informação com cautela usando is said to have ou reportedly; na outra, use according to people familiar with the matter.",
+  "sample": "The mayor is said to have met the bankers in private. According to people familiar with the matter, the talks ended on Tuesday.",
+  "change": "Reescreva de forma cautelosa: The mayor met the bankers in private."
+ },
+ "story": "Leila Haddad had covered county government for eleven years at a small Ohio paper, and she knew the smell of a story that could end a career, possibly hers. An anonymous source inside the water authority had slipped her a spreadsheet showing lead readings above the legal limit in three neighborhoods. The source, a chemist, was on edge and refused to be named, because she had signed an agreement and a mortgage, in that order.\n\nThe news peg was obvious: the council would vote on a rate increase on Thursday, and the authority's spokesman had promised that every test was “well within safe levels.” Meanwhile, the wire copy from a larger agency said nothing at all, and Leila felt the familiar itch of a scoop. Her editor, Desmond, warned her that a rival news outlet had probably been tipped off as well.\n\nSpeed was tempting. Leila could have printed the numbers that night, attributing them to a source with knowledge of the tests. But the spreadsheet had no letterhead, and she had been out of the loop on how the authority labeled its samples. One wrong column and a hundred thousand residents would panic over a typing error.\n\nShe decided to double-source. It took two days of calls, a retired inspector who agreed to speak, and a lab technician who confirmed the method on background. On Wednesday evening, the story ran with a careful line: according to people familiar with the testing, the readings had exceeded federal limits since March.\n\nThe rival outlet published a vaguer version the next morning. Desmond read both, and for once he said nothing. He just poured her a coffee.",
+ "words": "lead reading = medição de chumbo · scoop = furo de reportagem · letterhead = papel timbrado · on background = sem atribuição direta · federal limit = limite federal",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Leila resistiu à pressa de publicar e confirmou a informação com duas fontes antes de divulgá-la.", "wrong": "Leila publicou os números na mesma noite para não perder o furo para o concorrente.", "why": "O texto mostra que ela decidiu confirmar com uma segunda fonte, o que levou dois dias, antes de publicar."},
+  {"q": "Por que Leila não publicou a planilha imediatamente?", "right": "Porque não tinha certeza de como a autoridade rotulava as amostras, e um erro causaria pânico.", "wrong": "Porque a fonte anônima pediu que a publicação esperasse até a votação da câmara.", "why": "O texto diz que ela não conhecia o rótulo das amostras e temia que um erro de digitação assustasse cem mil moradores."},
+  {"q": "O que se pode inferir sobre o silêncio do editor no final?", "right": "Que ele aprovou a decisão cuidadosa dela, sem precisar dizer isso em palavras.", "wrong": "Que ele estava decepcionado porque o concorrente havia sido mais rápido.", "why": "Mesmo após ver a versão vaga do rival, ele serviu-lhe um café sem criticá-la, gesto que sugere reconhecimento."}
+ ],
+ "mission": {
+  "mission": "Você é repórter e tem uma informação que só uma fonte anônima confirmou. Escreva de 4 a 6 frases: explique ao seu editor o que você sabe, atribua com cautela, pondere o risco de publicar agora e diga como vai confirmar com uma segunda fonte.",
+  "hint": "Use according to people familiar with the matter, is said to have ou reportedly, e double-source para o plano.",
+  "model": "According to people familiar with the matter, the deal collapsed on Tuesday night. The mayor is said to have met privately with the bankers, and the bank reportedly lowered its offer before talks ended. However, I have only one anonymous source, and a wrong figure could damage the paper. I'd like to double-source the numbers first, so I'll call a former staffer tonight. If she confirms, we can run the story tomorrow with a careful attribution.",
+  "surprise": "Your editor replies: “A rival news outlet may have been tipped off. If we wait, we lose the story. Are you sure you want to wait?”",
+  "adapt": "Reconheça o risco de perder o furo, mas defenda que a credibilidade vale mais, sem parecer hesitante.",
+  "reply": "I understand the risk. Still, being second and right is better than being first and wrong, and I can have the confirmation by six.",
+  "live": "Com o professor, simule a conversa com o editor: um de vocês defende publicar agora e o outro defende esperar, usando news peg e out of the loop."
+ },
+ "turn": {"index": 2, "offTopic": "The coffee machine on the second floor is broken again.", "why": "A editora acabou de perguntar se outro veículo da cidade já tem algum indício da história; a resposta seguinte diz que ainda não, e a cafeteira quebrada não tem relação com a pergunta."},
+ "examples": {}
+},
+{
+ "n": 335,
+ "listen": {"index": 1, "fact": "Ela queria abrir com a cena e só depois chegar ao argumento", "distractor": "Ela queria abrir com estatísticas sobre o setor de padarias", "question": "Como Mia queria estruturar a abertura da matéria?"},
+ "change": {"source": 5, "old": "cornerstone", "new": "landmark", "topic": "O que a padaria é para aquela rua"},
+ "grammar": {
+  "quote": "At five a.m., Marta is already kneading dough",
+  "variant": "Marta is already kneading dough at five in the morning.",
+  "gap": "At dawn, Marta and her son ___ already kneading dough, and the first customers have not even arrived.",
+  "right": "are",
+  "wrong": "is",
+  "rule": "O sujeito composto Marta and her son pede are. O presente contínuo com already dá ao lede a sensação de cena acontecendo agora.",
+  "before": "Marta is already kneading dough.",
+  "after": "Marta is still kneading dough.",
+  "task": "Escreva duas frases para abrir um perfil: numa, uma cena concreta no presente; na outra, a tese da matéria começando com The story is…",
+  "sample": "At five a.m., Marta is already kneading dough. The story is her fading trade, and the street that will lose it.",
+  "change": "Reescreva como abertura de cena no presente: Marta starts work at five in the morning and kneads dough."
+ },
+ "story": "Jonas Weber, an intern at a city magazine, had one chance to prove himself: a human-interest profile of Dolores Vega, who had sold fish at the same market stall for fifty-one years. She arrived at the crack of dawn, unloaded ice, and greeted every customer by name. Day in and day out, she made the work look effortless. “Picture of health,” Jonas wrote in his first draft, and he liked the phrase so much that he put it in the standfirst.\n\nThe copy editor, Priscilla, caught it. “Where did you get this?” she asked, tapping the page. “Because her daughter told me on the phone that Dolores has been fighting a heart condition for two years.”\n\nJonas felt his stomach drop. Dolores had never mentioned it, and he had never asked. He had chosen a tidy image, a woman of seventy-six who needed no help, and had fallen in love with his own sentence. If he kept it, the piece would be pretty and false. If he changed it, he might have to speak about something she clearly wanted private, and the editor-in-chief had already hinted that a weak profile could kill the story.\n\nHe returned to the market the next morning. Dolores listened, wiped her hands on her apron, and said, “Write it, but write that I work because I want to, not because I have to.”\n\nThe new lede began with the ice and the knife, and the heart condition appeared in the fifth paragraph, stated plainly. The profile ran with a photograph of her laughing. Priscilla marked it clean, and Jonas, for once, did not argue with a single comma.",
+ "words": "stall = banca · standfirst = linha fina · apron = avental · lede = abertura da matéria · effortless = sem esforço aparente",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Jonas trocou uma imagem bonita e falsa por um retrato honesto de Dolores, com o consentimento dela.", "wrong": "Jonas manteve a frase da boa saúde porque a editora-chefe preferia perfis otimistas.", "why": "Ele foi ao mercado, falou com Dolores e reescreveu a matéria mencionando a doença, a pedido dela."},
+  {"q": "Quem alertou Jonas sobre o problema na frase inicial?", "right": "A revisora Priscilla, que soube do problema de coração pela filha de Dolores.", "wrong": "A própria Dolores, que leu o rascunho e pediu que a frase fosse cortada.", "why": "Priscilla questionou a frase e disse que a filha lhe contou sobre a doença; Dolores só se manifestou depois."},
+  {"q": "O que se pode inferir sobre a atitude de Dolores?", "right": "Ela aceita que a doença apareça, desde que sua escolha de trabalhar seja respeitada.", "wrong": "Ela esconde a doença porque tem vergonha e recusou qualquer menção a ela.", "why": "Dolores autoriza a menção, mas pede que o texto diga que ela trabalha porque quer, não porque precisa."}
+ ],
+ "mission": {
+  "mission": "Você é autor de um perfil jornalístico sobre uma pessoa cujo trabalho está desaparecendo. Escreva de 4 a 6 frases: abra com uma cena concreta no presente, formule a tese (The story is…) e explique por que a cena vem antes do argumento.",
+  "hint": "Use At five a.m., … is already…, The story is… e uma expressão como day in and day out ou line of work.",
+  "model": "At five a.m., Oscar is already wrapping newspapers at his corner kiosk, and the street is still dark. The story is about a line of work that has almost vanished from the city. Day in and day out, he has sold papers to people who no longer read them. I open with the scene first, because readers care about a person before they care about a trend. The argument can wait until the fourth paragraph.",
+  "surprise": "Your editor says: “Good scene, but I don't see the point yet. Why should a busy reader care about one kiosk?”",
+  "adapt": "Mude do tom de cena para o tom de tese: explique a relevância geral da história sem abandonar o personagem.",
+  "reply": "Because the kiosk is a small window on a bigger change: the street is losing its shared places. Oscar is the person who makes that loss visible.",
+  "live": "Com o professor, simule a reunião de pauta: um de vocês apresenta o lede e o outro, como editor, cobra a tese, usando human-interest e kill the story."
+ },
+ "turn": {"index": 2, "offTopic": "I'll order lunch from the noodle place at noon.", "why": "A repórter acabou de dizer que os leitores precisam da tese até o quarto parágrafo; a resposta seguinte fala em enxugar o texto, e o almoço não tem relação com o prazo da tese."},
+ "examples": {}
+},
+{
+ "n": 336,
+ "listen": {"index": 3, "fact": "A festa custou quarenta mil, tirados do orçamento dos parques", "distractor": "A festa custou quatro mil, tirados do orçamento da polícia", "question": "Quanto custou a festa e de onde veio o dinheiro?"},
+ "change": {"source": 3, "old": "Forty", "new": "Sixty", "topic": "Quanto custou a festa"},
+ "grammar": {
+  "quote": "One could be forgiven for thinking the mayor reads nothing",
+  "variant": "It would be understandable to think the mayor reads nothing.",
+  "gap": "One could be ___ for thinking the mayor never reads the audits.",
+  "right": "forgiven",
+  "wrong": "forgotten",
+  "rule": "One could be forgiven for thinking… é a fórmula de understatement irônico: parece desculpar o leitor, mas critica o alvo. Forgotten muda o sentido e quebra a expressão.",
+  "before": "The mayor is hardly a model of restraint.",
+  "after": "The mayor is truly a model of restraint.",
+  "task": "Escreva duas frases irônicas sobre um político: numa use hardly a model of…; na outra, One could be forgiven for thinking…",
+  "sample": "The mayor is hardly a model of restraint, as the gala receipt shows. One could be forgiven for thinking the audit was optional.",
+  "change": "Reescreva com ironia elegante: The mayor never reads the reports."
+ },
+ "story": "Desmond Achebe had written the city hall column for nineteen years, and he believed that a good editorial needed a knife and a conscience, in that order. This week, the knife was easy. The mayor, Gordon Pratt, had spent forty thousand dollars of park money on a fountain unveiling, complete with a string quartet and lobster puffs. The fountain, as it happened, did not work.\n\nDesmond's first draft was a polemic. It was funny, and it was vicious, and by page two it had become a diatribe about the mayor's hair. His editor, Priya, returned it with a single comment: “You are stirring up trouble, not making a case.” She did not say it unkindly, which made it worse.\n\nThe difficulty was personal. Gordon had been Desmond's friend since college, and the mayor's wife had once lent him money. Yet the council was afraid to toe the line, taxpayers had been taken for granted, and the overspending was the elephant in the room that nobody at city hall would name. Every dollar spent on puffs was money down the drain, and Desmond knew it.\n\nHe rewrote the column at midnight. The hair was gone. In its place stood three numbers from the audit and one barbed closing line: “Hardly a model of restraint, the mayor has at least proved that a fountain can run dry faster than a budget.”\n\nThe next morning, Gordon called, furious, and then, after a long silence, asked for a copy of the audit. Desmond later said it was the most flattering insult he had ever received, and that he wished he could have framed the call.",
+ "words": "unveiling = inauguração · vicious = cruel · taxpayer = contribuinte · audit = auditoria · furious = furioso",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Desmond trocou um ataque pessoal por um editorial ferino, mas baseado em números.", "wrong": "Desmond desistiu do editorial para não prejudicar a amizade com o prefeito.", "why": "O texto mostra que ele reescreveu o artigo, tirando o ataque pessoal e incluindo dados da auditoria."},
+  {"q": "Qual foi a crítica de Priya ao primeiro rascunho?", "right": "Que ele causava confusão em vez de construir um argumento.", "wrong": "Que ele era curto demais e carecia de humor.", "why": "Ela escreveu que ele estava causando confusão, não defendendo um ponto, e o texto tinha até uma diatribe sobre o cabelo do prefeito."},
+  {"q": "O que se pode inferir da reação final do prefeito?", "right": "Que o texto o incomodou, mas os números o levaram a levar a questão a sério.", "wrong": "Que ele ficou satisfeito e mandou elogiar Desmond publicamente.", "why": "Ele ligou furioso, mas depois pediu uma cópia da auditoria, sinal de que o argumento o atingiu."}
+ ],
+ "mission": {
+  "mission": "Você é colunista e precisa escrever o parágrafo final de um editorial sobre um político que gastou dinheiro público com uma festa. Escreva de 4 a 6 frases: use ironia e understatement, cite um número e evite o ataque pessoal.",
+  "hint": "Use One could be forgiven for thinking… ou hardly a model of…, além de barbed, elephant in the room ou money down the drain.",
+  "model": "The mayor is hardly a model of restraint. He spent forty thousand dollars on a party for a fountain that does not work, and one could be forgiven for thinking the audit was optional. The council, for its part, has yet to mention the elephant in the room. Every dollar was money down the drain, and the voters are paying for the lobster. Perhaps next year the mayor will unveil something that actually runs.",
+  "surprise": "Your editor pushes back: “It's witty, but is it fair? A reader could say you're just stirring up trouble.”",
+  "adapt": "Mude para um registro mais sóbrio e justifique o tom irônico com fatos e números, sem perder a firmeza.",
+  "reply": "It's fair because every claim rests on the audit. The irony is only the wrapping, and the numbers are the argument.",
+  "live": "Com o professor, simule a reunião de opinião: um de vocês defende o tom ferino e o outro exige mais fatos, usando polemic, diatribe e toe the line."
+ },
+ "turn": {"index": 5, "offTopic": "Please remind me to renew the parking permit.", "why": "O colunista acabou de dizer que vai nomear o gasto excessivo como o elefante na sala; a resposta seguinte questiona a frase dos comunicados, e a licença de estacionamento não tem relação com o texto."},
+ "examples": {"take for granted": ["Voters hate to feel that a mayor takes them for granted.", "Os eleitores detestam sentir que um prefeito os dá como certos."]}
+},
+{
+ "n": 337,
+ "listen": {"index": 1, "fact": "Ele foi descuidado e não confirmou o número com uma segunda fonte", "distractor": "Ele confirmou o número com duas fontes, mas errou ao digitá-lo", "question": "Como o repórter explica o erro?"},
+ "change": {"source": 0, "old": "million", "new": "thousand", "topic": "De quanto estava errado o valor do orçamento"},
+ "grammar": {
+  "quote": "An earlier version of this article incorrectly stated the clinic's budget",
+  "variant": "This article previously gave the clinic's budget incorrectly.",
+  "gap": "An earlier version of this article ___ stated the date of the vote.",
+  "right": "incorrectly",
+  "wrong": "incorrect",
+  "rule": "Para modificar o verbo stated é preciso o advérbio incorrectly. Incorrect é adjetivo e não pode modificar um verbo.",
+  "before": "We regret the error.",
+  "after": "We repeat the error.",
+  "task": "Escreva duas frases de uma correção: numa informe o que foi publicado de forma incorreta; na outra, peça desculpas sem reservas.",
+  "sample": "An earlier version of this article incorrectly stated the name of the owner. We regret the error and apologize to the family.",
+  "change": "Reescreva como correção formal: We printed the wrong date."
+ },
+ "story": "Tamsin Hale, the night editor of a regional daily, was eating cold noodles when she read the email at 6:40 a.m. The subject line said only “Not me.” Inside, Walter Brandt, owner of a hardware store, explained that he had been named in the morning's front-page story about a fraud case. The man charged was also named Walter Brandt, but he lived two counties away and sold insurance.\n\nThe mistake was hers. A reporter had filed the name correctly, but in the final edit, Tamsin had added the wrong middle initial and the wrong town, and nobody had double-checked. By noon, a lawyer for the hardware store had called to demand a right of reply and to mention defamation twice, in the tone of a man who billed by the minute.\n\nThe publisher suggested a quiet note on page four. Tamsin refused. The error had appeared on the front page, and the customers of Brandt's store had already begun canceling orders. “A small correction for a big mistake is another mistake,” she said, a little too loudly for a newsroom.\n\nShe would issue a correction on the front page, and she drafted the text herself: “An earlier version of this article incorrectly identified the man charged. He is not Walter Brandt of Fairview, owner of Brandt Hardware. We regret the error and offer an unreserved apology.” She placed it on the front page, above the fold, with the same typeface as the original headline.\n\nWalter Brandt did not call back. But on Friday, a customer posted a photograph of the correction on the store's window, and beneath it someone had written in marker: “We believe you.” Before she left, she told the staff to take it to heart, and then she hit send on a new checklist. Tamsin kept the photograph on her desk, as a reminder that an apology only counts when it is as visible as the mistake.",
+ "words": "fraud = fraude · hardware store = loja de ferragens · above the fold = na parte de cima da página · typeface = tipo de letra · front page = primeira página",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Tamsin defendeu que um erro publicado na primeira página exige uma correção igualmente visível.", "wrong": "Tamsin seguiu o conselho do editor e publicou a correção discretamente na página quatro.", "why": "Ela recusou a nota discreta e colocou a correção na primeira página, com a mesma visibilidade do erro."},
+  {"q": "Como o erro aconteceu?", "right": "Na edição final, ela acrescentou uma inicial e uma cidade erradas ao nome do acusado.", "wrong": "O repórter confundiu o nome do acusado ao entregar a matéria.", "why": "O texto diz que o repórter enviou o nome corretamente e que a falha ocorreu na edição final feita por Tamsin."},
+  {"q": "O que se pode inferir sobre a reação final da comunidade?", "right": "Que a correção visível ajudou a restaurar a confiança dos clientes na loja.", "wrong": "Que o dono da loja processou o jornal e a correção foi inútil.", "why": "O cliente fotografou a correção e alguém escreveu na vitrine que acreditava na loja, sinal de confiança restaurada."}
+ ],
+ "mission": {
+  "mission": "Você é editor(a) e precisa escrever uma correção pública e explicar sua decisão a um colega. Escreva de 4 a 6 frases: diga o que foi publicado de forma incorreta, peça desculpas sem reservas, e defenda por que a correção deve aparecer no mesmo destaque do erro.",
+  "hint": "Use An earlier version of this article incorrectly stated…, we regret the error e expressões como issue a correction ou unreserved apology.",
+  "model": "An earlier version of this article incorrectly identified the owner of the store. We regret the error and offer an unreserved apology to him and his family. We should issue a correction on the front page, because the mistake was seen by thousands of readers there. A small note on page four would only hide the problem again. If we want readers to trust us, the apology has to be as visible as the error.",
+  "surprise": "Your publisher says: “The lawyer is already talking about defamation. Won't a big correction make us look guilty?”",
+  "adapt": "Reconheça o risco jurídico, mas sustente que a transparência protege o jornal, mantendo um tom firme e respeitoso.",
+  "reply": "I understand the concern, and I'll let our lawyer review the wording. But hiding the correction would look worse, and the facts are simply on the side of honesty.",
+  "live": "Com o professor, simule a reunião de crise: um de vocês é o editor que quer a correção ampla e o outro é o publisher que quer reduzir danos, usando right of reply e defamation."
+ },
+ "turn": {"index": 3, "offTopic": "The new intern starts on the first Monday of next month.", "why": "O colega acabou de perguntar se devem acrescentar que lamentam o erro; a resposta seguinte explica que a frase é padrão e honesta, e a chegada do estagiário não tem relação com isso."},
+ "examples": {}
+},
+{
+ "n": 338,
+ "listen": {"index": 9, "fact": "Um livreiro acreditou nela primeiro, e ela ainda visita a livraria todo ano", "distractor": "A livraria publicou o primeiro livro dela, e ela nunca mais voltou lá", "question": "Por que a autora agradece a uma livraria antiga?"},
+ "change": {"source": 7, "old": "premature", "new": "arrogant", "topic": "Como ela se sente ao chamar um livro de obra-prima"},
+ "grammar": {
+  "quote": "What strikes me is how much the silence says",
+  "variant": "I'm struck by how much the silence says.",
+  "gap": "___ strikes me is how much the silence says in your final chapter.",
+  "right": "What",
+  "wrong": "That",
+  "rule": "A pseudoclivada What strikes me is… destaca a observação do entrevistador. That não funciona como sujeito dessa estrutura.",
+  "before": "It's the silence that I fought hardest for.",
+  "after": "It's the silence that I fought least for.",
+  "task": "Escreva duas frases de uma entrevista: numa use What strikes me is… para comentar o livro; na outra, uma clivada com It's… that… para enfatizar algo.",
+  "sample": "What strikes me is how little the narrator explains. It's the ending that readers keep arguing about.",
+  "change": "Reescreva com ênfase por clivada: I fought hardest for the silence."
+ },
+ "story": "Caleb Moreno, a twenty-six-year-old bookseller, had been asked at the last minute to moderate the closing conversation at the Harbor Literary Festival. The author was Adaeze Nwosu, whose latest novel critics called a masterwork, and whose public silence about it had become a minor legend. She rarely agreed to interviews. Caleb was an aficionado, but he was also terrified.\n\nThe festival's organizer handed him a list of questions, each one laudatory enough to be printed on a book jacket. “Nothing controversial,” she whispered. “She can be sensitive.” Caleb nodded, but as he read the list, he felt the evening shrinking into a long, polite compliment. He knew the hot topic in the audience: the rumor that Adaeze had refused a major prize the year before.\n\nHe had to decide. If he asked, he might offend her, and the organizer would never invite him again. If he did not, the crowd would go home with the same bland answers, and Adaeze, who was plainly a sharp reader of rooms, would likely see through it.\n\nHe began with the safe questions, and she answered with a courteous chill. Then Caleb put the list down. “What strikes me,” he said, “is that a writer who gives us such a roller coaster of emotions hasn't spoken about the prize. Is it something you'd prefer to keep private?”\n\nThe hall went quiet. Adaeze smiled slowly, as if someone had finally opened a window. “It's the silence you've noticed,” she said. “Let me tell you why.” She had mixed feelings about prizes, and for twenty minutes she opened up to strangers in a way she never had before. Afterward, the organizer stood at the back, arms crossed, and then, unexpectedly, began to clap.",
+ "words": "moderate = mediar um debate · controversial = polêmico · bland = insosso · courteous = cortês · book jacket = orelha/capa de livro",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Caleb arriscou uma pergunta honesta e isso fez a autora abrir-se de modo inédito diante do público.", "wrong": "Caleb seguiu rigorosamente a lista de perguntas elogiosas, e a noite foi um sucesso discreto.", "why": "Ele deixou a lista de lado e perguntou sobre o prêmio, o que levou Adaeze a falar por vinte minutos."},
+  {"q": "Por que Caleb hesitou em fazer a pergunta?", "right": "Porque poderia ofender a autora e a organizadora nunca mais o convidaria.", "wrong": "Porque não sabia nada sobre o prêmio e temia parecer despreparado.", "why": "O texto diz que perguntar poderia ofender a autora e custar futuros convites, mas que não perguntar deixaria a noite insossa."},
+  {"q": "O que se pode inferir sobre a reação final da organizadora?", "right": "Que ela mudou de opinião ao ver que a pergunta ousada tornou a conversa memorável.", "wrong": "Que ela continuou irritada e aplaudiu apenas por obrigação.", "why": "Ela estava de braços cruzados, mas começou a aplaudir de modo inesperado, sinal de que reconheceu o resultado."}
+ ],
+ "mission": {
+  "mission": "Você é mediador(a) de uma conversa com uma autora sobre seu último livro. Escreva de 4 a 6 frases: faça uma observação com What strikes me is…, use uma clivada para enfatizar um detalhe e formule uma pergunta honesta sobre um tema delicado.",
+  "hint": "Use What strikes me is…, It's … that… e uma expressão como have mixed feelings ou a hot topic.",
+  "model": "What strikes me is how much the silence says in your final chapter. It's the unspoken conflict that readers keep discussing. You have mixed feelings about your characters, yet you never judge them. Many people are talking about the prize you declined, which is a hot topic tonight. Would you be willing to tell us, in your own words, why you made that decision?",
+  "surprise": "The author answers coolly: “That's a private matter, and I'd rather talk about the book.”",
+  "adapt": "Respeite o limite dela e mude de registro, mas devolva a conversa ao livro com uma pergunta que ainda seja significativa.",
+  "reply": "Of course, and thank you for being candid. Then let me ask it through the book: what did you want readers to feel in that last scene?",
+  "live": "Com o professor, simule a entrevista: um de vocês é o mediador e o outro a autora, usando masterwork, laudatory e open up to."
+ },
+ "turn": {"index": 4, "offTopic": "The festival tent will close at seven tonight.", "why": "O entrevistador acabou de dizer que a autora tem sentimentos contraditórios sobre os personagens e nunca os julga; a resposta seguinte explica por que ela evita descrever emoções diretamente, e o horário da tenda não tem relação com isso."},
+ "examples": {}
+},
+{
+ "n": 339,
+ "listen": {"index": 5, "fact": "Uma família a doou, embora um colecionador particular tivesse feito uma oferta", "distractor": "Um colecionador particular a vendeu ao museu por uma fortuna", "question": "Como o museu conseguiu a tela?"},
+ "change": {"source": 1, "old": "abroad", "new": "locally", "topic": "Onde a primeira obra do artista foi vendida"},
+ "grammar": {
+  "quote": "Painted in 1912, it was the artist's first work to sell abroad",
+  "variant": "It was painted in 1912, and it was the artist's first work to sell abroad.",
+  "gap": "___ in 1912, the canvas shows the harbor before the great fire.",
+  "right": "Painted",
+  "wrong": "Painting",
+  "rule": "O particípio passado Painted tem sentido passivo (a tela foi pintada) e abre um rótulo de museu de forma concisa. Painting indicaria que a tela pintou algo.",
+  "before": "Once thought lost, this one was identified only by its signature.",
+  "after": "Once thought lost, this one was identified only by its frame.",
+  "task": "Escreva duas frases de um rótulo de museu: numa use um particípio passado (Painted in…); na outra, Once thought lost,…",
+  "sample": "Painted in 1912, the canvas shows the harbor before the fire. Once thought lost, it resurfaced in a family attic in 1998.",
+  "change": "Reescreva como rótulo conciso com particípio: This canvas was painted in 1912 and shows the harbor."
+ },
+ "story": "Harold Brandt had been a docent at the Lowell Museum for fourteen years, long enough to know which visitors wanted a crash course and which simply wanted to sit down. His favorite group was the Tuesday sightseeing tour, because the guests, mostly retirees, listened to him the way children listen to a scary story.\n\nThis spring, the mood changed. The museum's newest acquisition, a loud, expensive sculpture, had pushed a small harbor painting into a corner near the restrooms. Then Harold overheard the director say to the board that the painting might be a candidate for deaccession, since nobody looked at it anyway.\n\nHarold went home uneasy. The canvas had been painted in 1912 and was once thought lost. A family had found it in an attic, and instead of selling it to a private collector, they had donated it so anyone could see the old harbor, with its ferry and gas lamps. Nobody at the board meeting seemed to know this, because the existing wall label said only “Harbor, oil on canvas.”\n\nHe did not want to sound like a man defending a bench. Instead, he spent an evening writing a new label, and he kept it short. “Painted in 1912, this canvas shows the harbor before the great fire. Once thought lost, it resurfaced in 1998 in a family attic and was given to the city.” He asked the director to place it on the wall for one month.\n\nThat month, the painting was in the spotlight. Visitors stopped, read, and whispered, and someone even brought a photograph of the same harbor from a family album. At the next board meeting, the word deaccession did not come up, and the director, without looking at Harold, asked who would write the next label.",
+ "words": "sculpture = escultura · attic = sótão · candidate = candidato · ferry = balsa · gas lamp = lampião a gás",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Um rótulo curto e bem escrito devolveu valor a uma obra que o museu pensava em retirar do acervo.", "wrong": "Harold convenceu a diretoria de que o museu precisava de mais esculturas modernas.", "why": "O novo rótulo contou a história da tela, atraiu visitantes e fez o tema da retirada do acervo desaparecer."},
+  {"q": "Por que o rótulo antigo contribuía para o problema?", "right": "Porque dizia apenas Harbor, oil on canvas e não revelava a história da obra.", "wrong": "Porque continha informações falsas sobre o ano em que a tela foi pintada.", "why": "O texto diz que a legenda original era muito sucinta e a diretoria nem sabia como a obra havia chegado ao museu."},
+  {"q": "O que se pode inferir da pergunta final do diretor?", "right": "Que ele reconheceu, sem admitir, que Harold acertou.", "wrong": "Que ele continuava contrário ao trabalho de Harold e queria puni-lo.", "why": "Ao perguntar quem escreveria o próximo rótulo sem olhar para Harold, ele mostra respeito indireto pelo resultado."}
+ ],
+ "mission": {
+  "mission": "Você é guia de museu e precisa convencer a diretoria a manter uma obra no acervo. Escreva de 4 a 6 frases: escreva um rótulo curto com particípio, explique seu valor e argumente por que a retirada seria um erro.",
+  "hint": "Use Painted in…, Once thought lost,… e expressões como wall label, deaccession ou in the spotlight.",
+  "model": "Painted in 1912, the canvas shows the harbor before the great fire. Once thought lost, it resurfaced in a family attic in 1998 and was donated to the city. The wall label should say this, because visitors cannot care about a story they never hear. Deaccession would remove the only picture of that harbor we own. Put it in the spotlight for a month, and I believe the attendance will prove the point.",
+  "surprise": "A board member replies: “We need space for the new acquisition. Why should one small painting stay?”",
+  "adapt": "Reconheça a necessidade de espaço, mas proponha uma alternativa concreta que preserve a obra, em tom diplomático.",
+  "reply": "Space is a real concern, and I respect it. Still, I'd suggest moving the sculpture's plinth a little, since the painting needs only one wall and has an audience waiting.",
+  "live": "Com o professor, simule a reunião do conselho: um de vocês defende a retirada e o outro defende a obra, usando acquisition, docent e place of interest."
+ },
+ "turn": {"index": 6, "offTopic": "The gift shop closes at five o'clock today.", "why": "O visitante acabou de perguntar se a tela é a obra-prima da exposição ou só uma parada; a resposta seguinte diz que ela é a pedra angular da mostra, e o horário da loja não tem relação com isso."},
+ "examples": {}
+},
+{
+ "n": 340,
+ "listen": {"index": 6, "fact": "Eles precisam de uma página de agradecimentos a todos os voluntários", "distractor": "Eles precisam de um cartaz novo com a data correta", "question": "O que Tom e a organizadora ainda precisam fazer?"},
+ "change": {"source": 0, "old": "applause", "new": "cheers", "topic": "Como o público reagiu ao encerramento do festival"},
+ "grammar": {
+  "quote": "according to the curator, the poster incorrectly stated the date",
+  "variant": "The curator says the poster gave the wrong date.",
+  "gap": "By and ___, the weekend went better than anyone had expected.",
+  "right": "large",
+  "wrong": "small",
+  "rule": "By and large é uma expressão fixa que significa de modo geral. By and small não existe em inglês.",
+  "before": "To my mind, people came for the stories, not the schedule.",
+  "after": "To my mind, people came for the stories, not the weather.",
+  "task": "Escreva duas frases de balanço do evento: numa use to my mind para dar uma avaliação; na outra, use According to… para atribuir uma informação com cautela.",
+  "sample": "To my mind, the mock trial was the highlight. According to the organizers, the poster incorrectly stated the date, and people came anyway.",
+  "change": "Reescreva atribuindo a fonte: The poster gave the wrong date."
+ },
+ "story": "Yara Castillo had planned the Press and Letters Festival for two years, and on Sunday evening, standing behind the stage with a clipboard she no longer needed, she finally let herself believe it had worked. The mock trial had gained momentum after a shaky first morning. The mediation workshop, in which two real business partners volunteered to argue, had moved a hundred strangers to tears. By and large, the weekend had bent toward success.\n\nThen Walter, the volunteer at the front desk, showed her the printed program. The closing ceremony was listed at six. It was supposed to start at seven. Three hundred people had been waiting for an hour, and a few of them, judging by the murmuring, were not pleased.\n\nYara faced a small dilemma with large consequences. She could quietly apologize and blame the printer, which was partly true. Or she could walk onstage, own the mistake, and risk turning the festival's final night into a complaint. The crowning achievement of two years was standing on a single sentence.\n\nShe chose to speak. “According to our own program, you were told six o'clock,” she said, “and that is my error, not yours. Thank you for staying. To my mind, that is the best review this festival could get.” A pause, and then the room laughed, and the laughter turned into applause.\n\nAt the end, she read a coda she had not planned: a list of every volunteer, including Walter, in the order they had arrived on Friday. The festival had come to fruition because many people had played a part in it. And Yara, who had feared being judged for one printed number, found that the audience preferred her honest apology to a perfect schedule.",
+ "words": "clipboard = prancheta · murmuring = murmúrio · ceremony = cerimônia · dilemma = dilema · volunteer = voluntário",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Yara assumiu publicamente o erro do programa e isso fortaleceu a relação com o público.", "wrong": "Yara culpou a gráfica pelo horário errado e o público aceitou a explicação.", "why": "Ela escolheu assumir o erro como seu, e a plateia respondeu com risos e aplausos."},
+  {"q": "Qual era o problema com o programa impresso?", "right": "Ele indicava o encerramento às seis, mas a cerimônia estava marcada para as sete.", "wrong": "Ele omitia o nome dos voluntários que trabalharam no festival.", "why": "O texto diz que o programa listava seis horas, enquanto a cerimônia deveria começar às sete, e as pessoas esperavam havia uma hora."},
+  {"q": "O que se pode inferir sobre o valor do fecho com os nomes dos voluntários?", "right": "Que Yara reconhece que o festival foi um trabalho coletivo, e não apenas dela.", "wrong": "Que ela queria se livrar da responsabilidade pelo erro do programa.", "why": "Ela listou todos os voluntários na ordem de chegada, reforçando que muita gente teve um papel no sucesso do festival."}
+ ],
+ "mission": {
+  "mission": "Você é organizador(a) de um festival e precisa escrever o discurso de encerramento. Escreva de 4 a 6 frases: reconheça um erro, atribua uma informação com cuidado, dê uma avaliação pessoal com to my mind e agradeça a quem teve um papel no evento.",
+  "hint": "Use According to…, incorrectly stated, To my mind,… e uma expressão como play a part in ou crowning achievement.",
+  "model": "According to the curator, the poster incorrectly stated the date, and I apologize for that. To my mind, people came for the stories, not the schedule, and that is the best compliment we could ask for. Many people played a part in this festival, from the volunteers to the copy editor who checked every line. By and large, the weekend was a success, and it is our crowning achievement. Thank you all for staying until the very end.",
+  "surprise": "A guest comments: “The mistake on the poster was embarrassing. Will the festival survive a second one?”",
+  "adapt": "Mude para um registro mais firme e profissional: reconheça a falha, mas explique como a equipe vai evitá-la.",
+  "reply": "You're right, and we take it seriously. Next year, two people will check every printed date, and we'll publish any correction the same day.",
+  "live": "Com o professor, simule a coletiva de imprensa após o evento: um de vocês é o organizador e o outro, um jornalista exigente, usando by and large e gain momentum."
+ },
+ "turn": {"index": 3, "offTopic": "I left my umbrella in the green room, I think.", "why": "Tom acabou de dizer que as pessoas vieram pelas histórias, não pelo horário; a resposta seguinte concorda e cita a linha fina do jornal, e o guarda-chuva esquecido não tem relação com isso."},
+ "examples": {}
+}
+]

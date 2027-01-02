@@ -1,0 +1,362 @@
+[
+{
+ "n": 321,
+ "listen": {"index": 5, "fact": "Um pedido mínimo como contrapartida modesta", "distractor": "Um desconto de cinquenta por cento no frete", "question": "O que a fornecedora propõe como contrapartida pela exclusividade?"},
+ "change": {"source": 7, "old": "current", "new": "regional", "topic": "Quais produtos a cláusula de exclusividade cobriria"},
+ "grammar": {
+  "quote": "Provided that the terms are reviewed yearly, we would be amenable to exclusivity in the region.",
+  "variant": "As long as the terms are reviewed yearly, we would be amenable to exclusivity in the region.",
+  "gap": "We would be amenable to exclusivity, ___ the terms are reviewed every year.",
+  "right": "provided that",
+  "wrong": "unless",
+  "rule": "Provided that introduz uma condição que precisa ser cumprida e equivale a as long as: oferece-se a concessão sem abrir mão do controle. Unless significa if not e inverteria o sentido da frase.",
+  "before": "We would agree provided the terms are reviewed yearly.",
+  "after": "We would agree unless the terms are reviewed yearly.",
+  "task": "Escreva duas frases de negociação: numa, você oferece uma concessão condicionada (provided that); na outra, você condiciona a concessão a uma contrapartida (subject to).",
+  "sample": "Provided that the contract is reviewed every year, we would be amenable to exclusivity. Subject to a minimum order, we could meet you halfway.",
+  "change": "Reescreva com provided that: We would be amenable to exclusivity if you accept a yearly review."
+ },
+ "story": "Lucía Ferreira had spent nine years building a cheese cooperative in Vermont, and she knew exactly what it would cost her to lose it. So when a regional distributor, Harlan & Moore, offered to carry her entire line in forty stores, she should have celebrated. Instead, she read the second page of the proposal three times. It demanded exclusivity: no other distributor could ever touch her cheese.\n\nShe gathered the farmers who had a stake in the cooperative, and the room split in two. Some wanted to acquiesce at once, since forty stores were more than they could reach alone. Others argued that exclusivity was the lesser of two evils only if the alternative was bankruptcy, which it was not. “Whoever controls the shelf controls the price,” said the oldest member, “and pricing is outside the distributor’s purview.”\n\nLucía understood both camps. Nevertheless, she refused to say yes or no. Instead, she asked herself what she could bring to the table that Harlan & Moore could not easily find elsewhere: her aged cheddar, which no competitor could copy.\n\nAt the next meeting she offered a quid pro quo. Provided that the contract was reviewed every year, and subject to a minimum order each quarter, the cooperative would be amenable to exclusivity in the region. Harlan & Moore objected, then blinked. Their buyer admitted she had expected a flat refusal or a desperate surrender, not a counteroffer.\n\nThey signed in March. Lucía kept a copy of the review clause in her desk, not because she expected to pull the plug on the deal, but because a door she could still open felt like the only kind worth walking through.",
+ "words": "amenable = aberto a, receptivo · acquiesce = aquiescer, ceder · quid pro quo = contrapartida · purview = alçada, alcance · have a stake in = ter algo em jogo em",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Lucía aceitou a exclusividade somente em troca de condições que preservassem o controle da cooperativa.", "wrong": "Lucía recusou a proposta para manter sua independência total e continuou vendendo sozinha.", "why": "Ela não disse sim nem não: ofereceu exclusividade condicionada a revisão anual e a um pedido mínimo, e o contrato foi assinado."},
+  {"q": "Por que o cooperado mais velho se opôs à exclusividade?", "right": "Porque quem controla a prateleira controla o preço, e isso sairia da alçada da cooperativa.", "wrong": "Porque a Harlan & Moore oferecia um número de lojas menor do que o esperado.", "why": "O texto traz a frase dele sobre a prateleira e o preço; a distribuidora, ao contrário, oferecia quarenta lojas."},
+  {"q": "O que se pode inferir sobre a postura da compradora da Harlan & Moore?", "right": "Ela esperava uma recusa ou uma rendição e foi surpreendida por uma contraproposta bem pensada.", "wrong": "Ela já contava com a cláusula de revisão anual e a aceitou sem nenhuma surpresa.", "why": "O narrador diz que ela blinked e admitiu ter esperado uma recusa seca ou uma rendição desesperada, não uma contraoferta."}
+ ],
+ "mission": {
+  "mission": "Você representa uma pequena marca de café e recebeu uma oferta de exclusividade de uma rede de lojas. Escreva de 4 a 6 frases respondendo à rede: mostre abertura, imponha uma condição com provided that, peça uma contrapartida (subject to) e explique o que a sua marca traz à mesa.",
+  "hint": "Use provided that para a condição, subject to para a contrapartida e uma expressão como bring to the table ou quid pro quo.",
+  "model": "Thank you for the offer. Provided that the contract is reviewed every year, we would be amenable to exclusivity in your region. Subject to a modest quid pro quo, such as a guaranteed minimum order, we could meet you halfway. Our roasted single-origin beans are what we bring to the table, and no other supplier can match them. We are not looking to acquiesce to terms that limit our growth, but we are open to a balanced agreement.",
+  "surprise": "The buyer replies: \"A yearly review is unusual for us, and our lawyers will not like it. Can you do without it?\"",
+  "adapt": "Mantenha a condição, mas ofereça uma alternativa razoável (por exemplo, revisão a cada dois anos) em tom cordial e firme.",
+  "reply": "I understand the concern. Provided that we review the terms at least every two years, we could live with that, but some form of review is essential for us.",
+  "live": "Com o professor, simule a reunião: um de vocês pede exclusividade total e o outro responde com concessões condicionadas, usando amenable, quid pro quo e purview."
+ },
+ "turn": {"index": 3, "offTopic": "The printer on the second floor has been jamming all week.", "why": "A fala anterior defende a revisão anual como salvaguarda; a resposta certa pergunta o que se quer em troca, e a impressora não tem relação com a negociação."},
+ "examples": {"pull the plug on": ["If sales keep falling, the board may pull the plug on the project.", "Se as vendas continuarem caindo, a diretoria pode cortar o apoio ao projeto."]}
+},
+{
+ "n": 322,
+ "listen": {"index": 4, "fact": "Uma garantia de três anos para eles e turnos flexíveis para nós", "distractor": "Um aumento salarial de dez por cento e seis dias extras de folga", "question": "Que contrapartida Ben propõe para sair do impasse?"},
+ "change": {"source": 1, "old": "bluff", "new": "threat", "topic": "Como ele descreve a última oferta da outra parte"},
+ "grammar": {
+  "quote": "It wasn't a bluff. Be that as it may, I see why you'd read it that way.",
+  "variant": "It wasn't a bluff. That said, I see why you'd read it that way.",
+  "gap": "You may be right. ___, we still need to find a way forward tonight.",
+  "right": "Be that as it may",
+  "wrong": "As a result",
+  "rule": "Be that as it may reconhece o ponto da outra parte sem aceitá-lo como fim da discussão e leva à frase seguinte. As a result indicaria consequência, o que não faz sentido aqui.",
+  "before": "That said, a guarantee is only worth something in writing.",
+  "after": "That said, a guarantee is only worth something verbally.",
+  "task": "Escreva duas frases para reabrir um impasse com tato: uma que reconheça o argumento do outro (Be that as it may) e outra que pergunte como seguir em frente (where does that leave us?).",
+  "sample": "Be that as it may, we both want a deal before sunrise. So where does that leave us?",
+  "change": "Reescreva com That said: I see your point, but the offer still needs to be in writing."
+ },
+ "story": "By midnight, the mediator Priya Raman had stopped pretending the room was calm. In a conference room in Cleveland, the Volkov brothers sat at opposite ends of a table, each guarding a stack of papers as if it were a weapon. Their father’s bakery had survived three recessions, but it might not survive this acrimonious argument over whether to sell.\n\nAnton, the elder brother, wanted the offer from a national chain. Dmitri wanted to keep the ovens running. For hours they had gone back and forth, and every new idea landed in the same place: the same insults, the same silence. It was a vicious circle, and Priya could feel the exhaustion thickening the air. Her instructions were simple but hard. She had to keep her cool, avoid anything that might inflame them further, and never side with either.\n\nAround two in the morning, Anton accused his brother of bluffing about a rival buyer. Dmitri’s intransigence, he said, had cost them a year. Priya did not try to placate anyone. “Be that as it may,” she said quietly, “the burning issue is not who was right last spring. It is what happens to forty employees on Monday.”\n\nThe sentence changed the room. Dmitri admitted the rival buyer had been a weak possibility, and Anton conceded that the chain’s price was lower than advertised. By dawn they had a draft: a partial sale, with Dmitri running one location for three years.\n\nNeither brother called it a victory. But when the sun came up, they shared a cup of coffee, and Priya, who had walked on eggshells all night, finally sat down.",
+ "words": "acrimonious = amargo, hostil · intransigence = intransigência · placate = apaziguar · bluff = blefar, blefe · burning issue = questão urgente · vicious circle = círculo vicioso",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Uma mediadora conseguiu quebrar o impasse entre dois irmãos ao desviar o foco das acusações para as consequências reais.", "wrong": "Os irmãos resolveram a briga sozinhos depois que a mediadora saiu da sala.", "why": "A virada acontece quando Priya redireciona a discussão para o destino dos quarenta funcionários, o que leva ao rascunho de acordo."},
+  {"q": "O que Anton acusa Dmitri de ter feito?", "right": "Blefar sobre a existência de um comprador rival, o que custou um ano aos dois.", "wrong": "Vender em segredo a padaria para a rede nacional.", "why": "No texto, Anton diz que a intransigência de Dmitri e o suposto blefe custaram um ano à família."},
+  {"q": "O que se pode inferir sobre a postura de Priya durante a noite?", "right": "Ela escolheu não apaziguar nem tomar partido, e isso deu credibilidade à sua intervenção.", "wrong": "Ela se mostrou irritada e pressionou Anton a aceitar a oferta da rede.", "why": "O texto diz que ela manteve a calma, não tentou apaziguar ninguém e não ficou do lado de nenhum dos dois."}
+ ],
+ "mission": {
+  "mission": "Você é mediador(a) em uma reunião travada às duas da manhã entre duas equipes. Escreva de 4 a 6 frases para reabrir a conversa com tato: reconheça a frustração, use Be that as it may para mudar o foco, proponha uma saída e pergunte como seguir em frente.",
+  "hint": "Use Be that as it may, That said ou where does that leave us? e evite acusar qualquer lado.",
+  "model": "I know we are all exhausted, and nobody wants to feel tested tonight. Be that as it may, we are going in circles, and that helps no one. That said, both sides have made concessions that deserve credit. What if we agree on a three-year guarantee in writing, with flexible shifts in exchange? Where does that leave us?",
+  "surprise": "A union representative says: \"We have heard that promise before. Why should we believe it this time?\"",
+  "adapt": "Responda sem se defender demais: reconheça a desconfiança e ofereça um mecanismo concreto (por escrito, com data).",
+  "reply": "That's a fair concern. That is exactly why I suggest putting it in writing tonight, with a date we can all check.",
+  "live": "Com o professor, simule um impasse de madrugada: alterne os papéis de mediador e de parte irritada, usando bluff, intransigence e burning issue."
+ },
+ "turn": {"index": 4, "offTopic": "I still haven't decided which color to paint the lobby.", "why": "A fala anterior propõe uma contrapartida; a resposta certa diz que a garantia só vale por escrito, e a cor do saguão não tem relação com a negociação."},
+ "examples": {"go back and forth": ["They went back and forth for hours without reaching a decision.", "Eles ficaram trocando argumentos por horas sem chegar a uma decisão."], "keep your cool": ["It is hard to keep your cool when the deadline is tonight.", "É difícil manter a calma quando o prazo é hoje à noite."], "walk on eggshells": ["After the argument, everyone in the office walked on eggshells.", "Depois da discussão, todo mundo no escritório pisava em ovos."]}
+},
+{
+ "n": 323,
+ "listen": {"index": 5, "fact": "Ela precisa de transcriação, não de transliteração, e está rascunhando três alternativas", "distractor": "Ela decidiu deixar o título original sem tradução", "question": "O que Mia diz sobre o trocadilho do título?"},
+ "change": {"source": 7, "old": "short", "new": "detailed", "topic": "Como serão as notas anexadas aos rascunhos"},
+ "grammar": {
+  "quote": "Whereas a literal rendering keeps the syntax, a freer one keeps the voice.",
+  "variant": "A literal rendering keeps the syntax, whereas a freer one keeps the voice.",
+  "gap": "___ the original runs on, my version is clipped, so I will loosen it up.",
+  "right": "Whereas",
+  "wrong": "Therefore",
+  "rule": "Whereas contrasta duas ideias lado a lado (enquanto, ao passo que) e pode abrir a frase ou aparecer no meio. Therefore indica consequência, o que não cabe em um contraste.",
+  "before": "Whereas the original runs on, my version is clipped.",
+  "after": "Whereas the original runs on, my version is polished.",
+  "task": "Escreva duas frases comparando duas abordagens de tradução (ou de trabalho) com whereas: uma começando com Whereas e outra com whereas no meio da frase.",
+  "sample": "Whereas a literal rendering keeps the syntax, a freer one keeps the voice. A literal version sounds faithful, whereas a freer version sounds natural.",
+  "change": "Reescreva começando com Whereas: A literal rendering keeps the syntax, but a freer one keeps the voice."
+ },
+ "story": "Hyun-woo Park had subtitled four hundred hours of Korean television, yet the comedy special waiting on his screen made him sweat. The comedian’s best joke depended on a pun: two words that sounded identical but meant “medicine” and “the end of the road.” In English, the joke simply died.\n\nA literal rendering was possible, and it would have been accurate. It would also have been dead on arrival, since no American viewer would laugh at a translator’s footnote. His producer, Dana, was blunt about it. “We are not paid to explain humor,” she said. “We are paid to put it across.”\n\nHyun-woo knew she was right, to a certain extent. Yet he also knew that a freer version could cut both ways: the more he changed the wording, the more he risked inventing jokes the comedian had never made. The line between interpretation and invention, he realized, was something viewers took for granted.\n\nHe spent an evening testing alternatives. The first was a transliteration, which was useless. The second was a pithy line about “a cure that ends the show,” which was funny but far from the original. The third was transcreation at its boldest: a completely different pun, built around the same rhythm and the same punch.\n\nHe sent all three to Dana with brief notes explaining what he had kept and what he had sacrificed. She chose the third. When the special aired, a reviewer wrote that the subtitles were “as sharp as the comedian himself.” Hyun-woo never mentioned how many versions had died to make it.",
+ "words": "render = traduzir, verter · transliteration = transliteração · pithy = conciso e incisivo · transcreation = transcriação · put across = transmitir, fazer entender · taken for granted = tido como garantido · to a certain extent = até certo ponto · cut both ways = ter dois lados",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Para traduzir uma piada, Hyun-woo precisou priorizar o efeito sobre a literalidade, recriando o trocadilho.", "wrong": "Hyun-woo escolheu a tradução literal porque a fidelidade era a única exigência do estúdio.", "why": "Ele testou três alternativas e a escolhida foi a transcriação, um trocadilho novo com o mesmo ritmo e o mesmo efeito."},
+  {"q": "Por que a tradução literal foi descartada?", "right": "Porque seria fiel, mas não faria o público americano rir.", "wrong": "Porque a legenda ficaria longa demais para aparecer na tela.", "why": "O texto diz que ela seria precisa, mas morreria ao chegar, já que ninguém ri de uma nota de rodapé."},
+  {"q": "O que se pode inferir sobre a visão de Hyun-woo sobre a tradução livre?", "right": "Ele vê nela uma solução necessária, mas arriscada, pois pode inventar piadas que o humorista não fez.", "wrong": "Ele a considera sempre melhor que a literal, sem nenhum risco.", "why": "O narrador afirma que a versão livre pode cortar para os dois lados e que a fronteira entre interpretar e inventar é delicada."}
+ ],
+ "mission": {
+  "mission": "Você é tradutor(a) e precisa justificar a uma editora por que prefere uma versão mais livre de um trecho com humor. Escreva de 4 a 6 frases: compare a versão literal com a livre usando whereas, explique o risco e proponha uma solução.",
+  "hint": "Use whereas para contrastar, put across para falar do efeito e cut both ways para admitir o risco.",
+  "model": "Whereas a literal rendering keeps the syntax, a freer one keeps the voice. The literal version is accurate, but it would not put the joke across to an American audience. To a certain extent, I agree that a free version cuts both ways, since I could drift away from the author. That is why I am sending two alternatives with short notes, so you can judge which one respects the original best.",
+  "surprise": "The editor says: \"The author is very protective of her wording. How do you know she will accept a freer version?\"",
+  "adapt": "Reconheça o receio da autora e proponha consultá-la, mostrando que você respeita o texto original.",
+  "reply": "That is a fair worry. I would rather ask her directly, and I can send her both versions with a note explaining the choices.",
+  "live": "Com o professor, debata uma passagem com trocadilho: um defende a versão literal e o outro a versão livre, usando whereas, render e transcreation."
+ },
+ "turn": {"index": 4, "offTopic": "The conference starts at nine, and the hotel has free parking.", "why": "A fala anterior pergunta sobre o trocadilho do título; a resposta certa fala de transcriação, e a informação sobre o hotel não responde à pergunta."},
+ "examples": {"tell apart": ["The twins look so alike that I cannot tell them apart.", "Os gêmeos são tão parecidos que não consigo distingui-los."]}
+},
+{
+ "n": 324,
+ "listen": {"index": 2, "fact": "Ana passa do georgiano para o francês e Rosa segue do francês para o inglês", "distractor": "Rosa passa do inglês para o georgiano e Ana segue para o francês", "question": "Como será a cadeia de interpretação entre os idiomas?"},
+ "change": {"source": 6, "old": "rude", "new": "boring", "topic": "Como o presidente descreve o orador"},
+ "grammar": {
+  "quote": "Speaking as the interpreter, I use the first person, so the audience hears his voice.",
+  "variant": "As the interpreter, I use the first person, so the audience hears his voice.",
+  "gap": "___ the interpreter, I would like to ask the speaker to repeat that number.",
+  "right": "Speaking as",
+  "wrong": "Speaking with",
+  "rule": "Speaking as the interpreter sinaliza que quem fala está saindo do papel de voz do orador e falando em nome próprio, como intérprete. Speaking with não expressa essa mudança de papel.",
+  "before": "I flag it briefly and then return to the speaker's voice.",
+  "after": "I flag it briefly and then return to the chair's voice.",
+  "task": "Escreva duas frases: uma que interpreta as palavras do orador na primeira pessoa e outra em que o intérprete sai do papel para pedir esclarecimento (Speaking as the interpreter).",
+  "sample": "I would like to thank the committee for its patience. Speaking as the interpreter, I would like to ask the speaker to repeat the last figure.",
+  "change": "Reescreva começando com Speaking as the interpreter: The interpreter requests a repetition."
+ },
+ "story": "Tomás Belo had a rule he never broke: a good interpreter disappears. At forty-three, he had worked in more booths than he could count, but nothing prepared him for the water-rights talks in Denver, where a Georgian delegate had just insulted the entire committee.\n\nThe room held its breath. Simultaneous interpretation demanded speed, and Tomás was already half a sentence behind, whispering into the ear of a visiting minister who needed every word. Georgian went to French through a relay interpreter, then French to English, and Tomás could hear a small tremor in his colleague’s voice as she passed along the insult.\n\nHe faced a choice. He could soften it, to spare the minister and keep the peace, or he could render it exactly, tone included. A friend had once told him that a neutral party had only one job: to take no sides. Softening the insult would have felt like taking one.\n\nSo he delivered it word for word, in the first person, as if the delegate were speaking through him. Then, in a steady voice, he added: “Speaking as the interpreter, I would like to confirm that the speaker used that exact phrase.” The minister nodded slowly and said nothing.\n\nAfter the break, nobody mentioned the incident. But the chair, who rarely spoke to interpreters, stopped at the booth and said only, “Thank you for keeping a low profile.” Tomás smiled. Somewhere inside him, he felt that an apology had been made without anyone having to give it.",
+ "words": "simultaneous interpretation = interpretação simultânea · relay interpreter = intérprete de revezamento · whispering = interpretação sussurrada · neutral party = parte neutra · keep a low profile = manter discrição · take sides = tomar partido",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Tomás manteve a neutralidade profissional ao traduzir fielmente um insulto, sinalizando apenas que falava como intérprete.", "wrong": "Tomás suavizou o insulto para evitar um conflito diplomático entre os delegados.", "why": "Ele escolheu traduzir palavra por palavra, tom incluído, e apenas confirmou, como intérprete, que a frase era exata."},
+  {"q": "Como funcionava a cadeia de idiomas na sala?", "right": "O georgiano passava ao francês por um intérprete de revezamento e depois ao inglês.", "wrong": "Tomás traduzia direto do georgiano para o inglês, sem ajuda.", "why": "O texto descreve o georgiano indo para o francês por uma colega e depois do francês para o inglês, com Tomás."},
+  {"q": "O que se pode inferir da frase final do presidente da mesa?", "right": "Ele reconheceu que a discrição de Tomás ajudou a manter o respeito na sala.", "wrong": "Ele estava criticando Tomás por não ter amenizado a fala do delegado.", "why": "O agradecimento por manter a discrição mostra que o presidente valorizou a postura neutra, e o sorriso de Tomás confirma isso."}
+ ],
+ "mission": {
+  "mission": "Você é intérprete e um orador disse algo ríspido que você acabou de traduzir. Escreva de 4 a 6 frases para explicar ao organizador por que manteve o tom original: cite o papel de parte neutra, use Speaking as the interpreter e diga como sinalizou a sua fala.",
+  "hint": "Use neutral party, take sides ou keep a low profile, e mostre a diferença entre a voz do orador e a sua voz.",
+  "model": "As a neutral party, my job is to render what the speaker says, tone included. If I soften his words, I take sides, and that would betray the audience. I used the first person, so the committee heard his voice, not mine. Speaking as the interpreter, I flagged only one moment, when I asked him to repeat a number. Otherwise, I kept a low profile and let the committee draw its own conclusions.",
+  "surprise": "The organizer says: \"But the minister looked very upset. Couldn't you have toned it down?\"",
+  "adapt": "Defenda a fidelidade sem ser rígido(a): reconheça o desconforto e explique o que você faria se o orador autorizasse uma versão mais suave.",
+  "reply": "I understand the discomfort. If the speaker asks me to soften a remark, I will do it, but without his consent I must stay faithful to his words.",
+  "live": "Com o professor, simule uma interpretação: um de vocês faz o discurso e o outro interpreta na primeira pessoa, sinalizando com Speaking as the interpreter quando precisar sair do papel."
+ },
+ "turn": {"index": 5, "offTopic": "The coffee machine in the lobby is out of order again.", "why": "A fala anterior pergunta como o intérprete sinaliza quando sai do papel; a resposta certa fala do aviso breve, e a máquina de café não tem relação."},
+ "examples": {"on the spur of the moment": ["She booked the flight on the spur of the moment.", "Ela comprou a passagem de repente, por impulso."], "keep a low profile": ["After the scandal, the director kept a low profile for months.", "Depois do escândalo, o diretor manteve a discrição por meses."], "take sides": ["A good mediator never takes sides.", "Um bom mediador nunca toma partido."], "get a word in": ["He talked so much that nobody could get a word in.", "Ele falava tanto que ninguém conseguia falar."]}
+},
+{
+ "n": 325,
+ "listen": {"index": 5, "fact": "Ela recomendaria a aluna sem hesitar e não tem nenhuma ressalva", "distractor": "Ela recomendaria a aluna apenas para vagas de pesquisa teórica", "question": "Como a professora resume sua posição sobre a aluna?"},
+ "change": {"source": 1, "old": "astute", "new": "diligent", "topic": "Qualidade atribuída à aluna na carta"},
+ "grammar": {
+  "quote": "Exactly. I would recommend her without hesitation, and I have no reservations at all.",
+  "variant": "Exactly. I would recommend her without hesitation, and I have no doubts at all.",
+  "gap": "She is ___ the most astute students I have supervised.",
+  "right": "among",
+  "wrong": "between",
+  "rule": "Among é usado com três ou mais elementos e permite o elogio calibrado (entre as melhores). Between se refere a apenas dois elementos, por isso não serve para um grupo de alunos.",
+  "before": "She is among the most astute students I have supervised.",
+  "after": "She is among the most diligent students I have supervised.",
+  "task": "Escreva duas frases de recomendação com elogio calibrado: uma com among the most... e outra que diga que você não tem ressalvas (no reservations).",
+  "sample": "She is among the most astute students I have supervised. I have no reservations in recommending her for this program.",
+  "change": "Reescreva com among: She is one of the most assiduous students I have supervised."
+ },
+ "story": "Professor Helen Osei had written four hundred recommendation letters, and she could tell immediately when one was lying. Tonight, at her kitchen table, she stared at a blank page addressed to a doctoral program in Boston, and the honest sentence was also the awkward one.\n\nThe student, Mateus Lima, was assiduous to the point of exhaustion and remarkably adept with field data. He had hands-on experience that most applicants lacked. Yet in her seminar he had earned a modest grade, because he struggled to defend an argument under pressure. She could lie by omission and call him brilliant. Or she could describe the whole person and risk losing him the place.\n\nShe thought about her own mentor, who once wrote that she had “no reservations” about Helen, and who later admitted he had said the same about half his students. Helen had promised herself never to do that. Praise that was spread too thin bought nothing.\n\nShe began again. “Mateus is among the most assiduous students I have supervised, and I have no reservations in recommending him for work that rewards patience and precision.” A line later, she added that his strengths were not the ones that win over a room in thirty seconds, and that the committee would do well to give him the benefit of the doubt in interviews.\n\nShe sent the letter at midnight, uneasy. Two months later Mateus wrote to say he had been admitted, and that his future adviser had mentioned the letter by name. It was, she said, the only one that had told the truth without being unkind.",
+ "words": "astute = perspicaz · assiduous = aplicado, diligente · adept = hábil · no reservations = sem ressalvas · hands-on experience = experiência prática · give the benefit of the doubt = dar o benefício da dúvida · win over = conquistar",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Helen preferiu uma carta honesta e calibrada a um elogio exagerado, e isso beneficiou o aluno.", "wrong": "Helen inflou os elogios para garantir que Mateus fosse aceito no programa.", "why": "Ela se recusou a exagerar e descreveu pontos fortes e limites; o texto mostra que a carta foi elogiada e Mateus foi admitido."},
+  {"q": "Qual era a dificuldade de Mateus no seminário?", "right": "Defender um argumento sob pressão.", "wrong": "Coletar dados de campo com precisão.", "why": "O texto diz que ele tinha experiência prática e habilidade com dados, mas tropeçava ao defender um argumento sob pressão."},
+  {"q": "O que se pode inferir da lembrança do antigo mentor de Helen?", "right": "Que elogios repetidos para todos perdem o valor, o que explica a cautela dela.", "wrong": "Que ela admira a generosidade dele e quer copiá-la na carta.", "why": "Ela se prometeu não repetir a prática do mentor, pois elogio espalhado demais não compra nada."}
+ ],
+ "mission": {
+  "mission": "Você precisa escrever um parágrafo de carta de recomendação para um(a) colega que é forte em alguns pontos e fraco(a) em outro. Escreva de 4 a 6 frases: use among the most..., no reservations e um hedge calibrado que seja honesto sem prejudicar a pessoa.",
+  "hint": "Use astute, assiduous ou adept, e uma expressão como give the benefit of the doubt ou hands-on experience.",
+  "model": "She is among the most assiduous colleagues I have worked with, and she is especially adept at analyzing messy data. I have no reservations in recommending her for roles that reward patience and precision. Her hands-on experience with our clients is exceptional. She may not win over a room in thirty seconds, so I would ask the committee to give her the benefit of the doubt in a short interview.",
+  "surprise": "The program director writes back: \"Your praise seems cautious. Is there something you are not telling us?\"",
+  "adapt": "Responda com transparência: explique que a cautela é calibrada, não um sinal de problema, e cite um exemplo concreto.",
+  "reply": "Not at all. I am careful because I want my praise to mean something. Last term, for instance, she led a project under a very tight deadline and delivered early.",
+  "live": "Com o professor, simule uma conversa sobre recomendação: um de vocês defende o elogio forte e o outro pede cautela, usando astute, adept e no reservations."
+ },
+ "turn": {"index": 2, "offTopic": "I am flying to Lisbon next month for my cousin's wedding.", "why": "A fala anterior levanta a preocupação de o elogio parecer exagerado; a resposta certa explica como sustentá-lo, e a viagem a Lisboa não tem relação."},
+ "examples": {"give the benefit of the doubt": ["I gave him the benefit of the doubt because he had never lied before.", "Dei a ele o benefício da dúvida porque ele nunca tinha mentido antes."], "report to": ["All the analysts report to the head of research.", "Todos os analistas se reportam à chefe de pesquisa."]}
+},
+{
+ "n": 326,
+ "listen": {"index": 1, "fact": "Ele diz que o argumento convence, mas a evidência é fraca e faltaria um segundo conjunto de dados", "distractor": "Ele diz que o argumento é fraco, mas os dados são excelentes", "question": "Qual é o parecer geral de Noah sobre o manuscrito?"},
+ "change": {"source": 3, "old": "small", "new": "biased", "topic": "Qual é a crítica à amostra do estudo"},
+ "grammar": {
+  "quote": "While the argument is compelling, the evidence is thin, and it would benefit from a second dataset.",
+  "variant": "Although the argument is compelling, the evidence is thin, and it would benefit from a second dataset.",
+  "gap": "___ the argument is compelling, the evidence is thin.",
+  "right": "While",
+  "wrong": "Because",
+  "rule": "While, neste uso, equivale a although e introduz uma concessão: reconhece-se um ponto forte antes de apontar a falha. Because indicaria causa, o que distorceria a crítica.",
+  "before": "While the argument is compelling, the evidence is thin.",
+  "after": "While the argument is compelling, the evidence is strong.",
+  "task": "Escreva duas frases de parecer: uma que elogie e critique com while e outra com one might object that... para antecipar uma objeção.",
+  "sample": "While the argument is compelling, the evidence is thin. One might object that the sample is small, but a reanalysis would help.",
+  "change": "Reescreva com while: The argument is compelling, but the evidence is thin."
+ },
+ "story": "Dr. Samuel Reyes opened the email at eleven at night and recognized the title immediately. The manuscript was written by his old friend Clara Whitfield, who had once lent him her apartment when his own flooded, and who now waited for a verdict from a journal he had reviewed for a decade.\n\nHe read it twice. The central idea was bold, and the prose was graceful, yet the evidence supporting it was tenuous. Clara claimed that a new teaching method improved reading scores, but her sample came from a single school, and two of her citations looked abstruse, even suspicious. He made a note to fact check both.\n\nFor an hour he drafted a generous review. Then he deleted it. A soft review, he thought, would not protect her. It would only delay the truth until a harsher reviewer delivered it.\n\nHe rewrote the report carefully. “While the argument is compelling,” he wrote, “the evidence is thin, and the claim is not yet backed up by data.” He added that, for the sake of argument, one might suppose the results hold, and that even then the mechanism needed to be ascertained. He ended with a practical list of fixes.\n\nClara’s reply came a week later, and at first it was cold. Then, a month after that, a second message arrived: she had collected data from three more schools, and the new results were stronger. “Your review was the most trenchant one I received,” she wrote. “I was furious for two days. Thank you for not being polite.”",
+ "words": "tenuous = frágil, tênue · abstruse = obscuro, abstruso · trenchant = incisivo, cortante · ascertain = apurar, verificar · fact check = checar os fatos · for the sake of argument = só para argumentar · back up a claim = sustentar uma afirmação",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Samuel escolheu dar um parecer franco sobre o artigo da amiga, e isso a levou a fortalecer o estudo.", "wrong": "Samuel aprovou o artigo por amizade e evitou qualquer crítica.", "why": "Ele apagou a revisão generosa e escreveu uma crítica honesta; depois Clara coletou mais dados e agradeceu."},
+  {"q": "Qual era a principal fragilidade do artigo?", "right": "A amostra vinha de uma única escola, e duas citações pareciam suspeitas.", "wrong": "O artigo estava bem escrito, mas a ideia central era antiga.", "why": "O texto elogia a ousadia da ideia e a prosa; a fraqueza estava na amostra e nas citações."},
+  {"q": "O que se pode inferir sobre a reação inicial de Clara ao parecer?", "right": "Ela se sentiu ferida, mas depois reconheceu o valor da crítica.", "wrong": "Ela concordou imediatamente e não se incomodou com o tom.", "why": "Ela diz que ficou furiosa por dois dias e só depois agradeceu, o que mostra a mudança de atitude."}
+ ],
+ "mission": {
+  "mission": "Você foi convidado(a) a revisar o trabalho de um(a) amigo(a). Escreva de 4 a 6 frases de parecer: reconheça o ponto forte com while, aponte a falha, antecipe uma objeção (one might object that) e sugira um passo concreto.",
+  "hint": "Use while, one might object that, tenuous ou back up a claim, e mantenha um tom respeitoso.",
+  "model": "While the argument is compelling, the evidence is thin, and several claims are not yet backed up by data. One might object that the sample is small, but a reanalysis with a second dataset would address that. Two citations also look tenuous, so I recommend that the authors fact check them. The paper has real promise, and I would be glad to review a revised version.",
+  "surprise": "The editor writes: \"The author is a friend of yours. Can you really be objective?\"",
+  "adapt": "Responda com firmeza e tato: declare o possível conflito de interesse e explique por que mantém a crítica.",
+  "reply": "That is a fair question. I have disclosed our friendship, and I believe an honest review is the best service I can offer her.",
+  "live": "Com o professor, simule uma revisão por pares: um de vocês defende o artigo e o outro critica, usando while, for the sake of argument e trenchant."
+ },
+ "turn": {"index": 2, "offTopic": "My sister just adopted a very energetic puppy.", "why": "A fala anterior pergunta se as falhas são fatais ou corrigíveis; a resposta certa diz que os autores podem corrigi-las, e o filhote da irmã não tem relação."},
+ "examples": {"take into account": ["The committee will take into account the cost of living.", "A comissão vai levar em conta o custo de vida."], "hold a view": ["She holds a view that most of her peers reject.", "Ela defende uma opinião que a maioria dos colegas rejeita."]}
+},
+{
+ "n": 327,
+ "listen": {"index": 5, "fact": "O trabalho vai gerar dados que três órgãos já querem", "distractor": "O trabalho vai gerar três patentes que a universidade já vendeu", "question": "Que retorno o Dr. Okafor promete ao estado?"},
+ "change": {"source": 3, "old": "monthly", "new": "weekly", "topic": "Com que frequência o conselho recebe relatórios de progresso"},
+ "grammar": {
+  "quote": "The proposed work will yield a dataset that three agencies already want, and that alone pays for itself.",
+  "variant": "We will produce a dataset that three agencies already want, and that alone pays for itself.",
+  "gap": "The ___ of the study rests on three deliverables.",
+  "right": "feasibility",
+  "wrong": "feasible",
+  "rule": "Nominalização: depois de the e antes de of, a estrutura pede um substantivo (feasibility), característico da escrita formal de projetos. Feasible é adjetivo e não cabe nessa posição.",
+  "before": "The feasibility of the study rests on three deliverables.",
+  "after": "The feasibility of the study rests on two deliverables.",
+  "task": "Escreva duas frases de projeto com nominalização: uma com the feasibility of... e outra com the proposed work will yield...",
+  "sample": "The feasibility of the study rests on three deliverables. The proposed work will yield a dataset that three agencies already want.",
+  "change": "Reescreva com nominalização: The study is feasible because we have three deliverables."
+ },
+ "story": "Dr. Amara Diallo was principal investigator on a telehealth project for rural clinics, and on the morning of the review she knew that one number could sink it. The state board had agreed to fund half of the budget, but the rest, the matching funds, had not arrived, and the funder’s representative had asked, politely but pointedly, whether the project could really meet the target.\n\nShe had two choices. She could present an optimistic schedule and hope the money would appear, or she could admit that the second milestone payment depended on the county’s decision, which was still in the pipeline. Her team urged her to ramp up the presentation with bigger promises. She refused. Funders, she reminded them, read hundreds of proposals, and nothing ages faster than a promise that cannot be checked.\n\nSo she opened with the risk. The feasibility of the project, she explained, rested on three deliverables, and she showed the date for each. She described an ancillary survey that would cost little and double the value of the data. She estimated the return on investment in plain numbers: thirty clinics served for less than the price of building one.\n\nThe representative asked what would happen if the county said no. “Then we shrink the scope,” she said, “and we still finish under budget, with fewer clinics.” It was not the answer of someone desperate for the grant.\n\nThe board approved the project on Friday, with a condition: monthly reports. Amara smiled. It was the same schedule she had proposed, except that now it came from them.",
+ "words": "principal investigator = pesquisador responsável · milestone payment = pagamento por etapa · ancillary = auxiliar, secundário · matching funds = verba de contrapartida · ramp up = aumentar o ritmo · in the pipeline = em andamento · meet the target = atingir a meta · return on investment = retorno sobre o investimento · under budget = abaixo do orçamento",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Amara ganhou a confiança do financiador ao apresentar os riscos com honestidade em vez de exagerar promessas.", "wrong": "Amara conseguiu o financiamento porque prometeu resultados maiores que os concorrentes.", "why": "Ela recusou o otimismo exagerado e abriu a apresentação com o risco; o conselho aprovou o projeto com as mesmas exigências que ela propôs."},
+  {"q": "Qual risco dependia de uma decisão externa?", "right": "O segundo pagamento por etapa, que dependia da decisão do condado.", "wrong": "A aprovação da pesquisa auxiliar pelo conselho estadual.", "why": "O texto diz que o segundo pagamento por etapa dependia do condado, cuja decisão ainda estava em andamento."},
+  {"q": "O que se pode inferir da resposta de Amara sobre o cenário em que o condado dissesse não?", "right": "Ela já tinha um plano alternativo e não dependia desesperadamente da verba completa.", "wrong": "Ela não tinha plano e torcia para que o condado dissesse sim.", "why": "Ela afirmou que reduziria o escopo e terminaria abaixo do orçamento, o que demonstra preparo."}
+ ],
+ "mission": {
+  "mission": "Você lidera um projeto e precisa convencer um financiador. Escreva de 4 a 6 frases persuasivas: destaque a viabilidade (the feasibility of...), o retorno sobre o investimento, um risco reconhecido e como você vai atingir a meta.",
+  "hint": "Use the feasibility of, the proposed work will yield, return on investment e uma expressão como meet the target ou under budget.",
+  "model": "The feasibility of the project rests on three deliverables, and one is already in the pipeline. The proposed work will yield a dataset that several agencies already want, which is a strong return on investment. The main risk is a delay in the matching funds, but we will report progress monthly so the board is never surprised. If necessary, we will narrow the scope and still finish under budget. We are confident we can meet the target.",
+  "surprise": "The funder asks: \"What if the matching funds never arrive? Would you still deliver?\"",
+  "adapt": "Responda com um plano B concreto, sem prometer o impossível e sem parecer desesperado(a).",
+  "reply": "Yes, with a smaller scope. We would serve fewer sites, but the core deliverables would remain intact and the budget would stay under control.",
+  "live": "Com o professor, simule uma reunião com o financiador: um de vocês defende o projeto e o outro faz perguntas difíceis, usando principal investigator, milestone payment e matching funds."
+ },
+ "turn": {"index": 2, "offTopic": "I heard the cafeteria now serves lunch until three.", "why": "A fala anterior pergunta o que acontece se o tempo acabar; a resposta certa explica como o pagamento por etapa e os relatórios mensais lidam com isso, e o horário do almoço não tem relação."},
+ "examples": {}
+},
+{
+ "n": 328,
+ "listen": {"index": 5, "fact": "Ela restringiu a afirmação ao que os dados sustentavam", "distractor": "Ela retirou o capítulo quatro da tese por completo", "question": "O que a candidata diz ter feito com a conclusão sobre as praias do norte?"},
+ "change": {"source": 0, "old": "tide", "new": "current", "topic": "Qual fenômeno o modelo supõe constante"},
+ "grammar": {
+  "quote": "That's a fair point, but I would qualify it: the tide only varies slightly in this bay.",
+  "variant": "That's a fair point, but I would qualify it by saying that the tide varies only slightly in this bay.",
+  "gap": "That's a fair point, ___ I would qualify it.",
+  "right": "but",
+  "wrong": "so",
+  "rule": "That's a fair point, but... concede a validade da objeção e em seguida a qualifica ou redireciona. So indicaria consequência e transformaria a concessão em aceitação completa.",
+  "before": "That's a fair point, but I would qualify it.",
+  "after": "That's a fair point, but I would accept it.",
+  "task": "Escreva duas frases para responder a uma objeção da banca: uma que conceda e qualifique (That's a fair point, but I would qualify it) e outra que redirecione a discussão.",
+  "sample": "That's a fair point, but I would qualify it: the effect is small in this region. I would add, however, that the main results still hold.",
+  "change": "Reescreva com a estrutura de concessão: You are right that the sample is small, but it is representative."
+ },
+ "story": "Tomasz Nowak had rehearsed his defense forty times, but on the morning of the exam he still felt the familiar coldness in his hands. Three professors sat across the table, and the strictest, Professor Adair, who was famous for her ability to poke holes in any argument, was already leafing through chapter two with a pen in hand.\n\nFor an hour the questions came politely. Then Adair put the pen down and said, “Mr. Nowak, your second chapter rests on a 2019 paper. A paper you wrote. Do you still stand by it?” Tomasz felt the room shift. He had indeed discovered a flaw in that old paper months ago and had said nothing, hoping nobody would open that can of worms.\n\nHe could hold firm and pretend the paper was fine, or he could repudiate it in front of the committee. The first choice looked safer. But he remembered a sentence his adviser had repeated all year: a claim that cannot hold up under scrutiny does not deserve to be defended.\n\n“That is a fair point, and I should have raised it sooner,” he said. “I would qualify that paper’s conclusion. The data support a narrower claim, and the rest of my thesis uses only that narrower version.” He took a breath and then explained, slowly, which parts of his argument survived the correction and which did not.\n\nAdair listened without interrupting. When Tomasz finished, she nodded, almost imperceptibly. He had lost some ground on the old paper, but he had gained something more valuable: a reputation, in that room, for telling the truth about his own work.",
+ "words": "poke holes in = encontrar furos em · repudiate = repudiar, renegar uma afirmação · hold up under scrutiny = resistir a escrutínio · hold firm = manter-se firme · lose ground = perder terreno · open a can of worms = abrir uma caixa de Pandora",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Ao admitir com honestidade uma falha no próprio trabalho, Tomasz fortaleceu sua credibilidade diante da banca.", "wrong": "Tomasz defendeu o artigo antigo com firmeza e convenceu a banca de que não havia erro.", "why": "Ele escolheu qualificar a conclusão do artigo antigo e explicar o que sobrevivia, e a reação final da professora mostra que isso o favoreceu."},
+  {"q": "Qual era a relação entre o capítulo dois e o artigo de 2019?", "right": "O capítulo se apoiava em um artigo escrito pelo próprio Tomasz.", "wrong": "O capítulo criticava um artigo escrito por Professor Adair.", "why": "Adair diz que o capítulo se apoia em um artigo que ele próprio escreveu, e é isso que cria o dilema."},
+  {"q": "O que se pode inferir do gesto quase imperceptível de Adair?", "right": "Ela reconheceu a integridade dele, mesmo sem elogiar abertamente.", "wrong": "Ela ficou irritada com a resposta e queria reprová-lo.", "why": "O narrador diz que ele ganhou algo mais valioso: a reputação de falar a verdade sobre o próprio trabalho."}
+ ],
+ "mission": {
+  "mission": "Você está defendendo um trabalho diante de uma banca e recebeu uma objeção forte. Escreva de 4 a 6 frases de resposta: conceda o ponto, qualifique a afirmação, redirecione para o que ainda se sustenta e mostre disposição para revisar.",
+  "hint": "Use That's a fair point, but..., I would qualify that, hold up under scrutiny e uma expressão como poke holes in.",
+  "model": "That's a fair point, but I would qualify it: the effect is small in this region. I did not repudiate the earlier claim; I narrowed it to what the data supported. The main results still hold up under scrutiny, because they do not depend on the disputed assumption. I would gladly add that qualification to the chapter, and I appreciate the opportunity to strengthen the argument.",
+  "surprise": "A committee member says: \"If the assumption fails, wouldn't your whole model lose ground?\"",
+  "adapt": "Reconheça o risco sem entrar em pânico e mostre quais partes do modelo permaneceriam válidas.",
+  "reply": "Partly, yes. The scenario analysis would change, but the central results would still stand, and I can show the sensitivity test in the appendix.",
+  "live": "Com o professor, simule uma arguição: um de vocês faz objeções duras e o outro responde concedendo, qualificando e redirecionando, com poke holes in e hold up under scrutiny."
+ },
+ "turn": {"index": 2, "offTopic": "I'm thinking of taking the train instead of driving this weekend.", "why": "A fala anterior afirma que a maré varia pouco; a resposta certa desafia isso com um exemplo de ressaca, e o plano de viagem de fim de semana não tem relação."},
+ "examples": {"hold firm": ["Despite the pressure, the union held firm on its demands.", "Apesar da pressão, o sindicato manteve-se firme em suas exigências."], "take a firm stance": ["The mayor took a firm stance against the new tax.", "O prefeito adotou uma posição firme contra o novo imposto."], "make a case for": ["She made a strong case for hiring two more engineers.", "Ela defendeu com força a contratação de mais dois engenheiros."], "lose ground": ["The party lost ground in the last election.", "O partido perdeu terreno na última eleição."]}
+},
+{
+ "n": 329,
+ "listen": {"index": 3, "fact": "O termo atraso relevante não está definido no contrato", "distractor": "O prazo de pagamento não está definido no contrato", "question": "Por que Ana quer reescrever a frase do contrato?"},
+ "change": {"source": 0, "old": "Friday", "new": "Monday", "topic": "Até quando o cliente quer assinar o contrato"},
+ "grammar": {
+  "quote": "Notwithstanding the foregoing, the Supplier shall indemnify the Client, and that sentence needs a rewrite.",
+  "variant": "Despite what precedes, the Supplier shall indemnify the Client, and that sentence needs a rewrite.",
+  "gap": "The Supplier ___ deliver the goods within thirty days.",
+  "right": "shall",
+  "wrong": "will be",
+  "rule": "Em contratos, shall expressa obrigação (deve, tem o dever de). Will be exige um complemento e em geral indica previsão, não dever jurídico.",
+  "before": "The Supplier shall indemnify the Client.",
+  "after": "The Supplier may indemnify the Client.",
+  "task": "Escreva duas cláusulas curtas: uma com shall para uma obrigação e outra com may para uma permissão.",
+  "sample": "The Supplier shall deliver the goods within thirty days. The Client may terminate this agreement with written notice.",
+  "change": "Reescreva como cláusula formal com shall: The Supplier has to pay the Client for any damage."
+ },
+ "story": "Marisol Quintero had been a freelance photographer for eleven years, and she had signed perhaps forty contracts without reading more than the first page. So when a venue in Austin offered her a season of wedding shoots, she was ready to sign on the dotted line before lunch.\n\nHer friend Gabriel, a lawyer, stopped her with a phone call. “Send it to me first,” he said. “And do not sign anything tonight.” She resented the delay, but he was calm and specific, and she sent the file.\n\nThe next morning he called back, and his voice had a tone she had not heard before. Page six contained a paragraph that began, “Notwithstanding the foregoing,” and ended by making her responsible for any damage to the building, including damage caused by guests. Elsewhere, there were hidden fees: a charge for editing time, another for storing her equipment. “It is not illegal,” Gabriel said. “It is just very expensive for you.”\n\nMarisol felt foolish and angry at once. Her first instinct was to walk away. But the season was valuable, and Gabriel suggested a better path: he would draw up a new stipulation, in plain language, and she would ask the venue to replace the aforementioned paragraph.\n\nThe venue resisted for a week, then agreed to limit her responsibility to her own equipment. The hidden fees disappeared. Marisol signed on a Monday, and for the first time she understood every line of what she had signed. It cost her a week and a lawyer’s lunch, but it covered the cost of something she had never had before: peace of mind.",
+ "words": "stipulation = estipulação, condição · notwithstanding = não obstante · aforementioned = supracitado · sign a contract = assinar um contrato · hidden fees = taxas escondidas · draw up = redigir, elaborar · sign on the dotted line = assinar de vez",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Ler o contrato com ajuda de um advogado evitou que Marisol assumisse riscos e custos que não havia percebido.", "wrong": "Marisol desistiu da temporada porque o local se recusou a mudar qualquer cláusula.", "why": "O local acabou aceitando limitar a responsabilidade dela e eliminar taxas, e Marisol assinou."},
+  {"q": "O que havia de problemático na página seis do contrato?", "right": "Um parágrafo a tornava responsável por danos ao prédio, inclusive os causados por convidados.", "wrong": "Um parágrafo a proibia de fotografar outros eventos na cidade.", "why": "O texto diz que a cláusula com Notwithstanding the foregoing a fazia responsável por qualquer dano ao prédio, inclusive de convidados."},
+  {"q": "O que se pode inferir sobre o hábito de Marisol antes do episódio?", "right": "Ela costumava assinar sem ler com atenção, e o episódio mudou essa postura.", "wrong": "Ela sempre consultava um advogado antes de assinar qualquer documento.", "why": "O texto afirma que ela assinara quase quarenta contratos lendo só a primeira página e que só nesse caso entendeu cada linha."}
+ ],
+ "mission": {
+  "mission": "Você recebeu a minuta de um contrato com uma cláusula que lhe parece arriscada. Escreva de 4 a 6 frases para pedir uma alteração: aponte o trecho, explique o risco, proponha uma redação mais clara com shall ou may e ofereça uma condição.",
+  "hint": "Use notwithstanding, aforementioned, stipulation ou hidden fees, e verbos modais formais como shall e may.",
+  "model": "Before I sign the contract, I would like to review the paragraph on page six. Notwithstanding the foregoing, it makes me responsible for any damage, including damage caused by guests, and that risk is not reasonable. I propose that the Supplier shall be liable only for its own equipment. The aforementioned paragraph may remain, provided it is limited in this way. I also ask that all hidden fees be removed or listed in writing.",
+  "surprise": "The other party replies: \"This is our standard contract, and changing it would delay everything. Can we keep it as it is?\"",
+  "adapt": "Mantenha a posição com cortesia: reconheça o atraso, explique que o risco é inaceitável e ofereça uma solução rápida.",
+  "reply": "I understand the timing. However, I cannot accept an open-ended liability, so I can send a revised clause tonight and we can sign tomorrow.",
+  "live": "Com o professor, leia uma cláusula em voz alta e reescreva-a em linguagem clara: um de vocês defende o texto original e o outro pede mudanças com stipulation e notwithstanding."
+ },
+ "turn": {"index": 3, "offTopic": "I have to renew my gym membership before the end of the month.", "why": "A fala anterior explica que 'atraso relevante' não está definido; a resposta certa comenta como advogados poderiam explorar o critério, e a academia não tem relação."},
+ "examples": {"cover the cost": ["The grant will cover the cost of the equipment.", "A verba vai cobrir o custo dos equipamentos."]}
+},
+{
+ "n": 330,
+ "listen": {"index": 6, "fact": "O orçamento dela finalmente está no azul e a apresentação foi a melhor do semestre", "distractor": "O orçamento dela ainda está no vermelho, mas a apresentação foi elogiada", "question": "Como Tom avalia o trabalho de Lia?"},
+ "change": {"source": 7, "old": "dinner", "new": "lunch", "topic": "Qual refeição Lia oferece a Tom na sexta-feira"},
+ "grammar": {
+  "quote": "Provided that the board agrees, the aforementioned grant is feasible, and I'd approve it today.",
+  "variant": "As long as the board agrees, the aforementioned grant is feasible, and I'd approve it today.",
+  "gap": "I'm amenable to your changes, ___ the timeline stays the same.",
+  "right": "provided that",
+  "wrong": "in spite of",
+  "rule": "Provided that introduz a condição para a concordância (desde que o cronograma continue o mesmo). In spite of é uma preposição de contraste e não pode introduzir uma oração com sujeito e verbo.",
+  "before": "I'm amenable to your changes provided that the timeline stays the same.",
+  "after": "I'm amenable to your changes unless the timeline stays the same.",
+  "task": "Escreva duas frases que retomem o bloco: uma com provided that e outra com whereas ou That said para contrastar duas ideias.",
+  "sample": "Provided that the board agrees, the grant is feasible. The first version was safe, whereas the final version was bold.",
+  "change": "Reescreva com provided that: I will accept the changes if the timeline stays the same."
+ },
+ "story": "On the last night of the seminar, Nadia Hosseini counted the money in the campus cooperative café and felt her stomach drop. The café was her capstone project, and after a year of hard work it was still a few hundred dollars short of breaking even.\n\nThe culmination of the course was to be an open review, in which she had to explain to the faculty, in twenty minutes, why the café deserved to continue. She had two obvious options. She could raise prices, which would drive away the students the café was meant to serve, or she could cut the student workers’ hours, which would contradict the cornerstone of the project: a café run by students, for students.\n\nShe hated both. That evening, she sat with her friend Tom, and he asked a simple question: “What would you do if you weren’t afraid?” She laughed, but the question stayed with her. By midnight, she had a different plan: buy ingredients together with two other cooperatives, and offer a weekend subscription of pastries at a fixed price. It meant tightening her belt on supplies and thinking outside the box about the calendar.\n\nAt the review, a professor warned her that the subscription might be only the tip of the iceberg, a sign of deeper problems. Nadia agreed that risk existed, and she showed a hard-won spreadsheet with six months of sales.\n\nThe faculty voted to continue the café, provided that she presented results each semester. By spring, the café was in the black. Nadia framed the first positive balance sheet and hung it by the register, beside a handwritten note from Tom that simply read, “Not afraid.”",
+ "words": "capstone = coroamento, projeto final · hard-won = conquistado a duras penas · culmination = ápice, culminância · cornerstone = pedra angular · tip of the iceberg = ponta do iceberg · think outside the box = pensar fora da caixa · in the black = no azul, com lucro",
+ "questions": [
+  {"q": "Qual é a ideia principal da leitura?", "right": "Em vez de cortar horas ou subir preços, Nadia buscou uma solução criativa que salvou o café estudantil.", "wrong": "Nadia decidiu fechar o café por não conseguir equilibrar as contas.", "why": "Ela rejeitou as duas opções óbvias, propôs compras conjuntas e uma assinatura de fim de semana, e o café terminou no azul."},
+  {"q": "Por que Nadia não queria cortar as horas dos estudantes?", "right": "Porque isso contradizia a base do projeto: um café administrado por estudantes, para estudantes.", "wrong": "Porque os estudantes já trabalhavam poucas horas e ela temia perdê-los.", "why": "O texto diz que cortar as horas contrariaria a pedra angular do projeto."},
+  {"q": "O que se pode inferir do bilhete de Tom, Not afraid?", "right": "Que a pergunta dele ajudou Nadia a agir com coragem ao buscar uma saída nova.", "wrong": "Que Tom concordava que o café deveria ser fechado por segurança.", "why": "A pergunta de Tom sobre agir sem medo mudou o rumo de Nadia, e o bilhete guardado mostra que ela reconheceu isso."}
+ ],
+ "mission": {
+  "mission": "Você apresentou um projeto final e agora precisa resumir o que aprendeu a um(a) colega. Escreva de 4 a 6 frases: retome uma concessão com provided that, mencione um risco ou limite, uma decisão criativa e o resultado final, usando vocabulário do bloco.",
+  "hint": "Use provided that, tip of the iceberg, think outside the box ou in the black, e finalize com um contraste (whereas ou That said).",
+  "model": "My capstone project taught me that good ideas need conditions. Provided that the board agrees every semester, the project is feasible and can keep growing. At first I tried to tighten my belt on everything, whereas the real solution was to think outside the box and offer a subscription. The first results were only the tip of the iceberg, but by spring we were in the black. It was a hard-won lesson, and I am grateful for every critique I received.",
+  "surprise": "Your colleague asks: \"But what if the board stops agreeing? Would the project survive?\"",
+  "adapt": "Reconheça a dependência da aprovação, mas mostre uma alternativa de sobrevivência do projeto sem exagerar nas promessas.",
+  "reply": "It would be harder, to be honest. That said, the subscription model is self-sustaining, so we could continue on a smaller scale.",
+  "live": "Com o professor, faça uma revisão final do semestre: cada um apresenta um projeto e o outro responde com uma objeção, retomando provided that, whereas e hold up under scrutiny."
+ },
+ "turn": {"index": 1, "offTopic": "I still need to buy a birthday present for my nephew.", "why": "A fala anterior fala do corte de custos e do orçamento mais forte; a resposta certa condiciona a aprovação da verba, e o presente de aniversário não tem relação."},
+ "examples": {"tighten your belt": ["After the layoffs, the whole family had to tighten their belts.", "Depois das demissões, a família inteira teve de apertar o cinto."]}
+}
+]

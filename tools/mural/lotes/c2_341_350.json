@@ -1,0 +1,369 @@
+[
+ {
+  "n": 341,
+  "listen": {"index": 3, "fact": "Os planos demorados testam a paciência, mas compensam na cena final", "distractor": "Os planos demorados arruínam o filme inteiro, inclusive a cena final", "question": "O que Marta diz sobre os planos demorados do filme?"},
+  "change": {"source": 1, "old": "ambitious", "new": "modest", "topic": "Como Marta descreve o filme"},
+  "grammar": {
+   "quote": "It's undeniably ambitious, if uneven",
+   "variant": "It's undeniably ambitious, although it is uneven",
+   "gap": "The film is visually stunning, ___ a little slow in the middle.",
+   "right": "if",
+   "wrong": "unless",
+   "rule": "If uneven (if a little slow) funciona como uma concessão elegante: reconhece um defeito sem anular o elogio e equivale a although it is. Unless significa a menos que e não cabe aqui.",
+   "before": "It's a quietly devastating film, though the tone wavers.",
+   "after": "It's a loudly devastating film, though the tone wavers.",
+   "task": "Escreva duas frases de crítica sobre um filme: uma com a concessão if uneven (ou if a little slow) e outra com quietly devastating ou outro advérbio que gradue o elogio.",
+   "sample": "It's a remarkably patient film, if a slow one. The final scene is quietly devastating, though the tone wavers in the second act.",
+   "change": "Reescreva com if: It's ambitious, but it's also uneven."
+  },
+  "story": "Ilse Brandt programmed the smallest arthouse theater in Duluth, and she had a problem that no spreadsheet could solve. A distributor had offered her a four-hour Georgian film, a critical darling at three festivals, and she had forty-eight hours to decide whether to book it for the entire month of October.\n\nShe watched it alone on a Sunday afternoon. The first hour tested her: a lingering shot of a man peeling an orange lasted nearly three minutes. Yet by the second hour the meditative pace had stopped feeling like a dare and started feeling like a form of attention, and by the last scene she was, against all her expectations, enthralled. Had anyone asked her to summarize the plot, she could not have done it. She could have described, however, exactly how the light moved across the kitchen wall.\n\nHer manager, Dov, was blunt. “Nobody in this town will sit through four hours in the middle of football season,” he said. “You'll be screening it for six people and a radiator.” Ilse conceded that he might be right. The film was tonally uneven, too, swerving from comedy to grief without warning.\n\nStill, she booked it, with one compromise: a single evening show each week, with an intermission and free tea. Nobody expected much. But by the third Thursday the line reached the corner, and a local reviewer called it the quietest sleeper hit of the year. Dov never apologized. He did, however, buy a ticket and stay for all four hours, which Ilse considered a sufficient apology, and a sign that the film had been worth the wait.",
+  "words": "arthouse = de cinema de arte · critical darling = queridinho da crítica · lingering shot = plano longo e demorado · meditative = contemplativo · enthralling = fascinante, cativante · sleeper hit = sucesso inesperado · worth the wait = valer a espera",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Ilse arriscou programar um filme longo e exigente, e o público acabou recompensando a aposta.", "wrong": "Ilse desistiu do filme porque o gerente provou que ninguém assistiria a quatro horas de cinema.", "why": "Mesmo com a objeção de Dov, ela reservou o filme com um compromisso e, na terceira quinta-feira, a fila chegava à esquina."},
+   {"q": "Como Ilse reagiu ao ritmo do filme ao longo da sessão?", "right": "Sentiu-se testada na primeira hora, mas acabou cativada pela contemplação.", "wrong": "Gostou do ritmo desde o primeiro plano e a atenção nunca oscilou.", "why": "O texto diz que a primeira hora a testou, com um plano de quase três minutos, e que só depois o ritmo meditativo a conquistou."},
+   {"q": "O que se pode inferir sobre a atitude final de Dov?", "right": "Ele reconheceu o erro sem dizer uma palavra, ao comprar ingresso e ficar até o fim.", "wrong": "Ele continuou convencido de que o filme era um fracasso e só foi à sessão por obrigação.", "why": "Dov nunca pediu desculpas, mas ficou as quatro horas inteiras, o que Ilse leu como um pedido de desculpas silencioso."}
+  ],
+  "mission": {
+   "mission": "Você é crítico(a) de um jornal e acabou de ver um filme lento e ambicioso. Escreva de 4 a 6 frases para os leitores: dê um veredito claro, aponte uma qualidade e um defeito com linguagem graduada (quietly, undeniably, if uneven) e diga para quem vale a pena a sessão.",
+   "hint": "Abra com undeniably ou quietly, use if uneven para a ressalva e feche dizendo se o filme é um sleeper hit ou um queridinho da crítica.",
+   "model": "It's an undeniably ambitious film, if an uneven one. The lingering shots test your patience, but the meditative pace pays off in a quietly devastating final scene. The tonal shifts don't always land, and the second act drags. Even so, it is enthralling in the way that only patient films can be. I'd recommend it to the arthouse crowd without hesitation, and to everyone else with a warning: it is worth the wait.",
+   "surprise": "Your editor pushes back: \"That sounds vague. Give me a star rating and one sentence that would fit on a poster.\"",
+   "adapt": "Assuma um veredito mais definido, com nota e uma frase de cartaz, sem abandonar a nuance da crítica.",
+   "reply": "Three and a half stars. Quietly devastating, undeniably ambitious, and worth every slow minute.",
+   "live": "Com o professor, simule um debate entre dois críticos que discordam sobre um mesmo filme, usando critical darling, sleeper hit e lingering shot."
+  },
+  "turn": {"index": 4, "offTopic": "The parking lot near the theater closes at midnight.", "why": "Marta acabou de ouvir que alguns aficionados chamam o filme de obra-prima e de achar isso generoso; a resposta seguinte discute a avaliação do filme, e o estacionamento do cinema não se relaciona com ela."},
+  "examples": {}
+ },
+ {
+  "n": 342,
+  "listen": {"index": 2, "fact": "Todo inverno ela contava um conto de advertência e terminava com uma lição de moral", "distractor": "Todo inverno ela cantava uma canção de ninar e terminava com uma receita", "question": "O que a avó fazia todo inverno, segundo a fala?"},
+  "change": {"source": 3, "old": "napkins", "new": "notebooks", "topic": "Onde Tomás anotava as lições da avó"},
+  "grammar": {
+   "quote": "she would tell a cautionary tale",
+   "variant": "she used to tell a cautionary tale",
+   "gap": "When I was a kid, my grandfather ___ tell us the same story every Sunday.",
+   "right": "would",
+   "wrong": "will",
+   "rule": "Would evoca um hábito repetido no passado (equivale a used to para ações, não para estados). Will apontaria para o presente ou o futuro e não combina com When I was a kid.",
+   "before": "Every winter, she would tell a parable.",
+   "after": "Every winter, she will tell a parable.",
+   "task": "Escreva duas frases evocando um ritual de família: uma com would para um hábito repetido e outra com used to para um estado ou costume do passado.",
+   "sample": "Every August, my grandfather would sit on the porch and tell the same story. He used to be a sailor, and the whole family would hang on every word.",
+   "change": "Reescreva com would: Every winter, she told a cautionary tale."
+  },
+  "story": "When Lena Ortiz was a child, her grandfather Desmond would sit on the porch every August evening and tell a cautionary tale about a fisherman who never listened to the weather. He would lower his voice at the crucial moment, and the whole family would hang on every word, enraptured, even though they knew the ending by heart. The tales had been passed down from his own grandmother, and he considered himself a minstrel of sorts, not a bard, because, as he liked to say, bards charge admission.\n\nNow Desmond was eighty-six, and Lena, a radio producer, wanted to record him. She had the microphone, the grant, and a title: Porch Stories. He refused. “A story is not a fossil,” he said. “Pin it in a box and it stops breathing.” Lena, who had rehearsed a dozen polite arguments, used none of them. Instead she asked a quieter question: what would happen to the tales if nobody remembered the pauses?\n\nHe took a week to answer. Meanwhile she noticed that her cousins, scattered across three time zones, could no longer agree on the fisherman's name, and she suspected that was the answer she needed. Desmond himself seemed to admit as much when he finally invited her onto the porch, microphone and all, on one condition: the recording would include the laughter, the coughing, and the crickets.\n\nThe episode aired in December. It contained no homily and no polished advice from a sage, just an old man, a long pause, and a listener's breath. Strangers wrote to say they had found pearls of wisdom in it, which Desmond dismissed as flattery, though Lena noticed that he kept every letter.",
+  "words": "cautionary tale = conto com moral de advertência · hang on every word = ficar preso a cada palavra · enraptured = encantado · passed down = transmitido de geração em geração · minstrel = menestrel · bard = bardo · homily = sermão · sage = sábio · pearls of wisdom = pérolas de sabedoria",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Desmond aceitou gravar suas histórias, com a condição de preservar o que as tornava vivas.", "wrong": "Desmond recusou até o fim a gravação, porque a considerava uma traição das histórias.", "why": "Depois de uma semana de reflexão, ele convidou Lena para a varanda, com microfone e tudo, impondo apenas que a gravação mantivesse risadas, tosse e grilos."},
+   {"q": "Que argumento de Lena parece ter pesado na decisão?", "right": "A pergunta sobre o que seria das histórias se ninguém se lembrasse das pausas.", "wrong": "A promessa de que o programa pagaria uma quantia alta pela gravação.", "why": "Lena dispensou os argumentos educados e fez uma pergunta tranquila sobre as pausas; o dinheiro do projeto vinha de uma bolsa, e não foi usado para convencê-lo."},
+   {"q": "O que a reação de Desmond às cartas sugere?", "right": "Ele se emocionou mais do que admite, pois chamou as cartas de lisonja mas guardou todas.", "wrong": "Ele ficou indiferente, porque as dispensou como lisonja e as descartou.", "why": "O texto diz que ele dispensou o elogio como lisonja, mas que Lena notou que ele guardava cada carta, revelando o contrário."}
+  ],
+  "mission": {
+   "mission": "Você quer convencer um parente idoso a deixar você registrar as histórias da família. Escreva de 4 a 6 frases: evoque, com would ou used to, um ritual que você lembra, explique por que as histórias importam e responda ao medo de que a gravação as estrague.",
+   "hint": "Use would para o hábito repetido, cite um cautionary tale ou pearls of wisdom e termine com um compromisso que respeite o jeito dele de contar.",
+   "model": "Every August, you would sit on the porch and tell us that story about the fisherman, and we would hang on every word. Those tales were passed down to you, and I'd hate to see them stop with us. I understand your worry that a recording might make them stiff, so I promise to keep the laughter, the pauses, and even the crickets. If you like, we can treat it as a gift for the grandchildren rather than a performance. Otherwise, I fear the next generation won't even agree on the fisherman's name.",
+   "surprise": "Your grandfather answers: \"A story is not a fossil. Pin it in a box and it stops breathing.\"",
+   "adapt": "Reconheça a imagem dele com respeito, mas proponha uma forma de gravar que mantenha a história viva.",
+   "reply": "That's a beautiful way to put it, and you're right. So let's not pin it down: let's record you telling it on the porch, exactly as you always do.",
+   "live": "Com o professor, simule a conversa entre o avô e a neta, usando cautionary tale, passed down e hang on every word."
+  },
+  "turn": {"index": 4, "offTopic": "The bus to the city center leaves every twenty minutes.", "why": "Tomás revela que anotava as lições em guardanapos; a fala seguinte pede que ele os traga ao sarau, e um horário de ônibus não se liga a essa conversa."},
+  "examples": {}
+ },
+ {
+  "n": 343,
+  "listen": {"index": 5, "fact": "O leitmotiv da tempestade desmente a calma que o narrador alega ter", "distractor": "O leitmotiv da tempestade confirma a calma que o narrador alega ter", "question": "O que o leitmotiv da tempestade faz, segundo a fala?"},
+  "change": {"source": 1, "old": "letter", "new": "report", "topic": "Sobre o que o narrador sabia que era mentira"},
+  "grammar": {
+   "quote": "He could not say why, yet he knew the letter was a lie",
+   "variant": "He felt the letter was a lie, but he could not explain why",
+   "gap": "He insists he was perfectly calm, ___ anyone would have done the same.",
+   "right": "as though",
+   "wrong": "so that",
+   "rule": "As though (ou as if) apresenta uma comparação com algo imaginado ou aparente: como se qualquer um tivesse feito o mesmo. So that expressa finalidade ou resultado e mudaria o sentido da frase.",
+   "before": "It feels as though we're sitting inside his head.",
+   "after": "It feels as though we're sitting inside his house.",
+   "task": "Escreva duas frases sobre um narrador: uma no estilo do discurso indireto livre (sem he thought) e outra com as though para mostrar a distância entre o que ele diz e o que faz.",
+   "sample": "He could not say why, yet he knew she was lying. He spoke as though nothing had happened, and that was exactly what gave him away.",
+   "change": "Reescreva com as though: He behaves like a man who has nothing to hide."
+  },
+  "story": "Priya Raman had edited forty memoirs, but none had ever argued with her from inside the manuscript. Judge Harlan Voss's book, a portrait of his thirty years on the bench, presented him as patient, fair, and slightly underappreciated. Yet the prose kept betraying him. He called one colleague “merely competent” three times, and every mention of his ex-wife ended with a weather report, a leitmotif of cold rain that seemed to belie his claim of perfect calm.\n\nShe marked the tell-tale slips in pencil. Here the narrator unwittingly gave the game away; there a sentence slid into the judge's private irritation without a single “he thought” to announce it, a fine example of interiority that he surely did not intend. Nothing in the symbolism was deliberate, but all of it was revealing. The account was one-sided, and the one side was sometimes unflattering to the person holding the pen.\n\nHer dilemma was simple to state. Should she fix the slips, polish the judge's image, and deliver what he had ordered? Or should she tell him that the book he wanted and the book he had written were two different things? Her supervisor favored the first. “Authors pay us to flatter them,” he said, “not to diagnose them.”\n\nPriya chose a middle path. She left the rain and the pencil marks in place and attached a short note: “I think the weather is telling the truth here. Would you like to hear what it says?” Harlan did not answer for nine days. When he did, he scrawled one line across her note: “Then let it speak, and cut the adjectives.” The finished book sold modestly, and reviewers admired it for an honesty its author had never planned.",
+  "words": "leitmotif = leitmotiv · belie = desmentir · tell-tale = revelador · unwittingly = sem perceber · give the game away = entregar o jogo · interiority = interioridade · symbolism = simbolismo · one-sided = parcial",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Priya decidiu preservar as marcas involuntárias do texto, e o livro ganhou valor justamente por revelar o que o autor escondia.", "wrong": "Priya corrigiu todos os deslizes do juiz e entregou o retrato lisonjeiro que ele havia pedido.", "why": "Ela manteve a chuva e as marcas de lápis, e o livro foi admirado por uma honestidade que o autor não planejara."},
+   {"q": "O que, no texto do juiz, contradizia a imagem de calma que ele queria passar?", "right": "A chuva fria que encerrava cada menção à ex-esposa e os elogios reticentes aos colegas.", "wrong": "As longas descrições técnicas dos processos que ele julgou.", "why": "O narrador descreve a chuva como um leitmotiv que desmente a calma e cita o 'merely competent' repetido como sinais reveladores."},
+   {"q": "O que a resposta final de Harlan sugere?", "right": "Ele aceitou, ainda que a contragosto, que o livro falasse por si, pedindo apenas menos adjetivos.", "wrong": "Ele ficou furioso e exigiu que o editor devolvesse o manuscrito sem alterações.", "why": "Depois de nove dias de silêncio, ele escreveu 'Then let it speak, and cut the adjectives', um consentimento seco, mas real."}
+  ],
+  "mission": {
+   "mission": "Você é professor(a) de literatura e precisa explicar a um aluno por que um narrador não merece confiança. Escreva de 4 a 6 frases: cite um sinal do texto (um leitmotiv ou um deslize revelador), use as though para mostrar a distância entre o que o narrador diz e o que se percebe, e conclua o que isso revela.",
+   "hint": "Use unwittingly, belie ou give the game away e um exemplo de interiority em que a narração escorrega para a mente do personagem.",
+   "model": "The narrator insists he was calm, yet the leitmotif of the storm seems to belie him. He speaks as though anyone would have done the same, but his tell-tale slips give the game away. Notice how the narration slides into his mind without a single “he thought”: that interiority makes us complicit. His account is one-sided, and he unwittingly reveals that he cares more about his reputation than about the truth. In short, we should trust what the weather says, not what he says.",
+   "surprise": "Your student objects: \"But maybe the author simply loved storms. Isn't that reading too much into it?\"",
+   "adapt": "Reconheça o risco de interpretar em excesso, mas sustente sua leitura com um argumento baseado em repetição e contexto.",
+   "reply": "That's a fair caution, and I may be pressing too hard. Still, a single storm could be decoration; a storm that arrives every time he defends himself is a pattern.",
+   "live": "Com o professor, debata se um narrador pode ser inocente e ao mesmo tempo revelador, usando tell-tale, focalization e one-sided."
+  },
+  "turn": {"index": 6, "offTopic": "I'm going to the bookstore after lunch to buy a dictionary.", "why": "Noah diz que até os aficionados admitem que o narrador entrega o jogo sem perceber; a fala seguinte descreve a história como parcial e cheia de deslizes, e uma ida à livraria não continua o assunto."},
+  "examples": {"give the game away": ["If he keeps smiling like that, he'll give the game away.", "Se ele continuar sorrindo assim, vai entregar o jogo."]}
+ },
+ {
+  "n": 344,
+  "listen": {"index": 1, "fact": "O trocadilho depende de uma palavra sem equivalente em português", "distractor": "O trocadilho depende de uma palavra que existe igual em português", "question": "Por que a piada do autor não passa para o português?"},
+  "change": {"source": 3, "old": "sounds", "new": "letters", "topic": "O que o personagem troca entre duas palavras"},
+  "grammar": {
+   "quote": "The pun hinges on a word with no equivalent in Portuguese",
+   "variant": "The pun depends on a word with no equivalent in Portuguese",
+   "gap": "The whole joke ___ on a single word that doesn't exist in English.",
+   "right": "hinges",
+   "wrong": "carries",
+   "rule": "Hinge on significa depender de, girar em torno de, e se usa com on. Carry on significaria continuar e não expressa a ideia de que a piada depende de uma palavra.",
+   "before": "The joke doesn't carry over into Portuguese.",
+   "after": "The joke doesn't carry over into English.",
+   "task": "Escreva duas frases explicando um trocadilho que não funciona fora do idioma original: uma com hinges on e outra com doesn't carry over.",
+   "sample": "The joke hinges on two words that sound identical in English. It doesn't carry over into Portuguese, so I had to invent a new one.",
+   "change": "Reescreva com hinges on: The joke depends on a double meaning."
+  },
+  "story": "Carmen Reyes subtitled comedies for a streaming service, and the deadline for episode six was Friday. The problem was a single line. In the original, a grandmother mangled a proverb so badly that a serious funeral scene collapsed into laughter, a perfect malapropism that Spanish audiences adored. Carmen knew the scene hinged on it. She also knew that nothing she wrote in English would sound anything like it.\n\nHer producer, Gideon, wanted fidelity. “Translate exactly what she says,” he wrote. “The fans will check.” Carmen tried. The literal version was accurate and dead; nobody in the test audience could get the joke, and one viewer described it as groan-worthy for all the wrong reasons. Translating, she realized, was like walking a tightrope between the words and the laugh, and the literal path had no rope at all.\n\nSo she did what translators have always done in secret. She invented a new malapropism in English, a grandmother who praised the deceased as “a pillow of the community,” and sent Gideon both versions with a short defense of the second. Her loose translation changed every word, but it kept the tone, the timing, and the tears of laughter. It got the message across, which is what the grandmother, in either language, had meant to do.\n\nGideon took two days to answer. Then he wrote back, in capital letters, that the test audience had laughed for a full ten seconds, and added, pun intended, that he would not lose any sleep over the fans. Carmen printed the email and pinned it above her desk.",
+  "words": "malapropism = malapropismo · groan-worthy = de arrancar um muxoxo · walk a tightrope = andar na corda bamba · loose translation = tradução livre · get the message across = fazer a mensagem chegar · get the joke = entender a piada · pun intended = trocadilho proposital",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Carmen trocou a fidelidade literal por uma piada nova, que preservou o efeito cômico do original.", "wrong": "Carmen manteve a tradução literal, porque o produtor exigiu fidelidade absoluta.", "why": "Ela enviou as duas versões e defendeu a segunda, uma adaptação livre que fez o público de teste rir por dez segundos."},
+   {"q": "Por que a versão literal falhou no teste?", "right": "Era exata, mas ninguém entendia a piada, e um espectador a achou de arrancar um muxoxo.", "wrong": "Tinha erros de gramática que distraíam os espectadores.", "why": "O texto diz que a versão literal era 'accurate and dead': correta, porém sem graça e incompreensível como piada."},
+   {"q": "O que se pode inferir sobre a reação final de Gideon?", "right": "Ele se rendeu aos resultados, mesmo sem admitir abertamente que a tradutora tinha razão.", "wrong": "Ele continuou achando que os fãs cobrariam a versão literal e ficou preocupado.", "why": "Ele escreveu em maiúsculas sobre os dez segundos de riso e disse que não perderia o sono com os fãs, um reconhecimento indireto."}
+  ],
+  "mission": {
+   "mission": "Você é tradutor(a) e precisa explicar ao cliente por que uma piada do texto original foi trocada por outra. Escreva de 4 a 6 frases: diga de que a piada dependia, por que ela não passa para o outro idioma e como a sua versão mantém o efeito.",
+   "hint": "Use hinges on, doesn't carry over e loose translation; compare o que se perde em uma tradução literal com o que se preserva na sua.",
+   "model": "The original joke hinges on a word with no equivalent in English, so it simply doesn't carry over. A literal translation would be accurate but groan-worthy, because nobody would get the joke. Instead, I wrote a loose translation that changes the words but keeps the timing and the tone. I think it gets the message across, which is what the author wanted all along. If you still prefer the literal version, I can add a footnote, though I would advise against it.",
+   "surprise": "The client replies: \"But our contract says faithful translation. How can you justify changing the author's words?\"",
+   "adapt": "Defenda sua escolha como fidelidade ao efeito e não à letra, com um tom profissional e respeitoso.",
+   "reply": "I understand the concern. I'd argue that being faithful to the laugh is more faithful than being faithful to the words, since the words alone would leave your readers confused.",
+   "live": "Com o professor, simule uma reunião entre tradutor e editor sobre um trocadilho difícil, usando witticism, spoonerism e walk a tightrope."
+  },
+  "turn": {"index": 2, "offTopic": "Yes, the printer in the office finally works again.", "why": "Paulo pergunta se vão perder a piada; a fala seguinte responde que não necessariamente e propõe um spoonerism, enquanto a impressora do escritório não responde à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 345,
+  "listen": {"index": 3, "fact": "Repetir a estrutura com aprendemos, rimos, perseveramos", "distractor": "Trocar a estrutura por uma piada longa sobre a biblioteca", "question": "O que Mia sugere depois da primeira frase do discurso?"},
+  "change": {"source": 7, "old": "professors", "new": "librarians", "topic": "Quem deve receber os agradecimentos"},
+  "grammar": {
+   "quote": "We came with doubts, we stayed with questions, we leave with answers.",
+   "variant": "We came with doubts, stayed with questions, and leave with answers.",
+   "gap": "We came with doubts, we stayed with questions, and we leave ___ answers.",
+   "right": "with",
+   "wrong": "by",
+   "rule": "Na anáfora e no tricolon, a estrutura se repete (came with, stayed with, leave with) e cria ritmo e expectativa. Manter with completa o paralelismo; by quebraria o padrão e soaria errado.",
+   "before": "We learned, we laughed, we persevered.",
+   "after": "We learned, we laughed, we quit.",
+   "task": "Escreva um tricolon de três frases curtas com a mesma estrutura (repetindo we + verbo) para abrir um discurso de formatura.",
+   "sample": "We arrived as strangers, we worked as a team, we leave as friends.",
+   "change": "Reescreva como tricolon, repetindo we: We learned a lot, laughed together, and persevered."
+  },
+  "story": "Rosa Delgado had scrubbed the floors of Brightwater Community College for eleven years before she ever sat in one of its classrooms. She earned her associate degree at night, between shifts, and the year she graduated, the dean asked her to address the class. Rosa said yes before she understood what she had agreed to, and then spent a week unable to sleep.\n\nThe advisor assigned to the event sent her three polished drafts. Each opened with a famous quotation, each ended with a flourish about destiny, and none sounded like anyone who had ever mopped a hallway at five a.m. “Graduates like rhetoric,” the advisor said gently. “It's safer.” Rosa was tempted. Being safe was what she had been good at for a very long time.\n\nYet she kept remembering her own ups and downs: the semester she nearly quit and decided to stick it out, the classmate who slid notes under her door, the night a professor stayed until nine to explain a single equation. Those were the true story, and it was about people who persevere, not heroes who conquer. So she threw away the drafts and built a speech around three beats, the way a song builds a chorus. We came tired, we stayed curious, we leave unafraid. She added nothing about destiny.\n\nOn the day, she did not look at her notes. She spoke from the heart, and when she reached the last line, the graduates repeated it back to her in unison, a rallying cry she had not planned. Her advisor, at the edge of the stage, was wiping her eyes. Rosa bowed and walked off with the sure feeling that, for once, she had not played it safe and had not regretted it.",
+  "words": "ups and downs = altos e baixos · stick it out = aguentar até o fim · speak from the heart = falar de coração · rallying cry = grito de guerra · persevere = perseverar · come of age = amadurecer",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Rosa trocou discursos seguros e retóricos por um texto sincero, que mobilizou a turma.", "wrong": "Rosa seguiu um dos rascunhos da assessora, porque era o mais elegante e seguro.", "why": "Ela jogou fora os três rascunhos e construiu um discurso em três tempos a partir da própria experiência."},
+   {"q": "Que elementos da vida de Rosa entraram no discurso?", "right": "O semestre em que quase desistiu, a colega que deixava bilhetes e o professor que ficou até tarde.", "wrong": "As citações famosas e a reflexão sobre o destino que a assessora sugeriu.", "why": "O texto lista as experiências pessoais como a 'história verdadeira' e diz que ela não incluiu nada sobre destino."},
+   {"q": "O que a reação da assessora sugere?", "right": "Ela reconheceu, emocionada, que o discurso sincero funcionava melhor que a sua recomendação.", "wrong": "Ela ficou irritada com a recusa dos rascunhos e deixou o palco.", "why": "A assessora aparece enxugando os olhos na lateral do palco, um sinal de que o discurso a comoveu."}
+  ],
+  "mission": {
+   "mission": "Você foi escolhido(a) para falar em uma formatura e quer um discurso que una a turma. Escreva de 4 a 6 frases: abra com um tricolon (três tempos com a mesma estrutura), mencione uma dificuldade compartilhada e termine com um grito de guerra que a plateia possa repetir.",
+   "hint": "Repita we + verbo três vezes, use ups and downs ou stick it out e feche com uma frase curta que soe como rallying cry.",
+   "model": "We came with doubts, we stayed with questions, we leave with answers. We had our ups and downs, and more than once we wondered whether we could stick it out. Yet here we are, side by side, because we refused to quit. So I won't give you advice about destiny; I'll give you a promise. Whatever comes next, we persevere, we remember, we begin again.",
+   "surprise": "The dean whispers: \"Lovely, but the ceremony is running late. Can you cut it to three sentences and keep it formal?\"",
+   "adapt": "Reduza para três frases, mantenha o ritmo do tricolon e ajuste o registro para algo mais formal e contido.",
+   "reply": "Of course. We came with doubts, we stayed with questions, we leave with answers. Let us go forward together, with gratitude for all who stood beside us.",
+   "live": "Com o professor, simule o discurso completo e depois a versão de um minuto, usando come of age, rallying cry e speak from the heart."
+  },
+  "turn": {"index": 6, "offTopic": "I'd rather order pizza than eat at the cafeteria tonight.", "why": "Mia pergunta se deve dizer que todos tiveram de amadurecer durante as noites na biblioteca; a resposta seguinte aprova e sugere agradecer aos professores, e a pizza não se liga à pergunta."},
+  "examples": {}
+ },
+ {
+  "n": 346,
+  "listen": {"index": 4, "fact": "Ela criou casca grossa e a experiência do mundo real a mantém firme", "distractor": "Ela nasceu calma e nunca sentiu dúvida no trabalho", "question": "Por que a mentora parece tão calma, segundo ela mesma?"},
+  "change": {"source": 0, "old": "meeting", "new": "lunch", "topic": "Quando começou o incômodo de Caio"},
+  "grammar": {
+   "quote": "If I had known then what I know now, I would be a lot calmer",
+   "variant": "I'd be a lot calmer today if I had known back then what I know now",
+   "gap": "If I ___ how hard it would be, I would have asked for help sooner.",
+   "right": "had known",
+   "wrong": "knew",
+   "rule": "No condicional misto, a condição no passado perfeito (If I had known) se combina com o resultado no passado (would have asked) ou no presente (would be). If I knew pertence a uma situação presente e não combina com would have asked.",
+   "before": "If I had known then, I would be calmer now.",
+   "after": "If I had known then, I will be calmer now.",
+   "task": "Escreva duas frases de conselho com humildade, usando um condicional misto sobre algo que você gostaria de ter sabido antes.",
+   "sample": "If I had asked for feedback earlier, I wouldn't be so anxious today. If I had known then what I know now, I would have trusted my instincts more.",
+   "change": "Reescreva com condicional misto: I didn't ask for help, so I'm stressed now."
+  },
+  "story": "Bernadette Achebe ran the kitchen at Marlow & Finch, and she had a rule: never say a kind word on a Friday night. Leo Park, twenty-four, had joined the line six months earlier. He was quick, careful, and convinced that every burned sauce was a verdict on his character. Bernadette had taken him under her wing after watching him stay two hours past closing to scrub a pan that was already clean.\n\nShe showed him the ropes the hard way. She taught him to taste everything, to keep his station tidy, and to take a sharp word without flinching. “Thick skin is a tool, not a personality,” she liked to say, and she meant it, though she knew that tough love sometimes sounds exactly like cruelty. If she had known at his age what she knew now, she often thought, she would have been gentler with herself.\n\nOne evening a restaurant group offered Leo a sous-chef position across town, with a better salary and real grooming for a future as head chef. He brought her the letter, half hoping she would forbid it. Bernadette's first instinct was selfish. She needed him. Yet she also knew that feeling beholden was a bad reason to stay, and that an apprentice who never leaves has not been taught, only kept.\n\n“Take it,” she said. “You'll find your feet faster where nobody knows your mistakes.” Leo protested, then fell silent, then laughed. Three weeks later he left. On his final night she burned the sauce herself, on purpose, and told him it was his fault. It was the kindest thing she had said in years.",
+  "words": "take under one's wing = acolher como mentorado · show the ropes = ensinar os macetes · thick skin = casca grossa · tough love = rigor com carinho · grooming = preparação para uma função · beholden = em dívida com · find your feet = se firmar",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Uma mentora incentiva o discípulo a partir, mesmo precisando dele, por acreditar que ensinar é preparar para sair.", "wrong": "Uma mentora impede o discípulo de aceitar uma proposta, para não perder o melhor cozinheiro.", "why": "Bernadette sentiu o impulso egoísta, mas concluiu que um aprendiz que nunca sai não foi ensinado, e disse a Leo para aceitar."},
+   {"q": "Como Bernadette ensinava Leo?", "right": "De forma exigente, com disciplina e poucas palavras gentis, preparando-o para lidar com críticas.", "wrong": "Com elogios constantes, para que ele nunca duvidasse de si.", "why": "A regra dela era não dizer uma palavra gentil numa sexta-feira à noite, e ela defendia a 'pele grossa' e o rigor com carinho."},
+   {"q": "O que a última cena com o molho queimado sugere?", "right": "Um gesto de carinho disfarçado de rigor, a despedida que só ela sabia fazer.", "wrong": "Uma vingança dela contra o aprendiz que a abandonava.", "why": "O narrador chama o gesto de 'the kindest thing she had said in years', mostrando afeto no próprio estilo severo."}
+  ],
+  "mission": {
+   "mission": "Você é mentor(a) de alguém que está inseguro(a) depois de um erro no trabalho. Escreva de 4 a 6 frases de conselho: admita algo que você gostaria de ter sabido antes (condicional misto), tranquilize com humildade e sugira um passo concreto.",
+   "hint": "Use If I had known... I would..., fale de thick skin ou self-doubt e suavize a recomendação com might, perhaps ou I'd suggest.",
+   "model": "If I had known then what I know now, I would have asked for help far sooner. Self-doubt never really disappears, but I've learned to treat it as information and not as a verdict. You might find it useful to write down what went wrong and what you would change next time. I'd also suggest talking to your manager before the next deadline, not after it. Mistakes are simply part of finding your feet, and you are doing that faster than you think.",
+   "surprise": "Your mentee answers: \"That's easy for you to say. You've never made a mistake this big.\"",
+   "adapt": "Responda com humildade, admitindo um erro seu e evitando um tom de superioridade ou de sermão.",
+   "reply": "I wish that were true. Early in my career I missed a launch by two weeks, and if I had spoken up sooner, we'd have saved the project. What helped was learning to ask earlier.",
+   "live": "Com o professor, simule uma conversa entre mentor e mentorado sobre uma promoção, usando tough love, beholden e take under one's wing."
+  },
+  "turn": {"index": 6, "offTopic": "The cafeteria closes early on Fridays, so let's eat now.", "why": "A mentora acabou de dizer que se vê como uma sábia com uma lista de erros; a fala seguinte pergunta se ela teria contestado o prazo, e o horário da cafeteria não tem relação com isso."},
+  "examples": {
+   "take under one's wing": ["The senior engineer took the new hire under her wing on the first day.", "A engenheira sênior acolheu o novo contratado logo no primeiro dia."],
+   "show the ropes": ["Could you show me the ropes before the busy season starts?", "Você poderia me ensinar os macetes antes de a temporada movimentada começar?"],
+   "find your feet": ["It took her three months to find her feet in the new job.", "Ela levou três meses para se firmar no novo emprego."]
+  }
+ },
+ {
+  "n": 347,
+  "listen": {"index": 5, "fact": "Se ele tivesse desistido na época, não estaria na sala de aula", "distractor": "Se ele tivesse desistido na época, estaria dando aula em outra escola", "question": "O que Tom diz que teria acontecido se o amigo tivesse desistido?"},
+  "change": {"source": 4, "old": "moment", "new": "day", "topic": "O que vem depois da fase difícil na carta"},
+  "grammar": {
+   "quote": "Little did I know that one word would change everything",
+   "variant": "I had no idea that one word would change everything",
+   "gap": "Little ___ I know that the letter would change my life.",
+   "right": "did",
+   "wrong": "had",
+   "rule": "Depois de Little no início da frase, o inglês usa inversão: Little did I know (com o verbo no infinitivo). Little had I know estaria errado; had exigiria o particípio known.",
+   "before": "Had I given up, I would not be a teacher today.",
+   "after": "Had I given up, I would not be a doctor today.",
+   "task": "Escreva duas frases olhando para o seu passado: uma com Little did I know e outra com Had I + particípio para imaginar o que não teria acontecido.",
+   "sample": "Little did I know that one phone call would change my career. Had I ignored it, I would not be writing this letter today.",
+   "change": "Reescreva com inversão: If I had quit, I would not be here."
+  },
+  "story": "Farah Haddad kept a folded sheet of paper in her locker, and she read it every year on the anniversary of her first shift. It was a letter to herself, written at thirty-eight, during the winter she drove a taxi at night and studied anatomy at dawn. She had sealed it with three words: Little did you know.\n\nThe early years had been an uphill battle. The program demanded a steep learning curve, and her classmates, most of them fifteen years younger, could memorize a drug chart in an afternoon. There were sleepless nights, a failed practical exam, and one awful week when she stood in the parking lot deciding whether to go back to the cab. Had she quit that week, she would never have met the man whose heart she restarted on a train platform two years later.\n\nEventually she turned the corner. Somewhere in her second year the protocols stopped feeling like a foreign grammar and started feeling like her own language. She hit her stride, as people say, and even her instructors stopped checking her work twice. Every hard month seemed to culminate in a single ordinary morning, when she realized she no longer doubted that she belonged.\n\nThis year, though, she did not merely read the letter. She wrote a reply. Hindsight is 20/20, she began, and the rough patch looks shorter from here than it felt. Then she crossed out the advice, because she knew her younger self would not have believed it, and wrote instead: Keep going, and bring a thermos. She slid both pages into the locker and went to work, trusting that some plans only come to fruition when the person making them is too tired to watch.",
+  "words": "steep learning curve = curva de aprendizado íngreme · uphill battle = batalha árdua · sleepless nights = noites em claro · rough patch = fase difícil · turn the corner = virar a página · hit your stride = pegar o ritmo · culminate = culminar · hindsight is 20/20 = depois que passa, é fácil ver · come to fruition = concretizar-se",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Farah olha para trás e reconhece que a persistência, mesmo cansada, a levou ao trabalho que queria.", "wrong": "Farah se arrepende de ter trocado o táxi pela enfermagem de emergência.", "why": "O texto mostra a carta, as dificuldades e o momento em que ela sentiu que pertencia, sem qualquer arrependimento."},
+   {"q": "O que quase fez Farah desistir?", "right": "Uma semana especialmente ruim, com noites em claro, prova prática reprovada e dúvida no estacionamento.", "wrong": "A falta de apoio dos instrutores, que a tratavam com desdém.", "why": "A dificuldade vinha da curva íngreme, dos colegas mais jovens e do exame, não de desprezo dos instrutores."},
+   {"q": "Por que Farah riscou o conselho na resposta que escreveu?", "right": "Porque sabia que a versão mais jovem de si não acreditaria em conselhos e só precisava de encorajamento simples.", "wrong": "Porque percebeu que o conselho estava errado e podia prejudicá-la.", "why": "O texto diz que ela sabia que a jovem não acreditaria no conselho, e por isso escreveu algo simples e prático."}
+  ],
+  "mission": {
+   "mission": "Escreva uma carta curta ao seu eu do primeiro dia de um grande desafio (um curso, um emprego, uma mudança). Use de 4 a 6 frases: abra com Little did I know, descreva uma fase difícil, use uma inversão com Had I... e termine com um conselho caloroso.",
+   "hint": "Use rough patch, sleepless nights ou turn the corner e lembre que hindsight is 20/20 para suavizar a lição.",
+   "model": "Little did I know that the first week would be the hardest. There will be sleepless nights and a rough patch when you wonder whether it's worth it. Had I given up then, I would not be writing this letter today. Hindsight is 20/20, of course, but I can tell you that the corner does turn, and sooner than you think. Keep going, and be kind to yourself along the way.",
+   "surprise": "Your past self answers: \"If it's so worth it, why didn't you warn me about how hard it would be?\"",
+   "adapt": "Responda com honestidade e afeto, explicando por que certas dificuldades não se podem contar de antemão.",
+   "reply": "Because you wouldn't have believed me, and because the hard part is exactly what makes it yours. But I promise the uphill battle ends, and you'll be grateful for every step.",
+   "live": "Com o professor, simule uma entrevista com você mesmo daqui a dez anos, usando steep learning curve, hit your stride e come to fruition."
+  },
+  "turn": {"index": 2, "offTopic": "The train to the airport leaves at six tomorrow morning.", "why": "Tom acabou de ouvir a primeira frase da carta e a pergunta se é dramática demais; a resposta seguinte tranquiliza dizendo que um pouco de drama é bem-vindo, e o horário do trem não se liga a isso."},
+  "examples": {"hit your stride": ["After a shaky first month, she finally hit her stride.", "Depois de um primeiro mês instável, ela finalmente pegou o ritmo."]}
+ },
+ {
+  "n": 348,
+  "listen": {"index": 2, "fact": "Quem se forma magna cum laude usa faixa dourada e quem se forma cum laude, prateada", "distractor": "Quem se forma magna cum laude usa faixa prateada e quem se forma cum laude, dourada", "question": "Que faixa cada grupo de formandos usa?"},
+  "change": {"source": 7, "old": "band", "new": "choir", "topic": "Quem receberá o sinal do cerimonial"},
+  "grammar": {
+   "quote": "be it resolved that nobody claps past ten seconds",
+   "variant": "it is resolved that nobody will clap past ten seconds",
+   "gap": "Be it ___ that every graduate will receive a diploma.",
+   "right": "resolved",
+   "wrong": "resolving",
+   "rule": "Be it resolved that é uma fórmula cerimonial com subjuntivo: o verbo be vem na forma base e o particípio resolved completa a voz passiva. Resolving não cabe nessa estrutura.",
+   "before": "Each degree is conferred by name.",
+   "after": "Each degree was conferred by name.",
+   "task": "Escreva duas frases de cerimônia: uma de abertura com We are gathered today to honor... e outra com a voz passiva formal, como It is hereby conferred.",
+   "sample": "We are gathered today to honor those who persevered. The degree of Doctor of Letters is hereby conferred upon Dr. Lima.",
+   "change": "Reescreva na voz passiva formal: The college gives this degree to Dr. Lima."
+  },
+  "story": "Dolores Quint had worked as registrar at Halloran College for twenty-two years, and she had never once bent a rule. Three days before commencement, a student named Jamal Reyes came to her office with a problem that no rule anticipated. He was one credit short. A laboratory course had been miscounted in his first year, and the error had surfaced only during the final audit, with the processional scheduled for Saturday at ten.\n\nBy the handbook, the answer was simple: a degree cannot be conferred until every requirement is met. Jamal would not graduate. Yet his family had already bought tickets, and he had earned a silver sash for finishing cum laude in spite of the error. Dolores thought about the pomp and circumstance that awaited him, and about what it would mean for him to watch his classmates cross the stage without him.\n\nShe did not break the rule, but she did read it again, slowly. Nothing in the handbook prevented a student from walking in the ceremony while completing a final credit during the summer. She took the idea to the dean, who was reluctant, and then to the salutatorian, who surprised everyone by offering to mention Jamal by name in her opening remarks. The dean relented.\n\nOn Saturday, Jamal marched with his class and received a leather folder that held a letter rather than a diploma. The letter promised that the degree would be conferred in August, provided he passed one course. He passed it with honors. Dolores attended the small August ceremony herself, in an empty room, and she applauded for exactly ten seconds, as custom required.",
+  "words": "processional = cortejo de entrada · confer = conferir, outorgar · cum laude = com louvor · sash = faixa · pomp and circumstance = pompa e solenidade · salutatorian = segundo colocado e orador de abertura · with honors = com distinção",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Dolores achou uma solução dentro das regras que permitiu ao aluno participar da cerimônia sem receber o diploma antes da hora.", "wrong": "Dolores quebrou o regulamento para entregar o diploma a um aluno que tinha créditos faltando.", "why": "Ela releu o regulamento e propôs que ele desfilasse com uma carta, prometendo conferir o grau em agosto, sem infringir regra alguma."},
+   {"q": "Qual era o problema de Jamal?", "right": "Faltava-lhe um crédito, por um erro de contagem de uma disciplina de laboratório descoberto na auditoria final.", "wrong": "Ele havia reprovado em uma disciplina obrigatória e precisava repeti-la.", "why": "O texto explica que o curso foi contado errado no primeiro ano e que o erro só apareceu na auditoria."},
+   {"q": "O que o aplauso de dez segundos no final sugere?", "right": "Que Dolores, rígida com regras, tinha uma afeição discreta por Jamal e respeitou o costume mesmo com a sala vazia.", "wrong": "Que Dolores achava a cerimônia de agosto sem importância e aplaudiu de má vontade.", "why": "A cena junta o respeito pelo costume (dez segundos) com o gesto de ir sozinha à cerimônia, revelando carinho contido."}
+  ],
+  "mission": {
+   "mission": "Você é mestre de cerimônias de uma formatura e precisa abrir o evento. Escreva de 4 a 6 frases em registro formal: abra com We are gathered..., explique o que vai acontecer, use a voz passiva formal e inclua um aviso bem-humorado sobre o tempo.",
+   "hint": "Use We are gathered today to honor..., is hereby conferred e uma fórmula como Be it resolved that...",
+   "model": "We are gathered today to honor those who persevered. In a moment, the processional will begin, and each degree will be conferred by name, beginning with the graduates who finished with honors. An honorary degree will also be awarded to Dr. Lima, a proud alumna of this college. Be it resolved that applause shall last no longer than ten seconds per row, or we shall be here until midnight. Let the ceremony begin.",
+   "surprise": "The dean leans over: \"Two families are crying and the band is late. Can you stretch the opening by a minute without sounding improvised?\"",
+   "adapt": "Acrescente uma fala breve e elegante que preencha o tempo, mantendo o tom cerimonial e sem parecer improvisada.",
+   "reply": "Ladies and gentlemen, while we await the music, let us take a moment to recall that the road to this day was walked together, with patience, with humor, and with the help of many hands.",
+   "live": "Com o professor, simule a entrega de um diploma e de um título honorário, usando confer, honorary e pomp and circumstance."
+  },
+  "turn": {"index": 2, "offTopic": "I'd like a glass of water and a quiet room, please.", "why": "A fala explica quem usa faixa dourada e quem usa faixa prateada; a resposta seguinte confirma e pergunta quem faz o discurso de despedida, e um copo de água não se liga à conversa."},
+  "examples": {}
+ },
+ {
+  "n": 349,
+  "listen": {"index": 4, "fact": "O professor já tem um nó na garganta e ainda precisa fazer um discurso", "distractor": "O professor já terminou o discurso e está tranquilo", "question": "Como o professor se sente ao falar da despedida?"},
+  "change": {"source": 5, "old": "joke", "new": "story", "topic": "O que deve entrar no discurso de Mia"},
+  "grammar": {
+   "quote": "It has been a privilege, if a noisy one",
+   "variant": "It has been a privilege, although a noisy one",
+   "gap": "Not ___ I'll miss the homework, mind, but I'll certainly miss the class.",
+   "right": "that",
+   "wrong": "what",
+   "rule": "Not that... é uma fórmula de understatement: nega uma possível interpretação antes de admitir a verdade. Not what não existe nessa construção.",
+   "before": "It has been a privilege, if a noisy one.",
+   "after": "It has been a pleasure, if a noisy one.",
+   "task": "Escreva duas frases de despedida com humor discreto: uma com Not that... e outra com if a + adjetivo para atenuar um elogio.",
+   "sample": "Not that I'll miss the early meetings, mind, but I'll miss the people. It has been a wonderful team, if a loud one.",
+   "change": "Reescreva com if a: It was a wonderful class, but a noisy one."
+  },
+  "story": "Gus Petrakis had hosted the overnight show on WKRB for thirty-four years, and on his final night he still had no idea what to say. The station manager had planned a kind of farewell tour: guests, recorded tributes, even a cake in the break room. Gus wanted none of it. He was a man who answered praise with a shrug and a quiet “Not that it matters.”\n\nThe dilemma was one of tone. Listeners expected tears, and the producer had hinted that a round of applause from the staff would make good radio. But Gus distrusted farewells that announced their own emotion. He had once heard a colleague weep on the air for six minutes, and all he remembered afterward was the awkwardness. Yet an unfeeling goodbye would be a lie of another kind, because he did, in fact, have a lump in his throat.\n\nAt four a.m., the phone lines lit up. A night nurse, a truck driver, a widow who had called every Tuesday since 1997. Gus took each call, said very little, and felt himself going misty-eyed despite his best intentions. He had to choke back tears once, then twice, and finally he stopped fighting and simply let the silence sit on the air.\n\nHis last sentence, when it came, was short. “It has been a privilege, if an occasionally sleepless one. Say your goodbyes to someone tonight, and make them good.” Then he played a song and turned off the microphone. The mail the next week called it the most moving ending listeners had ever heard, and Gus, reading it, wiped away a tear and muttered that it was only the dust.",
+  "words": "farewell tour = último hurra · a round of applause = uma salva de palmas · lump in one's throat = nó na garganta · misty-eyed = de olhos marejados · choke back tears = segurar o choro · say your goodbyes = se despedir · wipe away a tear = enxugar uma lágrima",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Gus se despediu com contenção e poucas palavras, e esse tom comedido comoveu os ouvintes mais do que um choro público.", "wrong": "Gus fez uma despedida dramática e chorou no ar por vários minutos.", "why": "Ele evitou o choro exibido, falou pouco e deixou o silêncio agir; o texto diz que a frase final foi curta e comovente."},
+   {"q": "Qual era o dilema de Gus?", "right": "Encontrar um tom que não fosse nem teatral nem frio para a despedida.", "wrong": "Decidir qual ouvinte receberia o prêmio de fidelidade do programa.", "why": "O texto diz que o dilema era de tom: ele desconfiava de despedidas emotivas demais, mas uma fria seria outro tipo de mentira."},
+   {"q": "O que a última fala do texto sobre a poeira sugere?", "right": "Gus esconde a emoção atrás do humor, como sempre fez.", "wrong": "Gus realmente estava com alergia e a emoção não o afetou.", "why": "Ele enxuga uma lágrima e joga a culpa na poeira, um disfarce típico de quem responde ao elogio com um dar de ombros."}
+  ],
+  "mission": {
+   "mission": "Você vai se despedir de uma equipe ou de uma turma que marcou sua vida. Escreva de 4 a 6 frases com humor discreto e afeto: use Not that... ou if a + adjetivo, cite uma lembrança e diga o que você leva daquele grupo.",
+   "hint": "Use understatement (Not that I'll miss..., mind) para esconder a emoção, e feche com uma frase sincera como for good ou say your goodbyes.",
+   "model": "Not that I'll miss the seven a.m. meetings, mind, but I'll miss the people who made them bearable. It has been a privilege, if a noisy one, and I'm grateful for every laugh along the way. I'd promised myself I would keep this short, but I already have a lump in my throat. So I'll just say that I'll remember this team for good, and that the coffee machine will never be the same without us.",
+   "surprise": "A colleague jokes: \"Come on, admit it. You're going to cry at the farewell party, aren't you?\"",
+   "adapt": "Responda com humor e leve carinho, sem negar nem confirmar a emoção, mantendo o understatement.",
+   "reply": "Cry? Certainly not. I may be a little misty-eyed, but that is clearly the cake's fault.",
+   "live": "Com o professor, simule o último dia de uma turma, com um pequeno discurso do aluno e outro do professor, usando adieu, farewell tour e a round of applause."
+  },
+  "turn": {"index": 6, "offTopic": "I usually take the bus home after the late class.", "why": "Mia avisa que provavelmente vai segurar o choro antes da segunda frase; a fala seguinte responde que não promete nada e fala dos aplausos da turma, e o ônibus para casa não tem relação com isso."},
+  "examples": {
+   "lump in one's throat": ["She had a lump in her throat as the train pulled away.", "Ela sentiu um nó na garganta quando o trem partiu."],
+   "say your goodbyes": ["Take a minute to say your goodbyes before the doors close.", "Tire um minuto para se despedir antes de as portas fecharem."]
+  }
+ },
+ {
+  "n": 350,
+  "listen": {"index": 6, "fact": "Ela agradece ao professor por tê-la acolhido quando mais precisava", "distractor": "Ela agradece ao professor por uma bolsa de estudos que recebeu", "question": "Pelo que a aluna agradece ao professor?"},
+  "change": {"source": 7, "old": "Travel", "new": "Reading", "topic": "O que vai ampliar os horizontes da aluna"},
+  "grammar": {
+   "quote": "We came with a hello, and we leave with a voice of our own",
+   "variant": "We arrived with a greeting, and we leave with a voice that is truly ours",
+   "gap": "We came with a hello, and we leave with a voice of ___ own.",
+   "right": "our",
+   "wrong": "ours",
+   "rule": "Own vem depois de um possessivo adjetivo (our own, my own), e não depois de um pronome possessivo. Ours não aceita own e substituiria o adjetivo por um pronome.",
+   "before": "Hindsight is 20/20, but I think it was right.",
+   "after": "Hindsight is 20/20, but I think it was wrong.",
+   "task": "Escreva duas frases de encerramento com a estrutura came with... leave with..., uma sobre você e outra sobre a turma inteira.",
+   "sample": "I came with silence, and I leave with a voice. We came as strangers, and we leave as friends with a story of our own.",
+   "change": "Reescreva com came with / leave with: I arrived shy and I'm leaving confident."
+  },
+  "story": "On the night before her flight, Beatriz Almeida opened the notebook she had carried through six years of English classes and turned to the first page. There, in shaky handwriting, was a single line: Hello, my name is Beatriz. Beneath it, a teacher had written, Good start. Keep going. She laughed, then found she could not stop looking.\n\nTomorrow she would move to Toronto for a graduate program, and the decision had not been easy. Her mother, recovering from surgery, had said go; her brother had said stay; and Beatriz, who had once struggled to order a coffee, now had to argue both sides in two languages. She was deeply grateful to everyone who had walked beside her, and equally afraid of repaying them with absence.\n\nHer old professor settled it, without meaning to. “A course is a launchpad,” he told her at the farewell dinner, “not a destination. Whoever lays the groundwork well should not fear the journey.” Her mother, sitting side by side with her at the table, squeezed her hand and added only three words: “Keep the faith.”\n\nSo Beatriz decided, with conditions: she would call every Sunday, visit each summer, and write a letter for every milestone. In the closing pages of her notebook, she began what she called an epilogue, though she suspected it was really a first chapter. Widen your horizons, the professor had said, and the sky's the limit. She underlined the last phrase twice, closed the notebook, and went to pack, carrying with her not the hello she had arrived with, but a voice of her own.",
+  "words": "launchpad = plataforma de lançamento · lay the groundwork for = preparar o terreno para · side by side = lado a lado · keep the faith = manter a fé · epilogue = epílogo · widen your horizons = ampliar seus horizontes · deeply grateful = profundamente grato · sky's the limit = o céu é o limite",
+  "questions": [
+   {"q": "Qual é a ideia principal da leitura?", "right": "Beatriz decide partir com apoio da família e do professor, comprometendo-se a manter os laços e a carregar a voz que conquistou.", "wrong": "Beatriz desiste da viagem para ficar ao lado da mãe e não deixar o país.", "why": "Ela resolve partir, com condições (ligar aos domingos, visitar no verão, escrever cartas), encorajada pelo professor e pela mãe."},
+   {"q": "O que o professor quis dizer com 'A course is a launchpad, not a destination'?", "right": "Que o curso existe para impulsionar o aluno adiante, e não para prendê-lo ao lugar onde estudou.", "wrong": "Que o curso deve ser repetido até que o aluno domine todas as habilidades.", "why": "Uma plataforma de lançamento serve para partir; por isso ele diz que quem preparou bem o terreno não deve temer a jornada."},
+   {"q": "O que se pode inferir da imagem final do caderno?", "right": "A fala própria de Beatriz, que começou com um simples hello, cresceu e agora a acompanha como algo seu.", "wrong": "Beatriz sente que nada mudou desde a primeira página e que a viagem é um erro.", "why": "A frase final contrasta o hello do início com a voz própria que ela leva, marcando a evolução ao longo dos anos."}
+  ],
+  "mission": {
+   "mission": "Você está encerrando o curso e precisa escrever uma mensagem de despedida ao professor e à turma. Escreva de 4 a 6 frases: retome o primeiro dia (came with / leave with), agradeça com nuance, faça um pequeno brinde bem-humorado e diga o que pretende fazer com o inglês que conquistou.",
+   "hint": "Use came with... leave with..., deeply grateful e uma expressão como lay the groundwork for ou widen your horizons; feche com um brinde curto.",
+   "model": "We came with a hello, and we leave with a voice of our own. I am deeply grateful to everyone who stood beside me, and especially to a teacher who had more patience than I deserved. This course laid the groundwork for things I never imagined: I can now argue, joke, and even complain in English, with style. Here is to the ones who stayed, the ones who corrected our grammar, and the ones who kept the faith. The sky's the limit, and I intend to go and see it.",
+   "surprise": "The professor smiles: \"Lovely. But tell me, what will you do when you're abroad and nobody is there to correct you?\"",
+   "adapt": "Responda com humildade e bom humor, contando como pretende continuar aprendendo sozinho(a).",
+   "reply": "Probably make a lot of mistakes, and learn from each one. Hindsight is 20/20, but I already know that the best teacher is the next conversation.",
+   "live": "Com o professor, faça uma retrospectiva do curso, do primeiro hello ao último brinde: lembre uma aula, uma dificuldade e uma conquista, usando epilogue, side by side e launchpad."
+  },
+  "turn": {"index": 0, "offTopic": "The bus to the airport leaves every ten minutes from the station.", "why": "A aluna diz que mal conseguia pedir um café anos atrás e que não acredita que acabou; a fala seguinte elogia o discurso dela, e o ônibus para o aeroporto não responde à conversa."},
+  "examples": {}
+ }
+]
