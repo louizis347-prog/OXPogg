@@ -1,362 +1,652 @@
 [
-{
- "n": 341,
- "listen": {"index": 8, "fact": "Ela está fora do expediente até as nove da manhã seguinte", "distractor": "Ela está fora do expediente até as cinco da tarde seguinte", "question": "Até quando a anfitriã está fora do expediente?"},
- "change": {"source": 8, "old": "nine", "new": "eight", "topic": "A hora em que o expediente recomeça"},
- "grammar": {
-  "quote": "At the office I'd say 'I would appreciate your guidance,' but here it's just 'Help me out.'",
-  "variant": "In the office I'd word it formally, but among friends I'd simply say 'Can you help me out?'",
-  "gap": "At the office I'd say 'I would appreciate your guidance,' but with friends it's just 'Help me ___.'",
-  "right": "out",
-  "wrong": "up",
-  "rule": "Help me out é a forma informal de pedir ajuda a alguém próximo; Help me up significa ajudar a levantar. A mesma ideia muda de registro conforme o ambiente: formal no escritório, descontraído entre amigos.",
-  "before": "Could you give me some guidance on this report?",
-  "after": "Could you give me some advice on this report?",
-  "task": "Escreva duas frases pedindo ajuda com um relatório: uma formal, para o escritório, e outra informal, para um amigo no jantar.",
-  "sample": "I would appreciate your guidance on the quarterly report. Hey, could you help me out with this report?",
-  "change": "Reescreva de modo informal: I would appreciate your assistance with the presentation."
+ {
+  "n": 341,
+  "listen": {
+   "index": 8,
+   "fact": "Ela está fora do expediente até as nove da manhã seguinte",
+   "distractor": "Ela está fora do expediente até as cinco da tarde seguinte",
+   "question": "Até quando a anfitriã está fora do expediente?"
+  },
+  "change": {
+   "source": 8,
+   "old": "nine",
+   "new": "eight",
+   "topic": "A hora em que o expediente recomeça"
+  },
+  "grammar": {
+   "quote": "At the office I'd say 'I would appreciate your guidance,' but here it's just 'Help me out.'",
+   "variant": "In the office I'd word it formally, but among friends I'd simply say 'Can you help me out?'",
+   "gap": "At the office I'd say 'I would appreciate your guidance,' but with friends it's just 'Help me ___.'",
+   "right": "out",
+   "wrong": "up",
+   "rule": "Help me out é a forma informal de pedir ajuda a alguém próximo; Help me up significa ajudar a levantar. A mesma ideia muda de registro conforme o ambiente: formal no escritório, descontraído entre amigos.",
+   "before": "Could you give me some guidance on this report?",
+   "after": "Could you give me some advice on this report?",
+   "task": "Escreva duas frases pedindo ajuda com um relatório: uma formal, para o escritório, e outra informal, para um amigo no jantar.",
+   "sample": "I would appreciate your guidance on the quarterly report. Hey, could you help me out with this report?",
+   "change": "Reescreva de modo informal: I would appreciate your assistance with the presentation."
+  },
+  "story": "Teodoro Alves had worked at the firm for eleven months and had never once seen his manager smile. Ms. Lindqvist's demeanor in meetings was so reserved that his own emails to her had become painfully stilted: \"Dear Ms. Lindqvist, I trust this message finds you well.\" So when she invited the whole team to a lakeside cookout, he arrived in a pressed shirt and rehearsed three formal sentences in the car.\n\nHe did not need them. Ms. Lindqvist, wearing an apron and holding a spatula, greeted him with a grin. \"Teodoro! Please, we're off the clock. Call me Karin.\" The formality he had carried around like a briefcase suddenly felt ridiculous. He managed a stiff \"Thank you, Ms.... Karin,\" and then, to his own surprise, laughed at himself.\n\nOver the next hour he tried to ease into a looser tone. He asked about her kayak, teased her about burning the corn, and admitted that he had no idea how to let his hair down around his boss. \"Neither did I at your age,\" she said, suddenly affable. \"Dial it down a notch and you'll be fine.\"\n\nOn Monday, however, the lesson was tested. In the boardroom, Karin was back to clipped precision, and Teodoro, hoping to show how close they had become, called her \"Karin\" in front of the directors. A pause followed, and he felt his ears burn. Afterward she said quietly, \"First names are for the lake. Here, the room expects Ms. Lindqvist.\" He nodded. Switching registers, he realized, was not about being two different people; it was about reading the room.",
+  "words": "stilted = rígido, artificial · demeanor = postura · let one's hair down = se soltar · affable = afável",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Tratar alguém pelo primeiro nome fora do trabalho não significa fazer o mesmo na frente dos outros no escritório; é preciso ler o ambiente.",
+    "wrong": "Depois de um churrasco, todos os chefes passam a aceitar ser chamados pelo primeiro nome em qualquer lugar.",
+    "why": "A gerente permite o primeiro nome no lago, mas na segunda-feira lembra que a sala de reunião espera outro tratamento."
+   },
+   {
+    "q": "Por que os e-mails de Teodoro eram rígidos?",
+    "right": "Ele achava a postura da gerente reservada e por isso escrevia de forma muito cerimoniosa.",
+    "wrong": "Ele estava aprendendo inglês e copiava modelos de cartas formais.",
+    "why": "O texto liga o tom artificial dos e-mails ao comportamento reservado de Ms. Lindqvist nas reuniões."
+   },
+   {
+    "q": "O que a reação da gerente na reunião sugere?",
+    "right": "Ela gostou da aproximação, mas acha que o tom descontraído não cabe diante dos diretores.",
+    "wrong": "Ela ficou ofendida porque Teodoro a chamou de Karin no churrasco.",
+    "why": "Karin mesma o convidou a usar o primeiro nome no lago; o problema foi o lugar, não o nome."
+   }
+  ],
+  "mission": {
+   "mission": "Seu chefe lhe pergunta sobre um prazo atrasado durante um jantar da equipe. Escreva de 4 a 6 frases: responda de modo informal, justifique o atraso e explique como você ajustaria o mesmo pedido em uma reunião formal.",
+   "hint": "Use Help me out ou Honestly no tom informal e I would appreciate... ou I would like to explain... no tom formal.",
+   "model": "Honestly, the report is a day late because the data came in late. Can you help me out by giving me until Friday? In a formal meeting, I would say: I would appreciate an extension until Friday, since the data arrived late. Either way, I will deliver the report as soon as I can, and I will keep you posted.",
+   "surprise": "Your boss says: \"Let's keep this casual tonight. Why do you sound like a legal document?\"",
+   "adapt": "Reescreva sua explicação com menos formalidade, sem perder a clareza.",
+   "reply": "Sorry, old habit! The short version is that I need two more days, and I'll send the report on Friday.",
+   "live": "Com o professor, pratique passar de um tom formal a um informal e de volta ao formal, com uma mesma mensagem."
+  },
+  "turn": {
+   "index": 7,
+   "offTopic": "I think the train to Lisbon leaves at noon.",
+   "why": "Dana perguntou se ainda pode falar da apresentação de segunda; a próxima fala responde a isso, e o trem para Lisboa não tem relação com a pergunta."
+  },
+  "examples": {}
  },
- "story": "Teodoro Alves had worked at the firm for eleven months and had never once seen his manager smile. Ms. Lindqvist's demeanor in meetings was so reserved that his own emails to her had become painfully stilted: \"Dear Ms. Lindqvist, I trust this message finds you well.\" So when she invited the whole team to a lakeside cookout, he arrived in a pressed shirt and rehearsed three formal sentences in the car.\n\nHe did not need them. Ms. Lindqvist, wearing an apron and holding a spatula, greeted him with a grin. \"Teodoro! Please, we're off the clock. Call me Karin.\" The formality he had carried around like a briefcase suddenly felt ridiculous. He managed a stiff \"Thank you, Ms.... Karin,\" and then, to his own surprise, laughed at himself.\n\nOver the next hour he tried to ease into a looser tone. He asked about her kayak, teased her about burning the corn, and admitted that he had no idea how to let his hair down around his boss. \"Neither did I at your age,\" she said, suddenly affable. \"Dial it down a notch and you'll be fine.\"\n\nOn Monday, however, the lesson was tested. In the boardroom, Karin was back to clipped precision, and Teodoro, hoping to show how close they had become, called her \"Karin\" in front of the directors. A pause followed, and he felt his ears burn. Afterward she said quietly, \"First names are for the lake. Here, the room expects Ms. Lindqvist.\" He nodded. Switching registers, he realized, was not about being two different people; it was about reading the room.",
- "words": "stilted = rígido, artificial · demeanor = postura · let one's hair down = se soltar · affable = afável",
- "questions": [
-  {"q": "Qual é a ideia principal da leitura?", "right": "Tratar alguém pelo primeiro nome fora do trabalho não significa fazer o mesmo na frente dos outros no escritório; é preciso ler o ambiente.", "wrong": "Depois de um churrasco, todos os chefes passam a aceitar ser chamados pelo primeiro nome em qualquer lugar.", "why": "A gerente permite o primeiro nome no lago, mas na segunda-feira lembra que a sala de reunião espera outro tratamento."},
-  {"q": "Por que os e-mails de Teodoro eram rígidos?", "right": "Ele achava a postura da gerente reservada e por isso escrevia de forma muito cerimoniosa.", "wrong": "Ele estava aprendendo inglês e copiava modelos de cartas formais.", "why": "O texto liga o tom artificial dos e-mails ao comportamento reservado de Ms. Lindqvist nas reuniões."},
-  {"q": "O que a reação da gerente na reunião sugere?", "right": "Ela gostou da aproximação, mas acha que o tom descontraído não cabe diante dos diretores.", "wrong": "Ela ficou ofendida porque Teodoro a chamou de Karin no churrasco.", "why": "Karin mesma o convidou a usar o primeiro nome no lago; o problema foi o lugar, não o nome."}
- ],
- "mission": {
-  "mission": "Seu chefe lhe pergunta sobre um prazo atrasado durante um jantar da equipe. Escreva de 4 a 6 frases: responda de modo informal, justifique o atraso e explique como você ajustaria o mesmo pedido em uma reunião formal.",
-  "hint": "Use Help me out ou Honestly no tom informal e I would appreciate... ou I would like to explain... no tom formal.",
-  "model": "Honestly, the report is a day late because the data came in late. Can you help me out by giving me until Friday? In a formal meeting, I would say: I would appreciate an extension until Friday, since the data arrived late. Either way, I will deliver the report as soon as I can, and I will keep you posted.",
-  "surprise": "Your boss says: \"Let's keep this casual tonight. Why do you sound like a legal document?\"",
-  "adapt": "Reescreva sua explicação com menos formalidade, sem perder a clareza.",
-  "reply": "Sorry, old habit! The short version is that I need two more days, and I'll send the report on Friday.",
-  "live": "Com o professor, pratique passar de um tom formal a um informal e de volta ao formal, com uma mesma mensagem."
+ {
+  "n": 342,
+  "listen": {
+   "index": 6,
+   "fact": "Uma pausa silenciosa soa confiante",
+   "distractor": "Dizer hum soa confiante",
+   "question": "O que a fala diz sobre pausas e hesitações?"
+  },
+  "change": {
+   "source": 7,
+   "old": "glass",
+   "new": "cup",
+   "topic": "O que ele vai erguer no brinde"
+  },
+  "grammar": {
+   "quote": "Give three points: first, second, finally, and you'll be fine.",
+   "variant": "Make three points, ending with a final one, and you'll be fine.",
+   "gap": "First, thank the guests. Second, tell a story. ___, raise your glass.",
+   "right": "Finally",
+   "wrong": "Meanwhile",
+   "rule": "First, Second e Finally organizam um brinde curto em três pontos. Finally fecha a sequência; Meanwhile indica algo que acontece ao mesmo tempo e não conclui a estrutura.",
+   "before": "Finally, I'll raise my glass and wish her many more birthdays.",
+   "after": "Finally, I'll raise my glass and wish her many more years.",
+   "task": "Escreva um brinde de três frases para um colega que está se aposentando, usando First, Second e Finally.",
+   "sample": "First, thank you for teaching me everything I know. Second, your jokes made Mondays bearable. Finally, I hope retirement is as generous to you as you were to us.",
+   "change": "Reescreva com First, Second e Finally: I want to thank everyone, tell a story, and wish her a happy birthday."
+  },
+  "story": "Felix Okonkwo had lived on Maple Court for nine years, and he had never once been asked to speak in public. That changed at the retirement party for Mr. Dunleavy, the mail carrier who had delivered to the block for thirty-one years. The neighbors were gathered around folding tables, the mood was convivial, and someone tapped a glass. \"Felix, say a few words,\" called his neighbor Rosa. \"You're the one who writes all those long emails.\"\n\nFelix froze. He had nothing prepared, and he knew his weakness: once he started talking he would ramble on until the ice cream melted. He considered pretending to have a sore throat. Instead he remembered a trick his sister, a teacher, had taught him: wing it, but with a skeleton. Three points, no more.\n\nSo he stood up. \"First, thank you all for coming.\" He paused for effect, and the silence felt surprisingly powerful. \"Second, Mr. Dunleavy once carried my mother's groceries up three flights when the elevator broke.\" A few people laughed softly. Then, halfway through the next sentence, Felix lost his train of thought. Instead of saying \"um,\" he simply breathed, smiled, and let the quiet sit there.\n\n\"Finally,\" he said, as the thread returned, \"thank you, sir, for never losing a single letter.\" He raised his cup. The extemporaneous toast lasted barely a minute, but Mr. Dunleavy wiped his eyes, and Rosa whispered that it was the best speech the street had ever heard. Felix later admitted that brevity had saved him.",
+  "words": "ramble on = divagar · wing it = improvisar · pause for effect = pausar para dar efeito · brevity = brevidade",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um brinde improvisado funciona quando tem estrutura simples e quando se aceita o silêncio em vez de preenchê-lo com hesitações.",
+    "wrong": "Um bom brinde exige semanas de preparo e um discurso longo e cheio de histórias.",
+    "why": "Felix improvisa com três pontos e usa uma pausa silenciosa; o brinde dura cerca de um minuto e é um sucesso."
+   },
+   {
+    "q": "O que Felix fez quando perdeu o fio da meada?",
+    "right": "Respirou, sorriu e deixou o silêncio, sem dizer hum.",
+    "wrong": "Pediu ajuda à irmã e recomeçou o discurso do início.",
+    "why": "O texto diz que, em vez de dizer um hum, ele apenas respirou e sorriu, deixando o silêncio."
+   },
+   {
+    "q": "Por que Felix achava que podia falar demais?",
+    "right": "Ele conhecia sua tendência de divagar quando começava a falar.",
+    "wrong": "Ele nunca tinha conhecido o Sr. Dunleavy e inventaria histórias.",
+    "why": "O texto afirma que ele sabia que, uma vez começando, falaria sem parar até o sorvete derreter."
+   }
+  ],
+  "mission": {
+   "mission": "Pedem a você que diga algumas palavras em um aniversário de trabalho de uma colega. Escreva de 4 a 6 frases: um brinde em três pontos (First, Second, Finally), com uma pequena lembrança e uma pausa anotada entre parênteses.",
+   "hint": "Use First, Second e Finally; marque a pausa com (pause) em vez de hum; termine com um brinde curto e pare.",
+   "model": "First, thank you all for being here tonight. (pause) Second, Maria once stayed until midnight to help me fix a budget error, and she never mentioned it again. Finally, I'd like everyone to raise a glass to ten years of good advice and better coffee. Cheers, Maria!",
+   "surprise": "Someone shouts: \"Tell us one more story!\" but you have only thirty seconds left.",
+   "adapt": "Reescreva o final em uma frase, mantendo a pausa e o brinde.",
+   "reply": "I'd love to, but I'll keep it short: Maria, here's to the next ten years. Cheers!",
+   "live": "Com o professor, faça um brinde de trinta segundos sobre um tema sorteado, usando pausas silenciosas."
+  },
+  "turn": {
+   "index": 1,
+   "offTopic": "The cake is from the bakery on Main Street.",
+   "why": "Tariq diz que teme divagar por dez minutos; a resposta seguinte é um conselho de estrutura. Falar da origem do bolo não responde ao medo dele."
+  },
+  "examples": {}
  },
- "turn": {"index": 7, "offTopic": "I think the train to Lisbon leaves at noon.", "why": "Dana perguntou se ainda pode falar da apresentação de segunda; a próxima fala responde a isso, e o trem para Lisboa não tem relação com a pergunta."},
- "examples": {}
-},
-{
- "n": 342,
- "listen": {"index": 6, "fact": "Uma pausa silenciosa soa confiante", "distractor": "Dizer hum soa confiante", "question": "O que a fala diz sobre pausas e hesitações?"},
- "change": {"source": 7, "old": "glass", "new": "cup", "topic": "O que ele vai erguer no brinde"},
- "grammar": {
-  "quote": "Give three points: first, second, finally, and you'll be fine.",
-  "variant": "Make three points, ending with a final one, and you'll be fine.",
-  "gap": "First, thank the guests. Second, tell a story. ___, raise your glass.",
-  "right": "Finally",
-  "wrong": "Meanwhile",
-  "rule": "First, Second e Finally organizam um brinde curto em três pontos. Finally fecha a sequência; Meanwhile indica algo que acontece ao mesmo tempo e não conclui a estrutura.",
-  "before": "Finally, I'll raise my glass and wish her many more birthdays.",
-  "after": "Finally, I'll raise my glass and wish her many more years.",
-  "task": "Escreva um brinde de três frases para um colega que está se aposentando, usando First, Second e Finally.",
-  "sample": "First, thank you for teaching me everything I know. Second, your jokes made Mondays bearable. Finally, I hope retirement is as generous to you as you were to us.",
-  "change": "Reescreva com First, Second e Finally: I want to thank everyone, tell a story, and wish her a happy birthday."
+ {
+  "n": 343,
+  "listen": {
+   "index": 3,
+   "fact": "Um exemplo dos dados é o levantamento do rio de 2022",
+   "distractor": "Um exemplo dos dados é o levantamento do rio de 2002",
+   "question": "Que exemplo ela cita para a segunda razão?"
+  },
+  "change": {
+   "source": 3,
+   "old": "river",
+   "new": "lake",
+   "topic": "Onde foi feito o levantamento"
+  },
+  "grammar": {
+   "quote": "so let me finish the second point first.",
+   "variant": "Allow me to finish the second point before I move on.",
+   "gap": "Before I go on, ___ me finish the second point.",
+   "right": "let",
+   "wrong": "lets",
+   "rule": "Depois de let me vem o verbo no infinitivo sem to: let me finish. Lets é a forma de terceira pessoa e não combina com me como sujeito do pedido.",
+   "before": "Let me finish the second point first.",
+   "after": "Let me finish the third point first.",
+   "task": "Escreva duas frases: uma pedindo para terminar seu raciocínio depois de uma interrupção e outra anunciando que vai concluir.",
+   "sample": "Let me finish this point, and then I'll gladly answer your question. In closing, the data supports my proposal.",
+   "change": "Reescreva com Let me: I want to finish the second point before I answer."
+  },
+  "story": "Anselm Reyes had rehearsed his answers for weeks, but nothing had prepared him for the silence that followed the panel's first question. He was a chef applying for a grant to open a community kitchen, and the five people across the table controlled forty thousand dollars. His problem was well known among his friends: Anselm tended to be verbose, and when nervous he grew worse.\n\nHe began well enough, outlining his plan in three parts. When a panelist asked him to elaborate on the second, he felt the old temptation to expound on everything at once: the history of his grandmother's recipes, the price of onions, a dispute with a supplier. Instead he took a breath and chose a single case in point, a Saturday lunch he had run for sixty seniors on a budget of two hundred dollars. The panel leaned forward.\n\nThen the treasurer interrupted with a sharp question about insurance. Anselm could have lost the thread entirely. \"Good question,\" he said. \"Let me answer that, and then I'll pick up where I left off.\" He did, briefly, and returned to his point without apologizing.\n\nRather than drift off on a tangent about his grandmother, he closed deliberately. \"In closing, the second point is really the first one in disguise: people come for the food and stay for each other.\" He had brought it full circle, and the chair nodded. Three weeks later, a letter arrived. The grant was his.",
+  "words": "verbose = prolixo · elaborate = detalhar · expound = expor em detalhes · case in point = exemplo ilustrativo",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Anselm sustenta uma resposta longa com foco, retoma o fio depois de uma interrupção e fecha com clareza.",
+    "wrong": "Anselm ganha a bolsa porque responde a tudo com frases curtas e evita perguntas difíceis.",
+    "why": "Ele desenvolve a segunda razão com um exemplo, responde à interrupção e volta ao ponto, terminando com uma conclusão."
+   },
+   {
+    "q": "Que exemplo Anselm escolheu para detalhar o segundo ponto?",
+    "right": "Um almoço de sábado para sessenta idosos com orçamento de duzentos dólares.",
+    "wrong": "A história das receitas da avó e o preço das cebolas.",
+    "why": "O texto diz que ele resistiu à tentação de falar de tudo e escolheu o almoço de sábado como exemplo único."
+   },
+   {
+    "q": "O que a frase final do texto sugere?",
+    "right": "A combinação de foco, retomada e fechamento convenceu a banca.",
+    "wrong": "A banca decidiu antes da entrevista e ignorou as respostas dele.",
+    "why": "A carta chega depois da entrevista, e o texto mostra que as respostas organizadas impressionaram a banca."
+   }
+  ],
+  "mission": {
+   "mission": "Em uma entrevista, pedem que você explique por que merece uma vaga em um programa de intercâmbio. Escreva de 4 a 6 frases: dê duas razões, use um exemplo (a case in point), retome o raciocínio após uma interrupção e feche com In closing.",
+   "hint": "Use a case in point para o exemplo, Let me pick up where I left off para retomar e In closing para fechar.",
+   "model": "I'd like to give two reasons, and the first is my commitment to learning. A case in point is the year I studied English every morning before work. Let me pick up where I left off: the second reason is that I want to share what I learn with my community. In closing, this program would help me do that with far greater impact.",
+   "surprise": "A panelist interrupts: \"You've mentioned commitment twice. Can you be more specific about your results?\"",
+   "adapt": "Responda com um resultado concreto e depois retome o fio e feche.",
+   "reply": "Certainly. Within a year I raised my test score by thirty points. Let me pick up where I left off: that result is the reason I'm confident about this program.",
+   "live": "Com o professor, responda por cerca de um minuto a uma pergunta aberta, sem perder o fio e terminando com In closing."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "The foundation was created in 1998.",
+   "why": "O examinador pede que ela esclareça a coleta de amostras na estação chuvosa; a data de criação da fundação não responde à pergunta."
+  },
+  "examples": {}
  },
- "story": "Felix Okonkwo had lived on Maple Court for nine years, and he had never once been asked to speak in public. That changed at the retirement party for Mr. Dunleavy, the mail carrier who had delivered to the block for thirty-one years. The neighbors were gathered around folding tables, the mood was convivial, and someone tapped a glass. \"Felix, say a few words,\" called his neighbor Rosa. \"You're the one who writes all those long emails.\"\n\nFelix froze. He had nothing prepared, and he knew his weakness: once he started talking he would ramble on until the ice cream melted. He considered pretending to have a sore throat. Instead he remembered a trick his sister, a teacher, had taught him: wing it, but with a skeleton. Three points, no more.\n\nSo he stood up. \"First, thank you all for coming.\" He paused for effect, and the silence felt surprisingly powerful. \"Second, Mr. Dunleavy once carried my mother's groceries up three flights when the elevator broke.\" A few people laughed softly. Then, halfway through the next sentence, Felix lost his train of thought. Instead of saying \"um,\" he simply breathed, smiled, and let the quiet sit there.\n\n\"Finally,\" he said, as the thread returned, \"thank you, sir, for never losing a single letter.\" He raised his cup. The extemporaneous toast lasted barely a minute, but Mr. Dunleavy wiped his eyes, and Rosa whispered that it was the best speech the street had ever heard. Felix later admitted that brevity had saved him.",
- "words": "ramble on = divagar · wing it = improvisar · pause for effect = pausar para dar efeito · brevity = brevidade",
- "questions": [
-  {"q": "Qual é a ideia principal da leitura?", "right": "Um brinde improvisado funciona quando tem estrutura simples e quando se aceita o silêncio em vez de preenchê-lo com hesitações.", "wrong": "Um bom brinde exige semanas de preparo e um discurso longo e cheio de histórias.", "why": "Felix improvisa com três pontos e usa uma pausa silenciosa; o brinde dura cerca de um minuto e é um sucesso."},
-  {"q": "O que Felix fez quando perdeu o fio da meada?", "right": "Respirou, sorriu e deixou o silêncio, sem dizer hum.", "wrong": "Pediu ajuda à irmã e recomeçou o discurso do início.", "why": "O texto diz que, em vez de dizer um hum, ele apenas respirou e sorriu, deixando o silêncio."},
-  {"q": "Por que Felix achava que podia falar demais?", "right": "Ele conhecia sua tendência de divagar quando começava a falar.", "wrong": "Ele nunca tinha conhecido o Sr. Dunleavy e inventaria histórias.", "why": "O texto afirma que ele sabia que, uma vez começando, falaria sem parar até o sorvete derreter."}
- ],
- "mission": {
-  "mission": "Pedem a você que diga algumas palavras em um aniversário de trabalho de uma colega. Escreva de 4 a 6 frases: um brinde em três pontos (First, Second, Finally), com uma pequena lembrança e uma pausa anotada entre parênteses.",
-  "hint": "Use First, Second e Finally; marque a pausa com (pause) em vez de hum; termine com um brinde curto e pare.",
-  "model": "First, thank you all for being here tonight. (pause) Second, Maria once stayed until midnight to help me fix a budget error, and she never mentioned it again. Finally, I'd like everyone to raise a glass to ten years of good advice and better coffee. Cheers, Maria!",
-  "surprise": "Someone shouts: \"Tell us one more story!\" but you have only thirty seconds left.",
-  "adapt": "Reescreva o final em uma frase, mantendo a pausa e o brinde.",
-  "reply": "I'd love to, but I'll keep it short: Maria, here's to the next ten years. Cheers!",
-  "live": "Com o professor, faça um brinde de trinta segundos sobre um tema sorteado, usando pausas silenciosas."
+ {
+  "n": 344,
+  "listen": {
+   "index": 2,
+   "fact": "O detalhe de apoio foi um número de doze por cento",
+   "distractor": "O detalhe de apoio foi um número de quinze por cento",
+   "question": "Qual foi o detalhe de apoio citado?"
+  },
+  "change": {
+   "source": 2,
+   "old": "twelve",
+   "new": "fifteen",
+   "topic": "O número citado como detalhe de apoio"
+  },
+  "grammar": {
+   "quote": "but that was just an aside.",
+   "variant": "but that was only a side comment.",
+   "gap": "The dog story was just ___ aside, not the main point.",
+   "right": "an",
+   "wrong": "a",
+   "rule": "Aside começa com som de vogal, então o artigo é an: an aside. Separar o essencial (main point, supporting detail) do acessório (aside) é a base de um bom resumo.",
+   "before": "The main point was health, and the supporting detail was that twelve percent figure.",
+   "after": "The main point was health, and the supporting detail was that fifteen percent figure.",
+   "task": "Escreva um resumo de duas frases de uma palestra, com o main point e um supporting detail.",
+   "sample": "The main point was that cities should invest in green space. The supporting detail was a study showing lower stress levels near parks.",
+   "change": "Reescreva com in a nutshell: The talk was mostly about how cities can save money by planting trees."
+  },
+  "story": "Renata Souza was halfway through her coffee when her director, Mr. Hale, stopped at her desk. \"I heard you attended the lecture on urban noise yesterday. I missed it, and I have a budget meeting in ten minutes. Can you recapitulate it?\" Renata's notes ran to six pages, and she knew the danger. Everything had seemed important while the speaker was talking, including the story about a noisy rooster and a slide nobody could read.\n\nShe could have recited it all, but she had learned that a briefing is a kind of editing. Standing beside him in the hallway, she asked herself one question: what would Mr. Hale actually use? Out went the rooster, the speaker's aside about her commute, and the long list of cities. Those extraneous details could wait. What remained were only pertinent facts.\n\n\"In a nutshell,\" she said, \"the whole talk boils down to this. The main point is that constant noise raises stress, and the supporting detail is a study showing a fourteen percent rise in sick days near the airport. The key takeaway: cheap sound barriers pay for themselves within five years.\"\n\nMr. Hale blinked. \"That's it?\" \"That's it. I can send the full notes if you'd like.\" He shook his head, thanked her, and walked into the meeting repeating her numbers. That afternoon he told the team that Renata was the only person who could turn a ninety-minute lecture into one useful paragraph. She smiled, but privately she knew the trick: saying less required understanding more.",
+  "words": "recapitulate = recapitular · extraneous = supérfluo · pertinent = pertinente · boil down to = resumir-se a",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um bom resumo separa o essencial do acessório e entrega só o que o ouvinte vai usar.",
+    "wrong": "Um bom resumo repete todas as anotações na ordem em que foram feitas para não perder nada.",
+    "why": "Renata corta o galo, o comentário sobre o trajeto e a lista de cidades, e entrega ponto principal, detalhe e conclusão."
+   },
+   {
+    "q": "Qual foi o detalhe de apoio que Renata citou?",
+    "right": "Um estudo mostrando aumento de quatorze por cento nos dias de doença perto do aeroporto.",
+    "wrong": "Uma lista de cidades com os níveis de ruído mais altos.",
+    "why": "A lista de cidades foi descartada; o supporting detail foi o estudo com os quatorze por cento."
+   },
+   {
+    "q": "O que a última frase do texto sugere?",
+    "right": "Resumir bem exige compreender o assunto a fundo, e não apenas cortar palavras.",
+    "wrong": "Resumir é fácil, porque basta dizer menos do que o palestrante.",
+    "why": "Renata percebe que dizer menos exigia entender mais; cortar sem compreender não produziria um resumo útil."
+   }
+  ],
+  "mission": {
+   "mission": "Você assistiu a uma palestra de uma hora sobre trabalho remoto e precisa resumi-la a um colega. Escreva de 4 a 6 frases: main point, um supporting detail, um aside que você deixou de lado e o key takeaway.",
+   "hint": "Use In a nutshell, The main point was..., The supporting detail was... e The key takeaway is...",
+   "model": "In a nutshell, the talk was about keeping remote teams connected. The main point was that short daily check-ins reduce misunderstandings. The supporting detail was a survey showing that teams with check-ins missed fewer deadlines. The speaker also told a long story about her cat, but that was just an aside. The key takeaway is simple: a five-minute call each morning costs little and saves a lot.",
+   "surprise": "Your colleague asks: \"You skipped the part about salaries. Wasn't that important?\"",
+   "adapt": "Explique por que você deixou o assunto de lado ou inclua-o em uma frase curta.",
+   "reply": "Good question. The salary slide was extraneous to the main point, but if you'd like, the short version is that remote pay was roughly equal.",
+   "live": "Com o professor, resuma em 30 segundos um texto curto que ele ler, separando main point, supporting detail e aside."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I'll take the next train to the airport.",
+   "why": "Ela pergunta o que o colega anotou; a resposta seguinte diz que tudo se resume a três pontos. Falar do trem para o aeroporto não responde ao que foi perguntado."
+  },
+  "examples": {}
  },
- "turn": {"index": 1, "offTopic": "The cake is from the bakery on Main Street.", "why": "Tariq diz que teme divagar por dez minutos; a resposta seguinte é um conselho de estrutura. Falar da origem do bolo não responde ao medo dele."},
- "examples": {}
-},
-{
- "n": 343,
- "listen": {"index": 3, "fact": "Um exemplo dos dados é o levantamento do rio de 2022", "distractor": "Um exemplo dos dados é o levantamento do rio de 2002", "question": "Que exemplo ela cita para a segunda razão?"},
- "change": {"source": 3, "old": "river", "new": "lake", "topic": "Onde foi feito o levantamento"},
- "grammar": {
-  "quote": "so let me finish the second point first.",
-  "variant": "Allow me to finish the second point before I move on.",
-  "gap": "Before I go on, ___ me finish the second point.",
-  "right": "let",
-  "wrong": "lets",
-  "rule": "Depois de let me vem o verbo no infinitivo sem to: let me finish. Lets é a forma de terceira pessoa e não combina com me como sujeito do pedido.",
-  "before": "Let me finish the second point first.",
-  "after": "Let me finish the third point first.",
-  "task": "Escreva duas frases: uma pedindo para terminar seu raciocínio depois de uma interrupção e outra anunciando que vai concluir.",
-  "sample": "Let me finish this point, and then I'll gladly answer your question. In closing, the data supports my proposal.",
-  "change": "Reescreva com Let me: I want to finish the second point before I answer."
+ {
+  "n": 345,
+  "listen": {
+   "index": 3,
+   "fact": "Ele prometeu quinhentos empregos",
+   "distractor": "Ele prometeu cinco mil empregos",
+   "question": "Qual foi o fato apontado sobre a promessa do candidato?"
+  },
+  "change": {
+   "source": 5,
+   "old": "four",
+   "new": "six",
+   "topic": "Quantas respostas evasivas ele deu"
+  },
+  "grammar": {
+   "quote": "The fact is he promised five hundred jobs",
+   "variant": "He promised five hundred jobs; that is a fact.",
+   "gap": "The fact is ___ he promised five hundred jobs.",
+   "right": "that",
+   "wrong": "what",
+   "rule": "Depois de The fact is, a informação vem em uma oração com that: The fact is that he promised... Separar The fact is de The opinion is ajuda a distinguir o que foi dito do que é interpretação.",
+   "before": "The fact is he promised five hundred jobs; the opinion is that he'll deliver them.",
+   "after": "The fact is he promised five hundred jobs; the opinion is that he'll keep them.",
+   "task": "Escreva duas frases sobre um discurso que você ouviu: uma com The fact is e outra com The opinion is.",
+   "sample": "The fact is that the mayor promised lower taxes. The opinion is that he won't be able to afford it.",
+   "change": "Reescreva com The fact is that: He cut the budget by ten percent, and I think that was a mistake."
+  },
+  "story": "Bianca Moreno volunteered at the town hall meeting expecting to hand out name tags, but the organizers needed a fact-checker and she had a laptop. The mayoral candidate, Warren Pike, spoke for forty minutes with the confidence of someone who had never been interrupted. He promised safer streets, cheaper rent, and a brighter future. Many of them sounded like empty promises, but the crowd applauded each line.\n\nBianca, however, kept a running tally. He had offered no figures, and when a reporter asked how he would pay for the new buses, he chose to sidestep the question with a story about his grandfather's hardware store. Asked again, he began to equivocate. \"We'll look at every option,\" he said, \"and we'll see.\" It was double talk, polished and pleasant.\n\nDuring the break, a retired teacher leaned over. \"He's a demagogue, plain and simple. And that line about 'real neighborhood values' is a dog whistle.\" Bianca hesitated. It would be easy to agree and even easier to post the accusation online. But she had no proof of his motives, only a suspicion of a hidden agenda, and the difference mattered.\n\nShe wrote instead what she could verify: three promises, zero funding sources, and one dodged question. She labeled the rest, gently, as her interpretation. The post drew fewer likes than an angry one would have, but the next morning Pike's office called to dispute a single number, and she could show the recording. Facts, she decided, were a sturdier weapon than insinuation.",
+  "words": "sidestep the question = fugir da pergunta · equivocate = enrolar · dog whistle = mensagem cifrada · hidden agenda = agenda oculta",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Ao avaliar um discurso, é mais sólido publicar o que se pode comprovar e rotular o resto como interpretação.",
+    "wrong": "Para vencer uma eleição, basta acusar o adversário de ter uma agenda oculta.",
+    "why": "Bianca decide publicar apenas fatos verificáveis e marcar suas suspeitas como interpretação, e isso resiste à contestação."
+   },
+   {
+    "q": "Como o candidato reagiu à pergunta sobre os ônibus?",
+    "right": "Contornou a pergunta com uma história da loja do avô e depois respondeu de forma vaga.",
+    "wrong": "Apresentou um plano detalhado com os valores de cada linha.",
+    "why": "O texto diz que ele fugiu da pergunta e, quando insistiram, passou a enrolar com um veremos."
+   },
+   {
+    "q": "Por que Bianca não repetiu a acusação da professora aposentada?",
+    "right": "Ela não tinha provas das intenções dele, apenas uma suspeita.",
+    "wrong": "Ela achava que o candidato era honesto e queria apoiá-lo.",
+    "why": "A diferença entre provar e suspeitar é o centro do dilema: ela escolhe só o que pode verificar."
+   }
+  ],
+  "mission": {
+   "mission": "Você ouviu o discurso de um político e quer comentá-lo em um post. Escreva de 4 a 6 frases: um fato verificável, uma opinião claramente marcada, uma pergunta que ele evitou e o que você faria para conferir.",
+   "hint": "Use The fact is that..., In my opinion... e He chose to sidestep the question about... para separar o que é dito do que é interpretado.",
+   "model": "The fact is that the candidate promised to build two hundred homes. In my opinion, that number is unrealistic without a funding plan. When a reporter asked about the budget, he chose to sidestep the question and praise volunteers. I'll check the city's records and compare his numbers before I draw any conclusions.",
+   "surprise": "A reader comments: \"You're just biased. Everyone knows he has a hidden agenda.\"",
+   "adapt": "Responda ao comentário sem acusar ninguém; explique a diferença entre prova e suspeita.",
+   "reply": "I understand the suspicion, but I can only report what I can verify. If you have evidence of his motives, please share it, and I'll check it.",
+   "live": "Com o professor, ouça um trecho curto e classifique cada afirmação como fato, opinião ou sugestão implícita."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "I'd love to try the lemonade on that table.",
+   "why": "Ele comentou que a resposta sobre o orçamento foi pura conversa dúbia; a fala seguinte conta as respostas evasivas. Falar de limonada não responde a isso."
+  },
+  "examples": {}
  },
- "story": "Anselm Reyes had rehearsed his answers for weeks, but nothing had prepared him for the silence that followed the panel's first question. He was a chef applying for a grant to open a community kitchen, and the five people across the table controlled forty thousand dollars. His problem was well known among his friends: Anselm tended to be verbose, and when nervous he grew worse.\n\nHe began well enough, outlining his plan in three parts. When a panelist asked him to elaborate on the second, he felt the old temptation to expound on everything at once: the history of his grandmother's recipes, the price of onions, a dispute with a supplier. Instead he took a breath and chose a single case in point, a Saturday lunch he had run for sixty seniors on a budget of two hundred dollars. The panel leaned forward.\n\nThen the treasurer interrupted with a sharp question about insurance. Anselm could have lost the thread entirely. \"Good question,\" he said. \"Let me answer that, and then I'll pick up where I left off.\" He did, briefly, and returned to his point without apologizing.\n\nRather than drift off on a tangent about his grandmother, he closed deliberately. \"In closing, the second point is really the first one in disguise: people come for the food and stay for each other.\" He had brought it full circle, and the chair nodded. Three weeks later, a letter arrived. The grant was his.",
- "words": "verbose = prolixo · elaborate = detalhar · expound = expor em detalhes · case in point = exemplo ilustrativo",
- "questions": [
-  {"q": "Qual é a ideia principal da leitura?", "right": "Anselm sustenta uma resposta longa com foco, retoma o fio depois de uma interrupção e fecha com clareza.", "wrong": "Anselm ganha a bolsa porque responde a tudo com frases curtas e evita perguntas difíceis.", "why": "Ele desenvolve a segunda razão com um exemplo, responde à interrupção e volta ao ponto, terminando com uma conclusão."},
-  {"q": "Que exemplo Anselm escolheu para detalhar o segundo ponto?", "right": "Um almoço de sábado para sessenta idosos com orçamento de duzentos dólares.", "wrong": "A história das receitas da avó e o preço das cebolas.", "why": "O texto diz que ele resistiu à tentação de falar de tudo e escolheu o almoço de sábado como exemplo único."},
-  {"q": "O que a frase final do texto sugere?", "right": "A combinação de foco, retomada e fechamento convenceu a banca.", "wrong": "A banca decidiu antes da entrevista e ignorou as respostas dele.", "why": "A carta chega depois da entrevista, e o texto mostra que as respostas organizadas impressionaram a banca."}
- ],
- "mission": {
-  "mission": "Em uma entrevista, pedem que você explique por que merece uma vaga em um programa de intercâmbio. Escreva de 4 a 6 frases: dê duas razões, use um exemplo (a case in point), retome o raciocínio após uma interrupção e feche com In closing.",
-  "hint": "Use a case in point para o exemplo, Let me pick up where I left off para retomar e In closing para fechar.",
-  "model": "I'd like to give two reasons, and the first is my commitment to learning. A case in point is the year I studied English every morning before work. Let me pick up where I left off: the second reason is that I want to share what I learn with my community. In closing, this program would help me do that with far greater impact.",
-  "surprise": "A panelist interrupts: \"You've mentioned commitment twice. Can you be more specific about your results?\"",
-  "adapt": "Responda com um resultado concreto e depois retome o fio e feche.",
-  "reply": "Certainly. Within a year I raised my test score by thirty points. Let me pick up where I left off: that result is the reason I'm confident about this program.",
-  "live": "Com o professor, responda por cerca de um minuto a uma pergunta aberta, sem perder o fio e terminando com In closing."
+ {
+  "n": 346,
+  "listen": {
+   "index": 6,
+   "fact": "Para ele, “daily” é forte demais",
+   "distractor": "Para ele, “daily” é fraco demais",
+   "question": "O que o orador diz sobre a palavra “daily”?"
+  },
+  "change": {
+   "source": 6,
+   "old": "strong",
+   "new": "weak",
+   "topic": "O que ele diz sobre a palavra “daily”"
+  },
+  "grammar": {
+   "quote": "I'll grant you that the savings are real. That said, juniors lose daily mentoring.",
+   "variant": "The savings are real, but juniors still lose daily mentoring.",
+   "gap": "I'll grant you that the plan is cheap; ___, it ignores quality.",
+   "right": "that said",
+   "wrong": "moreover",
+   "rule": "I'll grant you that concede um ponto do adversário, e That said introduz a ressalva em contraste. Moreover soma uma ideia na mesma direção e não marca a oposição.",
+   "before": "I'll grant you that the savings are real. That said, juniors lose daily mentoring.",
+   "after": "I'll grant you that the savings are real. That said, juniors lose daily guidance.",
+   "task": "Escreva duas frases: conceda um ponto do adversário com I'll grant you that e apresente a sua ressalva com That said.",
+   "sample": "I'll grant you that remote work is convenient. That said, new employees learn faster beside experienced colleagues.",
+   "change": "Reescreva concedendo um ponto: Cars are useful, but they pollute the city."
+  },
+  "story": "Ines Calderón had chaired the neighborhood council for six years, and she could feel tonight's meeting turning into a brawl. The topic was a protected bike lane on Fulton Street, and the room was divided almost exactly in half. She had promised to be even-handed, which meant enduring both sides without showing a preference.\n\nMr. Park, who ran a hardware store, rose first. \"I contend that losing twelve parking spaces will kill my business.\" A cyclist named Dara offered a sharp counterpoint: two children had been hit on that street in three years. \"I'll grant you that parking matters,\" Dara added. \"That said, a customer who's been hit by a car buys nothing.\"\n\nThe room gasped, and Dara's remark clearly hit a nerve. Mr. Park stood again, red in the face, and began to challenge the accident figures. Ines stepped in before the evening collapsed. \"Let's not split hairs over whether it was two children or three,\" she said. \"Let me play devil's advocate for a moment, and then I'd like each of you to do the same for the other side.\"\n\nIt worked, if only partly. Mr. Park admitted that the danger was real. Dara conceded that deliveries needed a loading zone. The argument cut both ways, and everyone seemed to sense it at once. By ten o'clock the room agreed on a compromise: the lane would be built, and six parking spaces would be kept near the store. Nobody cheered, but nobody shouted either, which Ines privately considered a victory.",
+  "words": "even-handed = imparcial · counterpoint = contra-argumento · split hairs = implicar com minúcias · hit a nerve = tocar num ponto sensível",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um debate acalorado pode chegar a um acordo quando cada lado reconhece pontos do outro.",
+    "wrong": "Um debate só termina bem quando um dos lados vence por votação.",
+    "why": "Ines leva os dois lados a fazer o advogado do diabo; ambos cedem e chegam a um compromisso."
+   },
+   {
+    "q": "Qual foi o compromisso final?",
+    "right": "A ciclovia seria construída, e seis vagas de estacionamento seriam mantidas perto da loja.",
+    "wrong": "A ciclovia seria adiada até que o número exato de acidentes fosse comprovado.",
+    "why": "O texto diz que a faixa seria construída e que seis vagas seriam mantidas perto da loja."
+   },
+   {
+    "q": "Por que Ines considerava a noite uma vitória?",
+    "right": "Ninguém comemorou, mas também ninguém gritou; o conflito foi contido.",
+    "wrong": "Todos concordaram com a ideia dela desde o início.",
+    "why": "O texto diz que ninguém vibrou nem gritou, e isso bastava depois de uma noite de tensão."
+   }
+  ],
+  "mission": {
+   "mission": "Em uma reunião de condomínio, você defende que as reuniões sejam virtuais. Escreva de 4 a 6 frases: defenda a ideia, conceda um ponto contrário (I'll grant you that), acrescente That said e proponha um meio-termo equilibrado.",
+   "hint": "Use I contend that..., I'll grant you that... e That said,... para conceder e reformular; feche com um compromisso.",
+   "model": "I contend that virtual meetings would save residents time and increase attendance. I'll grant you that some neighbors are not comfortable with technology. That said, we could offer a small help session before each call. So what you're saying is that some meetings should stay in person? Fine: let's hold two online meetings and one in person each quarter.",
+   "surprise": "A neighbor says: \"Your argument only helps people who own laptops. Isn't that unfair?\"",
+   "adapt": "Reconheça o ponto e reformule a proposta para incluir quem não tem computador.",
+   "reply": "That hits a nerve, and it's a fair point. We could lend tablets from the lobby and keep a phone line open for anyone who prefers to call in.",
+   "live": "Com o professor, defenda e depois ataque a mesma afirmação, concedendo um ponto e chegando a uma conclusão conjunta."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "I'd rather sit by the window today.",
+   "why": "Ele propõe fazer o advogado do diabo sobre a mentoria por vídeo; a fala seguinte responde que só em parte. Falar do lugar à janela não tem relação com o argumento."
+  },
+  "examples": {}
  },
- "turn": {"index": 4, "offTopic": "The foundation was created in 1998.", "why": "O examinador pede que ela esclareça a coleta de amostras na estação chuvosa; a data de criação da fundação não responde à pergunta."},
- "examples": {}
-},
-{
- "n": 344,
- "listen": {"index": 2, "fact": "O detalhe de apoio foi um número de doze por cento", "distractor": "O detalhe de apoio foi um número de quinze por cento", "question": "Qual foi o detalhe de apoio citado?"},
- "change": {"source": 2, "old": "twelve", "new": "fifteen", "topic": "O número citado como detalhe de apoio"},
- "grammar": {
-  "quote": "but that was just an aside.",
-  "variant": "but that was only a side comment.",
-  "gap": "The dog story was just ___ aside, not the main point.",
-  "right": "an",
-  "wrong": "a",
-  "rule": "Aside começa com som de vogal, então o artigo é an: an aside. Separar o essencial (main point, supporting detail) do acessório (aside) é a base de um bom resumo.",
-  "before": "The main point was health, and the supporting detail was that twelve percent figure.",
-  "after": "The main point was health, and the supporting detail was that fifteen percent figure.",
-  "task": "Escreva um resumo de duas frases de uma palestra, com o main point e um supporting detail.",
-  "sample": "The main point was that cities should invest in green space. The supporting detail was a study showing lower stress levels near parks.",
-  "change": "Reescreva com in a nutshell: The talk was mostly about how cities can save money by planting trees."
+ {
+  "n": 347,
+  "listen": {
+   "index": 7,
+   "fact": "Da última vez escreveram meio-dia no lugar de meia-noite",
+   "distractor": "Da última vez escreveram meia-noite no lugar de meio-dia",
+   "question": "Que erro de horário aconteceu da última vez?"
+  },
+  "change": {
+   "source": 6,
+   "old": "updates",
+   "new": "messages",
+   "topic": "O que não foi instalado"
+  },
+  "grammar": {
+   "quote": "Our app went down at noon, and we're sorry.",
+   "variant": "The app stopped working at noon, and we apologize.",
+   "gap": "Our app went ___ at noon, and we're sorry.",
+   "right": "down",
+   "wrong": "off",
+   "rule": "Go down descreve um sistema que para de funcionar: The app went down. Went off indicaria, por exemplo, um alarme que soa ou uma luz que se apaga. Para um aviso com prazo, a frase curta e direta transmite confiança.",
+   "before": "Our app went down at noon, and we're sorry.",
+   "after": "Our app went down at noon, and we apologize.",
+   "task": "Escreva um aviso de duas frases sobre uma falha de sistema: o que aconteceu e o que os clientes devem fazer.",
+   "sample": "Our website went down at noon, and we're sorry. Please try again after three o'clock.",
+   "change": "Reescreva de forma concisa: It has come to our attention that an outage occurred earlier today."
+  },
+  "story": "At 3:40 on a Thursday afternoon, Tomás Herrera, spokesperson for a school district, learned that a burst pipe had flooded the gym and closed the building for the next day. Parents needed to know by five o'clock, or the morning would be chaos. He was working against the clock, and his rough draft was the kind of thing that made him wince.\n\n\"It has come to our attention that certain irregularities have occurred regarding the facility,\" he had written. It was clunky, it was convoluted, and it said nothing. His colleague Jo leaned over his shoulder. \"Cut the fluff. What happened, what now, who do parents call?\" Tomás deleted everything and started again: \"A pipe burst in the gym. School is closed Friday. Call 555-0142 with questions.\"\n\nIt was succinct, but it read like an order. Jo frowned. \"Terse is fine. Cold isn't. Add one human sentence.\" He wrote, \"We're sorry for the disruption, and we'll update you by noon Friday.\" Then he noticed a line blaming the custodial staff for a late repair. He decided to tone it down to \"The repair had been scheduled for next week,\" which was accurate and less defensive.\n\nWith twenty minutes left, he ran it by the superintendent, who changed one comma and approved it. At 4:52 the message went out. By evening a parent had replied: \"Thank you for being clear.\" Tomás smiled at the screen, reminded that concision was a form of respect.",
+  "words": "rough draft = rascunho · clunky = desajeitado · cut the fluff = cortar a enrolação · tone down = suavizar",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Sob prazo, um comunicado funciona melhor quando é curto, claro e com um tom humano, sem acusar ninguém.",
+    "wrong": "Um comunicado urgente deve ser longo e formal para mostrar que a instituição leva o problema a sério.",
+    "why": "Tomás corta o rascunho confuso, acrescenta uma frase humana e suaviza a linha defensiva, e o resultado é bem recebido."
+   },
+   {
+    "q": "Por que Tomás suavizou a frase sobre o reparo?",
+    "right": "Porque ela culpava a equipe de manutenção e soava defensiva.",
+    "wrong": "Porque a informação sobre o reparo estava incorreta.",
+    "why": "O texto diz que a linha culpava a equipe; a nova versão era exata e menos defensiva."
+   },
+   {
+    "q": "O que a resposta da mãe ou do pai sugere?",
+    "right": "A mensagem atingiu o objetivo: informar com clareza e respeito.",
+    "wrong": "Os pais se queixaram de que o aviso foi curto demais.",
+    "why": "A resposta agradece a clareza, o que confirma que a concisão funcionou."
+   }
+  ],
+  "mission": {
+   "mission": "Uma falha de energia cancelou uma conferência e você precisa escrever o aviso em uma hora. Escreva de 4 a 6 frases: diga o que aconteceu, o que muda, um pedido de desculpas breve e o próximo passo, em tom terse, mas nunca frio.",
+   "hint": "Corte o cut the fluff: uma ideia por frase. Inclua We're sorry e uma data ou horário exato para o próximo passo.",
+   "model": "A power outage closed the venue at ten this morning. Today's sessions are canceled, and we're sorry for the inconvenience. All tickets stay valid for the new date, which is Saturday. We'll email the full schedule by noon tomorrow. Please call our help line if you have questions.",
+   "surprise": "Your editor says: \"This sounds cold. And legal wants it under fifty words.\"",
+   "adapt": "Suavize o tom e reduza o texto sem perder data, motivo e pedido de desculpas.",
+   "reply": "Power outage closed today's sessions, and we're sorry. Tickets remain valid for Saturday, and we'll email details by noon tomorrow.",
+   "live": "Com o professor, escreva em tempo limitado um aviso curto e depois revise: corte, suavize o tom e confira datas e números."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "The printer on the third floor is broken again.",
+   "why": "Ela diz que o rascunho tem duas páginas e que precisam de algo conciso; a resposta concorda com isso. A impressora quebrada não responde à preocupação com o tamanho."
+  },
+  "examples": {}
  },
- "story": "Renata Souza was halfway through her coffee when her director, Mr. Hale, stopped at her desk. \"I heard you attended the lecture on urban noise yesterday. I missed it, and I have a budget meeting in ten minutes. Can you recapitulate it?\" Renata's notes ran to six pages, and she knew the danger. Everything had seemed important while the speaker was talking, including the story about a noisy rooster and a slide nobody could read.\n\nShe could have recited it all, but she had learned that a briefing is a kind of editing. Standing beside him in the hallway, she asked herself one question: what would Mr. Hale actually use? Out went the rooster, the speaker's aside about her commute, and the long list of cities. Those extraneous details could wait. What remained were only pertinent facts.\n\n\"In a nutshell,\" she said, \"the whole talk boils down to this. The main point is that constant noise raises stress, and the supporting detail is a study showing a fourteen percent rise in sick days near the airport. The key takeaway: cheap sound barriers pay for themselves within five years.\"\n\nMr. Hale blinked. \"That's it?\" \"That's it. I can send the full notes if you'd like.\" He shook his head, thanked her, and walked into the meeting repeating her numbers. That afternoon he told the team that Renata was the only person who could turn a ninety-minute lecture into one useful paragraph. She smiled, but privately she knew the trick: saying less required understanding more.",
- "words": "recapitulate = recapitular · extraneous = supérfluo · pertinent = pertinente · boil down to = resumir-se a",
- "questions": [
-  {"q": "Qual é a ideia principal da leitura?", "right": "Um bom resumo separa o essencial do acessório e entrega só o que o ouvinte vai usar.", "wrong": "Um bom resumo repete todas as anotações na ordem em que foram feitas para não perder nada.", "why": "Renata corta o galo, o comentário sobre o trajeto e a lista de cidades, e entrega ponto principal, detalhe e conclusão."},
-  {"q": "Qual foi o detalhe de apoio que Renata citou?", "right": "Um estudo mostrando aumento de quatorze por cento nos dias de doença perto do aeroporto.", "wrong": "Uma lista de cidades com os níveis de ruído mais altos.", "why": "A lista de cidades foi descartada; o supporting detail foi o estudo com os quatorze por cento."},
-  {"q": "O que a última frase do texto sugere?", "right": "Resumir bem exige compreender o assunto a fundo, e não apenas cortar palavras.", "wrong": "Resumir é fácil, porque basta dizer menos do que o palestrante.", "why": "Renata percebe que dizer menos exigia entender mais; cortar sem compreender não produziria um resumo útil."}
- ],
- "mission": {
-  "mission": "Você assistiu a uma palestra de uma hora sobre trabalho remoto e precisa resumi-la a um colega. Escreva de 4 a 6 frases: main point, um supporting detail, um aside que você deixou de lado e o key takeaway.",
-  "hint": "Use In a nutshell, The main point was..., The supporting detail was... e The key takeaway is...",
-  "model": "In a nutshell, the talk was about keeping remote teams connected. The main point was that short daily check-ins reduce misunderstandings. The supporting detail was a survey showing that teams with check-ins missed fewer deadlines. The speaker also told a long story about her cat, but that was just an aside. The key takeaway is simple: a five-minute call each morning costs little and saves a lot.",
-  "surprise": "Your colleague asks: \"You skipped the part about salaries. Wasn't that important?\"",
-  "adapt": "Explique por que você deixou o assunto de lado ou inclua-o em uma frase curta.",
-  "reply": "Good question. The salary slide was extraneous to the main point, but if you'd like, the short version is that remote pay was roughly equal.",
-  "live": "Com o professor, resuma em 30 segundos um texto curto que ele ler, separando main point, supporting detail e aside."
+ {
+  "n": 348,
+  "listen": {
+   "index": 7,
+   "fact": "Ele encontrou três erros que cometia havia anos",
+   "distractor": "Ele encontrou trinta erros na redação da semana passada",
+   "question": "O que ele achou na semana passada?"
+  },
+  "change": {
+   "source": 9,
+   "old": "Thursday",
+   "new": "Friday",
+   "topic": "O dia em que ele levará a lista para a aula"
+  },
+  "grammar": {
+   "quote": "I attended the lecture.",
+   "variant": "I went to the lecture.",
+   "gap": "Yesterday I ___ the lecture on climate change.",
+   "right": "attended",
+   "wrong": "assisted",
+   "rule": "Assistir no sentido de estar presente em um evento é attend em inglês. Assist significa ajudar, então é um falso cognato clássico para falantes de português.",
+   "before": "I like music very much.",
+   "after": "I like jazz very much.",
+   "task": "Escreva duas frases em inglês: uma com attend no sentido de assistir a um evento e outra mostrando a ordem correta de palavras com very much.",
+   "sample": "I attended a conference last week. I like the speakers very much.",
+   "change": "Corrija o falso cognato: I assisted the meeting on Monday."
+  },
+  "story": "Lívia Tavares, a senior engineer from Belo Horizonte, was proud of her English. She led calls with clients in Chicago, wrote long reports, and rarely needed a dictionary. So she was surprised when a client replied to one of her emails with a polite question: \"Did you mean that we might meet next year?\"\n\nShe reread her message. \"Eventually we can meet tomorrow,\" she had written. In Portuguese, eventualmente means \"possibly,\" so the sentence felt natural to her. In English, however, \"eventually\" means \"in the end, after a long time.\" It was a classic false friend, and the misuse had sent the client into confusion. Worse, it was not the first time. Lívia remembered other habitual slips, like \"I am agree\" and \"I like very much coffee,\" the kind of interference that fluent speakers carry over from their first language without noticing.\n\nShe decided to study her own errors. For two weeks she kept a notebook, copying each correction her colleague Mr. Ford left in the margins. The pattern was clear: most mistakes came from literal translation, and some had become fossilized after years of repetition. Word order was the hardest; a phrase like \"I like coffee very much\" still did not feel like second nature.\n\nHer plan was modest. Before sending any important email, she would look for three suspicious structures and rephrase them. Months later, the same Chicago client wrote, \"Your English is excellent.\" Lívia laughed. It was good, she thought, but only because she had learned to doubt her first instinct.",
+  "words": "false friend = falso cognato · fossilized = fossilizado · carry over = transferir · second nature = algo natural",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Mesmo falantes fluentes repetem erros vindos do português, e registrar esses erros ajuda a corrigi-los.",
+    "wrong": "Falantes fluentes deixam de cometer erros quando passam a trabalhar com clientes estrangeiros.",
+    "why": "Lívia percebe os erros habituais, cria um caderno e revisa as estruturas suspeitas antes de enviar e-mails."
+   },
+   {
+    "q": "Por que o cliente ficou confuso com a frase dela?",
+    "right": "Eventually em inglês significa no fim de um longo tempo, não possivelmente.",
+    "wrong": "O e-mail tinha erros de ortografia que o impediam de entender a data.",
+    "why": "O texto explica que eventualmente e eventually são falsos cognatos e têm sentidos diferentes."
+   },
+   {
+    "q": "O que a última frase do texto sugere?",
+    "right": "O inglês dela melhorou porque aprendeu a duvidar dos instintos vindos do português.",
+    "wrong": "O inglês dela já era perfeito e nunca precisou de correção.",
+    "why": "A frase final liga a melhora ao hábito de duvidar da primeira intuição e revisar."
+   }
+  ],
+  "mission": {
+   "mission": "Você quer ajudar um colega brasileiro que comete erros típicos em inglês. Escreva de 4 a 6 frases: explique um falso cognato, mostre uma ordem de palavras errada e a correta e sugira um hábito para evitar erros fossilizados.",
+   "hint": "Use The word X is a false friend, a common mistake is... e One habit that helps is...",
+   "model": "Attend is a false friend of assistir: in English, assist means help. A common mistake is saying I like very much pizza; the correct order is I like pizza very much. Some errors become fossilized because people repeat them for years. One habit that helps is keeping a list of your mistakes and reviewing it every Sunday.",
+   "surprise": "Your colleague objects: \"But everyone understands me anyway. Why bother fixing this?\"",
+   "adapt": "Responda com um argumento sobre clareza e profissionalismo, sem ofender.",
+   "reply": "People may understand you, but small errors can distract clients and weaken your message. Fixing them takes little time and makes you sound more professional.",
+   "live": "Com o professor, liste três erros típicos seus, diga a versão correta e explique a causa (interferência do português)."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "My essay was about climate change.",
+   "why": "A professora pergunta o que aconteceu na frase I am agree; a resposta correta explica a interferência do português. O tema da redação não responde à pergunta."
+  },
+  "examples": {}
  },
- "turn": {"index": 0, "offTopic": "I'll take the next train to the airport.", "why": "Ela pergunta o que o colega anotou; a resposta seguinte diz que tudo se resume a três pontos. Falar do trem para o aeroporto não responde ao que foi perguntado."},
- "examples": {}
-},
-{
- "n": 345,
- "listen": {"index": 3, "fact": "Ele prometeu quinhentos empregos", "distractor": "Ele prometeu cinco mil empregos", "question": "Qual foi o fato apontado sobre a promessa do candidato?"},
- "change": {"source": 5, "old": "four", "new": "six", "topic": "Quantas respostas evasivas ele deu"},
- "grammar": {
-  "quote": "The fact is he promised five hundred jobs",
-  "variant": "He promised five hundred jobs; that is a fact.",
-  "gap": "The fact is ___ he promised five hundred jobs.",
-  "right": "that",
-  "wrong": "what",
-  "rule": "Depois de The fact is, a informação vem em uma oração com that: The fact is that he promised... Separar The fact is de The opinion is ajuda a distinguir o que foi dito do que é interpretação.",
-  "before": "The fact is he promised five hundred jobs; the opinion is that he'll deliver them.",
-  "after": "The fact is he promised five hundred jobs; the opinion is that he'll keep them.",
-  "task": "Escreva duas frases sobre um discurso que você ouviu: uma com The fact is e outra com The opinion is.",
-  "sample": "The fact is that the mayor promised lower taxes. The opinion is that he won't be able to afford it.",
-  "change": "Reescreva com The fact is that: He cut the budget by ten percent, and I think that was a mistake."
+ {
+  "n": 349,
+  "listen": {
+   "index": 6,
+   "fact": "A professora diz que ele tem jeito para gramática",
+   "distractor": "A professora diz que ele tem jeito para pronúncia",
+   "question": "Para que a professora diz que ele tem jeito?"
+  },
+  "change": {
+   "source": 8,
+   "old": "five",
+   "new": "ten",
+   "topic": "Quantos minutos por dia ele deve repetir um falante"
+  },
+  "grammar": {
+   "quote": "A lucid sentence with the exact word beats three fancy ones.",
+   "variant": "One clear sentence with the right word is better than three showy ones.",
+   "gap": "A clear sentence with the exact word ___ three fancy ones.",
+   "right": "beats",
+   "wrong": "beat",
+   "rule": "O sujeito A clear sentence é singular, então o verbo na terceira pessoa leva -s: beats. A ideia central é que precisão vale mais que quantidade de palavras difíceis.",
+   "before": "A lucid sentence with the exact word beats three fancy ones.",
+   "after": "A lucid sentence with the right word beats three fancy ones.",
+   "task": "Escreva duas frases: uma versão pomposa e uma versão clara e idiomática da mesma ideia.",
+   "sample": "I shall commence the presentation forthwith. I'll start the presentation now.",
+   "change": "Reescreva de modo mais natural: I wish to inform you that I shall be late."
+  },
+  "story": "Ravi Menon was the best writer in his engineering department, or so everyone said. His reports were flawless, and his vocabulary was enormous. So he was puzzled when his friend Alma, a radio producer, winced while reading the draft of the toast he planned to give at her wedding. \"It's erudite,\" she said kindly. \"It's also a little like being hugged by a dictionary.\"\n\nRavi bristled. He had worked for hours to choose words like \"felicitous\" and \"propitious.\" But Alma's aunt, a retired editor named Mrs. Ortega, agreed. \"Sophistication isn't length,\" she told him over tea. \"You have a knack for structure. What you need now is an ear for tone.\" She suggested he read his draft aloud and mark every word he would never say to a friend.\n\nIt was humbling. Out went \"felicitous\"; in came \"lucky.\" He replaced a long sentence with three short ones, then ended on a longer one, letting the rhythm do the work. Most of all, he learned that finesse and subtlety lived in small choices, like one precise adverb instead of three showy adjectives.\n\nAt the reception he stood, breathed, and told a story about Alma burning the toast on their first date. He waited a beat before the punchline. The room roared. Ravi, who had always believed that humor was for other people, realized that he had just landed a joke. Later Mrs. Ortega raised her glass. \"Idiomatic, warm, and lucid,\" she said. \"That, my dear, is the difference.\"",
+  "words": "erudite = erudito · a knack for = jeito para · an ear for = ouvido para · land a joke = acertar uma piada",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Refinamento no idioma vem de precisão, ritmo e naturalidade, não de palavras raras.",
+    "wrong": "Para soar avançado, é melhor usar o vocabulário mais raro possível em cada frase.",
+    "why": "Ravi abandona palavras pomposas, usa frases claras e ritmo variado, e o brinde é um sucesso."
+   },
+   {
+    "q": "O que a tia de Alma recomendou que Ravi fizesse?",
+    "right": "Ler o rascunho em voz alta e marcar toda palavra que ele nunca diria a um amigo.",
+    "wrong": "Decorar uma lista de palavras eruditas para usar no discurso.",
+    "why": "O texto diz que ela sugeriu a leitura em voz alta e a marcação de palavras que ele não diria a um amigo."
+   },
+   {
+    "q": "O que a última cena sugere sobre Ravi?",
+    "right": "Ele percebeu que humor e naturalidade também se treinam, e não eram um dom de outras pessoas.",
+    "wrong": "Ele concluiu que sua escrita formal continuava sendo a melhor em qualquer situação.",
+    "why": "Ele acertou a piada depois de treinar o tom, e isso desmente a crença de que humor era só para os outros."
+   }
+  ],
+  "mission": {
+   "mission": "Você quer melhorar seu inglês de C1 para o C2. Escreva de 4 a 6 frases: reescreva uma frase pomposa de modo idiomático, explique a diferença e proponha um hábito diário para treinar o ouvido para o tom.",
+   "hint": "Use Instead of..., I would say..., e mencione sophistication, rhythm ou shadowing para o hábito.",
+   "model": "Instead of I shall commence the meeting forthwith, I would say Let's start the meeting now. The second version is more idiomatic and just as polite. Sophistication means choosing the exact word, not the longest one. To train my ear for tone, I'll shadow a podcast speaker for ten minutes every morning and note one subtlety each day.",
+   "surprise": "A friend says: \"But formal words make you look smarter. Why drop them?\"",
+   "adapt": "Responda com um exemplo de quando a palavra formal é adequada e quando não é.",
+   "reply": "Formal words are fine in a legal contract or a research paper. In conversation, though, a lucid, natural sentence sounds smarter than a showy one.",
+   "live": "Com o professor, escolha uma frase pomposa e reescreva-a de três modos: formal, neutro e coloquial."
+  },
+  "turn": {
+   "index": 3,
+   "offTopic": "I'll have a black coffee and a muffin, please.",
+   "why": "Kenji pergunta se deve trocar commence por start em situações informais; a professora responde que normalmente sim. Fazer o pedido de café não responde à pergunta."
+  },
+  "examples": {}
  },
- "story": "Bianca Moreno volunteered at the town hall meeting expecting to hand out name tags, but the organizers needed a fact-checker and she had a laptop. The mayoral candidate, Warren Pike, spoke for forty minutes with the confidence of someone who had never been interrupted. He promised safer streets, cheaper rent, and a brighter future. Many of them sounded like empty promises, but the crowd applauded each line.\n\nBianca, however, kept a running tally. He had offered no figures, and when a reporter asked how he would pay for the new buses, he chose to sidestep the question with a story about his grandfather's hardware store. Asked again, he began to equivocate. \"We'll look at every option,\" he said, \"and we'll see.\" It was double talk, polished and pleasant.\n\nDuring the break, a retired teacher leaned over. \"He's a demagogue, plain and simple. And that line about 'real neighborhood values' is a dog whistle.\" Bianca hesitated. It would be easy to agree and even easier to post the accusation online. But she had no proof of his motives, only a suspicion of a hidden agenda, and the difference mattered.\n\nShe wrote instead what she could verify: three promises, zero funding sources, and one dodged question. She labeled the rest, gently, as her interpretation. The post drew fewer likes than an angry one would have, but the next morning Pike's office called to dispute a single number, and she could show the recording. Facts, she decided, were a sturdier weapon than insinuation.",
- "words": "sidestep the question = fugir da pergunta · equivocate = enrolar · dog whistle = mensagem cifrada · hidden agenda = agenda oculta",
- "questions": [
-  {"q": "Qual é a ideia principal da leitura?", "right": "Ao avaliar um discurso, é mais sólido publicar o que se pode comprovar e rotular o resto como interpretação.", "wrong": "Para vencer uma eleição, basta acusar o adversário de ter uma agenda oculta.", "why": "Bianca decide publicar apenas fatos verificáveis e marcar suas suspeitas como interpretação, e isso resiste à contestação."},
-  {"q": "Como o candidato reagiu à pergunta sobre os ônibus?", "right": "Contornou a pergunta com uma história da loja do avô e depois respondeu de forma vaga.", "wrong": "Apresentou um plano detalhado com os valores de cada linha.", "why": "O texto diz que ele fugiu da pergunta e, quando insistiram, passou a enrolar com um veremos."},
-  {"q": "Por que Bianca não repetiu a acusação da professora aposentada?", "right": "Ela não tinha provas das intenções dele, apenas uma suspeita.", "wrong": "Ela achava que o candidato era honesto e queria apoiá-lo.", "why": "A diferença entre provar e suspeitar é o centro do dilema: ela escolhe só o que pode verificar."}
- ],
- "mission": {
-  "mission": "Você ouviu o discurso de um político e quer comentá-lo em um post. Escreva de 4 a 6 frases: um fato verificável, uma opinião claramente marcada, uma pergunta que ele evitou e o que você faria para conferir.",
-  "hint": "Use The fact is that..., In my opinion... e He chose to sidestep the question about... para separar o que é dito do que é interpretado.",
-  "model": "The fact is that the candidate promised to build two hundred homes. In my opinion, that number is unrealistic without a funding plan. When a reporter asked about the budget, he chose to sidestep the question and praise volunteers. I'll check the city's records and compare his numbers before I draw any conclusions.",
-  "surprise": "A reader comments: \"You're just biased. Everyone knows he has a hidden agenda.\"",
-  "adapt": "Responda ao comentário sem acusar ninguém; explique a diferença entre prova e suspeita.",
-  "reply": "I understand the suspicion, but I can only report what I can verify. If you have evidence of his motives, please share it, and I'll check it.",
-  "live": "Com o professor, ouça um trecho curto e classifique cada afirmação como fato, opinião ou sugestão implícita."
- },
- "turn": {"index": 4, "offTopic": "I'd love to try the lemonade on that table.", "why": "Ele comentou que a resposta sobre o orçamento foi pura conversa dúbia; a fala seguinte conta as respostas evasivas. Falar de limonada não responde a isso."},
- "examples": {}
-},
-{
- "n": 346,
- "listen": {"index": 6, "fact": "O número correto era quarenta por cento", "distractor": "O número correto era trinta por cento", "question": "Que correção o orador faz?"},
- "change": {"source": 6, "old": "forty", "new": "thirty", "topic": "O número que ele corrige"},
- "grammar": {
-  "quote": "I'll grant you that the savings are real. That said, juniors lose daily mentoring.",
-  "variant": "The savings are real, but juniors still lose daily mentoring.",
-  "gap": "I'll grant you that the plan is cheap; ___, it ignores quality.",
-  "right": "that said",
-  "wrong": "moreover",
-  "rule": "I'll grant you that concede um ponto do adversário, e That said introduz a ressalva em contraste. Moreover soma uma ideia na mesma direção e não marca a oposição.",
-  "before": "I'll grant you that the savings are real. That said, juniors lose daily mentoring.",
-  "after": "I'll grant you that the savings are real. That said, juniors lose daily guidance.",
-  "task": "Escreva duas frases: conceda um ponto do adversário com I'll grant you that e apresente a sua ressalva com That said.",
-  "sample": "I'll grant you that remote work is convenient. That said, new employees learn faster beside experienced colleagues.",
-  "change": "Reescreva concedendo um ponto: Cars are useful, but they pollute the city."
- },
- "story": "Ines Calderón had chaired the neighborhood council for six years, and she could feel tonight's meeting turning into a brawl. The topic was a protected bike lane on Fulton Street, and the room was divided almost exactly in half. She had promised to be even-handed, which meant enduring both sides without showing a preference.\n\nMr. Park, who ran a hardware store, rose first. \"I contend that losing twelve parking spaces will kill my business.\" A cyclist named Dara offered a sharp counterpoint: two children had been hit on that street in three years. \"I'll grant you that parking matters,\" Dara added. \"That said, a customer who's been hit by a car buys nothing.\"\n\nThe room gasped, and Dara's remark clearly hit a nerve. Mr. Park stood again, red in the face, and began to challenge the accident figures. Ines stepped in before the evening collapsed. \"Let's not split hairs over whether it was two children or three,\" she said. \"Let me play devil's advocate for a moment, and then I'd like each of you to do the same for the other side.\"\n\nIt worked, if only partly. Mr. Park admitted that the danger was real. Dara conceded that deliveries needed a loading zone. The argument cut both ways, and everyone seemed to sense it at once. By ten o'clock the room agreed on a compromise: the lane would be built, and six parking spaces would be kept near the store. Nobody cheered, but nobody shouted either, which Ines privately considered a victory.",
- "words": "even-handed = imparcial · counterpoint = contra-argumento · split hairs = implicar com minúcias · hit a nerve = tocar num ponto sensível",
- "questions": [
-  {"q": "Qual é a ideia principal da leitura?", "right": "Um debate acalorado pode chegar a um acordo quando cada lado reconhece pontos do outro.", "wrong": "Um debate só termina bem quando um dos lados vence por votação.", "why": "Ines leva os dois lados a fazer o advogado do diabo; ambos cedem e chegam a um compromisso."},
-  {"q": "Qual foi o compromisso final?", "right": "A ciclovia seria construída, e seis vagas de estacionamento seriam mantidas perto da loja.", "wrong": "A ciclovia seria adiada até que o número exato de acidentes fosse comprovado.", "why": "O texto diz que a faixa seria construída e que seis vagas seriam mantidas perto da loja."},
-  {"q": "Por que Ines considerava a noite uma vitória?", "right": "Ninguém comemorou, mas também ninguém gritou; o conflito foi contido.", "wrong": "Todos concordaram com a ideia dela desde o início.", "why": "O texto diz que ninguém vibrou nem gritou, e isso bastava depois de uma noite de tensão."}
- ],
- "mission": {
-  "mission": "Em uma reunião de condomínio, você defende que as reuniões sejam virtuais. Escreva de 4 a 6 frases: defenda a ideia, conceda um ponto contrário (I'll grant you that), acrescente That said e proponha um meio-termo equilibrado.",
-  "hint": "Use I contend that..., I'll grant you that... e That said,... para conceder e reformular; feche com um compromisso.",
-  "model": "I contend that virtual meetings would save residents time and increase attendance. I'll grant you that some neighbors are not comfortable with technology. That said, we could offer a small help session before each call. So what you're saying is that some meetings should stay in person? Fine: let's hold two online meetings and one in person each quarter.",
-  "surprise": "A neighbor says: \"Your argument only helps people who own laptops. Isn't that unfair?\"",
-  "adapt": "Reconheça o ponto e reformule a proposta para incluir quem não tem computador.",
-  "reply": "That hits a nerve, and it's a fair point. We could lend tablets from the lobby and keep a phone line open for anyone who prefers to call in.",
-  "live": "Com o professor, defenda e depois ataque a mesma afirmação, concedendo um ponto e chegando a uma conclusão conjunta."
- },
- "turn": {"index": 2, "offTopic": "I'd rather sit by the window today.", "why": "Ele propõe fazer o advogado do diabo sobre a mentoria por vídeo; a fala seguinte responde que só em parte. Falar do lugar à janela não tem relação com o argumento."},
- "examples": {}
-},
-{
- "n": 347,
- "listen": {"index": 7, "fact": "Da última vez escreveram meio-dia no lugar de meia-noite", "distractor": "Da última vez escreveram meia-noite no lugar de meio-dia", "question": "Que erro de horário aconteceu da última vez?"},
- "change": {"source": 6, "old": "updates", "new": "messages", "topic": "O que não foi instalado"},
- "grammar": {
-  "quote": "Our app went down at noon, and we're sorry.",
-  "variant": "The app stopped working at noon, and we apologize.",
-  "gap": "Our app went ___ at noon, and we're sorry.",
-  "right": "down",
-  "wrong": "off",
-  "rule": "Go down descreve um sistema que para de funcionar: The app went down. Went off indicaria, por exemplo, um alarme que soa ou uma luz que se apaga. Para um aviso com prazo, a frase curta e direta transmite confiança.",
-  "before": "Our app went down at noon, and we're sorry.",
-  "after": "Our app went down at noon, and we apologize.",
-  "task": "Escreva um aviso de duas frases sobre uma falha de sistema: o que aconteceu e o que os clientes devem fazer.",
-  "sample": "Our website went down at noon, and we're sorry. Please try again after three o'clock.",
-  "change": "Reescreva de forma concisa: It has come to our attention that an outage occurred earlier today."
- },
- "story": "At 3:40 on a Thursday afternoon, Tomás Herrera, spokesperson for a school district, learned that a burst pipe had flooded the gym and closed the building for the next day. Parents needed to know by five o'clock, or the morning would be chaos. He was working against the clock, and his rough draft was the kind of thing that made him wince.\n\n\"It has come to our attention that certain irregularities have occurred regarding the facility,\" he had written. It was clunky, it was convoluted, and it said nothing. His colleague Jo leaned over his shoulder. \"Cut the fluff. What happened, what now, who do parents call?\" Tomás deleted everything and started again: \"A pipe burst in the gym. School is closed Friday. Call 555-0142 with questions.\"\n\nIt was succinct, but it read like an order. Jo frowned. \"Terse is fine. Cold isn't. Add one human sentence.\" He wrote, \"We're sorry for the disruption, and we'll update you by noon Friday.\" Then he noticed a line blaming the custodial staff for a late repair. He decided to tone it down to \"The repair had been scheduled for next week,\" which was accurate and less defensive.\n\nWith twenty minutes left, he ran it by the superintendent, who changed one comma and approved it. At 4:52 the message went out. By evening a parent had replied: \"Thank you for being clear.\" Tomás smiled at the screen, reminded that concision was a form of respect.",
- "words": "rough draft = rascunho · clunky = desajeitado · cut the fluff = cortar a enrolação · tone down = suavizar",
- "questions": [
-  {"q": "Qual é a ideia principal da leitura?", "right": "Sob prazo, um comunicado funciona melhor quando é curto, claro e com um tom humano, sem acusar ninguém.", "wrong": "Um comunicado urgente deve ser longo e formal para mostrar que a instituição leva o problema a sério.", "why": "Tomás corta o rascunho confuso, acrescenta uma frase humana e suaviza a linha defensiva, e o resultado é bem recebido."},
-  {"q": "Por que Tomás suavizou a frase sobre o reparo?", "right": "Porque ela culpava a equipe de manutenção e soava defensiva.", "wrong": "Porque a informação sobre o reparo estava incorreta.", "why": "O texto diz que a linha culpava a equipe; a nova versão era exata e menos defensiva."},
-  {"q": "O que a resposta da mãe ou do pai sugere?", "right": "A mensagem atingiu o objetivo: informar com clareza e respeito.", "wrong": "Os pais se queixaram de que o aviso foi curto demais.", "why": "A resposta agradece a clareza, o que confirma que a concisão funcionou."}
- ],
- "mission": {
-  "mission": "Uma falha de energia cancelou uma conferência e você precisa escrever o aviso em uma hora. Escreva de 4 a 6 frases: diga o que aconteceu, o que muda, um pedido de desculpas breve e o próximo passo, em tom terse, mas nunca frio.",
-  "hint": "Corte o cut the fluff: uma ideia por frase. Inclua We're sorry e uma data ou horário exato para o próximo passo.",
-  "model": "A power outage closed the venue at ten this morning. Today's sessions are canceled, and we're sorry for the inconvenience. All tickets stay valid for the new date, which is Saturday. We'll email the full schedule by noon tomorrow. Please call our help line if you have questions.",
-  "surprise": "Your editor says: \"This sounds cold. And legal wants it under fifty words.\"",
-  "adapt": "Suavize o tom e reduza o texto sem perder data, motivo e pedido de desculpas.",
-  "reply": "Power outage closed today's sessions, and we're sorry. Tickets remain valid for Saturday, and we'll email details by noon tomorrow.",
-  "live": "Com o professor, escreva em tempo limitado um aviso curto e depois revise: corte, suavize o tom e confira datas e números."
- },
- "turn": {"index": 0, "offTopic": "The printer on the third floor is broken again.", "why": "Ela diz que o rascunho tem duas páginas e que precisam de algo conciso; a resposta concorda com isso. A impressora quebrada não responde à preocupação com o tamanho."},
- "examples": {}
-},
-{
- "n": 348,
- "listen": {"index": 7, "fact": "Ele encontrou três erros que cometia havia anos", "distractor": "Ele encontrou trinta erros na redação da semana passada", "question": "O que ele achou na semana passada?"},
- "change": {"source": 9, "old": "Thursday", "new": "Friday", "topic": "O dia em que ele levará a lista para a aula"},
- "grammar": {
-  "quote": "I attended the lecture.",
-  "variant": "I went to the lecture.",
-  "gap": "Yesterday I ___ the lecture on climate change.",
-  "right": "attended",
-  "wrong": "assisted",
-  "rule": "Assistir no sentido de estar presente em um evento é attend em inglês. Assist significa ajudar, então é um falso cognato clássico para falantes de português.",
-  "before": "I like music very much.",
-  "after": "I like jazz very much.",
-  "task": "Escreva duas frases em inglês: uma com attend no sentido de assistir a um evento e outra mostrando a ordem correta de palavras com very much.",
-  "sample": "I attended a conference last week. I like the speakers very much.",
-  "change": "Corrija o falso cognato: I assisted the meeting on Monday."
- },
- "story": "Lívia Tavares, a senior engineer from Belo Horizonte, was proud of her English. She led calls with clients in Chicago, wrote long reports, and rarely needed a dictionary. So she was surprised when a client replied to one of her emails with a polite question: \"Did you mean that we might meet next year?\"\n\nShe reread her message. \"Eventually we can meet tomorrow,\" she had written. In Portuguese, eventualmente means \"possibly,\" so the sentence felt natural to her. In English, however, \"eventually\" means \"in the end, after a long time.\" It was a classic false friend, and the misuse had sent the client into confusion. Worse, it was not the first time. Lívia remembered other habitual slips, like \"I am agree\" and \"I like very much coffee,\" the kind of interference that fluent speakers carry over from their first language without noticing.\n\nShe decided to study her own errors. For two weeks she kept a notebook, copying each correction her colleague Mr. Ford left in the margins. The pattern was clear: most mistakes came from literal translation, and some had become fossilized after years of repetition. Word order was the hardest; a phrase like \"I like coffee very much\" still did not feel like second nature.\n\nHer plan was modest. Before sending any important email, she would look for three suspicious structures and rephrase them. Months later, the same Chicago client wrote, \"Your English is excellent.\" Lívia laughed. It was good, she thought, but only because she had learned to doubt her first instinct.",
- "words": "false friend = falso cognato · fossilized = fossilizado · carry over = transferir · second nature = algo natural",
- "questions": [
-  {"q": "Qual é a ideia principal da leitura?", "right": "Mesmo falantes fluentes repetem erros vindos do português, e registrar esses erros ajuda a corrigi-los.", "wrong": "Falantes fluentes deixam de cometer erros quando passam a trabalhar com clientes estrangeiros.", "why": "Lívia percebe os erros habituais, cria um caderno e revisa as estruturas suspeitas antes de enviar e-mails."},
-  {"q": "Por que o cliente ficou confuso com a frase dela?", "right": "Eventually em inglês significa no fim de um longo tempo, não possivelmente.", "wrong": "O e-mail tinha erros de ortografia que o impediam de entender a data.", "why": "O texto explica que eventualmente e eventually são falsos cognatos e têm sentidos diferentes."},
-  {"q": "O que a última frase do texto sugere?", "right": "O inglês dela melhorou porque aprendeu a duvidar dos instintos vindos do português.", "wrong": "O inglês dela já era perfeito e nunca precisou de correção.", "why": "A frase final liga a melhora ao hábito de duvidar da primeira intuição e revisar."}
- ],
- "mission": {
-  "mission": "Você quer ajudar um colega brasileiro que comete erros típicos em inglês. Escreva de 4 a 6 frases: explique um falso cognato, mostre uma ordem de palavras errada e a correta e sugira um hábito para evitar erros fossilizados.",
-  "hint": "Use The word X is a false friend, a common mistake is... e One habit that helps is...",
-  "model": "Attend is a false friend of assistir: in English, assist means help. A common mistake is saying I like very much pizza; the correct order is I like pizza very much. Some errors become fossilized because people repeat them for years. One habit that helps is keeping a list of your mistakes and reviewing it every Sunday.",
-  "surprise": "Your colleague objects: \"But everyone understands me anyway. Why bother fixing this?\"",
-  "adapt": "Responda com um argumento sobre clareza e profissionalismo, sem ofender.",
-  "reply": "People may understand you, but small errors can distract clients and weaken your message. Fixing them takes little time and makes you sound more professional.",
-  "live": "Com o professor, liste três erros típicos seus, diga a versão correta e explique a causa (interferência do português)."
- },
- "turn": {"index": 0, "offTopic": "My essay was about climate change.", "why": "A professora pergunta o que aconteceu na frase I am agree; a resposta correta explica a interferência do português. O tema da redação não responde à pergunta."},
- "examples": {}
-},
-{
- "n": 349,
- "listen": {"index": 6, "fact": "A professora diz que ele tem jeito para gramática", "distractor": "A professora diz que ele tem jeito para pronúncia", "question": "Para que a professora diz que ele tem jeito?"},
- "change": {"source": 8, "old": "five", "new": "ten", "topic": "Quantos minutos por dia ele deve repetir um falante"},
- "grammar": {
-  "quote": "A lucid sentence with the exact word beats three fancy ones.",
-  "variant": "One clear sentence with the right word is better than three showy ones.",
-  "gap": "A clear sentence with the exact word ___ three fancy ones.",
-  "right": "beats",
-  "wrong": "beat",
-  "rule": "O sujeito A clear sentence é singular, então o verbo na terceira pessoa leva -s: beats. A ideia central é que precisão vale mais que quantidade de palavras difíceis.",
-  "before": "A lucid sentence with the exact word beats three fancy ones.",
-  "after": "A lucid sentence with the right word beats three fancy ones.",
-  "task": "Escreva duas frases: uma versão pomposa e uma versão clara e idiomática da mesma ideia.",
-  "sample": "I shall commence the presentation forthwith. I'll start the presentation now.",
-  "change": "Reescreva de modo mais natural: I wish to inform you that I shall be late."
- },
- "story": "Ravi Menon was the best writer in his engineering department, or so everyone said. His reports were flawless, and his vocabulary was enormous. So he was puzzled when his friend Alma, a radio producer, winced while reading the draft of the toast he planned to give at her wedding. \"It's erudite,\" she said kindly. \"It's also a little like being hugged by a dictionary.\"\n\nRavi bristled. He had worked for hours to choose words like \"felicitous\" and \"propitious.\" But Alma's aunt, a retired editor named Mrs. Ortega, agreed. \"Sophistication isn't length,\" she told him over tea. \"You have a knack for structure. What you need now is an ear for tone.\" She suggested he read his draft aloud and mark every word he would never say to a friend.\n\nIt was humbling. Out went \"felicitous\"; in came \"lucky.\" He replaced a long sentence with three short ones, then ended on a longer one, letting the rhythm do the work. Most of all, he learned that finesse and subtlety lived in small choices, like one precise adverb instead of three showy adjectives.\n\nAt the reception he stood, breathed, and told a story about Alma burning the toast on their first date. He waited a beat before the punchline. The room roared. Ravi, who had always believed that humor was for other people, realized that he had just landed a joke. Later Mrs. Ortega raised her glass. \"Idiomatic, warm, and lucid,\" she said. \"That, my dear, is the difference.\"",
- "words": "erudite = erudito · a knack for = jeito para · an ear for = ouvido para · land a joke = acertar uma piada",
- "questions": [
-  {"q": "Qual é a ideia principal da leitura?", "right": "Refinamento no idioma vem de precisão, ritmo e naturalidade, não de palavras raras.", "wrong": "Para soar avançado, é melhor usar o vocabulário mais raro possível em cada frase.", "why": "Ravi abandona palavras pomposas, usa frases claras e ritmo variado, e o brinde é um sucesso."},
-  {"q": "O que a tia de Alma recomendou que Ravi fizesse?", "right": "Ler o rascunho em voz alta e marcar toda palavra que ele nunca diria a um amigo.", "wrong": "Decorar uma lista de palavras eruditas para usar no discurso.", "why": "O texto diz que ela sugeriu a leitura em voz alta e a marcação de palavras que ele não diria a um amigo."},
-  {"q": "O que a última cena sugere sobre Ravi?", "right": "Ele percebeu que humor e naturalidade também se treinam, e não eram um dom de outras pessoas.", "wrong": "Ele concluiu que sua escrita formal continuava sendo a melhor em qualquer situação.", "why": "Ele acertou a piada depois de treinar o tom, e isso desmente a crença de que humor era só para os outros."}
- ],
- "mission": {
-  "mission": "Você quer melhorar seu inglês de C1 para o C2. Escreva de 4 a 6 frases: reescreva uma frase pomposa de modo idiomático, explique a diferença e proponha um hábito diário para treinar o ouvido para o tom.",
-  "hint": "Use Instead of..., I would say..., e mencione sophistication, rhythm ou shadowing para o hábito.",
-  "model": "Instead of I shall commence the meeting forthwith, I would say Let's start the meeting now. The second version is more idiomatic and just as polite. Sophistication means choosing the exact word, not the longest one. To train my ear for tone, I'll shadow a podcast speaker for ten minutes every morning and note one subtlety each day.",
-  "surprise": "A friend says: \"But formal words make you look smarter. Why drop them?\"",
-  "adapt": "Responda com um exemplo de quando a palavra formal é adequada e quando não é.",
-  "reply": "Formal words are fine in a legal contract or a research paper. In conversation, though, a lucid, natural sentence sounds smarter than a showy one.",
-  "live": "Com o professor, escolha uma frase pomposa e reescreva-a de três modos: formal, neutro e coloquial."
- },
- "turn": {"index": 3, "offTopic": "I'll have a black coffee and a muffin, please.", "why": "Kenji pergunta se deve trocar commence por start em situações informais; a professora responde que normalmente sim. Fazer o pedido de café não responde à pergunta."},
- "examples": {}
-},
-{
- "n": 350,
- "listen": {"index": 4, "fact": "Eles estudaram até as duas da manhã para o simulado do C1", "distractor": "Eles estudaram até a meia-noite para o simulado do C1", "question": "Até que horas estudaram na noite lembrada?"},
- "change": {"source": 4, "old": "two", "new": "three", "topic": "A hora em que terminaram de estudar"},
- "grammar": {
-  "quote": "We should all take pride in how far we've come.",
-  "variant": "We ought to feel proud of how much progress we've made.",
-  "gap": "We should take pride ___ how far we've come.",
-  "right": "in",
-  "wrong": "of",
-  "rule": "A expressão é take pride in, e não take pride of. Em um discurso de despedida, ela ajuda a olhar para trás com orgulho e depois apontar o que vem a seguir.",
-  "before": "Tonight we celebrate, but tomorrow we turn the page.",
-  "after": "Tonight we celebrate, but tomorrow we start a new chapter.",
-  "task": "Escreva um brinde de três frases: olhe para trás, agradeça e aponte o que vem a seguir.",
-  "sample": "Looking back, we've come a long way together. Thank you for every late night and every laugh. Tomorrow we turn the page, and I can't wait to see what comes next.",
-  "change": "Reescreva com take pride in: I'm very proud of what we achieved as a team."
- },
- "story": "The farewell dinner for the advanced class was held in the school cafeteria, where someone had draped white tablecloths over plastic tables and lit candles in jars. Hiroshi Tanaka, thirty-eight, a night-shift nurse who had started English with a single phrase, \"Where is the bathroom?\", had been chosen as valedictorian by a vote of his classmates. He had spent a week writing a speech and had thrown away nine drafts.\n\nThe problem was that every draft sounded either like a résumé or like a greeting card. He wanted to look back on two years without sounding as though the journey were over, and he wanted to thank people without listing them. The night before the dinner, he asked his wife for advice. \"Tell them what you'll do with it,\" she said. \"Not only what you did.\"\n\nSo when he stood, glass in hand, he kept his notes in his pocket. \"Two years ago,\" he began, \"I could not order coffee without panicking. Tonight I'm proposing a toast to people who stayed after work, skipped weekends, and studied until two in the morning. It was not talent. It was tenacity and grit, and it was camaraderie. We should take pride in that, because against all odds, we did it.\"\n\nThen he looked at the hard-earned certificates stacked near the cake. \"Tomorrow we turn the page. Some of us will apply abroad, some will change jobs, and some will simply order lunch in English. To the next chapter.\" The room stood. Hiroshi sat down, shaking, realizing his speech had been less about a farewell than about permission to begin.",
- "words": "valedictorian = orador da turma · tenacity = tenacidade · camaraderie = camaradagem · hard-earned = conquistado com esforço",
- "questions": [
-  {"q": "Qual é a ideia principal da leitura?", "right": "Um bom discurso de despedida combina olhar para trás, com gratidão, e apontar o que vem a seguir.", "wrong": "Um discurso de despedida deve ser uma lista de todas as pessoas que ajudaram a turma.", "why": "Hiroshi descarta os rascunhos parecidos com currículo e constrói um brinde que recorda o caminho e anuncia o futuro."},
-  {"q": "Que conselho a esposa de Hiroshi lhe deu?", "right": "Falar do que ele fará com o que aprendeu, e não só do que já fez.", "wrong": "Ler o discurso inteiro, sem improvisar, para não esquecer ninguém.", "why": "O texto diz que ela o aconselhou a contar o que fará com o aprendizado, não apenas o que fez."},
-  {"q": "O que o final do texto sugere sobre o discurso?", "right": "Ele funcionou como um começo e não apenas como um encerramento.", "wrong": "Ele foi um fracasso porque Hiroshi saiu do texto preparado.", "why": "A turma se levanta e Hiroshi percebe que o discurso deu permissão para começar algo novo."}
- ],
- "mission": {
-  "mission": "Você foi escolhido para fazer o brinde de despedida de um curso de inglês. Escreva de 4 a 6 frases: olhe para trás com uma lembrança concreta, agradeça, use take pride in e aponte um plano para o futuro.",
-  "hint": "Use Looking back..., We should take pride in..., Tomorrow we turn the page... e termine com um brinde.",
-  "model": "Looking back on these two years, I remember nights when we practiced until midnight and laughed through our mistakes. We should all take pride in how far we've come. Thank you to our teachers, and to each other, for the camaraderie that kept us going. Tomorrow we turn the page, and I plan to use English to study abroad. To our class, and to the chapter ahead!",
-  "surprise": "A classmate whispers: \"Keep it under thirty seconds. The dinner is about to be served.\"",
-  "adapt": "Reduza o brinde a três frases, mantendo uma lembrança, agradecimento e plano.",
-  "reply": "Two years ago I was afraid to speak, and tonight I'm proud to toast you all. Thank you for everything. Here's to what comes next!",
-  "live": "Com o professor, faça um resumo do que aprendeu no C1 e do que pretende fazer com o inglês no próximo ano."
- },
- "turn": {"index": 6, "offTopic": "I'm taking the late bus home.", "why": "Ele diz que amanhã começam a usar o inglês de verdade; a resposta seguinte apresenta o plano de um mestrado. O ônibus da noite não responde a isso."},
- "examples": {}
-}
+ {
+  "n": 350,
+  "listen": {
+   "index": 4,
+   "fact": "Eles estudaram até as duas da manhã para o simulado do C1",
+   "distractor": "Eles estudaram até a meia-noite para o simulado do C1",
+   "question": "Até que horas estudaram na noite lembrada?"
+  },
+  "change": {
+   "source": 4,
+   "old": "two",
+   "new": "three",
+   "topic": "A hora em que terminaram de estudar"
+  },
+  "grammar": {
+   "quote": "We should all take pride in how far we've come.",
+   "variant": "We ought to feel proud of how much progress we've made.",
+   "gap": "We should take pride ___ how far we've come.",
+   "right": "in",
+   "wrong": "of",
+   "rule": "A expressão é take pride in, e não take pride of. Em um discurso de despedida, ela ajuda a olhar para trás com orgulho e depois apontar o que vem a seguir.",
+   "before": "Tonight we celebrate, but tomorrow we turn the page.",
+   "after": "Tonight we celebrate, but tomorrow we start a new chapter.",
+   "task": "Escreva um brinde de três frases: olhe para trás, agradeça e aponte o que vem a seguir.",
+   "sample": "Looking back, we've come a long way together. Thank you for every late night and every laugh. Tomorrow we turn the page, and I can't wait to see what comes next.",
+   "change": "Reescreva com take pride in: I'm very proud of what we achieved as a team."
+  },
+  "story": "The farewell dinner for the advanced class was held in the school cafeteria, where someone had draped white tablecloths over plastic tables and lit candles in jars. Hiroshi Tanaka, thirty-eight, a night-shift nurse who had started English with a single phrase, \"Where is the bathroom?\", had been chosen as valedictorian by a vote of his classmates. He had spent a week writing a speech and had thrown away nine drafts.\n\nThe problem was that every draft sounded either like a résumé or like a greeting card. He wanted to look back on two years without sounding as though the journey were over, and he wanted to thank people without listing them. The night before the dinner, he asked his wife for advice. \"Tell them what you'll do with it,\" she said. \"Not only what you did.\"\n\nSo when he stood, glass in hand, he kept his notes in his pocket. \"Two years ago,\" he began, \"I could not order coffee without panicking. Tonight I'm proposing a toast to people who stayed after work, skipped weekends, and studied until two in the morning. It was not talent. It was tenacity and grit, and it was camaraderie. We should take pride in that, because against all odds, we did it.\"\n\nThen he looked at the hard-earned certificates stacked near the cake. \"Tomorrow we turn the page. Some of us will apply abroad, some will change jobs, and some will simply order lunch in English. To the next chapter.\" The room stood. Hiroshi sat down, shaking, realizing his speech had been less about a farewell than about permission to begin.",
+  "words": "valedictorian = orador da turma · tenacity = tenacidade · camaraderie = camaradagem · hard-earned = conquistado com esforço",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um bom discurso de despedida combina olhar para trás, com gratidão, e apontar o que vem a seguir.",
+    "wrong": "Um discurso de despedida deve ser uma lista de todas as pessoas que ajudaram a turma.",
+    "why": "Hiroshi descarta os rascunhos parecidos com currículo e constrói um brinde que recorda o caminho e anuncia o futuro."
+   },
+   {
+    "q": "Que conselho a esposa de Hiroshi lhe deu?",
+    "right": "Falar do que ele fará com o que aprendeu, e não só do que já fez.",
+    "wrong": "Ler o discurso inteiro, sem improvisar, para não esquecer ninguém.",
+    "why": "O texto diz que ela o aconselhou a contar o que fará com o aprendizado, não apenas o que fez."
+   },
+   {
+    "q": "O que o final do texto sugere sobre o discurso?",
+    "right": "Ele funcionou como um começo e não apenas como um encerramento.",
+    "wrong": "Ele foi um fracasso porque Hiroshi saiu do texto preparado.",
+    "why": "A turma se levanta e Hiroshi percebe que o discurso deu permissão para começar algo novo."
+   }
+  ],
+  "mission": {
+   "mission": "Você foi escolhido para fazer o brinde de despedida de um curso de inglês. Escreva de 4 a 6 frases: olhe para trás com uma lembrança concreta, agradeça, use take pride in e aponte um plano para o futuro.",
+   "hint": "Use Looking back..., We should take pride in..., Tomorrow we turn the page... e termine com um brinde.",
+   "model": "Looking back on these two years, I remember nights when we practiced until midnight and laughed through our mistakes. We should all take pride in how far we've come. Thank you to our teachers, and to each other, for the camaraderie that kept us going. Tomorrow we turn the page, and I plan to use English to study abroad. To our class, and to the chapter ahead!",
+   "surprise": "A classmate whispers: \"Keep it under thirty seconds. The dinner is about to be served.\"",
+   "adapt": "Reduza o brinde a três frases, mantendo uma lembrança, agradecimento e plano.",
+   "reply": "Two years ago I was afraid to speak, and tonight I'm proud to toast you all. Thank you for everything. Here's to what comes next!",
+   "live": "Com o professor, faça um resumo do que aprendeu no C1 e do que pretende fazer com o inglês no próximo ano."
+  },
+  "turn": {
+   "index": 6,
+   "offTopic": "I'm taking the late bus home.",
+   "why": "Ele diz que amanhã começam a usar o inglês de verdade; a resposta seguinte apresenta o plano de um mestrado. O ônibus da noite não responde a isso."
+  },
+  "examples": {}
+ }
 ]

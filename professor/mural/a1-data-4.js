@@ -1239,14 +1239,14 @@
       "O que o cliente procura"
     ],
     "grammar": [
-      "Is it cheaper than that one?",
-      "It is cheaper than that one.",
+      "Is that one cheaper?",
+      "Is that radio cheaper?",
       "The price is ___ in that shop.",
       "higher",
       "more high",
       "Para comparar, junte er ao adjetivo curto e use than: high vira higher, cheap vira cheaper. Revise também how much, too/enough e os pronomes objeto.",
-      "Is it cheaper than that one?",
-      "Is it bigger than that one?",
+      "Is that one cheaper?",
+      "Is that one bigger?",
       "Escreva duas frases comparando preços de dois produtos que você conhece.",
       "This radio is cheaper than that one. The price is higher in the other shop.",
       "Transforme em pergunta: This radio is cheaper than that one. vira ___ this radio cheaper than that one?"
@@ -2021,14 +2021,14 @@
       "O lugar do encontro"
     ],
     "grammar": [
-      "I am going to run in the park.",
-      "I’m going to run in the park.",
+      "We are going to run in the park.",
+      "We’re going to run in the park.",
       "Tina ___ going to surf at ten.",
       "is",
       "are",
       "Para planos, use am/is/are going to + verbo: I am going to run. Tina is going to surf. They are going to play.",
-      "I am going to run.",
-      "I am going to swim.",
+      "We are going to run.",
+      "We are going to swim.",
       "Diga o que você vai fazer no sábado.",
       "I am going to visit my aunt on Saturday.",
       "Troque I por We: como fica I am going to run in the park?"

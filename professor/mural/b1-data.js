@@ -5793,8 +5793,8 @@ window.poggieB1 = [
       "O tipo de acomodação que o recepcionista arrumou"
     ],
     "grammar": [
-      "I'm very sorry that there is a problem tonight.",
-      "I'm very sorry about the problem tonight.",
+      "I’m very sorry that we’re full tonight.",
+      "I’m very sorry we’re full tonight.",
       "I'm sure ___ the hotel will pay for the taxi.",
       "that",
       "what",
@@ -5985,8 +5985,8 @@ window.poggieB1 = [
       "Quantos minutos faltam para ver o leopardo"
     ],
     "grammar": [
-      "He asked me why I wanted to know.",
-      "He said, “Why do you want to know?”",
+      "He asked me why you wanted to know.",
+      "He asked me why you needed to know.",
       "The guide asked me where I ___ from.",
       "came",
       "did I come",

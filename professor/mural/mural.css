@@ -185,3 +185,8 @@ body.mob .rtext{font-size:19px!important;line-height:1.85}
 body.mob .rttl h2{font-size:24px}body.mob .rh{font-size:22px}
 body.mob .tabbody{height:auto;min-height:164px}
 body.mob .quiz{height:auto;flex-wrap:wrap;padding:8px 12px}
+.back.hwl{left:auto;right:14px;font-weight:700;color:#2F6FE0;background:#EAF2FF;border-radius:99px;padding:3px 12px}.back.hwl:hover{color:#1E2A4A}
+.back.hwl.pulse{background:#FF7A59;color:#fff;animation:hwp 1.6s ease-in-out infinite}
+@keyframes hwp{50%{transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.back.hwl.pulse{animation:none}}
+body.mob .back.hwl{right:10px}

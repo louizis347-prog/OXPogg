@@ -4141,8 +4141,8 @@
       "Quando ela tinha 50 seguidores"
     ],
     "grammar": [
-      "I’ve already deleted it.",
-      "I deleted it a minute ago.",
+      "I’ve just found it and deleted it.",
+      "I found it and deleted it a minute ago.",
       "I’ve just ___ a second video.",
       "posted",
       "post",

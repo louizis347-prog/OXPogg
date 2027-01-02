@@ -2929,15 +2929,15 @@
   {
     "listen": [
       "6",
-      "O número correto era quarenta por cento",
-      "O número correto era trinta por cento",
-      "Que correção o orador faz?"
+      "Para ele, “daily” é forte demais",
+      "Para ele, “daily” é fraco demais",
+      "O que o orador diz sobre a palavra “daily”?"
     ],
     "change": [
       "6",
-      "forty",
-      "thirty",
-      "O número que ele corrige"
+      "strong",
+      "weak",
+      "O que ele diz sobre a palavra “daily”"
     ],
     "grammar": [
       "I'll grant you that the savings are real. That said, juniors lose daily mentoring.",

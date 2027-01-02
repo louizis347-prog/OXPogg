@@ -1,162 +1,652 @@
 [
-{
-"n": 91,
-"listen": {"index": 5, "fact": "Ele providenciou outro hotel por perto", "distractor": "Ele devolveu o dinheiro da reserva", "question": "O que o recepcionista fez para ajudar o casal?"},
-"change": {"source": 5, "old": "hotel", "new": "apartment", "topic": "O tipo de acomodação que o recepcionista arrumou"},
-"grammar": {"quote": "I'm very sorry that there is a problem tonight.", "variant": "I'm very sorry about the problem tonight.", "gap": "I'm sure ___ the hotel will pay for the taxi.", "right": "that", "wrong": "what", "rule": "Depois de adjetivos de sentimento ou certeza (sorry, glad, sure, afraid), use that + uma oração completa: I'm sorry that there is a problem. Em inglês falado, o that muitas vezes some: I'm sure the hotel will pay. Já what não liga a oração ao adjetivo.", "before": "I'm glad that you are here.", "after": "I'm sorry that you are here.", "task": "Escreva uma frase dizendo que você sente muito por um problema que causou a um amigo.", "sample": "I'm sorry that I forgot your birthday, and I'm sure that we can celebrate this weekend.", "change": "Reescreva a frase usando I'm sorry that no lugar de I'm very sorry about."},
-"story": "Elena and her husband, Paulo, landed in Porto after a long flight. They were tired but happy, and Elena was sure that the hotel would have a quiet room waiting for them. At the front desk, however, the receptionist looked worried. She was afraid that there was a problem with their reservation. The system had canceled it at midnight, and nobody could explain why.\n\nPaulo was angry at first, because they had paid in advance. Elena took a deep breath and said that shouting would not help. The receptionist apologized again and explained that she had arranged an alternate hotel nearby. She had even called them and assured them that two guests were coming. She also promised that Paulo would not pay any additional money for the taxi, and she kept apologizing for the discomfort.\n\nAlthough Elena was still upset, she accepted the offer. The new hotel was smaller, but the room was clean and the bed was comfortable. The next morning, the manager of the first hotel sent flowers and a written apology. Elena told Paulo that she was glad that they had stayed calm. In the end, a bad night became a funny story to tell their friends.",
-"words": "front desk = recepção · apologize = pedir desculpas · assure = garantir",
-"questions": [
-{"q": "Qual é a ideia principal da leitura?", "right": "Um casal perde a reserva, mas aceita a solução oferecida e resolve o problema com calma.", "wrong": "Um casal briga com o hotel até conseguir o dinheiro de volta.", "why": "O texto mostra a reserva cancelada, a oferta de outro hotel e a decisão de Elena de manter a calma."},
-{"q": "Quem pagou o táxi até o outro hotel?", "right": "O primeiro hotel, que prometeu que a corrida seria gratuita.", "wrong": "O casal, que pagou do próprio bolso.", "why": "A recepcionista prometeu que o táxi seria free, ou seja, sem custo para os hóspedes."},
-{"q": "O que o final do texto sugere sobre a decisão de Elena?", "right": "Que ficar calma foi uma boa escolha, pois a situação acabou bem.", "wrong": "Que ela se arrependeu de ter aceitado o novo hotel.", "why": "Ela diz que está glad por terem mantido a calma, e a noite virou uma história engraçada."}
-],
-"mission": {"mission": "Você chegou a um hotel e a reserva não existe. Explique o problema, diga como se sente e peça uma solução. Escreva 3 ou 4 frases.", "hint": "Use I'm sorry/afraid/sure that + oração e diga o que você precisa antes de aceitar.", "model": "I'm afraid that there is a problem with my reservation. I booked it two weeks ago, and I'm sure that I paid. Could you find another room for tonight, please?", "surprise": "I'm sorry that we're full, but we can offer you a room in another hotel tomorrow night. Is that okay?", "adapt": "Diga que amanhã não serve, porque você precisa de um quarto hoje, e peça outra opção.", "reply": "I'm afraid that tomorrow is too late. I'm tired, and I need a room tonight. Could you call a hotel nearby?", "live": "Com o professor, simule uma conversa na recepção usando três frases com adjetivo + that."},
-"turn": {"index": 6, "offTopic": "I'm sure that the flight leaves at noon.", "why": "Ele perguntou sobre pagar algo a mais pelo táxi. Falar do voo não responde à pergunta."},
-"examples": {}
-},
-{
-"n": 92,
-"listen": {"index": 5, "fact": "Quem tentasse ultrapassar pagaria uma multa", "distractor": "Quem tentasse ultrapassar perderia a carteira", "question": "O que o policial disse sobre ultrapassar pelo acostamento?"},
-"change": {"source": 7, "old": "lunch", "new": "dinner", "topic": "A refeição que podia esperar"},
-"grammar": {"quote": "The officer said that anyone who tried would pay a fine.", "variant": "The officer said, “Anyone who tries will pay a fine.”", "gap": "Yesterday the reporter said that the police ___ closing the lanes.", "right": "were", "wrong": "are", "rule": "No discurso indireto, o verbo geralmente recua no tempo: are vira were, is vira was, can vira could, will vira would. Por isso, depois de said that no passado: the police were closing, she could wait, he would pay.", "before": "She said that lunch could wait.", "after": "She said that dinner could wait.", "task": "Conte o que um amigo disse a você ontem usando said that.", "sample": "My friend said that he was tired, and he said that he could not come to the party.", "change": "Passe a frase direta He said, “I can help” para o discurso indireto."},
-"story": "On Saturday morning, Diego and his cousin Lara drove toward the lake for a family lunch. The radio said that a truck had hit two cars on the highway. Soon the traffic stopped, and nobody moved for forty minutes. Diego turned off the engine and looked at the long line of cars ahead of them.\n\nA man in the next car got out and told everyone that the police were closing two lanes. Diego could see a wrecked car whose rear was badly bent, but the driver was fine. Then Diego saw a speeding motorcycle trying to overtake on the shoulder. An officer stopped the driver and said that he would pay a fine if he did it again. Lara laughed and said that she was glad Diego did not copy him.\n\nWhile they waited, Lara checked the map on her phone. She found a small road that went around the accident and asked Diego if he wanted to try it. He hesitated, because he was afraid that the road could be closed too. Finally he agreed. They sent a message to the family, and Aunt Rita answered that lunch could wait. An hour later, they reached the lake, hungry but relieved, and the food was still warm.",
-"words": "shoulder = acostamento · fine = multa · relieved = aliviado",
-"questions": [
-{"q": "Qual é a ideia principal da leitura?", "right": "Presos no trânsito, Diego e Lara encontram outro caminho e chegam ao almoço.", "wrong": "Diego e Lara desistem do almoço por causa do acidente.", "why": "Eles ficam parados, mas Lara acha uma estrada alternativa e chegam ao lago com o almoço ainda quente."},
-{"q": "O que o policial disse ao motociclista?", "right": "Que ele pagaria uma multa se fizesse aquilo de novo.", "wrong": "Que ele podia passar se fosse devagar.", "why": "O texto diz que o policial avisou que o motociclista would pay a fine se repetisse a ultrapassagem."},
-{"q": "Por que Diego hesitou antes de seguir o mapa?", "right": "Porque temia que a estrada pequena também estivesse fechada.", "wrong": "Porque não queria chegar ao lago.", "why": "Ele estava afraid de que a estrada alternativa pudesse estar fechada também."}
-],
-"mission": {"mission": "Você está preso no trânsito e precisa avisar um amigo. Conte o que o rádio e o policial disseram e explique seu plano. Escreva 3 ou 4 frases.", "hint": "Use said that e lembre de recuar o tempo: is/are viram was/were, can vira could.", "model": "The radio said that there was an accident on the highway. An officer said that we could not pass on the shoulder. I think that I will arrive in one hour, so please start lunch without me.", "surprise": "Your mother just called. She asked where you were and why you were late. What did you tell her?", "adapt": "Conte à sua amiga o que a mãe perguntou, usando o discurso indireto.", "reply": "She asked me where I was, and she asked why I was late. I told her that I was stuck in traffic.", "live": "Com o professor, relate três coisas que alguém disse a você esta semana usando said that."},
-"turn": {"index": 4, "offTopic": "I always sleep late on Sundays.", "why": "A pergunta era sobre ultrapassar pelo acostamento. Falar de dormir tarde não responde nada."},
-"examples": {}
-},
-{
-"n": 93,
-"listen": {"index": 2, "fact": "Ele se lembra do dia em que foi parado ali no ano passado", "distractor": "Ele se lembra do dia em que perdeu o passaporte", "question": "De que dia o Kenji se lembra?"},
-"change": {"source": 2, "old": "year", "new": "month", "topic": "Quando o Kenji foi parado na imigração"},
-"grammar": {"quote": "I remember the day when they stopped me here last year.", "variant": "I remember the day they stopped me here last year.", "gap": "That is the reason ___ I always carry my passport.", "right": "why", "wrong": "when", "rule": "Depois de palavras de tempo (day, night, year, moment), use when para dizer quando algo aconteceu: the day when we met. Depois de the reason, use why: the reason why I am late. Em ambos os casos o when ou why pode ser omitido na fala.", "before": "I remember the day when we met.", "after": "I remember the night when we met.", "task": "Escreva uma frase sobre um dia importante da sua vida usando the day when.", "sample": "I will never forget the day when I got my first job.", "change": "Reescreva a frase omitindo o when depois de the day."},
-"story": "Hana arrived in Toronto on a gray Tuesday to start a new job. She had a work visa, a suitcase, and a long list of nerves. At the airport, the line at immigration moved slowly. Hana remembered the day when her cousin had waited three hours at another airport, and she hoped that today would be easier.\n\nWhen her turn came, the officer asked for her identification and the reason why she was visiting. He wanted to know the purpose of the trip. Hana declared that she was a new immigrant with a legal job offer, and she showed the official letter. She was officially allowed to work there, so she did not need an interpreter. The officer smiled and asked about the purpose of her trip again, because the name on the letter looked different. Hana realized that the company had written her last name wrong. She felt her face turn red.\n\nFortunately, she had saved an email with the correct spelling. The officer read it, checked the computer, and stamped her passport. Outside, her new boss, Mr. Allen, was waiting with a sign. He apologized for the mistake and said that it was the first time when a letter from his company had caused trouble. Hana laughed. She told herself that next time she would double-check every document.",
-"words": "immigration = imigração · stamp = carimbar · spelling = grafia",
-"questions": [
-{"q": "Qual é a ideia principal da leitura?", "right": "Hana passa pela imigração e resolve um problema causado por um erro no nome da carta.", "wrong": "Hana é impedida de entrar no Canadá por falta de visto.", "why": "Ela tem visto, mas a carta tem o sobrenome errado; o e-mail com a grafia correta resolve a situação."},
-{"q": "Por que a oficial perguntou de novo sobre a finalidade da viagem?", "right": "Porque o nome na carta parecia diferente.", "wrong": "Porque Hana esqueceu o passaporte.", "why": "O texto diz que o nome na carta looked different, e a empresa havia escrito o sobrenome errado."},
-{"q": "O que Hana aprendeu com a experiência?", "right": "Que é melhor conferir todos os documentos antes de viajar.", "wrong": "Que deve evitar viajar para o Canadá.", "why": "No final, ela diz a si mesma que da próxima vez vai double-check every document."}
-],
-"mission": {"mission": "Você está na fila da imigração de outro país. Explique à oficial por que veio e quando chegou. Escreva 3 ou 4 frases.", "hint": "Use the reason why e the day when, e responda sobre a finalidade da viagem.", "model": "The reason why I'm here is that I'm visiting my sister. She lives in Toronto. I arrived this morning, and I will stay for two weeks.", "surprise": "Do you have a letter or an address where you will stay?", "adapt": "Diga que você tem o endereço da sua irmã no celular e ofereça mostrá-lo.", "reply": "Yes, I have her address on my phone. It's the same apartment where she has lived since 2022.", "live": "Com o professor, fale de um dia especial usando the day when e de um problema usando the reason why."},
-"turn": {"index": 0, "offTopic": "I think the weather will be nice tomorrow.", "why": "Ela perguntou se houve algum problema com o atraso. Falar do tempo não responde à pergunta."},
-"examples": {}
-},
-{
-"n": 94,
-"listen": {"index": 1, "fact": "O guia perguntou por que ela queria saber", "distractor": "O guia perguntou quando ela chegou", "question": "O que o guia perguntou à Mia?"},
-"change": {"source": 3, "old": "ten", "new": "twenty", "topic": "Quantos minutos faltam para ver o leopardo"},
-"grammar": {"quote": "He asked me why I wanted to know.", "variant": "He said, “Why do you want to know?”", "gap": "The guide asked me where I ___ from.", "right": "came", "wrong": "did I come", "rule": "Em perguntas indiretas com wh-, a ordem volta a ser a de uma frase afirmativa e não se usa did: He asked me where I came from, e não where did I come from. A pergunta direta é Where do you come from?, mas a indireta recua o tempo e perde o auxiliar.", "before": "He asked me why I wanted to know.", "after": "He asked me why I needed to know.", "task": "Escreva o que um guia perguntou a você sobre o seu passeio, usando asked me.", "sample": "He asked me how long I wanted to stay, and I said that I wanted to see the lions.", "change": "Passe a pergunta direta “How fast can it run?” para o discurso indireto com asked."},
-"story": "Nina booked a safari in Kenya for her fortieth birthday. On the first morning, her guide, Joseph, picked her up in an old green jeep. He asked her how she felt about wild animals, and she said that she was excited but a little scared. Joseph smiled and told her that the animals respected people who stayed quiet.\n\nBy noon they had seen elephants, zebras, and a family of giraffes. Then Joseph stopped the jeep near a river. He pointed at a crocodile in the water and asked Nina if she knew what it ate. She did not know, so he explained that it could eat almost anything that came near. Nina asked him how fast it could run, and he said that it was faster than most people think. She moved back into the middle of the jeep.\n\nLater, a swarm of flies started to bother her. She asked Joseph when they would leave, and he asked her why she wanted to go so soon. Nina laughed and admitted that she only wanted a cold drink. Joseph gave her a bottle of water and said that the best part was still coming: a leopard slept in a tree about ten minutes away.",
-"words": "swarm = enxame · bother = incomodar · scared = com medo",
-"questions": [
-{"q": "Qual é a ideia principal da leitura?", "right": "Nina faz um safári no Quênia e conversa com o guia sobre os animais.", "wrong": "Nina cancela o safári porque tem medo de leopardos.", "why": "O texto acompanha o passeio de Nina, as perguntas que ela faz e o que o guia responde."},
-{"q": "O que o guia disse sobre o crocodilo?", "right": "Que ele podia comer quase tudo que chegasse perto.", "wrong": "Que ele só comia peixe pequeno.", "why": "Joseph explicou que o crocodilo could eat almost anything que se aproximasse da água."},
-{"q": "Por que Nina perguntou quando iriam embora?", "right": "Porque os insetos a incomodavam e ela queria uma bebida gelada.", "wrong": "Porque ela estava com medo do leopardo.", "why": "Ela admite que só queria uma bebida fria, e o motivo do incômodo era o enxame de moscas."}
-],
-"mission": {"mission": "Você está num passeio turístico e quer saber mais. Conte ao seu amigo o que o guia perguntou e o que você respondeu. Escreva 3 ou 4 frases.", "hint": "Use asked me where/why/how + oração sem did, e said that para as respostas.", "model": "The guide asked me where I was from, and I said that I was from Brazil. He asked me why I wanted to see the leopard. I told him that I loved big cats.", "surprise": "Your friend asks: “What did the guide ask you about the crocodile?” Answer using reported speech.", "adapt": "Responda contando que o guia perguntou se você sabia o que o crocodilo come.", "reply": "He asked me if I knew what the crocodile ate. I said that I did not know, so he explained it.", "live": "Com o professor, relate três perguntas que alguém lhe fez recentemente usando asked me where, why ou how."},
-"turn": {"index": 0, "offTopic": "I bought a new phone yesterday.", "why": "A pergunta era sobre quanto tempo dura a excursão. Falar do celular novo muda de assunto."},
-"examples": {}
-},
-{
-"n": 95,
-"listen": {"index": 2, "fact": "O médico acha que a água estava contaminada", "distractor": "O médico acha que ela pegou malária", "question": "Qual é a opinião do médico sobre o que causou o mal-estar?"},
-"change": {"source": 4, "old": "street", "new": "hotel", "topic": "Onde ela comeu o camarão"},
-"grammar": {"quote": "Since you're better, I'll bring your passport for the paperwork.", "variant": "Because you're better, I'll bring your passport for the paperwork.", "gap": "___ she felt weak, she stayed in bed all day.", "right": "Since", "wrong": "Because of", "rule": "Since e as, no começo da frase, dão o motivo: Since she felt weak, she stayed in bed. Depois de because of vem um substantivo (because of the heat), não uma oração com sujeito e verbo. Nessa posição, since e because têm sentido muito parecido.", "before": "Since it was late, we left.", "after": "Since it was cold, we left.", "task": "Escreva uma frase explicando por que você ficou em casa, começando com Since.", "sample": "Since I was very tired, I stayed home and watched a movie.", "change": "Reescreva a frase começando com As no lugar de Since."},
-"story": "Marisol was traveling alone in Bangkok when she got sick. On the second night, she ate shrimp from a street stand because the smell was wonderful. By midnight she had a terrible pain in her stomach. Since she could not stand up, she crawled to the phone and called the hotel manager.\n\nThe manager, Mr. Chai, found her almost unconscious and took her to the hospital. The doctor said that the water used to wash the shrimp was probably contaminated, and he thought that she had been infected by it. As she was very weak, they kept her for two days and gave her fluids. Marisol was scared at first, because she had read about malaria and other diseases. The doctor explained that this was not the case, and that she only needed rest.\n\nOn the third morning, Marisol felt stronger. Since her passport was still at the hotel, her friend Tom brought it for the paperwork. She promised that she would only drink bottled water from now on. Tom laughed and told her that, from then on, she should eat at restaurants with a clean kitchen. Marisol agreed, although she admitted that she would miss the street food.",
-"words": "crawl = rastejar · fluids = soro · bottled water = água engarrafada",
-"questions": [
-{"q": "Qual é a ideia principal da leitura?", "right": "Marisol passa mal depois de comer na rua em Bangcoc e se recupera no hospital.", "wrong": "Marisol contrai malária durante a viagem e precisa voltar para casa.", "why": "O médico explica que não era malária; ela comeu algo contaminado e só precisava de descanso."},
-{"q": "Por que Marisol ligou para o gerente do hotel?", "right": "Porque não conseguia ficar de pé.", "wrong": "Porque queria reclamar do cheiro do camarão.", "why": "O texto diz: since she could not stand up, ela rastejou até o telefone."},
-{"q": "O que o final do texto sugere sobre Marisol?", "right": "Que ela mudou seus hábitos, mas ainda gosta de comida de rua.", "wrong": "Que ela nunca mais vai viajar sozinha.", "why": "Ela promete beber só água engarrafada e admite que vai sentir falta da comida de rua."}
-],
-"mission": {"mission": "Um amigo viajante ficou doente. Explique por que ele deve descansar e o que você vai fazer para ajudar. Escreva 3 ou 4 frases.", "hint": "Comece duas frases com Since ou As para dar os motivos.", "model": "Since you are still weak, you should stay in bed today. As the doctor said that you need water, I will bring some bottles. Since I have time, I can also pick up your passport.", "surprise": "But I have a bus ticket for tonight. Do you think that I can still go?", "adapt": "Convença seu amigo a trocar a passagem, dando um motivo com Since.", "reply": "Since you are not strong enough, I think that you should change your ticket. The bus can wait until tomorrow.", "live": "Com o professor, explique três decisões do seu dia começando cada frase com Since ou As."},
-"turn": {"index": 2, "offTopic": "I like to watch soccer on weekends.", "why": "Ele acabou de dizer que a água estava contaminada e que ela vai ficar de repouso. Falar de futebol não responde nada."},
-"examples": {}
-},
-{
-"n": 96,
-"listen": {"index": 2, "fact": "A piscina é minúscula e o quarto fede", "distractor": "A piscina está fechada e o quarto é muito pequeno", "question": "O que há de ruim no hotel, segundo o amigo?"},
-"change": {"source": 6, "old": "street", "new": "traffic", "topic": "A causa do barulho insuportável"},
-"grammar": {"quote": "I'll find you a better hotel instead of this one.", "variant": "I'll find you a better hotel, not this one.", "gap": "I chose tea ___ coffee because it was late.", "right": "instead of", "wrong": "instead", "rule": "Instead of vem antes do que foi substituído e é seguido de substantivo ou verbo com -ing: tea instead of coffee, walking instead of driving. Instead sozinho fica no fim ou no começo da frase: I chose tea instead. Rather than também funciona, mas é mais formal.", "before": "I'll find you a better hotel instead of this one.", "after": "I'll find you a better hotel instead of that one.", "task": "Escreva uma frase dizendo o que você escolheu em vez de outra coisa.", "sample": "I took the train instead of the bus because it was cheaper.", "change": "Reescreva a frase usando rather than no lugar de instead of."},
-"story": "Gabriel found a hotel online with a beautiful pool, a big room, and a view of the sea. The price was low, so he booked it for five nights. He chose this place instead of a more expensive hotel in the city center, and he felt proud of his decision.\n\nWhen he arrived, however, nothing looked like the photos. The pool was tiny and green, and the room smelled bad. At night, the noise from the street was unbearable, and a creepy light blinked outside his window. Gabriel complained to the manager, but the man only said that the photos were old, and he called the problem an exaggeration. Gabriel was angry, because the advertising was clearly deceiving and the room stank.\n\nHe called his friend Sam, who lived nearby. Sam told him to leave and promised to find a better place. Gabriel packed his bag and asked for his money back. The manager refused, so Gabriel wrote an honest review online. The next morning, Sam picked him up and took him to a small family hotel. It had no pool, but the room was clean and quiet. Gabriel decided that he would read the reviews before booking, rather than trust only the photos.",
-"words": "advertising = publicidade · refuse = recusar · review = avaliação",
-"questions": [
-{"q": "Qual é a ideia principal da leitura?", "right": "Gabriel descobre que o hotel é bem pior do que o anúncio mostrava e muda de lugar.", "wrong": "Gabriel gosta do hotel barato e decide ficar mais dias.", "why": "As fotos eram enganosas, o quarto fedia e o barulho era insuportável; ele sai com a ajuda de Sam."},
-{"q": "O que o gerente respondeu à reclamação?", "right": "Que as fotos eram antigas.", "wrong": "Que devolveria o dinheiro.", "why": "O texto diz que o gerente só falou que as fotos eram velhas e recusou o reembolso."},
-{"q": "O que Gabriel aprendeu no final?", "right": "Que deve ler as avaliações antes de reservar, em vez de confiar só nas fotos.", "wrong": "Que hotéis baratos são sempre melhores.", "why": "Ele decide ler os reviews rather than confiar apenas nas fotos do anúncio."}
-],
-"mission": {"mission": "O hotel que você reservou não é como nas fotos. Escreva ao gerente explicando o problema e o que você quer em vez disso. Escreva 3 ou 4 frases.", "hint": "Use instead of para pedir uma troca e diga um problema concreto.", "model": "The photos showed a big pool, but it is tiny. I would like a quiet room instead of this noisy one. Could you also give me a discount for the problem?", "surprise": "We only have a room on the first floor, instead of the sea view. Do you want it?", "adapt": "Aceite o quarto, mas peça o desconto no lugar de pagar a diferença.", "reply": "Okay, I will take it, but I want a discount instead of paying more. The photos were not honest.", "live": "Com o professor, compare duas escolhas que você fez usando instead of e rather than."},
-"turn": {"index": 3, "offTopic": "My brother plays the guitar very well.", "why": "A pergunta era se ele reclamou com o gerente. Falar do irmão não tem relação com isso."},
-"examples": {}
-},
-{
-"n": 97,
-"listen": {"index": 1, "fact": "Ela se pergunta o que a mala faz ali", "distractor": "Ela pede para chamar o dono da mala", "question": "O que a mulher estranha em relação à mala?"},
-"change": {"source": 0, "old": "black", "new": "red", "topic": "A cor da mala esquecida"},
-"grammar": {"quote": "What on earth is that bag doing there?", "variant": "What is that bag doing there?", "gap": "Why ___ earth did she leave it there?", "right": "on", "wrong": "in", "rule": "On earth vem logo depois de what, who, why, where ou how para mostrar surpresa ou irritação: What on earth is that? A expressão é fixa: on earth, e não in earth. Use só em conversa informal, quando você realmente está surpreso.", "before": "Who on earth called me?", "after": "Who on earth called you?", "task": "Faça uma pergunta de surpresa com on earth sobre uma coisa estranha que você viu.", "sample": "Why on earth is there a chair on the roof?", "change": "Reescreva a pergunta sem on earth e diga o que muda no tom."},
-"story": "Tamara was waiting for her flight at a small airport when she noticed a black suitcase next to the window. Nobody was near it. Thirty minutes passed, and the suitcase stayed there. Tamara looked around and wondered who on earth would leave a bag alone in a place like this.\n\nShe asked the man at the café whether the suitcase belonged to him. He said no, and he told her that his table was empty because his friend had gone to the bathroom. Tamara thought the situation was bizarre. The tag on the bag had an unknown name, and the contents were a mystery. The owner seemed absent, and the bag looked almost invisible against the dark wall. She finally decided to call the security guard.\n\nThe guard arrived, but before he touched the suitcase, a woman came running through the door. She was out of breath and apologized loudly. She explained that she had left the bag to answer an urgent phone call outside, and that the signal inside was terrible. Tamara felt a little silly. The woman thanked her for being careful, and the guard smiled. Tamara bought a coffee, sat down, and thought that it was better to ask before a small problem became a big one.",
-"words": "unknown = desconhecido · out of breath = sem fôlego · urgent = urgente",
-"questions": [
-{"q": "Qual é a ideia principal da leitura?", "right": "Tamara estranha uma mala abandonada e chama a segurança, mas a dona aparece.", "wrong": "Tamara descobre que a mala tem um objeto perigoso.", "why": "O texto mostra a dúvida de Tamara, a chamada à segurança e o retorno da dona, que tinha saído para atender o telefone."},
-{"q": "Por que a dona deixou a mala sozinha?", "right": "Porque saiu para atender uma ligação urgente.", "wrong": "Porque esqueceu a mala no café.", "why": "A mulher explica que o sinal lá dentro era terrível e que ela foi atender um telefonema urgente do lado de fora."},
-{"q": "O que o final do texto sugere sobre a atitude de Tamara?", "right": "Que ela agiu com cuidado, mesmo que o problema fosse pequeno.", "wrong": "Que ela foi criticada pela segurança.", "why": "A mulher agradece por ela ter sido cuidadosa, e a guarda sorri; Tamara conclui que é melhor perguntar antes."}
-],
-"mission": {"mission": "Você vê algo muito estranho num lugar público. Descreva a cena a um funcionário e peça ajuda. Escreva 3 ou 4 frases.", "hint": "Use pelo menos uma pergunta com on earth e diga onde está a coisa.", "model": "Excuse me, what on earth is that box doing near the door? Nobody has touched it for an hour. Could you please check it?", "surprise": "Do you know who on earth left it there?", "adapt": "Diga que não sabe quem deixou, mas que viu um homem sair às pressas.", "reply": "I have no idea who left it. I only saw a man leave in a hurry about an hour ago.", "live": "Com o professor, faça três perguntas de surpresa com what on earth, who on earth e why on earth."},
-"turn": {"index": 1, "offTopic": "I want to buy a ticket for the train.", "why": "Ela estranhou a mala e comentou sobre o dono. Falar do bilhete de trem não tem nenhuma relação."},
-"examples": {}
-},
-{
-"n": 98,
-"listen": {"index": 3, "fact": "Os suíços estão bem preparados para o frio", "distractor": "Os suíços estão com medo do mar agitado", "question": "O que o homem diz sobre os suíços do barco?"},
-"change": {"source": 6, "old": "helicopter", "new": "plane", "topic": "O que está pairando sobre o gelo"},
-"grammar": {"quote": "The Swiss are prepared.", "variant": "Swiss people are prepared.", "gap": "The British ___ famous for drinking tea.", "right": "are", "wrong": "is", "rule": "Com the + nacionalidade que termina em -ch, -sh, -ese ou -ss (the Swiss, the British, the French, the Chinese), falamos de um povo inteiro e o verbo fica no plural: The British are famous. Para uma pessoa, use a British woman, a Swiss man.", "before": "The Swiss are prepared.", "after": "The Inuit are prepared.", "task": "Escreva uma frase sobre o que um povo é conhecido por fazer, usando the + nacionalidade.", "sample": "The Japanese are famous for their trains, and the French are famous for their bread.", "change": "Reescreva usando uma pessoa: troque the Swiss por a Swiss man e ajuste o verbo."},
-"story": "Last July, Anika joined a boat trip in the Arctic. The vessel was small, and the air was freezing, even in summer. Next to her, a group of tourists from Switzerland wore thick suits and warm hats. Anika had only a light jacket, and she began to shiver on the deck.\n\nA guide named Lars noticed her and gave her a spare coat. He said that the Inuit, who had lived there for thousands of years, knew how to dress for every storm. Then he told the group that the British usually asked about the weather, while the Swiss asked about the safety rules. Everyone laughed. A Swiss man answered that the Swiss were simply prepared for anything, and he offered Anika a hot drink.\n\nAround noon, a marine biologist pointed at the water. A whale was gliding under the boat, so close that Anika could see its enormous shape, and a navy helicopter hovered far above the ice. She wanted to take photos, but the cold made her camera battery die. Her new Swiss friend lent her a small charger. When the whale jumped one more time, she took the best photo of her life. That night, she wrote to her mother that she would never again travel without a warm coat.",
-"words": "shiver = tremer · spare = reserva · charger = carregador",
-"questions": [
-{"q": "Qual é a ideia principal da leitura?", "right": "Anika descobre, com ajuda dos outros, como é viajar preparado ao Ártico.", "wrong": "Anika desiste do passeio porque o barco é pequeno demais.", "why": "Ela estava com pouca roupa, recebe ajuda e acaba tendo um dia memorável vendo a baleia."},
-{"q": "O que Lars disse sobre os britânicos e os suíços?", "right": "Que os britânicos perguntam do tempo e os suíços, das regras de segurança.", "wrong": "Que os britânicos e os suíços têm medo do mar.", "why": "O guia brinca que the British asked about the weather e the Swiss asked about the safety rules."},
-{"q": "Por que Anika escreveu à mãe que nunca mais viajaria sem um casaco quente?", "right": "Porque sentiu muito frio e aprendeu a se preparar melhor.", "wrong": "Porque a mãe pediu que ela comprasse um casaco.", "why": "No início ela tremia de frio com uma jaqueta leve e só pôde aproveitar o dia graças ao casaco emprestado."}
-],
-"mission": {"mission": "Você vai fazer um passeio de barco e precisa avisar um amigo estrangeiro sobre o que levar. Escreva 3 ou 4 frases sobre o grupo e o clima.", "hint": "Use the + nacionalidade em pelo menos uma frase e lembre do verbo no plural.", "model": "The weather is cold, so you should bring a warm coat. The Swiss in our group always bring extra gloves, and the British usually carry an umbrella. I will bring a charger for the camera.", "surprise": "Do the Brazilians usually go on this trip too?", "adapt": "Diga que sim, mas que muitos brasileiros não estão acostumados ao frio.", "reply": "Yes, some Brazilians go, but they are not used to the cold. Most of them wear two jackets.", "live": "Com o professor, fale de três povos usando the + nacionalidade e um verbo no plural."},
-"turn": {"index": 0, "offTopic": "I forgot my keys at home.", "why": "Ele perguntou se o mar ficaria agitado. Falar das chaves não responde à dúvida sobre o mar."},
-"examples": {}
-},
-{
-"n": 99,
-"listen": {"index": 5, "fact": "Fotografar as aeronaves sem consentimento é infração", "distractor": "Fotografar as aeronaves custa uma taxa", "question": "Por que o Noah não pode tirar fotos das aeronaves?"},
-"change": {"source": 3, "old": "sofa", "new": "chair", "topic": "O lugar vago onde o Noah pode esperar"},
-"grammar": {"quote": "Am I allowed to take photos of the aircraft on the runway?", "variant": "Can I take photos of the aircraft on the runway?", "gap": "I'm ___ to meet the captain at ten, so I can't be late.", "right": "supposed", "wrong": "allowed", "rule": "Be supposed to indica obrigação ou plano combinado: I'm supposed to meet him at ten. Be allowed to indica permissão: Am I allowed to take photos? Pela frase com so I can't be late, o sentido é de compromisso, não de permissão.", "before": "You're supposed to ask him in writing.", "after": "You're allowed to ask him in writing.", "task": "Escreva uma frase sobre uma regra do seu trabalho ou escola usando supposed to ou allowed to.", "sample": "We're supposed to arrive at eight, but we're allowed to leave early on Fridays.", "change": "Reescreva a pergunta com Can I no lugar de Am I allowed to."},
-"story": "Noah loves airplanes, so he was thrilled when a friend arranged a visit to a small airport hangar. He arrived early and told the receptionist that he was supposed to meet Captain Lopez at ten. She asked him to wait on a sofa, because the captain was talking with an inspector from the aviation bureau.\n\nWhile he waited, Noah looked through the window at an old red aircraft on the runway. He took out his phone, but the receptionist stopped him gently. She said that visitors were not allowed to take photos without the airport's written consent, and that it was a federal offense. Noah put the phone away immediately, a little embarrassed. He had not known the rule.\n\nAt ten-fifteen, Captain Lopez finally appeared and apologized for the delay. Noah explained that he was supposed to leave the phone in his pocket, and he asked whether he could request permission in writing. The captain laughed, signed a small form, and said that Noah was now allowed to take three photos, but only of the red aircraft. Noah smiled all morning. He felt that following the rules had opened a door that breaking them would have closed.",
-"words": "hangar = hangar · federal offense = crime federal · embarrassed = constrangido",
-"questions": [
-{"q": "Qual é a ideia principal da leitura?", "right": "Noah aprende que precisa de autorização para fotografar e consegue permissão do capitão.", "wrong": "Noah é expulso do hangar por tirar fotos sem permissão.", "why": "Ele guarda o celular antes de fotografar, pede autorização por escrito e recebe o consentimento do capitão."},
-{"q": "Por que Noah precisou esperar no sofá?", "right": "Porque o capitão estava ocupado com um inspetor.", "wrong": "Porque o hangar ainda não estava aberto.", "why": "A recepcionista explicou que o capitão Lopez estava com um inspetor do órgão de aviação."},
-{"q": "O que a última frase do texto sugere?", "right": "Que seguir as regras trouxe um resultado melhor do que ignorá-las.", "wrong": "Que as regras do aeroporto são injustas.", "why": "Noah sente que seguir as regras abriu uma porta que quebrá-las teria fechado, pois ganhou a autorização."}
-],
-"mission": {"mission": "Você visita um lugar com regras. Pergunte o que pode fazer e diga o que você deve fazer antes de entrar. Escreva 3 ou 4 frases.", "hint": "Use pelo menos uma vez supposed to e uma vez allowed to.", "model": "I'm supposed to sign the visitor list before I enter. Am I allowed to take photos inside? I'm also supposed to leave my bag at the front desk, right?", "surprise": "Photos are allowed only without flash, and you can't enter the lab. Is that okay?", "adapt": "Aceite as regras e pergunte onde você pode esperar o guia.", "reply": "Yes, that's fine. I won't use flash. Where am I supposed to wait for the guide?", "live": "Com o professor, fale de três regras da sua escola ou trabalho usando supposed to e allowed to."},
-"turn": {"index": 2, "offTopic": "I made a pizza last night.", "why": "Ele perguntou onde podia esperar. Falar de pizza não ajuda a responder."},
-"examples": {}
-},
-{
-"n": 100,
-"listen": {"index": 6, "fact": "O castelo podia fechar mais cedo", "distractor": "O castelo ia abrir mais tarde", "question": "O que o historiador disse sobre o castelo?"},
-"change": {"source": 5, "old": "historian", "new": "driver", "topic": "Quem fez o passeio mais agradável"},
-"grammar": {"quote": "He said that the castle might close early, so we were lucky.", "variant": "He said, “The castle may close early.”", "gap": "The man asked if I ___ ridden a motorbike before.", "right": "had", "wrong": "have", "rule": "Revisão do bloco: no discurso indireto, o presente recua para o passado (am vira was, can vira could, may vira might) e o present perfect vira past perfect (have ridden vira had ridden). Em perguntas indiretas com if, a ordem é a de frase afirmativa e não se usa do/did.", "before": "We're supposed to stay a week.", "after": "We're supposed to stay a month.", "task": "Escreva duas frases sobre o fim de semana: uma com said that e uma com supposed to.", "sample": "My friend said that the museum might close early, and we're supposed to meet at noon.", "change": "Passe a fala “The castle may close early” para o discurso indireto com said that."},
-"story": "Ines and her husband Rui spent a weekend in Lisbon, and it was better than they had imagined. On Saturday, they tried windsurfing for the first time. The instructor told Ines that she was a natural, although she was sure that she would fall every minute. She did not fall once. Rui was less lucky and spent most of the lesson in the water, but he laughed about it.\n\nOn Sunday, they took a tour of an old castle with a historian. He knew every story about the place, and Ines thought it was the most enjoyable part of the trip. He said that the castle might close early because of a private event, so they went first thing in the morning. They were supposed to meet him at nine, and they arrived ten minutes early. Visitors were not allowed to touch the walls, but he let them climb the highest tower.\n\nIn the evening, they rented a motorbike. The owner asked Rui if he had ever ridden one, and Rui said yes, although he was nervous. Ines laughed and said that he looked adventurous. On the train home, they agreed that they would stay a whole week next time, and Rui promised to practice windsurfing before they came back.",
-"words": "windsurfing = windsurfe · tower = torre · natural = talento natural",
-"questions": [
-{"q": "Qual é a ideia principal da leitura?", "right": "Ines e Rui vivem um fim de semana divertido em Lisboa com atividades variadas.", "wrong": "Ines e Rui têm um fim de semana estressante e se arrependem da viagem.", "why": "O texto mostra windsurfe, visita ao castelo e passeio de moto, tudo contado com bom humor."},
-{"q": "Por que eles foram ao castelo logo cedo?", "right": "Porque o historiador avisou que o castelo podia fechar mais cedo.", "wrong": "Porque o castelo só abre às nove da noite.", "why": "O historiador said that the castle might close early por causa de um evento particular."},
-{"q": "O que o final do texto mostra sobre o casal?", "right": "Que eles gostaram tanto que querem voltar por mais tempo.", "wrong": "Que eles não pretendem voltar a Lisboa.", "why": "No trem, os dois combinam ficar uma semana inteira na próxima vez, e Rui promete treinar windsurfe."}
-],
-"mission": {"mission": "Conte a um colega como foi seu fim de semana de viagem. Diga o que alguém disse, uma dedução e uma regra. Escreva 3 ou 4 frases.", "hint": "Misture said that, might/must e supposed to ou allowed to em frases curtas.", "model": "My guide said that the museum might close early, so we went in the morning. We weren't allowed to take photos inside. It must be a very old building, because the walls were very thick.", "surprise": "Next month we're planning a trip together. Where should we go, and what are we supposed to bring?", "adapt": "Sugira um destino diferente e diga o que cada pessoa deve levar.", "reply": "I think that we should go to the mountains. We're supposed to bring warm clothes, and you should bring your camera.", "live": "Com o professor, faça um resumo do bloco: relate uma fala, faça uma dedução e explique uma regra."},
-"turn": {"index": 2, "offTopic": "My phone is almost out of battery.", "why": "Ela elogiou o amigo por não ter caído. Falar da bateria do celular não responde ao comentário."},
-"examples": {}
-}
+ {
+  "n": 91,
+  "listen": {
+   "index": 5,
+   "fact": "Ele providenciou outro hotel por perto",
+   "distractor": "Ele devolveu o dinheiro da reserva",
+   "question": "O que o recepcionista fez para ajudar o casal?"
+  },
+  "change": {
+   "source": 5,
+   "old": "hotel",
+   "new": "apartment",
+   "topic": "O tipo de acomodação que o recepcionista arrumou"
+  },
+  "grammar": {
+   "quote": "I’m very sorry that we’re full tonight.",
+   "variant": "I’m very sorry we’re full tonight.",
+   "gap": "I'm sure ___ the hotel will pay for the taxi.",
+   "right": "that",
+   "wrong": "what",
+   "rule": "Depois de adjetivos de sentimento ou certeza (sorry, glad, sure, afraid), use that + uma oração completa: I'm sorry that there is a problem. Em inglês falado, o that muitas vezes some: I'm sure the hotel will pay. Já what não liga a oração ao adjetivo.",
+   "before": "I'm glad that you are here.",
+   "after": "I'm sorry that you are here.",
+   "task": "Escreva uma frase dizendo que você sente muito por um problema que causou a um amigo.",
+   "sample": "I'm sorry that I forgot your birthday, and I'm sure that we can celebrate this weekend.",
+   "change": "Reescreva a frase usando I'm sorry that no lugar de I'm very sorry about."
+  },
+  "story": "Elena and her husband, Paulo, landed in Porto after a long flight. They were tired but happy, and Elena was sure that the hotel would have a quiet room waiting for them. At the front desk, however, the receptionist looked worried. She was afraid that there was a problem with their reservation. The system had canceled it at midnight, and nobody could explain why.\n\nPaulo was angry at first, because they had paid in advance. Elena took a deep breath and said that shouting would not help. The receptionist apologized again and explained that she had arranged an alternate hotel nearby. She had even called them and assured them that two guests were coming. She also promised that Paulo would not pay any additional money for the taxi, and she kept apologizing for the discomfort.\n\nAlthough Elena was still upset, she accepted the offer. The new hotel was smaller, but the room was clean and the bed was comfortable. The next morning, the manager of the first hotel sent flowers and a written apology. Elena told Paulo that she was glad that they had stayed calm. In the end, a bad night became a funny story to tell their friends.",
+  "words": "front desk = recepção · apologize = pedir desculpas · assure = garantir",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Um casal perde a reserva, mas aceita a solução oferecida e resolve o problema com calma.",
+    "wrong": "Um casal briga com o hotel até conseguir o dinheiro de volta.",
+    "why": "O texto mostra a reserva cancelada, a oferta de outro hotel e a decisão de Elena de manter a calma."
+   },
+   {
+    "q": "Quem pagou o táxi até o outro hotel?",
+    "right": "O primeiro hotel, que prometeu que a corrida seria gratuita.",
+    "wrong": "O casal, que pagou do próprio bolso.",
+    "why": "A recepcionista prometeu que o táxi seria free, ou seja, sem custo para os hóspedes."
+   },
+   {
+    "q": "O que o final do texto sugere sobre a decisão de Elena?",
+    "right": "Que ficar calma foi uma boa escolha, pois a situação acabou bem.",
+    "wrong": "Que ela se arrependeu de ter aceitado o novo hotel.",
+    "why": "Ela diz que está glad por terem mantido a calma, e a noite virou uma história engraçada."
+   }
+  ],
+  "mission": {
+   "mission": "Você chegou a um hotel e a reserva não existe. Explique o problema, diga como se sente e peça uma solução. Escreva 3 ou 4 frases.",
+   "hint": "Use I'm sorry/afraid/sure that + oração e diga o que você precisa antes de aceitar.",
+   "model": "I'm afraid that there is a problem with my reservation. I booked it two weeks ago, and I'm sure that I paid. Could you find another room for tonight, please?",
+   "surprise": "I'm sorry that we're full, but we can offer you a room in another hotel tomorrow night. Is that okay?",
+   "adapt": "Diga que amanhã não serve, porque você precisa de um quarto hoje, e peça outra opção.",
+   "reply": "I'm afraid that tomorrow is too late. I'm tired, and I need a room tonight. Could you call a hotel nearby?",
+   "live": "Com o professor, simule uma conversa na recepção usando três frases com adjetivo + that."
+  },
+  "turn": {
+   "index": 6,
+   "offTopic": "I'm sure that the flight leaves at noon.",
+   "why": "Ele perguntou sobre pagar algo a mais pelo táxi. Falar do voo não responde à pergunta."
+  },
+  "examples": {}
+ },
+ {
+  "n": 92,
+  "listen": {
+   "index": 5,
+   "fact": "Quem tentasse ultrapassar pagaria uma multa",
+   "distractor": "Quem tentasse ultrapassar perderia a carteira",
+   "question": "O que o policial disse sobre ultrapassar pelo acostamento?"
+  },
+  "change": {
+   "source": 7,
+   "old": "lunch",
+   "new": "dinner",
+   "topic": "A refeição que podia esperar"
+  },
+  "grammar": {
+   "quote": "The officer said that anyone who tried would pay a fine.",
+   "variant": "The officer said, “Anyone who tries will pay a fine.”",
+   "gap": "Yesterday the reporter said that the police ___ closing the lanes.",
+   "right": "were",
+   "wrong": "are",
+   "rule": "No discurso indireto, o verbo geralmente recua no tempo: are vira were, is vira was, can vira could, will vira would. Por isso, depois de said that no passado: the police were closing, she could wait, he would pay.",
+   "before": "She said that lunch could wait.",
+   "after": "She said that dinner could wait.",
+   "task": "Conte o que um amigo disse a você ontem usando said that.",
+   "sample": "My friend said that he was tired, and he said that he could not come to the party.",
+   "change": "Passe a frase direta He said, “I can help” para o discurso indireto."
+  },
+  "story": "On Saturday morning, Diego and his cousin Lara drove toward the lake for a family lunch. The radio said that a truck had hit two cars on the highway. Soon the traffic stopped, and nobody moved for forty minutes. Diego turned off the engine and looked at the long line of cars ahead of them.\n\nA man in the next car got out and told everyone that the police were closing two lanes. Diego could see a wrecked car whose rear was badly bent, but the driver was fine. Then Diego saw a speeding motorcycle trying to overtake on the shoulder. An officer stopped the driver and said that he would pay a fine if he did it again. Lara laughed and said that she was glad Diego did not copy him.\n\nWhile they waited, Lara checked the map on her phone. She found a small road that went around the accident and asked Diego if he wanted to try it. He hesitated, because he was afraid that the road could be closed too. Finally he agreed. They sent a message to the family, and Aunt Rita answered that lunch could wait. An hour later, they reached the lake, hungry but relieved, and the food was still warm.",
+  "words": "shoulder = acostamento · fine = multa · relieved = aliviado",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Presos no trânsito, Diego e Lara encontram outro caminho e chegam ao almoço.",
+    "wrong": "Diego e Lara desistem do almoço por causa do acidente.",
+    "why": "Eles ficam parados, mas Lara acha uma estrada alternativa e chegam ao lago com o almoço ainda quente."
+   },
+   {
+    "q": "O que o policial disse ao motociclista?",
+    "right": "Que ele pagaria uma multa se fizesse aquilo de novo.",
+    "wrong": "Que ele podia passar se fosse devagar.",
+    "why": "O texto diz que o policial avisou que o motociclista would pay a fine se repetisse a ultrapassagem."
+   },
+   {
+    "q": "Por que Diego hesitou antes de seguir o mapa?",
+    "right": "Porque temia que a estrada pequena também estivesse fechada.",
+    "wrong": "Porque não queria chegar ao lago.",
+    "why": "Ele estava afraid de que a estrada alternativa pudesse estar fechada também."
+   }
+  ],
+  "mission": {
+   "mission": "Você está preso no trânsito e precisa avisar um amigo. Conte o que o rádio e o policial disseram e explique seu plano. Escreva 3 ou 4 frases.",
+   "hint": "Use said that e lembre de recuar o tempo: is/are viram was/were, can vira could.",
+   "model": "The radio said that there was an accident on the highway. An officer said that we could not pass on the shoulder. I think that I will arrive in one hour, so please start lunch without me.",
+   "surprise": "Your mother just called. She asked where you were and why you were late. What did you tell her?",
+   "adapt": "Conte à sua amiga o que a mãe perguntou, usando o discurso indireto.",
+   "reply": "She asked me where I was, and she asked why I was late. I told her that I was stuck in traffic.",
+   "live": "Com o professor, relate três coisas que alguém disse a você esta semana usando said that."
+  },
+  "turn": {
+   "index": 4,
+   "offTopic": "I always sleep late on Sundays.",
+   "why": "A pergunta era sobre ultrapassar pelo acostamento. Falar de dormir tarde não responde nada."
+  },
+  "examples": {}
+ },
+ {
+  "n": 93,
+  "listen": {
+   "index": 2,
+   "fact": "Ele se lembra do dia em que foi parado ali no ano passado",
+   "distractor": "Ele se lembra do dia em que perdeu o passaporte",
+   "question": "De que dia o Kenji se lembra?"
+  },
+  "change": {
+   "source": 2,
+   "old": "year",
+   "new": "month",
+   "topic": "Quando o Kenji foi parado na imigração"
+  },
+  "grammar": {
+   "quote": "I remember the day when they stopped me here last year.",
+   "variant": "I remember the day they stopped me here last year.",
+   "gap": "That is the reason ___ I always carry my passport.",
+   "right": "why",
+   "wrong": "when",
+   "rule": "Depois de palavras de tempo (day, night, year, moment), use when para dizer quando algo aconteceu: the day when we met. Depois de the reason, use why: the reason why I am late. Em ambos os casos o when ou why pode ser omitido na fala.",
+   "before": "I remember the day when we met.",
+   "after": "I remember the night when we met.",
+   "task": "Escreva uma frase sobre um dia importante da sua vida usando the day when.",
+   "sample": "I will never forget the day when I got my first job.",
+   "change": "Reescreva a frase omitindo o when depois de the day."
+  },
+  "story": "Hana arrived in Toronto on a gray Tuesday to start a new job. She had a work visa, a suitcase, and a long list of nerves. At the airport, the line at immigration moved slowly. Hana remembered the day when her cousin had waited three hours at another airport, and she hoped that today would be easier.\n\nWhen her turn came, the officer asked for her identification and the reason why she was visiting. He wanted to know the purpose of the trip. Hana declared that she was a new immigrant with a legal job offer, and she showed the official letter. She was officially allowed to work there, so she did not need an interpreter. The officer smiled and asked about the purpose of her trip again, because the name on the letter looked different. Hana realized that the company had written her last name wrong. She felt her face turn red.\n\nFortunately, she had saved an email with the correct spelling. The officer read it, checked the computer, and stamped her passport. Outside, her new boss, Mr. Allen, was waiting with a sign. He apologized for the mistake and said that it was the first time when a letter from his company had caused trouble. Hana laughed. She told herself that next time she would double-check every document.",
+  "words": "immigration = imigração · stamp = carimbar · spelling = grafia",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Hana passa pela imigração e resolve um problema causado por um erro no nome da carta.",
+    "wrong": "Hana é impedida de entrar no Canadá por falta de visto.",
+    "why": "Ela tem visto, mas a carta tem o sobrenome errado; o e-mail com a grafia correta resolve a situação."
+   },
+   {
+    "q": "Por que a oficial perguntou de novo sobre a finalidade da viagem?",
+    "right": "Porque o nome na carta parecia diferente.",
+    "wrong": "Porque Hana esqueceu o passaporte.",
+    "why": "O texto diz que o nome na carta looked different, e a empresa havia escrito o sobrenome errado."
+   },
+   {
+    "q": "O que Hana aprendeu com a experiência?",
+    "right": "Que é melhor conferir todos os documentos antes de viajar.",
+    "wrong": "Que deve evitar viajar para o Canadá.",
+    "why": "No final, ela diz a si mesma que da próxima vez vai double-check every document."
+   }
+  ],
+  "mission": {
+   "mission": "Você está na fila da imigração de outro país. Explique à oficial por que veio e quando chegou. Escreva 3 ou 4 frases.",
+   "hint": "Use the reason why e the day when, e responda sobre a finalidade da viagem.",
+   "model": "The reason why I'm here is that I'm visiting my sister. She lives in Toronto. I arrived this morning, and I will stay for two weeks.",
+   "surprise": "Do you have a letter or an address where you will stay?",
+   "adapt": "Diga que você tem o endereço da sua irmã no celular e ofereça mostrá-lo.",
+   "reply": "Yes, I have her address on my phone. It's the same apartment where she has lived since 2022.",
+   "live": "Com o professor, fale de um dia especial usando the day when e de um problema usando the reason why."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I think the weather will be nice tomorrow.",
+   "why": "Ela perguntou se houve algum problema com o atraso. Falar do tempo não responde à pergunta."
+  },
+  "examples": {}
+ },
+ {
+  "n": 94,
+  "listen": {
+   "index": 1,
+   "fact": "O guia perguntou por que ela queria saber",
+   "distractor": "O guia perguntou quando ela chegou",
+   "question": "O que o guia perguntou à Mia?"
+  },
+  "change": {
+   "source": 3,
+   "old": "ten",
+   "new": "twenty",
+   "topic": "Quantos minutos faltam para ver o leopardo"
+  },
+  "grammar": {
+   "quote": "He asked me why you wanted to know.",
+   "variant": "He asked me why you needed to know.",
+   "gap": "The guide asked me where I ___ from.",
+   "right": "came",
+   "wrong": "did I come",
+   "rule": "Em perguntas indiretas com wh-, a ordem volta a ser a de uma frase afirmativa e não se usa did: He asked me where I came from, e não where did I come from. A pergunta direta é Where do you come from?, mas a indireta recua o tempo e perde o auxiliar.",
+   "before": "He asked me why I wanted to know.",
+   "after": "He asked me why I needed to know.",
+   "task": "Escreva o que um guia perguntou a você sobre o seu passeio, usando asked me.",
+   "sample": "He asked me how long I wanted to stay, and I said that I wanted to see the lions.",
+   "change": "Passe a pergunta direta “How fast can it run?” para o discurso indireto com asked."
+  },
+  "story": "Nina booked a safari in Kenya for her fortieth birthday. On the first morning, her guide, Joseph, picked her up in an old green jeep. He asked her how she felt about wild animals, and she said that she was excited but a little scared. Joseph smiled and told her that the animals respected people who stayed quiet.\n\nBy noon they had seen elephants, zebras, and a family of giraffes. Then Joseph stopped the jeep near a river. He pointed at a crocodile in the water and asked Nina if she knew what it ate. She did not know, so he explained that it could eat almost anything that came near. Nina asked him how fast it could run, and he said that it was faster than most people think. She moved back into the middle of the jeep.\n\nLater, a swarm of flies started to bother her. She asked Joseph when they would leave, and he asked her why she wanted to go so soon. Nina laughed and admitted that she only wanted a cold drink. Joseph gave her a bottle of water and said that the best part was still coming: a leopard slept in a tree about ten minutes away.",
+  "words": "swarm = enxame · bother = incomodar · scared = com medo",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Nina faz um safári no Quênia e conversa com o guia sobre os animais.",
+    "wrong": "Nina cancela o safári porque tem medo de leopardos.",
+    "why": "O texto acompanha o passeio de Nina, as perguntas que ela faz e o que o guia responde."
+   },
+   {
+    "q": "O que o guia disse sobre o crocodilo?",
+    "right": "Que ele podia comer quase tudo que chegasse perto.",
+    "wrong": "Que ele só comia peixe pequeno.",
+    "why": "Joseph explicou que o crocodilo could eat almost anything que se aproximasse da água."
+   },
+   {
+    "q": "Por que Nina perguntou quando iriam embora?",
+    "right": "Porque os insetos a incomodavam e ela queria uma bebida gelada.",
+    "wrong": "Porque ela estava com medo do leopardo.",
+    "why": "Ela admite que só queria uma bebida fria, e o motivo do incômodo era o enxame de moscas."
+   }
+  ],
+  "mission": {
+   "mission": "Você está num passeio turístico e quer saber mais. Conte ao seu amigo o que o guia perguntou e o que você respondeu. Escreva 3 ou 4 frases.",
+   "hint": "Use asked me where/why/how + oração sem did, e said that para as respostas.",
+   "model": "The guide asked me where I was from, and I said that I was from Brazil. He asked me why I wanted to see the leopard. I told him that I loved big cats.",
+   "surprise": "Your friend asks: “What did the guide ask you about the crocodile?” Answer using reported speech.",
+   "adapt": "Responda contando que o guia perguntou se você sabia o que o crocodilo come.",
+   "reply": "He asked me if I knew what the crocodile ate. I said that I did not know, so he explained it.",
+   "live": "Com o professor, relate três perguntas que alguém lhe fez recentemente usando asked me where, why ou how."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I bought a new phone yesterday.",
+   "why": "A pergunta era sobre quanto tempo dura a excursão. Falar do celular novo muda de assunto."
+  },
+  "examples": {}
+ },
+ {
+  "n": 95,
+  "listen": {
+   "index": 2,
+   "fact": "O médico acha que a água estava contaminada",
+   "distractor": "O médico acha que ela pegou malária",
+   "question": "Qual é a opinião do médico sobre o que causou o mal-estar?"
+  },
+  "change": {
+   "source": 4,
+   "old": "street",
+   "new": "hotel",
+   "topic": "Onde ela comeu o camarão"
+  },
+  "grammar": {
+   "quote": "Since you're better, I'll bring your passport for the paperwork.",
+   "variant": "Because you're better, I'll bring your passport for the paperwork.",
+   "gap": "___ she felt weak, she stayed in bed all day.",
+   "right": "Since",
+   "wrong": "Because of",
+   "rule": "Since e as, no começo da frase, dão o motivo: Since she felt weak, she stayed in bed. Depois de because of vem um substantivo (because of the heat), não uma oração com sujeito e verbo. Nessa posição, since e because têm sentido muito parecido.",
+   "before": "Since it was late, we left.",
+   "after": "Since it was cold, we left.",
+   "task": "Escreva uma frase explicando por que você ficou em casa, começando com Since.",
+   "sample": "Since I was very tired, I stayed home and watched a movie.",
+   "change": "Reescreva a frase começando com As no lugar de Since."
+  },
+  "story": "Marisol was traveling alone in Bangkok when she got sick. On the second night, she ate shrimp from a street stand because the smell was wonderful. By midnight she had a terrible pain in her stomach. Since she could not stand up, she crawled to the phone and called the hotel manager.\n\nThe manager, Mr. Chai, found her almost unconscious and took her to the hospital. The doctor said that the water used to wash the shrimp was probably contaminated, and he thought that she had been infected by it. As she was very weak, they kept her for two days and gave her fluids. Marisol was scared at first, because she had read about malaria and other diseases. The doctor explained that this was not the case, and that she only needed rest.\n\nOn the third morning, Marisol felt stronger. Since her passport was still at the hotel, her friend Tom brought it for the paperwork. She promised that she would only drink bottled water from now on. Tom laughed and told her that, from then on, she should eat at restaurants with a clean kitchen. Marisol agreed, although she admitted that she would miss the street food.",
+  "words": "crawl = rastejar · fluids = soro · bottled water = água engarrafada",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Marisol passa mal depois de comer na rua em Bangcoc e se recupera no hospital.",
+    "wrong": "Marisol contrai malária durante a viagem e precisa voltar para casa.",
+    "why": "O médico explica que não era malária; ela comeu algo contaminado e só precisava de descanso."
+   },
+   {
+    "q": "Por que Marisol ligou para o gerente do hotel?",
+    "right": "Porque não conseguia ficar de pé.",
+    "wrong": "Porque queria reclamar do cheiro do camarão.",
+    "why": "O texto diz: since she could not stand up, ela rastejou até o telefone."
+   },
+   {
+    "q": "O que o final do texto sugere sobre Marisol?",
+    "right": "Que ela mudou seus hábitos, mas ainda gosta de comida de rua.",
+    "wrong": "Que ela nunca mais vai viajar sozinha.",
+    "why": "Ela promete beber só água engarrafada e admite que vai sentir falta da comida de rua."
+   }
+  ],
+  "mission": {
+   "mission": "Um amigo viajante ficou doente. Explique por que ele deve descansar e o que você vai fazer para ajudar. Escreva 3 ou 4 frases.",
+   "hint": "Comece duas frases com Since ou As para dar os motivos.",
+   "model": "Since you are still weak, you should stay in bed today. As the doctor said that you need water, I will bring some bottles. Since I have time, I can also pick up your passport.",
+   "surprise": "But I have a bus ticket for tonight. Do you think that I can still go?",
+   "adapt": "Convença seu amigo a trocar a passagem, dando um motivo com Since.",
+   "reply": "Since you are not strong enough, I think that you should change your ticket. The bus can wait until tomorrow.",
+   "live": "Com o professor, explique três decisões do seu dia começando cada frase com Since ou As."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "I like to watch soccer on weekends.",
+   "why": "Ele acabou de dizer que a água estava contaminada e que ela vai ficar de repouso. Falar de futebol não responde nada."
+  },
+  "examples": {}
+ },
+ {
+  "n": 96,
+  "listen": {
+   "index": 2,
+   "fact": "A piscina é minúscula e o quarto fede",
+   "distractor": "A piscina está fechada e o quarto é muito pequeno",
+   "question": "O que há de ruim no hotel, segundo o amigo?"
+  },
+  "change": {
+   "source": 6,
+   "old": "street",
+   "new": "traffic",
+   "topic": "A causa do barulho insuportável"
+  },
+  "grammar": {
+   "quote": "I'll find you a better hotel instead of this one.",
+   "variant": "I'll find you a better hotel, not this one.",
+   "gap": "I chose tea ___ coffee because it was late.",
+   "right": "instead of",
+   "wrong": "instead",
+   "rule": "Instead of vem antes do que foi substituído e é seguido de substantivo ou verbo com -ing: tea instead of coffee, walking instead of driving. Instead sozinho fica no fim ou no começo da frase: I chose tea instead. Rather than também funciona, mas é mais formal.",
+   "before": "I'll find you a better hotel instead of this one.",
+   "after": "I'll find you a better hotel instead of that one.",
+   "task": "Escreva uma frase dizendo o que você escolheu em vez de outra coisa.",
+   "sample": "I took the train instead of the bus because it was cheaper.",
+   "change": "Reescreva a frase usando rather than no lugar de instead of."
+  },
+  "story": "Gabriel found a hotel online with a beautiful pool, a big room, and a view of the sea. The price was low, so he booked it for five nights. He chose this place instead of a more expensive hotel in the city center, and he felt proud of his decision.\n\nWhen he arrived, however, nothing looked like the photos. The pool was tiny and green, and the room smelled bad. At night, the noise from the street was unbearable, and a creepy light blinked outside his window. Gabriel complained to the manager, but the man only said that the photos were old, and he called the problem an exaggeration. Gabriel was angry, because the advertising was clearly deceiving and the room stank.\n\nHe called his friend Sam, who lived nearby. Sam told him to leave and promised to find a better place. Gabriel packed his bag and asked for his money back. The manager refused, so Gabriel wrote an honest review online. The next morning, Sam picked him up and took him to a small family hotel. It had no pool, but the room was clean and quiet. Gabriel decided that he would read the reviews before booking, rather than trust only the photos.",
+  "words": "advertising = publicidade · refuse = recusar · review = avaliação",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Gabriel descobre que o hotel é bem pior do que o anúncio mostrava e muda de lugar.",
+    "wrong": "Gabriel gosta do hotel barato e decide ficar mais dias.",
+    "why": "As fotos eram enganosas, o quarto fedia e o barulho era insuportável; ele sai com a ajuda de Sam."
+   },
+   {
+    "q": "O que o gerente respondeu à reclamação?",
+    "right": "Que as fotos eram antigas.",
+    "wrong": "Que devolveria o dinheiro.",
+    "why": "O texto diz que o gerente só falou que as fotos eram velhas e recusou o reembolso."
+   },
+   {
+    "q": "O que Gabriel aprendeu no final?",
+    "right": "Que deve ler as avaliações antes de reservar, em vez de confiar só nas fotos.",
+    "wrong": "Que hotéis baratos são sempre melhores.",
+    "why": "Ele decide ler os reviews rather than confiar apenas nas fotos do anúncio."
+   }
+  ],
+  "mission": {
+   "mission": "O hotel que você reservou não é como nas fotos. Escreva ao gerente explicando o problema e o que você quer em vez disso. Escreva 3 ou 4 frases.",
+   "hint": "Use instead of para pedir uma troca e diga um problema concreto.",
+   "model": "The photos showed a big pool, but it is tiny. I would like a quiet room instead of this noisy one. Could you also give me a discount for the problem?",
+   "surprise": "We only have a room on the first floor, instead of the sea view. Do you want it?",
+   "adapt": "Aceite o quarto, mas peça o desconto no lugar de pagar a diferença.",
+   "reply": "Okay, I will take it, but I want a discount instead of paying more. The photos were not honest.",
+   "live": "Com o professor, compare duas escolhas que você fez usando instead of e rather than."
+  },
+  "turn": {
+   "index": 3,
+   "offTopic": "My brother plays the guitar very well.",
+   "why": "A pergunta era se ele reclamou com o gerente. Falar do irmão não tem relação com isso."
+  },
+  "examples": {}
+ },
+ {
+  "n": 97,
+  "listen": {
+   "index": 1,
+   "fact": "Ela se pergunta o que a mala faz ali",
+   "distractor": "Ela pede para chamar o dono da mala",
+   "question": "O que a mulher estranha em relação à mala?"
+  },
+  "change": {
+   "source": 0,
+   "old": "black",
+   "new": "red",
+   "topic": "A cor da mala esquecida"
+  },
+  "grammar": {
+   "quote": "What on earth is that bag doing there?",
+   "variant": "What is that bag doing there?",
+   "gap": "Why ___ earth did she leave it there?",
+   "right": "on",
+   "wrong": "in",
+   "rule": "On earth vem logo depois de what, who, why, where ou how para mostrar surpresa ou irritação: What on earth is that? A expressão é fixa: on earth, e não in earth. Use só em conversa informal, quando você realmente está surpreso.",
+   "before": "Who on earth called me?",
+   "after": "Who on earth called you?",
+   "task": "Faça uma pergunta de surpresa com on earth sobre uma coisa estranha que você viu.",
+   "sample": "Why on earth is there a chair on the roof?",
+   "change": "Reescreva a pergunta sem on earth e diga o que muda no tom."
+  },
+  "story": "Tamara was waiting for her flight at a small airport when she noticed a black suitcase next to the window. Nobody was near it. Thirty minutes passed, and the suitcase stayed there. Tamara looked around and wondered who on earth would leave a bag alone in a place like this.\n\nShe asked the man at the café whether the suitcase belonged to him. He said no, and he told her that his table was empty because his friend had gone to the bathroom. Tamara thought the situation was bizarre. The tag on the bag had an unknown name, and the contents were a mystery. The owner seemed absent, and the bag looked almost invisible against the dark wall. She finally decided to call the security guard.\n\nThe guard arrived, but before he touched the suitcase, a woman came running through the door. She was out of breath and apologized loudly. She explained that she had left the bag to answer an urgent phone call outside, and that the signal inside was terrible. Tamara felt a little silly. The woman thanked her for being careful, and the guard smiled. Tamara bought a coffee, sat down, and thought that it was better to ask before a small problem became a big one.",
+  "words": "unknown = desconhecido · out of breath = sem fôlego · urgent = urgente",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Tamara estranha uma mala abandonada e chama a segurança, mas a dona aparece.",
+    "wrong": "Tamara descobre que a mala tem um objeto perigoso.",
+    "why": "O texto mostra a dúvida de Tamara, a chamada à segurança e o retorno da dona, que tinha saído para atender o telefone."
+   },
+   {
+    "q": "Por que a dona deixou a mala sozinha?",
+    "right": "Porque saiu para atender uma ligação urgente.",
+    "wrong": "Porque esqueceu a mala no café.",
+    "why": "A mulher explica que o sinal lá dentro era terrível e que ela foi atender um telefonema urgente do lado de fora."
+   },
+   {
+    "q": "O que o final do texto sugere sobre a atitude de Tamara?",
+    "right": "Que ela agiu com cuidado, mesmo que o problema fosse pequeno.",
+    "wrong": "Que ela foi criticada pela segurança.",
+    "why": "A mulher agradece por ela ter sido cuidadosa, e a guarda sorri; Tamara conclui que é melhor perguntar antes."
+   }
+  ],
+  "mission": {
+   "mission": "Você vê algo muito estranho num lugar público. Descreva a cena a um funcionário e peça ajuda. Escreva 3 ou 4 frases.",
+   "hint": "Use pelo menos uma pergunta com on earth e diga onde está a coisa.",
+   "model": "Excuse me, what on earth is that box doing near the door? Nobody has touched it for an hour. Could you please check it?",
+   "surprise": "Do you know who on earth left it there?",
+   "adapt": "Diga que não sabe quem deixou, mas que viu um homem sair às pressas.",
+   "reply": "I have no idea who left it. I only saw a man leave in a hurry about an hour ago.",
+   "live": "Com o professor, faça três perguntas de surpresa com what on earth, who on earth e why on earth."
+  },
+  "turn": {
+   "index": 1,
+   "offTopic": "I want to buy a ticket for the train.",
+   "why": "Ela estranhou a mala e comentou sobre o dono. Falar do bilhete de trem não tem nenhuma relação."
+  },
+  "examples": {}
+ },
+ {
+  "n": 98,
+  "listen": {
+   "index": 3,
+   "fact": "Os suíços estão bem preparados para o frio",
+   "distractor": "Os suíços estão com medo do mar agitado",
+   "question": "O que o homem diz sobre os suíços do barco?"
+  },
+  "change": {
+   "source": 6,
+   "old": "helicopter",
+   "new": "plane",
+   "topic": "O que está pairando sobre o gelo"
+  },
+  "grammar": {
+   "quote": "The Swiss are prepared.",
+   "variant": "Swiss people are prepared.",
+   "gap": "The British ___ famous for drinking tea.",
+   "right": "are",
+   "wrong": "is",
+   "rule": "Com the + nacionalidade que termina em -ch, -sh, -ese ou -ss (the Swiss, the British, the French, the Chinese), falamos de um povo inteiro e o verbo fica no plural: The British are famous. Para uma pessoa, use a British woman, a Swiss man.",
+   "before": "The Swiss are prepared.",
+   "after": "The Inuit are prepared.",
+   "task": "Escreva uma frase sobre o que um povo é conhecido por fazer, usando the + nacionalidade.",
+   "sample": "The Japanese are famous for their trains, and the French are famous for their bread.",
+   "change": "Reescreva usando uma pessoa: troque the Swiss por a Swiss man e ajuste o verbo."
+  },
+  "story": "Last July, Anika joined a boat trip in the Arctic. The vessel was small, and the air was freezing, even in summer. Next to her, a group of tourists from Switzerland wore thick suits and warm hats. Anika had only a light jacket, and she began to shiver on the deck.\n\nA guide named Lars noticed her and gave her a spare coat. He said that the Inuit, who had lived there for thousands of years, knew how to dress for every storm. Then he told the group that the British usually asked about the weather, while the Swiss asked about the safety rules. Everyone laughed. A Swiss man answered that the Swiss were simply prepared for anything, and he offered Anika a hot drink.\n\nAround noon, a marine biologist pointed at the water. A whale was gliding under the boat, so close that Anika could see its enormous shape, and a navy helicopter hovered far above the ice. She wanted to take photos, but the cold made her camera battery die. Her new Swiss friend lent her a small charger. When the whale jumped one more time, she took the best photo of her life. That night, she wrote to her mother that she would never again travel without a warm coat.",
+  "words": "shiver = tremer · spare = reserva · charger = carregador",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Anika descobre, com ajuda dos outros, como é viajar preparado ao Ártico.",
+    "wrong": "Anika desiste do passeio porque o barco é pequeno demais.",
+    "why": "Ela estava com pouca roupa, recebe ajuda e acaba tendo um dia memorável vendo a baleia."
+   },
+   {
+    "q": "O que Lars disse sobre os britânicos e os suíços?",
+    "right": "Que os britânicos perguntam do tempo e os suíços, das regras de segurança.",
+    "wrong": "Que os britânicos e os suíços têm medo do mar.",
+    "why": "O guia brinca que the British asked about the weather e the Swiss asked about the safety rules."
+   },
+   {
+    "q": "Por que Anika escreveu à mãe que nunca mais viajaria sem um casaco quente?",
+    "right": "Porque sentiu muito frio e aprendeu a se preparar melhor.",
+    "wrong": "Porque a mãe pediu que ela comprasse um casaco.",
+    "why": "No início ela tremia de frio com uma jaqueta leve e só pôde aproveitar o dia graças ao casaco emprestado."
+   }
+  ],
+  "mission": {
+   "mission": "Você vai fazer um passeio de barco e precisa avisar um amigo estrangeiro sobre o que levar. Escreva 3 ou 4 frases sobre o grupo e o clima.",
+   "hint": "Use the + nacionalidade em pelo menos uma frase e lembre do verbo no plural.",
+   "model": "The weather is cold, so you should bring a warm coat. The Swiss in our group always bring extra gloves, and the British usually carry an umbrella. I will bring a charger for the camera.",
+   "surprise": "Do the Brazilians usually go on this trip too?",
+   "adapt": "Diga que sim, mas que muitos brasileiros não estão acostumados ao frio.",
+   "reply": "Yes, some Brazilians go, but they are not used to the cold. Most of them wear two jackets.",
+   "live": "Com o professor, fale de três povos usando the + nacionalidade e um verbo no plural."
+  },
+  "turn": {
+   "index": 0,
+   "offTopic": "I forgot my keys at home.",
+   "why": "Ele perguntou se o mar ficaria agitado. Falar das chaves não responde à dúvida sobre o mar."
+  },
+  "examples": {}
+ },
+ {
+  "n": 99,
+  "listen": {
+   "index": 5,
+   "fact": "Fotografar as aeronaves sem consentimento é infração",
+   "distractor": "Fotografar as aeronaves custa uma taxa",
+   "question": "Por que o Noah não pode tirar fotos das aeronaves?"
+  },
+  "change": {
+   "source": 3,
+   "old": "sofa",
+   "new": "chair",
+   "topic": "O lugar vago onde o Noah pode esperar"
+  },
+  "grammar": {
+   "quote": "Am I allowed to take photos of the aircraft on the runway?",
+   "variant": "Can I take photos of the aircraft on the runway?",
+   "gap": "I'm ___ to meet the captain at ten, so I can't be late.",
+   "right": "supposed",
+   "wrong": "allowed",
+   "rule": "Be supposed to indica obrigação ou plano combinado: I'm supposed to meet him at ten. Be allowed to indica permissão: Am I allowed to take photos? Pela frase com so I can't be late, o sentido é de compromisso, não de permissão.",
+   "before": "You're supposed to ask him in writing.",
+   "after": "You're allowed to ask him in writing.",
+   "task": "Escreva uma frase sobre uma regra do seu trabalho ou escola usando supposed to ou allowed to.",
+   "sample": "We're supposed to arrive at eight, but we're allowed to leave early on Fridays.",
+   "change": "Reescreva a pergunta com Can I no lugar de Am I allowed to."
+  },
+  "story": "Noah loves airplanes, so he was thrilled when a friend arranged a visit to a small airport hangar. He arrived early and told the receptionist that he was supposed to meet Captain Lopez at ten. She asked him to wait on a sofa, because the captain was talking with an inspector from the aviation bureau.\n\nWhile he waited, Noah looked through the window at an old red aircraft on the runway. He took out his phone, but the receptionist stopped him gently. She said that visitors were not allowed to take photos without the airport's written consent, and that it was a federal offense. Noah put the phone away immediately, a little embarrassed. He had not known the rule.\n\nAt ten-fifteen, Captain Lopez finally appeared and apologized for the delay. Noah explained that he was supposed to leave the phone in his pocket, and he asked whether he could request permission in writing. The captain laughed, signed a small form, and said that Noah was now allowed to take three photos, but only of the red aircraft. Noah smiled all morning. He felt that following the rules had opened a door that breaking them would have closed.",
+  "words": "hangar = hangar · federal offense = crime federal · embarrassed = constrangido",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Noah aprende que precisa de autorização para fotografar e consegue permissão do capitão.",
+    "wrong": "Noah é expulso do hangar por tirar fotos sem permissão.",
+    "why": "Ele guarda o celular antes de fotografar, pede autorização por escrito e recebe o consentimento do capitão."
+   },
+   {
+    "q": "Por que Noah precisou esperar no sofá?",
+    "right": "Porque o capitão estava ocupado com um inspetor.",
+    "wrong": "Porque o hangar ainda não estava aberto.",
+    "why": "A recepcionista explicou que o capitão Lopez estava com um inspetor do órgão de aviação."
+   },
+   {
+    "q": "O que a última frase do texto sugere?",
+    "right": "Que seguir as regras trouxe um resultado melhor do que ignorá-las.",
+    "wrong": "Que as regras do aeroporto são injustas.",
+    "why": "Noah sente que seguir as regras abriu uma porta que quebrá-las teria fechado, pois ganhou a autorização."
+   }
+  ],
+  "mission": {
+   "mission": "Você visita um lugar com regras. Pergunte o que pode fazer e diga o que você deve fazer antes de entrar. Escreva 3 ou 4 frases.",
+   "hint": "Use pelo menos uma vez supposed to e uma vez allowed to.",
+   "model": "I'm supposed to sign the visitor list before I enter. Am I allowed to take photos inside? I'm also supposed to leave my bag at the front desk, right?",
+   "surprise": "Photos are allowed only without flash, and you can't enter the lab. Is that okay?",
+   "adapt": "Aceite as regras e pergunte onde você pode esperar o guia.",
+   "reply": "Yes, that's fine. I won't use flash. Where am I supposed to wait for the guide?",
+   "live": "Com o professor, fale de três regras da sua escola ou trabalho usando supposed to e allowed to."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "I made a pizza last night.",
+   "why": "Ele perguntou onde podia esperar. Falar de pizza não ajuda a responder."
+  },
+  "examples": {}
+ },
+ {
+  "n": 100,
+  "listen": {
+   "index": 6,
+   "fact": "O castelo podia fechar mais cedo",
+   "distractor": "O castelo ia abrir mais tarde",
+   "question": "O que o historiador disse sobre o castelo?"
+  },
+  "change": {
+   "source": 5,
+   "old": "historian",
+   "new": "driver",
+   "topic": "Quem fez o passeio mais agradável"
+  },
+  "grammar": {
+   "quote": "He said that the castle might close early, so we were lucky.",
+   "variant": "He said, “The castle may close early.”",
+   "gap": "The man asked if I ___ ridden a motorbike before.",
+   "right": "had",
+   "wrong": "have",
+   "rule": "Revisão do bloco: no discurso indireto, o presente recua para o passado (am vira was, can vira could, may vira might) e o present perfect vira past perfect (have ridden vira had ridden). Em perguntas indiretas com if, a ordem é a de frase afirmativa e não se usa do/did.",
+   "before": "We're supposed to stay a week.",
+   "after": "We're supposed to stay a month.",
+   "task": "Escreva duas frases sobre o fim de semana: uma com said that e uma com supposed to.",
+   "sample": "My friend said that the museum might close early, and we're supposed to meet at noon.",
+   "change": "Passe a fala “The castle may close early” para o discurso indireto com said that."
+  },
+  "story": "Ines and her husband Rui spent a weekend in Lisbon, and it was better than they had imagined. On Saturday, they tried windsurfing for the first time. The instructor told Ines that she was a natural, although she was sure that she would fall every minute. She did not fall once. Rui was less lucky and spent most of the lesson in the water, but he laughed about it.\n\nOn Sunday, they took a tour of an old castle with a historian. He knew every story about the place, and Ines thought it was the most enjoyable part of the trip. He said that the castle might close early because of a private event, so they went first thing in the morning. They were supposed to meet him at nine, and they arrived ten minutes early. Visitors were not allowed to touch the walls, but he let them climb the highest tower.\n\nIn the evening, they rented a motorbike. The owner asked Rui if he had ever ridden one, and Rui said yes, although he was nervous. Ines laughed and said that he looked adventurous. On the train home, they agreed that they would stay a whole week next time, and Rui promised to practice windsurfing before they came back.",
+  "words": "windsurfing = windsurfe · tower = torre · natural = talento natural",
+  "questions": [
+   {
+    "q": "Qual é a ideia principal da leitura?",
+    "right": "Ines e Rui vivem um fim de semana divertido em Lisboa com atividades variadas.",
+    "wrong": "Ines e Rui têm um fim de semana estressante e se arrependem da viagem.",
+    "why": "O texto mostra windsurfe, visita ao castelo e passeio de moto, tudo contado com bom humor."
+   },
+   {
+    "q": "Por que eles foram ao castelo logo cedo?",
+    "right": "Porque o historiador avisou que o castelo podia fechar mais cedo.",
+    "wrong": "Porque o castelo só abre às nove da noite.",
+    "why": "O historiador said that the castle might close early por causa de um evento particular."
+   },
+   {
+    "q": "O que o final do texto mostra sobre o casal?",
+    "right": "Que eles gostaram tanto que querem voltar por mais tempo.",
+    "wrong": "Que eles não pretendem voltar a Lisboa.",
+    "why": "No trem, os dois combinam ficar uma semana inteira na próxima vez, e Rui promete treinar windsurfe."
+   }
+  ],
+  "mission": {
+   "mission": "Conte a um colega como foi seu fim de semana de viagem. Diga o que alguém disse, uma dedução e uma regra. Escreva 3 ou 4 frases.",
+   "hint": "Misture said that, might/must e supposed to ou allowed to em frases curtas.",
+   "model": "My guide said that the museum might close early, so we went in the morning. We weren't allowed to take photos inside. It must be a very old building, because the walls were very thick.",
+   "surprise": "Next month we're planning a trip together. Where should we go, and what are we supposed to bring?",
+   "adapt": "Sugira um destino diferente e diga o que cada pessoa deve levar.",
+   "reply": "I think that we should go to the mountains. We're supposed to bring warm clothes, and you should bring your camera.",
+   "live": "Com o professor, faça um resumo do bloco: relate uma fala, faça uma dedução e explique uma regra."
+  },
+  "turn": {
+   "index": 2,
+   "offTopic": "My phone is almost out of battery.",
+   "why": "Ela elogiou o amigo por não ter caído. Falar da bateria do celular não responde ao comentário."
+  },
+  "examples": {}
+ }
 ]
